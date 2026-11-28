@@ -5222,5 +5222,85 @@
   "full": true,
   "public": true,
   "label": "阅读全文翻译"
+ },
+ "2985fe1da9e6db99": {
+  "url": "/papers/translations/2026-11-29-f8ccb4dd62a8930745188b8b/",
+  "title": "预测式中继选择：一种利用深度学习的协作分集方案｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 10 页全节；编号公式 9 式；无表格；参考文献英文原条目；许可：版权未确认（无开源许可；按用户 2026-11-15 常设授权发布，权利人可要求移除）；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "aa05cea28c64345b": {
+  "url": "/papers/translations/2026-11-29-c578bf8cf7627831a2e0fdf1/",
+  "title": "分布式大规模 MIMO 系统中的干扰处理：一种统计方法｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 12 页全节；编号公式 34 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "807fbbc32e1ab242": {
+  "url": "/papers/translations/2026-11-29-aca0cec3b46fabb93347a3bf/",
+  "title": "基于上下行信道协方差外推与主动信道稀疏化的 FDD 大规模 MIMO｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 33 页全节；编号公式 47 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "73e626a32a5a3789": {
+  "url": "/papers/translations/2026-11-29-70805ccee2f67707eaf7543e/",
+  "title": "大规模 MIMO 系统中的信道老化效应｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 14 页全节；编号公式 142 式；表格 17 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "f5854facdad68246": {
+  "url": "/papers/translations/2026-11-29-6ff92946a79a6491b5fb9817/",
+  "title": "基于信道协方差计算的 TDD/FDD 大规模 MIMO 系统信道估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 30 页全节；编号公式 44 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "6e29b716f65074c1": {
+  "url": "/papers/translations/2026-11-29-4bd534ad17acb50bdfd5a8d1/",
+  "title": "预测天线：一种提高移动中继性能的技术｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 7 页全节；编号公式 0 式；表格 4 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "d7d87bd10952386b": {
+  "url": "/papers/translations/2026-11-29-3f3632678f83695d2f3e4d0c/",
+  "title": "位置不确定条件下的无线信道空间预测｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 14 页全节；编号公式 49 式；表格 7 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "ce1dc93f2c491108": {
+  "url": "/papers/translations/2026-11-29-2ceac19642580088a9ca097d/",
+  "title": "应该测什么？优化测量成本与基于模型的信息量｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 56 页全节；编号公式 29 式；表格 151 行；参考文献英文原条目；许可：版权未确认（无开源许可；按用户 2026-11-15 常设授权发布，权利人可要求移除）；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "0e6dac59c5b1b1c2": {
+  "url": "/papers/translations/2026-11-29-015ddd6c2ffdec2eb19dd239/",
+  "title": "通过宽带稀疏信道估计实现大规模 MIMO 导频去污染与信道插值｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 33 页全节；编号公式 37 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "9eb8f42134f5ae41": {
+  "url": "/papers/translations/2026-11-29-dd0b3e66c5338782dcc20615/",
+  "title": "面向信道老化的 RIS 辅助 MIMO 系统机器学习信道预测｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 24 式；表格 8 行；参考文献英文原条目；许可：https://creativecommons.org/licenses/by/4.0/（署名 4.0）；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
  }
 }
