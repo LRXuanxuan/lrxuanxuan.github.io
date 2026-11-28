@@ -7170,5 +7170,18 @@
     "qa_complete": true,
     "coverage": "full",
     "primary_translation": true
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Machine Learning-Based Channel Prediction for RIS-assisted MIMO Systems With Channel Aging",
+    "slug": "2026-11-29-dd0b3e66c5338782dcc20615",
+    "url": "/papers/translations/2026-11-29-dd0b3e66c5338782dcc20615/",
+    "scope": "全文中文译文",
+    "paper_ids": [
+      "9eb8f42134f5ae41"
+    ],
+    "qa_complete": true,
+    "coverage": "full",
+    "primary_translation": true
   }
 ]
