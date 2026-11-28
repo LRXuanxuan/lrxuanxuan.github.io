@@ -178,7 +178,13 @@
       "report_entry_url": "/papers/reports/2026-11-29/#paper-ce1dc93f2c491108",
       "paper_url": "/papers/items/ce1dc93f2c491108/",
       "paper_report_url": "/papers/items/ce1dc93f2c491108/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-11-29-2ceac19642580088a9ca097d/#paper-ce1dc93f2c491108",
+          "scope": "全文中文译文",
+          "title": "Measure This, Not That: Optimizing the Cost and Model-Based Information Content of Measurements"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2406.09557",
         "https://arxiv.org/abs/2406.09557",
@@ -193,10 +199,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/ce1dc93f2c491108/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-11-29-2ceac19642580088a9ca097d/#paper-ce1dc93f2c491108",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "6e29b716f65074c1",
@@ -232,7 +238,13 @@
       "report_entry_url": "/papers/reports/2026-11-29/#paper-6e29b716f65074c1",
       "paper_url": "/papers/items/6e29b716f65074c1/",
       "paper_report_url": "/papers/items/6e29b716f65074c1/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-11-29-4bd534ad17acb50bdfd5a8d1/#paper-6e29b716f65074c1",
+          "scope": "全文中文译文",
+          "title": "Predictor Antenna: A Technique to Boost the Performance of Moving Relays"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2012.10537",
         "https://arxiv.org/abs/2012.10537",
@@ -245,10 +257,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/6e29b716f65074c1/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-11-29-4bd534ad17acb50bdfd5a8d1/#paper-6e29b716f65074c1",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "2985fe1da9e6db99",
@@ -284,7 +296,13 @@
       "report_entry_url": "/papers/reports/2026-11-29/#paper-2985fe1da9e6db99",
       "paper_url": "/papers/items/2985fe1da9e6db99/",
       "paper_report_url": "/papers/items/2985fe1da9e6db99/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-11-29-f8ccb4dd62a8930745188b8b/#paper-2985fe1da9e6db99",
+          "scope": "全文中文译文",
+          "title": "Predictive Relay Selection: A Cooperative Diversity Scheme Using Deep Learning"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2102.03325",
         "https://arxiv.org/abs/2102.03325",
@@ -297,10 +315,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/2985fe1da9e6db99/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-11-29-f8ccb4dd62a8930745188b8b/#paper-2985fe1da9e6db99",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "9eb8f42134f5ae41",
@@ -394,7 +412,13 @@
       "report_entry_url": "/papers/reports/2026-11-29/#paper-73e626a32a5a3789",
       "paper_url": "/papers/items/73e626a32a5a3789/",
       "paper_report_url": "/papers/items/73e626a32a5a3789/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-11-29-70805ccee2f67707eaf7543e/#paper-73e626a32a5a3789",
+          "scope": "全文中文译文",
+          "title": "Effects of Channel Aging in Massive MIMO Systems"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1305.6151",
         "https://arxiv.org/abs/1305.6151",
@@ -407,10 +431,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/73e626a32a5a3789/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-11-29-70805ccee2f67707eaf7543e/#paper-73e626a32a5a3789",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "aa05cea28c64345b",
@@ -446,7 +470,13 @@
       "report_entry_url": "/papers/reports/2026-11-29/#paper-aa05cea28c64345b",
       "paper_url": "/papers/items/aa05cea28c64345b/",
       "paper_report_url": "/papers/items/aa05cea28c64345b/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-11-29-c578bf8cf7627831a2e0fdf1/#paper-aa05cea28c64345b",
+          "scope": "全文中文译文",
+          "title": "Dealing with Interference in Distributed Large-scale MIMO Systems: A Statistical Approach"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1310.6674",
         "https://arxiv.org/abs/1310.6674",
@@ -459,10 +489,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/aa05cea28c64345b/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-11-29-c578bf8cf7627831a2e0fdf1/#paper-aa05cea28c64345b",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "0e6dac59c5b1b1c2",
@@ -498,7 +528,13 @@
       "report_entry_url": "/papers/reports/2026-11-29/#paper-0e6dac59c5b1b1c2",
       "paper_url": "/papers/items/0e6dac59c5b1b1c2/",
       "paper_report_url": "/papers/items/0e6dac59c5b1b1c2/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-11-29-015ddd6c2ffdec2eb19dd239/#paper-0e6dac59c5b1b1c2",
+          "scope": "全文中文译文",
+          "title": "Massive MIMO Pilot Decontamination and Channel Interpolation via Wideband Sparse Channel Estimation"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1702.07207",
         "https://arxiv.org/abs/1702.07207",
@@ -511,10 +547,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/0e6dac59c5b1b1c2/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-11-29-015ddd6c2ffdec2eb19dd239/#paper-0e6dac59c5b1b1c2",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "f5854facdad68246",
@@ -550,7 +586,13 @@
       "report_entry_url": "/papers/reports/2026-11-29/#paper-f5854facdad68246",
       "paper_url": "/papers/items/f5854facdad68246/",
       "paper_report_url": "/papers/items/f5854facdad68246/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-11-29-6ff92946a79a6491b5fb9817/#paper-f5854facdad68246",
+          "scope": "全文中文译文",
+          "title": "Channel Estimation for TDD/FDD Massive MIMO Systems with Channel Covariance Computing"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1710.00704",
         "https://arxiv.org/abs/1710.00704",
@@ -563,10 +605,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/f5854facdad68246/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-11-29-6ff92946a79a6491b5fb9817/#paper-f5854facdad68246",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "807fbbc32e1ab242",
@@ -602,7 +644,13 @@
       "report_entry_url": "/papers/reports/2026-11-29/#paper-807fbbc32e1ab242",
       "paper_url": "/papers/items/807fbbc32e1ab242/",
       "paper_report_url": "/papers/items/807fbbc32e1ab242/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-11-29-aca0cec3b46fabb93347a3bf/#paper-807fbbc32e1ab242",
+          "scope": "全文中文译文",
+          "title": "FDD Massive MIMO via UL/DL Channel Covariance Extrapolation and Active Channel Sparsification"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1803.05754",
         "https://arxiv.org/abs/1803.05754",
@@ -615,10 +663,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/807fbbc32e1ab242/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-11-29-aca0cec3b46fabb93347a3bf/#paper-807fbbc32e1ab242",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "d7d87bd10952386b",
@@ -654,7 +702,13 @@
       "report_entry_url": "/papers/reports/2026-11-29/#paper-d7d87bd10952386b",
       "paper_url": "/papers/items/d7d87bd10952386b/",
       "paper_report_url": "/papers/items/d7d87bd10952386b/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-11-29-3f3632678f83695d2f3e4d0c/#paper-d7d87bd10952386b",
+          "scope": "全文中文译文",
+          "title": "Spatial Wireless Channel Prediction under Location Uncertainty"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1501.03654",
         "https://arxiv.org/abs/1501.03654",
@@ -667,10 +721,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/d7d87bd10952386b/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-11-29-3f3632678f83695d2f3e4d0c/#paper-d7d87bd10952386b",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "ab37c6037b1bc38a",
@@ -50590,6 +50644,105 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-11-29",
+      "url": "/papers/translations/2026-11-29-f8ccb4dd62a8930745188b8b/",
+      "slug": "2026-11-29-f8ccb4dd62a8930745188b8b",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Predictive Relay Selection: A Cooperative Diversity Scheme Using Deep Learning",
+      "paper_id": "2102.03325",
+      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "download": "/assets/papers/translations/2026-11-29-f8ccb4dd62a8930745188b8b.md"
+    },
+    {
+      "date": "2026-11-29",
+      "url": "/papers/translations/2026-11-29-c578bf8cf7627831a2e0fdf1/",
+      "slug": "2026-11-29-c578bf8cf7627831a2e0fdf1",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Dealing with Interference in Distributed Large-scale MIMO Systems: A Statistical Approach",
+      "paper_id": "1310.6674",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-11-29-c578bf8cf7627831a2e0fdf1.md"
+    },
+    {
+      "date": "2026-11-29",
+      "url": "/papers/translations/2026-11-29-aca0cec3b46fabb93347a3bf/",
+      "slug": "2026-11-29-aca0cec3b46fabb93347a3bf",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "FDD Massive MIMO via UL/DL Channel Covariance Extrapolation and Active Channel Sparsification",
+      "paper_id": "1803.05754",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-11-29-aca0cec3b46fabb93347a3bf.md"
+    },
+    {
+      "date": "2026-11-29",
+      "url": "/papers/translations/2026-11-29-70805ccee2f67707eaf7543e/",
+      "slug": "2026-11-29-70805ccee2f67707eaf7543e",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Effects of Channel Aging in Massive MIMO Systems",
+      "paper_id": "1305.6151",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-11-29-70805ccee2f67707eaf7543e.md"
+    },
+    {
+      "date": "2026-11-29",
+      "url": "/papers/translations/2026-11-29-6ff92946a79a6491b5fb9817/",
+      "slug": "2026-11-29-6ff92946a79a6491b5fb9817",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Channel Estimation for TDD/FDD Massive MIMO Systems with Channel Covariance Computing",
+      "paper_id": "1710.00704",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-11-29-6ff92946a79a6491b5fb9817.md"
+    },
+    {
+      "date": "2026-11-29",
+      "url": "/papers/translations/2026-11-29-4bd534ad17acb50bdfd5a8d1/",
+      "slug": "2026-11-29-4bd534ad17acb50bdfd5a8d1",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Predictor Antenna: A Technique to Boost the Performance of Moving Relays",
+      "paper_id": "2012.10537",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-11-29-4bd534ad17acb50bdfd5a8d1.md"
+    },
+    {
+      "date": "2026-11-29",
+      "url": "/papers/translations/2026-11-29-3f3632678f83695d2f3e4d0c/",
+      "slug": "2026-11-29-3f3632678f83695d2f3e4d0c",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Spatial Wireless Channel Prediction under Location Uncertainty",
+      "paper_id": "1501.03654",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-11-29-3f3632678f83695d2f3e4d0c.md"
+    },
+    {
+      "date": "2026-11-29",
+      "url": "/papers/translations/2026-11-29-2ceac19642580088a9ca097d/",
+      "slug": "2026-11-29-2ceac19642580088a9ca097d",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Measure This, Not That: Optimizing the Cost and Model-Based Information Content of Measurements",
+      "paper_id": "2406.09557",
+      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "download": "/assets/papers/translations/2026-11-29-2ceac19642580088a9ca097d.md"
+    },
+    {
+      "date": "2026-11-29",
+      "url": "/papers/translations/2026-11-29-015ddd6c2ffdec2eb19dd239/",
+      "slug": "2026-11-29-015ddd6c2ffdec2eb19dd239",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Massive MIMO Pilot Decontamination and Channel Interpolation via Wideband Sparse Channel Estimation",
+      "paper_id": "1702.07207",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-11-29-015ddd6c2ffdec2eb19dd239.md"
+    },
     {
       "date": "2026-12-13",
       "url": "/papers/translations/2026-12-13-d30e40bb73ae3fa081eadc05/",
