@@ -3,75 +3,141 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="《憎恶之影》中英对照叙事索引。按地点、角色、职业与路线、章节、随机事件和结局检索。">
-  <meta name="theme-color" content="#252924">
+  <meta name="description" content="从本机社区汉化文件查阅《憎恶之影》的游戏文本，支持中英对照、原文检索与条目索引。">
+  <meta name="theme-color" content="#1c2420">
   <title>憎恶之影 · 异闻档案馆</title>
   <link rel="icon" href="./assets/favicon.png">
-  <link rel="stylesheet" href="./styles.css">
-  <script defer src="./catalog.js?v=2"></script>
-  <link rel="stylesheet" href="./local-text.css?v=2">
+  <link rel="stylesheet" href="./styles.css?v=3">
+  <script defer src="./library-index.js"></script>
   <script defer src="./local-corpus.js"></script>
-  <script defer src="./local-text.js?v=2"></script>
-  <script defer src="./app.js?v=2"></script>
+  <script defer src="./app.js?v=3"></script>
 </head>
 <body>
-  <a class="skip" href="#archive">跳到条目索引</a>
+  <a class="skip" href="#reader">跳到正文</a>
   <header class="masthead">
-    <div class="masthead-inner wrap">
-      <a class="brand" href="./index.html" aria-label="异闻档案馆首页"><span class="brand-mark" aria-hidden="true">✦</span><span>异闻档案馆<small>THE FICTION CABINET</small></span></a>
-      <nav class="game-nav" aria-label="游戏馆藏">
-        <a class="game-current" href="./index.html" aria-current="page">憎恶之影</a>
-        <button type="button" data-game="west">憎恶之西</button>
-        <button type="button" data-game="cultist">密教模拟器</button>
-        <button type="button" data-game="hours">司辰之书</button>
-        <button type="button" data-game="sea">无光之海</button>
-      </nav>
+    <div class="masthead-inner">
+      <a class="brand" href="./index.html"><img src="./assets/favicon.png" alt="" width="34" height="34"><span>异闻档案馆<small lang="en">THE FICTION CABINET</small></span></a>
+      <div class="masthead-links">
+        <button type="button" id="about-button">资料说明</button>
+        <a href="https://lrxuanxuan.github.io/favorites/#games">博客游戏书架</a>
+      </div>
     </div>
   </header>
-  <main class="wrap">
-    <section class="hero" aria-labelledby="game-title">
-      <img class="hero-image" src="./assets/harbor-engraving.webp" alt="" width="1200" height="800" fetchpriority="high">
-      <div class="hero-copy">
-        <p class="hero-series"><span aria-hidden="true">✦</span> 中英对照 · 游戏叙事索引</p>
-        <h1 id="game-title">憎恶之影</h1>
-        <p class="hero-title-en" lang="en">Shadows Over Loathing</p>
-        <p class="hero-intro">叔叔留下了一封信，自己却不见了。从大洋城的古董店出发，循着地点、人物和路上的怪事，重读这个故事。</p>
-      </div>
-    </section>
-    <section class="archive" id="archive" aria-labelledby="archive-title">
-      <div class="section-heading">
-        <div class="section-title"><h2 id="archive-title">条目索引</h2><span lang="en">Story index</span></div>
-        <div class="section-controls">
-          <button type="button" class="local-open" id="open-local-text">本机原文</button>
-          <label class="spoiler-toggle"><input type="checkbox" id="show-spoilers"><span aria-hidden="true" class="toggle-track"></span>显示剧透</label>
+
+  <main class="layout">
+    <aside class="shelf" aria-label="游戏目录">
+      <header class="shelf-heading">
+        <h1>憎恶之影</h1>
+        <p lang="en">Shadows Over Loathing</p>
+      </header>
+      <details id="shelf-nav" class="shelf-nav" open>
+        <summary>按分类浏览</summary>
+        <nav aria-label="条目目录">
+          <button class="shelf-all" id="all-text" type="button" aria-current="true">全部正文</button>
+          <div id="categories"></div>
+        </nav>
+        <label class="spoilers"><input id="show-spoilers" type="checkbox"> 显示剧透条目</label>
+      </details>
+    </aside>
+
+    <section class="index" aria-labelledby="index-title">
+      <div class="index-top">
+        <h2 id="index-title">正文索引</h2>
+        <form id="search-form" role="search">
+          <label class="sr-only" for="query">检索中英文原文</label>
+          <input id="query" type="search" placeholder="输入中文、英文或场景编号" autocomplete="off">
+        </form>
+        <div class="filters" id="filters" hidden>
+          <div class="filter">
+            <label for="source-filter">来源</label>
+            <select id="source-filter"><option value="">全部</option></select>
+          </div>
+          <div class="filter" id="scene-filter-wrap" hidden>
+            <label for="scene-filter">场景字段</label>
+            <select id="scene-filter"><option value="">全部</option></select>
+          </div>
         </div>
       </div>
-      <div class="toolbar">
-        <nav id="categories" class="categories" aria-label="按类别浏览"></nav>
-        <form class="search" id="search-form" role="search">
-          <label for="query" class="sr-only">搜索中英文条目</label>
-          <span class="search-icon" aria-hidden="true"></span>
-          <input type="search" id="query" placeholder="搜索中文或英文…" autocomplete="off">
-          <kbd aria-hidden="true">/</kbd>
+      <div class="index-status" id="index-status" aria-live="polite"></div>
+      <ol class="record-list" id="record-list" aria-label="文本检索结果"></ol>
+      <nav class="pagination" id="pagination" aria-label="索引分页" hidden>
+        <button class="quiet" id="page-prev" type="button">上一页</button>
+        <form id="page-form">
+          <label class="sr-only" for="page-number">跳转页码</label>
+          <input id="page-number" type="number" min="1" step="1" required inputmode="numeric" title="输入页码后按回车">
+          <span id="page-total"></span>
+          <button class="sr-only" type="submit">跳转</button>
         </form>
-      </div>
-      <div class="archive-grid">
-        <section class="index-panel" aria-label="条目列表">
-          <div class="index-meta"><span>馆藏条目</span><span id="result-count" aria-live="polite"></span></div>
-          <div class="entry-list" id="entry-list"></div>
-        </section>
-        <article class="reader" id="reader" aria-label="双语阅读区" tabindex="-1"></article>
-      </div>
-      <noscript>此网页需要启用 JavaScript 才能浏览条目和进行双语搜索。</noscript>
+        <button class="quiet" id="page-next" type="button">下一页</button>
+      </nav>
     </section>
-    <footer class="footer">
-      <span>异闻档案馆 <span aria-hidden="true">·</span> <span lang="en">The Fiction Cabinet</span> <span aria-hidden="true">·</span> <a href="/favorites/#games">返回游戏书架</a></span>
-      <button id="source-button" type="button">资料来源与编校说明</button>
-    </footer>
+
+    <article class="reader" id="reader" aria-label="游戏正文阅读区" tabindex="-1">
+      <div class="reader-cover" id="reader-cover">
+        <img src="./assets/harbor-engraving.webp" alt="" width="1200" height="800" fetchpriority="high">
+      </div>
+      <header class="reader-top">
+        <div>
+          <h2>游戏正文</h2>
+          <p id="inventory" class="inventory" aria-live="polite" hidden></p>
+        </div>
+        <div class="import-actions">
+          <input id="folder-input" type="file" webkitdirectory multiple hidden>
+          <input id="file-input" type="file" accept=".json,application/json" multiple hidden>
+          <button class="primary" id="choose-folder" type="button">选择汉化目录</button>
+          <button class="quiet" id="choose-files" type="button">选择 JSON</button>
+          <button class="quiet" id="unload" type="button" hidden>卸载</button>
+        </div>
+      </header>
+      <p class="import-feedback" id="import-feedback" role="status" hidden></p>
+      <div id="reader-intro" class="reader-intro">
+        <p>选择游戏安装目录中的 <code>BepInEx/plugins/Localization/ch</code>，或一次选中其中的四个 JSON 文件。</p>
+        <p>文字可能包含剧透。浏览器会在当前标签页内读取文件。</p>
+      </div>
+      <p class="reader-intro" id="reader-empty" hidden></p>
+      <section id="reading" class="reading" aria-label="正文" hidden>
+        <div class="reading-tools">
+          <div class="modes" aria-label="显示语言">
+            <button class="quiet" type="button" data-mode="parallel" aria-pressed="true">中英对照</button>
+            <button class="quiet" type="button" data-mode="chinese" aria-pressed="false">中文</button>
+            <button class="quiet" type="button" data-mode="english" aria-pressed="false" lang="en">English</button>
+          </div>
+          <div class="sequence" aria-label="逐条阅读">
+            <button id="line-prev" class="quiet" type="button">上一条</button>
+            <button id="line-next" class="quiet" type="button">下一条</button>
+          </div>
+        </div>
+        <p class="provenance" id="line-source"></p>
+        <div class="parallel" id="parallel" data-reading-mode="parallel">
+          <section class="column column-zh" aria-labelledby="zh-label">
+            <h3 id="zh-label">中文译文</h3>
+            <p id="zh-text" lang="zh-CN"></p>
+          </section>
+          <section class="column column-en" aria-labelledby="en-label">
+            <h3 id="en-label" lang="en">English original</h3>
+            <p id="en-text" lang="en"></p>
+          </section>
+        </div>
+        <details id="contexts" class="contexts" hidden>
+          <summary id="context-count">场景字段</summary>
+          <ul id="context-keys"></ul>
+        </details>
+      </section>
+      <noscript>启用 JavaScript 后即可导入本机文件并浏览正文。</noscript>
+    </article>
   </main>
-  <dialog id="reference-dialog" class="modal" aria-labelledby="dialog-title">
-    <form method="dialog"><button class="close-dialog" aria-label="关闭">×</button></form>
-    <div id="dialog-content"></div>
+
+  <dialog id="about" class="about" aria-labelledby="about-title">
+    <form method="dialog"><button class="quiet close" type="submit" aria-label="关闭资料说明">×</button></form>
+    <h2 id="about-title">资料说明</h2>
+    <p>正文按导入文件逐条显示，保留换行、词形和占位符。中文来自所选社区汉化。场景覆盖文本有时只提供中文。</p>
+    <p>地点、NPC、路线、章节、事件和结局是检索入口。词典中多数文本没有场景或说话者标签，目录按关联词查找，文本列表按文件顺序排列。</p>
+    <p id="about-files" hidden></p>
+    <ul>
+      <li><a href="https://store.steampowered.com/app/1939160/Shadows_Over_Loathing/" target="_blank" rel="noopener noreferrer">《憎恶之影》Steam 商店</a></li>
+      <li><a href="https://steamcommunity.com/app/1939160/discussions/6/3758852682829845680/" target="_blank" rel="noopener noreferrer">社区汉化发布帖</a></li>
+      <li><a href="https://www.reckonermob.club/?id=contentment&amp;title=cs-abilities" target="_blank" rel="noopener noreferrer">裂楔图书馆 · 阅读结构参考</a></li>
+    </ul>
   </dialog>
 </body>
 </html>

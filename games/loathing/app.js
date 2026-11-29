@@ -1,290 +1,379 @@
-"use strict";
+(() => {
+  'use strict';
 
-const { entries, sources } = window.STORY_CATALOG;
-const categories = {
-  all: "全部",
-  places: "地点",
-  people: "NPC 角色",
-  paths: "职业 / 路线",
-  chapters: "章节",
-  encounters: "随机事件",
-  endings: "结局",
-};
-const futureGames = {
-  west: { zh: "憎恶之西", en: "West of Loathing", types: "地点、NPC 角色、职业 / 路线、章节、随机事件、结局" },
-  cultist: { zh: "密教模拟器", en: "Cultist Simulator", types: "地点、NPC 角色、职业 / 路线、章节、随机事件、结局、属性（性相）" },
-  hours: { zh: "司辰之书", en: "Book of Hours", types: "地点、NPC 角色、职业 / 路线、章节、随机事件、结局、属性（准则与性相）" },
-  sea: { zh: "无光之海", en: "Sunless Sea", types: "地点、NPC 角色、职业 / 路线、章节、随机事件、结局" },
-};
-const references = [
-  ["Asymmetric · Steam 商店", "https://store.steampowered.com/app/1939160/Shadows_Over_Loathing/"],
-  ["Asymmetric · Steam 成就", "https://steamcommunity.com/achievements/1939160"],
-  ["Wiki of Loathing · 章节索引", "https://loathing.wiki.gg/wiki/Chapters"],
-  ["《密教模拟器》中文维基", "https://cultist.huijiwiki.com/wiki/%E9%A6%96%E9%A1%B5"],
-  ["裂锲网与镜像说明", "https://cultist.huijiwiki.com/wiki/%E8%A3%82%E9%94%B2%E7%BD%91"],
-  ["裂楔图书馆 · 对照阅读参考", "https://www.reckonermob.club/?id=contentment&title=cs-abilities"],
-];
-const categoryNav = document.getElementById("categories");
-const list = document.getElementById("entry-list");
-const count = document.getElementById("result-count");
-const reader = document.getElementById("reader");
-const query = document.getElementById("query");
-const spoilerToggle = document.getElementById("show-spoilers");
-const dialog = document.getElementById("reference-dialog");
-const dialogContent = document.getElementById("dialog-content");
-const byId = new Map(entries.map(entry => [entry.id, entry]));
-let activeCategory = "all";
-let selectedId = entryInHash() || entries[0].id;
+  const index = window.GAME_LIBRARY_INDEX;
+  const { read, normalize } = window.LOCAL_STORY_CORPUS;
+  const byId = new Map(index.map((entry) => [entry.id, entry]));
+  const categoryNames = {
+    places: '地点',
+    people: 'NPC 角色',
+    paths: '职业与路线',
+    chapters: '章节',
+    encounters: '随机事件',
+    endings: '结局',
+  };
+  const puzzleFields = {
+    uncursing_key_weapon: '解咒谜题 · 武器',
+    uncursing_key_motive: '解咒谜题 · 动机',
+    uncursing_key_murder: '解咒谜题 · 谋杀',
+    uncursing_key_murderer: '解咒谜题 · 凶手',
+  };
+  const count = new Intl.NumberFormat('zh-CN');
+  const pageSize = 16;
+  const $ = (id) => document.getElementById(id);
 
-function create(tag, className, text) {
-  const element = document.createElement(tag);
-  if (className) element.className = className;
-  if (text !== undefined) element.textContent = text;
-  return element;
-}
+  const query = $('query');
+  const sourceFilter = $('source-filter');
+  const sceneFilter = $('scene-filter');
+  const recordList = $('record-list');
+  const spoilers = $('show-spoilers');
+  const folderInput = $('folder-input');
+  const fileInput = $('file-input');
+  const chooseFolder = $('choose-folder');
+  const chooseFiles = $('choose-files');
+  const unload = $('unload');
+  const pageNumber = $('page-number');
 
-function makeButton(className, text, action) {
-  const button = create("button", className, text);
-  button.type = "button";
-  button.addEventListener("click", action);
-  return button;
-}
+  let corpus = null;
+  let results = [];
+  let selected = -1;
+  let sourceLabels = new Map();
+  let scenesByRecord = new Map();
+  let indexEntry = null;
+  let loadTicket = 0;
+  let loading = false;
 
-function makeLink(label, url) {
-  const link = create("a", "", label);
-  link.href = url;
-  link.target = "_blank";
-  link.rel = "noopener noreferrer";
-  return link;
-}
-
-function normalize(text) {
-  return text.normalize("NFKC").toLocaleLowerCase().replace(/[’‘']/g, "").replace(/[.\u00b7]/g, "");
-}
-
-const searchable = new Map(entries.map(entry => [
-  entry.id,
-  normalize([entry.en, entry.zh, entry.scope, ...entry.zhText, ...entry.enText, ...(entry.aliases || [])].join(" ")),
-]));
-
-function entryInHash() {
-  const id = new URLSearchParams(location.hash.slice(1)).get("entry");
-  return byId.has(id) ? id : null;
-}
-
-function entryHash(id) {
-  return "#entry=" + encodeURIComponent(id);
-}
-
-function selectEntry(id, { follow = false } = {}) {
-  const entry = byId.get(id);
-  if (!entry || (entry.spoiler && !spoilerToggle.checked)) return;
-  if (follow) {
-    activeCategory = "all";
-    query.value = "";
+  function element(tag, className, text) {
+    const result = document.createElement(tag);
+    if (className) result.className = className;
+    if (text !== undefined) result.textContent = text;
+    return result;
   }
-  selectedId = id;
-  if (location.hash !== entryHash(id)) history.pushState(null, "", entryHash(id));
-  render({ reveal: follow });
-  if (follow || matchMedia("(max-width: 680px)").matches) {
-    reader.focus({ preventScroll: true });
-    reader.scrollIntoView({ block: "nearest" });
-  }
-}
 
-const categoryButtons = new Map();
-for (const [key, label] of Object.entries(categories)) {
-  const button = makeButton("category", label, () => {
-    activeCategory = key;
-    if (location.hash) history.replaceState(null, "", location.pathname + location.search);
-    render({ resetList: true });
+  function button(text, action) {
+    const result = element('button', '', text);
+    result.type = 'button';
+    result.addEventListener('click', action);
+    return result;
+  }
+
+  const categoryGroups = Object.entries(categoryNames).map(([key, label]) => {
+    const details = element('details', 'catalog');
+    const summary = element('summary', '', label);
+    const total = element('span');
+    const list = element('ul');
+    summary.append(total);
+    details.append(summary, list);
+    $('categories').append(details);
+    return { key, details, total, list };
   });
-  categoryButtons.set(key, button);
-  categoryNav.append(button);
-}
 
-function visibleEntries() {
-  const terms = normalize(query.value.trim()).split(/\s+/).filter(Boolean);
-  return entries.filter(entry => {
-    return (activeCategory === "all" || entry.category === activeCategory)
-      && (!entry.spoiler || spoilerToggle.checked)
-      && terms.every(term => searchable.get(entry.id).includes(term));
-  });
-}
+  function visibleIndex(entry) {
+    return !entry.spoiler || spoilers.checked;
+  }
 
-function render({ resetList = false, reveal = false } = {}) {
-  for (const [key, button] of categoryButtons) {
-    button.setAttribute("aria-pressed", String(key === activeCategory));
-  }
-  const matching = visibleEntries();
-  const deepLinkedEntry = byId.get(entryInHash());
-  const lockedLink = deepLinkedEntry?.spoiler && !spoilerToggle.checked && !query.value.trim() && activeCategory === "all";
-  const picked = lockedLink ? null : matching.find(entry => entry.id === selectedId) || matching[0];
-  const previousFocusId = document.activeElement?.dataset?.entryId;
-  list.replaceChildren();
-  count.textContent = matching.length + " 条";
-  if (matching.length) {
-    const rows = matching.map(entry => {
-      const button = makeButton("entry-item", undefined, () => selectEntry(entry.id));
-      button.dataset.entryId = entry.id;
-      if (entry === picked) button.setAttribute("aria-current", "true");
-      const heading = create("span", "entry-title");
-      heading.append(create("span", "", entry.zh), create("span", "entry-category", categories[entry.category]));
-      const en = create("span", "entry-en", entry.en);
-      en.lang = "en";
-      button.append(heading, en);
-      if (entry.id === previousFocusId) button.dataset.restoreFocus = "true";
-      return button;
-    });
-    list.append(...rows);
-    list.querySelector("[data-restore-focus]")?.focus({ preventScroll: true });
-  } else {
-    const hidden = activeCategory === "endings" && !spoilerToggle.checked;
-    list.append(create("p", "empty", hidden ? "结局条目默认折叠。" : "没有找到匹配的条目。"));
-  }
-  if (resetList) list.scrollTop = 0;
-  if (reveal && picked) {
-    const row = list.querySelector('[aria-current="true"]').getBoundingClientRect();
-    const viewport = list.getBoundingClientRect();
-    if (row.top < viewport.top) list.scrollTop += row.top - viewport.top;
-    if (row.bottom > viewport.bottom) list.scrollTop += row.bottom - viewport.bottom;
-  }
-  renderReader(picked, lockedLink || (activeCategory === "endings" && !spoilerToggle.checked));
-}
-
-function renderReader(entry, locked) {
-  reader.replaceChildren();
-  if (!entry) {
-    const message = create("div", "reader-empty");
-    if (locked) {
-      message.append(
-        create("h3", "", "这里有剧透"),
-        create("p", "", "展开会显示部分故事走向及结局。"),
-        makeButton("text-button", "显示剧透条目", () => {
-          spoilerToggle.checked = true;
-          render();
-          reader.focus({ preventScroll: true });
-        }),
-      );
-    } else {
-      message.append(
-        create("h3", "", "没有匹配的条目"),
-        create("p", "", "试试更短的关键词，或切换到全部类别。"),
-        makeButton("text-button", "清除筛选", () => {
-          query.value = "";
-          activeCategory = "all";
-          history.replaceState(null, "", location.pathname + location.search);
-          render({ resetList: true });
-          query.focus();
-        }),
-      );
+  function renderCatalog() {
+    $('all-text').setAttribute('aria-current', String(!indexEntry));
+    for (const group of categoryGroups) {
+      const entries = index.filter((entry) => entry.category === group.key && visibleIndex(entry));
+      group.total.textContent = count.format(entries.length);
+      group.list.replaceChildren(...entries.map((entry) => {
+        const link = element('a', '', entry.zh);
+        link.href = '#entry=' + encodeURIComponent(entry.id);
+        link.title = entry.en + ' · ' + entry.scope;
+        link.addEventListener('click', (event) => {
+          if (location.hash === link.hash && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+            event.preventDefault();
+            readIndexLocation();
+          }
+        });
+        if (indexEntry === entry) link.setAttribute('aria-current', 'true');
+        const item = element('li');
+        item.append(link);
+        return item;
+      }));
     }
-    reader.append(message);
-    return;
   }
-  const header = create("header", "reader-heading");
-  const kicker = create("div", "kicker");
-  kicker.append(create("span", "", categories[entry.category]));
-  if (entry.scope) kicker.append(create("span", "", entry.scope));
-  if (entry.spoiler) kicker.append(create("span", "", "剧透"));
-  const englishTitle = create("p", "reader-title-en", entry.en);
-  englishTitle.lang = "en";
-  header.append(kicker, create("h3", "", entry.zh), englishTitle);
 
-  const pair = create("div", "reading-pair");
-  const labels = create("div", "reading-segment reading-pair-labels");
-  const zhLabel = create("h4", "reading-column", "中文导读");
-  const enLabel = create("h4", "reading-column", "English reading notes");
-  enLabel.lang = "en";
-  labels.append(zhLabel, enLabel);
-  pair.append(labels);
-  entry.zhText.forEach((paragraph, index) => {
-    const segment = create("div", "reading-segment");
-    const zh = create("p", "reading-column", paragraph);
-    zh.lang = "zh-CN";
-    const en = create("p", "reading-column", entry.enText[index]);
-    en.lang = "en";
-    segment.append(zh, en);
-    pair.append(segment);
-  });
-  const footer = create("footer", "reader-foot");
-  const relatedEntries = (entry.related || []).map(id => byId.get(id))
-    .filter(item => item && (!item.spoiler || spoilerToggle.checked));
-  if (relatedEntries.length) {
-    const related = create("div", "related");
-    related.append(create("span", "row-label", "关联条目"));
-    for (const item of relatedEntries) {
-      related.append(makeButton("", item.zh, () => selectEntry(item.id, { follow: true })));
+  function readIndexLocation({ clearSearch = false } = {}) {
+    const id = new URLSearchParams(location.hash.slice(1)).get('entry');
+    const previous = indexEntry;
+    indexEntry = byId.get(id) || null;
+    if (indexEntry && visibleIndex(indexEntry)) {
+      query.value = indexEntry.localQuery || indexEntry.en;
+      categoryGroups.find(({ key }) => key === indexEntry.category).details.open = true;
+      sourceFilter.value = '';
+      sceneFilter.value = '';
+    } else if (indexEntry || previous || clearSearch) {
+      query.value = '';
     }
-    footer.append(related);
+    renderCatalog();
+    findResults();
   }
-  const citations = create("div", "citation-list");
-  citations.append(create("span", "row-label", "出处"));
-  for (const id of entry.sources) {
-    const source = sources[id];
-    citations.append(makeLink(source.label, source.url));
-  }
-  footer.append(citations);
-  if (entry.localQuery && typeof window.openLocalText === "function") {
-    footer.append(makeButton("local-link", "在本机原文中检索", () => window.openLocalText(entry.localQuery)));
-  }
-  reader.append(header, pair, footer);
-}
 
-function showInfo(title, content, englishTitle) {
-  const heading = create("h2", "", title);
-  heading.id = "dialog-title";
-  dialogContent.replaceChildren(heading);
-  if (englishTitle) {
-    const en = create("p", "reader-title-en", englishTitle);
-    en.lang = "en";
-    dialogContent.append(en);
+  function clearIndexHash() {
+    const url = new URL(location.href);
+    if (new URLSearchParams(url.hash.slice(1)).has('entry')) {
+      url.hash = '';
+      history.replaceState(null, '', url);
+    }
   }
-  dialogContent.append(...content);
-  dialog.showModal();
-}
 
-function showSources() {
-  const links = create("ul");
-  for (const [label, url] of references) {
-    const item = create("li");
-    item.append(makeLink(label, url));
-    links.append(item);
+  function findResults() {
+    const isLocked = indexEntry && !visibleIndex(indexEntry);
+    const terms = normalize(query.value).trim().split(/\s+/u).filter(Boolean);
+    const source = sourceFilter.value;
+    const scene = sceneFilter.value;
+    results = !corpus || isLocked ? [] : corpus.records.filter((record) =>
+      (!source || record.sources.includes(source)) &&
+      (!scene || scenesByRecord.get(record)?.includes(scene)) &&
+      terms.every((term) => record.indexed.includes(term)),
+    );
+    selected = results.length ? 0 : -1;
+    renderResults();
+    recordList.scrollTop = 0;
+    renderReader();
   }
-  showInfo("资料来源与编校说明", [
-    create("p", "", "索引正文为中英双语导读，按同一叙事段落对照。英文专名沿用游戏常见写法，中文名称参考本机社区汉化及站内译名。条目末尾标出核对出处。"),
-    create("p", "", "本机原文工具可读取社区汉化的主词典、补充词典、词池覆盖和场景文本。场景记录保留原字段号。平面词典里的文本可以按关键词检索，出现次序需要回到游戏核对。"),
-    links,
-  ]);
-}
 
-for (const button of document.querySelectorAll("[data-game]")) {
-  button.addEventListener("click", () => {
-    const game = futureGames[button.dataset.game];
-    showInfo(game.zh, [
-      create("p", "", "待收录。本站的首卷为《憎恶之影》。"),
-      create("p", "", "计划收录 " + game.types + "。"),
-    ], game.en);
+  function renderResults() {
+    const focused = recordList.contains(document.activeElement);
+    const isLocked = indexEntry && !visibleIndex(indexEntry);
+    const matchPrefix = indexEntry && !isLocked ? indexEntry.zh + ' · 关联词命中 ' : '';
+    const status = $('index-status');
+    recordList.replaceChildren();
+    $('pagination').hidden = results.length <= pageSize;
+    if (!results.length) {
+      status.textContent = isLocked ? '剧透索引' : (matchPrefix ? matchPrefix.trim() : '全部正文');
+      recordList.append(element('li', 'empty-list',
+        isLocked ? '启用「显示剧透条目」后可继续。' :
+          (!corpus ? '导入本机文本后显示正文。' : '没有匹配的文本。'),
+      ));
+      return;
+    }
+
+    const page = Math.floor(selected / pageSize);
+    const first = page * pageSize;
+    const pages = Math.ceil(results.length / pageSize);
+    recordList.start = first + 1;
+    status.textContent = matchPrefix + count.format(results.length) + ' 条';
+    for (const [offset, record] of results.slice(first, first + pageSize).entries()) {
+      const position = first + offset;
+      const item = element('li');
+      const control = button(undefined, () => selectResult(position, { reveal: true }));
+      control.className = 'record-button';
+      if (position === selected) control.setAttribute('aria-current', 'true');
+      const zh = element('span', '', record.chinese || '空译文');
+      const en = element('span', '', record.english || '场景覆盖文本');
+      if (record.english !== null) en.lang = 'en';
+      control.append(zh, en);
+      item.append(control);
+      recordList.append(item);
+    }
+    pageNumber.max = String(pages);
+    pageNumber.value = String(page + 1);
+    $('page-total').textContent = '/ ' + count.format(pages);
+    $('page-prev').disabled = page === 0;
+    $('page-next').disabled = page >= pages - 1;
+    if (focused) recordList.querySelector('[aria-current="true"]')?.focus({ preventScroll: true });
+  }
+
+  function selectResult(position, { reveal = false } = {}) {
+    if (!Number.isInteger(position) || position < 0 || position >= results.length) return;
+    const previousPage = Math.floor(selected / pageSize);
+    selected = position;
+    renderResults();
+    renderReader();
+    if (previousPage !== Math.floor(selected / pageSize)) recordList.scrollTop = 0;
+
+    if (reveal && matchMedia('(max-width: 1070px)').matches) {
+      $('reader').focus({ preventScroll: true });
+      $('reader').scrollIntoView({ block: 'start' });
+    }
+  }
+
+  function setReadingText(id, text, fallback, lang) {
+    const output = $(id);
+    output.textContent = text === null || text === '' ? fallback : text;
+    output.lang = text === null || text === '' ? 'zh-CN' : lang;
+    output.classList.toggle('is-missing', text === null || text === '');
+  }
+
+  function renderReader() {
+    const record = results[selected];
+    $('reader-cover').hidden = Boolean(corpus);
+    $('reader-intro').hidden = Boolean(corpus);
+    $('reading').hidden = !record;
+    const empty = $('reader-empty');
+    empty.hidden = !corpus || Boolean(record);
+    empty.textContent = indexEntry && !visibleIndex(indexEntry)
+      ? '这个索引含有剧透。启用「显示剧透条目」后继续。'
+      : '没有与当前条件匹配的正文。';
+    if (!record) return;
+
+    const files = record.sources.map((name) => sourceLabels.get(name)).join('、');
+    $('line-source').textContent = '第 ' + count.format(selected + 1) + ' 条 · ' + files;
+    setReadingText('zh-text', record.chinese, '该条目的中文字段为空', 'zh-CN');
+    setReadingText('en-text', record.english, '该文件未提供对应英文', 'en');
+    $('line-prev').disabled = selected === 0;
+    $('line-next').disabled = selected >= results.length - 1;
+    $('contexts').hidden = !record.contexts.length;
+    $('contexts').open = false;
+    $('context-count').textContent = '查看场景字段（' + count.format(record.contexts.length) + '）';
+    $('context-keys').replaceChildren(...record.contexts.map((key) => element('li', '', key)));
+  }
+
+  function refreshImports() {
+    chooseFolder.disabled = loading;
+    chooseFiles.disabled = loading;
+    unload.hidden = !loading && !corpus;
+    $('inventory').hidden = !corpus;
+    if (!corpus) return;
+
+    const labels = [
+      count.format(corpus.records.length) + ' 条正文',
+      count.format(corpus.files.length) + ' 个本机文件',
+    ];
+    $('inventory').textContent = labels.join(' · ');
+  }
+
+  function populateFilters() {
+    sourceLabels = new Map(corpus?.files.map(({ name, label }) => [name, label]) || []);
+    sourceFilter.replaceChildren(new Option('全部', ''), ...Array.from(sourceLabels, ([name, label]) => new Option(label, name)));
+    scenesByRecord = new Map();
+    const scenes = new Set();
+    const puzzles = new Set();
+    for (const record of corpus?.records || []) {
+      const values = new Set();
+      for (const context of record.contexts) {
+        const scene = /^waas\.([^.]+)\./u.exec(context)?.[1];
+        const field = context.split('.', 1)[0];
+        if (scene) {
+          scenes.add(scene);
+          values.add('scene:' + scene);
+        } else if (Object.hasOwn(puzzleFields, field)) {
+          puzzles.add(field);
+          values.add('puzzle:' + field);
+        }
+      }
+      if (values.size) scenesByRecord.set(record, Array.from(values));
+    }
+    sceneFilter.replaceChildren(new Option('全部', ''));
+    if (scenes.size) {
+      const group = document.createElement('optgroup');
+      group.label = '场景编号';
+      group.append(...Array.from(scenes).sort().map((name) => new Option(name, 'scene:' + name)));
+      sceneFilter.append(group);
+    }
+    if (puzzles.size) {
+      const group = document.createElement('optgroup');
+      group.label = '解咒谜题';
+      group.append(...Array.from(puzzles).sort().map((name) => new Option(puzzleFields[name], 'puzzle:' + name)));
+      sceneFilter.append(group);
+    }
+    $('filters').hidden = !corpus;
+    $('scene-filter-wrap').hidden = !scenes.size && !puzzles.size;
+    $('about-files').hidden = !corpus;
+    if (corpus) {
+      const sizes = [
+        '已加载 ' + corpus.files.map(({ name }) => name).join('、') + '。',
+        '有 ' + count.format(corpus.originalCount) + ' 个不同英文键',
+        count.format(corpus.overlayCount) + ' 条仅中文的场景文本',
+        count.format(scenes.size) + ' 个带编号的场景',
+      ];
+      $('about-files').textContent = sizes[0] + sizes.slice(1).join('、') + '。';
+    }
+  }
+
+  function feedback(text = '') {
+    $('import-feedback').textContent = text;
+    $('import-feedback').hidden = !text;
+  }
+
+  async function importFiles(input, folder) {
+    if (!input.files.length) return;
+    const ticket = ++loadTicket;
+    loading = true;
+    feedback('正在读取本机文件…');
+    refreshImports();
+    try {
+      const imported = await read(input.files, { folder });
+      if (ticket !== loadTicket) return;
+      corpus = imported;
+      populateFilters();
+      findResults();
+      feedback(corpus.missing.length ? '未加载 ' + corpus.missing.join('、') + '。' : '');
+    } catch (error) {
+      if (ticket === loadTicket) feedback(error.message);
+    } finally {
+      if (ticket === loadTicket) {
+        input.value = '';
+        loading = false;
+        refreshImports();
+      }
+    }
+  }
+
+  chooseFolder.hidden = !('webkitdirectory' in folderInput);
+  chooseFolder.addEventListener('click', () => folderInput.click());
+  chooseFiles.addEventListener('click', () => fileInput.click());
+  folderInput.addEventListener('change', () => importFiles(folderInput, true));
+  fileInput.addEventListener('change', () => importFiles(fileInput, false));
+  unload.addEventListener('click', () => {
+    loadTicket += 1;
+    corpus = null;
+    folderInput.value = '';
+    fileInput.value = '';
+    loading = false;
+    feedback();
+    populateFilters();
+    refreshImports();
+    findResults();
+    (chooseFolder.hidden ? chooseFiles : chooseFolder).focus();
   });
-}
-document.getElementById("source-button").addEventListener("click", showSources);
-document.getElementById("open-local-text").addEventListener("click", () => window.openLocalText());
-document.getElementById("search-form").addEventListener("submit", event => event.preventDefault());
-query.addEventListener("input", () => render({ resetList: true }));
-spoilerToggle.checked = false;
-spoilerToggle.addEventListener("change", () => render({ resetList: true }));
-window.addEventListener("hashchange", () => {
-  selectedId = entryInHash() || entries[0].id;
-  activeCategory = "all";
-  query.value = "";
-  render({ resetList: true, reveal: true });
-});
-document.addEventListener("keydown", event => {
-  if (event.key === "/" && !event.altKey && !event.ctrlKey && !event.metaKey
-      && !document.querySelector("dialog[open]") && !event.target.closest("input, textarea, [contenteditable]")) {
+
+  $('all-text').addEventListener('click', () => {
+    clearIndexHash();
+    sourceFilter.value = '';
+    sceneFilter.value = '';
+    readIndexLocation({ clearSearch: true });
+  });
+  query.addEventListener('input', () => {
+    if (indexEntry) {
+      indexEntry = null;
+      clearIndexHash();
+      renderCatalog();
+    }
+    findResults();
+  });
+  $('search-form').addEventListener('submit', (event) => event.preventDefault());
+  sourceFilter.addEventListener('change', findResults);
+  sceneFilter.addEventListener('change', findResults);
+  spoilers.checked = false;
+  spoilers.addEventListener('change', () => readIndexLocation());
+  window.addEventListener('hashchange', () => {
+    if (location.hash !== '#reader') readIndexLocation();
+  });
+
+  $('page-prev').addEventListener('click', () => selectResult((Math.floor(selected / pageSize) - 1) * pageSize));
+  $('page-next').addEventListener('click', () => selectResult((Math.floor(selected / pageSize) + 1) * pageSize));
+  $('page-form').addEventListener('submit', (event) => {
     event.preventDefault();
-    query.focus();
-  }
-});
+    if (pageNumber.checkValidity()) selectResult((pageNumber.valueAsNumber - 1) * pageSize);
+  });
+  $('line-prev').addEventListener('click', () => selectResult(selected - 1));
+  $('line-next').addEventListener('click', () => selectResult(selected + 1));
 
-render({ reveal: true });
+  const modes = document.querySelectorAll('[data-mode]');
+  for (const mode of modes) {
+    mode.addEventListener('click', () => {
+      $('parallel').dataset.readingMode = mode.dataset.mode;
+      for (const option of modes) option.setAttribute('aria-pressed', String(option === mode));
+    });
+  }
+  $('about-button').addEventListener('click', () => $('about').showModal());
+
+  const mobile = matchMedia('(max-width: 650px)');
+  $('shelf-nav').open = !mobile.matches;
+  mobile.addEventListener('change', ({ matches }) => { $('shelf-nav').open = !matches; });
+  readIndexLocation();
+})();
