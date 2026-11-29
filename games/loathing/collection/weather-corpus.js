@@ -483,6 +483,83 @@
         });
     }
 
+    function directAspectValues(entity) {
+        const field = property(entity, 'aspects');
+        if (!field || typeof field !== 'object' || Array.isArray(field)) return [];
+        return Object.entries(field)
+            .filter(([id, value]) => id.trim() && Number.isFinite(value))
+            .map(([id, value]) => [id.trim().toLowerCase(), value])
+            .sort(([first], [second]) => first.localeCompare(second));
+    }
+
+    function sharedAspects(variants) {
+        const first = variants[0];
+        return first && variants.every(values => JSON.stringify(values) === JSON.stringify(first)) ? first : [];
+    }
+
+    function assembleAspects(entities, records, characters) {
+        const valuesByEntity = new Map();
+        for (const subject of entities.values()) {
+            if (subject.group !== 'elements') continue;
+            const core = subject.variants.filter(({ file }) => !file.localized);
+            const authoritative = core.length ? core : subject.variants;
+            const variantsBySource = new Map();
+            for (const { entity, file } of authoritative) {
+                const alternatives = variantsBySource.get(file.path) || [];
+                alternatives.push(directAspectValues(entity));
+                variantsBySource.set(file.path, alternatives);
+            }
+            const bySource = new Map([...variantsBySource].map(([source, alternatives]) => [source, sharedAspects(alternatives)]));
+            const common = sharedAspects([...bySource.values()]);
+            if (common.length || [...bySource.values()].some(values => values.length)) {
+                valuesByEntity.set(subject.key, { bySource, common });
+            }
+        }
+
+        const recordValues = new Map();
+        for (const { id, source } of records) {
+            const subject = valuesByEntity.get(id.split('#', 1)[0]);
+            if (!subject) continue;
+            const provenance = source.split(' ↔ ').find(path => subject.bySource.has(path));
+            const values = provenance ? subject.bySource.get(provenance) : subject.common;
+            if (values.length) recordValues.set(id, values);
+        }
+
+        const characterValues = new Map();
+        for (const character of characters) {
+            const alternatives = character.states.map(state => {
+                const values = valuesByEntity.get('elements.' + state.id)?.common || [];
+                if (values.length) characterValues.set(state.id, values);
+                return values;
+            });
+            const common = sharedAspects(alternatives);
+            if (common.length) characterValues.set(character.id, common);
+        }
+
+        const ids = new Set();
+        for (const entries of [recordValues, characterValues]) {
+            for (const values of entries.values()) {
+                for (const [id] of values) ids.add(id);
+            }
+        }
+        const labels = [...ids].sort().map(id => {
+            const variants = entities.get('elements.' + id)?.variants || [];
+            const label = language => variants.find(variant =>
+                variant.file.language === language &&
+                typeof property(variant.entity, 'label') === 'string' &&
+                property(variant.entity, 'label').trim()
+            );
+            const en = label('en');
+            const zh = label('zh');
+            return [id, { zh: zh ? property(zh.entity, 'label') : null, en: en ? property(en.entity, 'label') : null }];
+        });
+        return {
+            labels: Object.fromEntries(labels),
+            records: Object.fromEntries(recordValues),
+            characters: Object.fromEntries(characterValues),
+        };
+    }
+
     function adapter(game, categories) {
         return {
             async read(input) {
@@ -516,7 +593,9 @@
                     notices.push('有 ' + invalid.length + ' 份 JSON 无法读取或仍为下载占位，已跳过：' +
                         invalid.slice(0, 4).join('、') + (invalid.length > 4 ? ' 等。' : '。'));
                 }
-                return { records, files, notices, categories, characters: assembleCharacters(game, entities, records) };
+                const characters = assembleCharacters(game, entities, records);
+                const aspects = assembleAspects(entities, records, characters);
+                return { records, files, notices, categories, characters, aspects };
             },
         };
     }

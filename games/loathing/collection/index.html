@@ -8,14 +8,15 @@
   <title>游戏馆藏 · 异闻档案馆</title>
   <link rel="icon" href="../assets/favicon.png">
   <link rel="stylesheet" href="../styles.css?v=7">
-  <link rel="stylesheet" href="./collection.css?v=7">
+  <link rel="stylesheet" href="./collection.css?v=8">
   <script defer src="../local-corpus.js?v=7"></script>
   <script defer src="./west-characters.js?v=7"></script>
+  <script defer src="./west-endings.js?v=8"></script>
   <script defer src="./west-corpus.js?v=7"></script>
   <script defer src="./sea-corpus.js?v=7"></script>
-  <script defer src="./weather-corpus.js?v=7"></script>
+  <script defer src="./weather-corpus.js?v=8"></script>
   <script defer src="../hosted/hosted-corpus.js?v=7"></script>
-  <script defer src="./collection.js?v=7"></script>
+  <script defer src="./collection.js?v=8"></script>
 </head>
 <body>
   <a class="skip" href="#reader">跳到正文</a>
@@ -53,6 +54,7 @@
         <div class="index-view" aria-label="浏览方式">
           <button type="button" id="all-texts" aria-pressed="true">全部正文</button>
           <button type="button" id="by-character" aria-pressed="false">按角色查阅</button>
+          <button type="button" id="by-ending" aria-pressed="false" hidden>结局</button>
         </div>
         <div id="characters" hidden>
           <div id="character-picker">
@@ -67,6 +69,7 @@
             <button type="button" id="back-to-characters" class="quiet back-to-characters">← 返回角色列表</button>
             <h3 id="character-name"></h3>
             <div id="character-statuses" class="character-tools character-statuses" aria-label="角色状态" hidden></div>
+            <ul id="character-aspects" class="aspect-values" aria-label="角色性相和数值" hidden></ul>
             <div id="character-relations" class="character-tools" aria-label="角色关联方式">
               <button class="quiet" data-relation="official" type="button" aria-pressed="true">来源关联</button>
               <button class="quiet" data-relation="mentions" type="button" aria-pressed="false">名字提及</button>
@@ -74,9 +77,29 @@
             <div id="character-kinds" class="character-tools" aria-label="角色文本类型" hidden></div>
           </div>
         </div>
+        <div id="endings" class="ending-directory" hidden>
+          <div id="ending-picker">
+            <p id="ending-status" class="character-status" aria-live="polite"></p>
+            <button id="ending-reveal" class="quiet" type="button">展开结局（含剧透）</button>
+            <div id="ending-filters" class="ending-filters" hidden></div>
+            <ul id="ending-list" class="character-list" aria-label="结局列表"></ul>
+          </div>
+          <div id="ending-detail" hidden>
+            <div class="character-tools">
+              <button id="back-to-endings" class="quiet" type="button">← 返回结局</button>
+              <button id="ending-hide" class="quiet" type="button">隐藏剧透</button>
+            </div>
+            <h3 id="ending-name"></h3>
+            <ul id="ending-routes" class="ending-routes" aria-label="关联的开局或路线" hidden></ul>
+          </div>
+        </div>
         <form id="search-form" role="search">
           <label class="sr-only" for="query">检索游戏文本</label>
           <input id="query" type="search" placeholder="输入中文、英文或字段名" autocomplete="off">
+          <label id="aspect-filter-wrap" class="aspect-filter" hidden>
+            <span>性相</span>
+            <select id="aspect-filter"><option value="">全部性相</option></select>
+          </label>
         </form>
       </div>
       <p class="index-status" id="result-status" aria-live="polite"></p>
@@ -135,6 +158,7 @@
         </div>
         <p class="provenance" id="line-source"></p>
         <h3 class="record-label" id="record-label" hidden></h3>
+        <ul id="record-aspects" class="aspect-values" aria-label="该条目性相和数值" hidden></ul>
         <div class="parallel" id="parallel" data-reading-mode="parallel">
           <section class="column column-zh" aria-labelledby="zh-label">
             <h3 id="zh-label">中文</h3>

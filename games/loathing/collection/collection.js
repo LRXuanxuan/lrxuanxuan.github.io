@@ -23,6 +23,9 @@
   };
   const roles = { enemy: '敌人', ally: '队友', npc: 'NPC', other: '其他角色' };
   const kinds = { quest: '任务与分支', dialogue: '对话', narration: '旁白与结果', description: '角色描写', other: '其他字段' };
+  const routeNames = { origin: '开局职业或出身', dedication: '皈依', path: '后续路线' };
+  const endingGames = new Set(['west', 'cultist', 'hours']);
+  const metadata = new Map();
   const characterOrder = new Intl.Collator('zh-CN');
   const $ = (id) => document.getElementById(id);
   const query = $('query');
@@ -43,6 +46,8 @@
   const gameState = new Map(keys.map((id) => [id, {
     files: new Map(), corpus: null, category: '', query: '', mode: 'parallel',
     rows: [], characters: new Map(), view: 'texts', role: '', characterQuery: '',
+    endings: new Map(), ending: '', revealEndings: false, endingSection: '', endingRoutes: {},
+    aspect: '', aspects: null,
     characterLimit: pageSize, character: '', characterStatus: '', relation: 'official', kind: '',
     ticket: 0, loading: false, fromHosted: false, skipHosted: false, feedback: '',
   }]));
@@ -147,10 +152,14 @@
     $('source-files').replaceChildren(...fileNodes);
   }
 
-  function activate(id) {
+  function activate(id, fromUrl = false) {
     if (!gameState.has(id)) return;
     active = id;
     const state = gameState.get(id);
+    if (fromUrl) {
+      const view = new URLSearchParams(location.search).get('view');
+      if (view === 'endings' && endingGames.has(id)) state.view = 'endings';
+    }
     const profile = profiles[id];
     for (const [key, link] of gameLinks) {
       if (key === id) link.setAttribute('aria-current', 'page');
@@ -166,8 +175,10 @@
     setMode(state.mode);
     renderGroups();
     renderSources();
+    renderAspects(state);
     renderCharacters();
     filter();
+    if (!state.endings.size && endingGames.has(id)) loadEndingMenu(id);
     loadHosted(id);
   }
 
@@ -215,18 +226,63 @@
     return false;
   }
 
+  function aspectLabel(state, id) {
+    const label = state.aspects?.labels?.[id];
+    return label?.zh || label?.en || id;
+  }
+
+  function renderAspects(state) {
+    const control = $('aspect-filter');
+    const ids = new Set();
+    for (const values of Object.values(state.aspects?.records || {})) {
+      for (const [id] of values) ids.add(id);
+    }
+    const options = [...ids].map((id) => [id, aspectLabel(state, id)])
+      .sort(([, labelA], [, labelB]) => characterOrder.compare(labelA, labelB));
+    const all = element('option', '全部性相');
+    all.value = '';
+    control.replaceChildren(all, ...options.map(([id, label]) => {
+      const option = element('option', label);
+      option.value = id;
+      return option;
+    }));
+    if (!ids.has(state.aspect)) state.aspect = '';
+    control.value = state.aspect;
+    $('aspect-filter-wrap').hidden = !options.length;
+  }
+
+  function showAspectValues(target, state, values, offerStates = false) {
+    const badges = (values || []).map(([id, value]) => {
+      const badge = element('li');
+      badge.append(element('span', aspectLabel(state, id)), element('strong', String(value)));
+      const translated = state.aspects?.labels?.[id]?.en;
+      if (translated) badge.title = translated;
+      return badge;
+    });
+    if (offerStates) badges.push(element('li', '选择角色状态查看性相'));
+    target.replaceChildren(...badges);
+    target.hidden = !badges.length;
+  }
+
   function renderCharacters() {
     const state = gameState.get(active);
     const inCharacters = state.view === 'characters';
+    const inEndings = state.view === 'endings';
     const character = inCharacters && state.characters.get(state.character);
+    const showRecords = (!inCharacters || character) && (!inEndings || state.ending);
     $('all-texts').setAttribute('aria-pressed', String(!inCharacters));
     $('by-character').setAttribute('aria-pressed', String(inCharacters));
+    $('by-ending').hidden = !endingGames.has(active);
+    $('by-ending').setAttribute('aria-pressed', String(inEndings));
+    $('endings').hidden = !inEndings;
     $('characters').hidden = !inCharacters;
     $('character-picker').hidden = Boolean(character);
     $('character-detail').hidden = !character;
-    $('search-form').hidden = inCharacters && !character;
-    $('result-status').hidden = inCharacters && !character;
-    list.hidden = inCharacters && !character;
+    $('search-form').hidden = !showRecords;
+    $('aspect-filter-wrap').hidden = inEndings || $('aspect-filter').options.length < 2;
+    $('result-status').hidden = !showRecords;
+    list.hidden = !showRecords;
+    if (inEndings) renderEndings(state);
     if (!inCharacters) return;
     if (character) {
       const name = $('character-name');
@@ -253,6 +309,10 @@
       }
       const possible = new Set();
       const scope = character.states.get(state.characterStatus) || character;
+      const characterAspects = state.aspects?.characters || {};
+      const showStateAspects = !state.characterStatus && !characterAspects[scope.id]?.length &&
+        [...character.states.keys()].some((id) => characterAspects[id]?.length);
+      showAspectValues($('character-aspects'), state, characterAspects[scope.id], showStateAspects);
       for (const group of scope.related.values()) for (const kind of group) possible.add(kind);
       const typeControls = $('character-kinds');
       typeControls.hidden = state.relation !== 'official' || possible.size < 2;
@@ -325,13 +385,124 @@
     $('more-characters').hidden = characters.length <= state.characterLimit;
   }
 
+  function renderEndings(state) {
+    const entry = state.revealEndings && state.endings.get(state.ending);
+    $('ending-picker').hidden = Boolean(entry);
+    $('ending-detail').hidden = !entry;
+    if (entry) {
+      const heading = $('ending-name');
+      const label = entry.zh || entry.en;
+      heading.replaceChildren(element('span', label));
+      if (entry.en && entry.en !== label) {
+        const subtitle = element('small', entry.en);
+        subtitle.lang = 'en';
+        heading.append(subtitle);
+      }
+      const routes = $('ending-routes');
+      routes.hidden = !entry.routes?.length;
+      routes.replaceChildren(...(entry.routes || []).map((route) => {
+        const item = element('li');
+        const qualification = route.relation === 'required' ? ' · 必要' : route.relation === 'available' ? ' · 可进入' : '';
+        item.append(element('strong', route.label), ' · ' + (routeNames[route.type] || '路线') + qualification);
+        return item;
+      }));
+      return;
+    }
+
+    const status = $('ending-status');
+    const reveal = $('ending-reveal');
+    const options = $('ending-filters');
+    const endings = [...state.endings.values()];
+    reveal.hidden = !endings.length;
+    reveal.textContent = state.revealEndings ? '隐藏结局' : '展开结局（含剧透）';
+    reveal.setAttribute('aria-expanded', String(state.revealEndings));
+    status.textContent = endings.length ? count.format(endings.length) + ' 个结局与后日谈'
+      : state.loading ? '正在载入结局索引…' : '暂时无法读取这个游戏的结局索引。';
+    options.hidden = !state.revealEndings;
+    const endingList = $('ending-list');
+    endingList.hidden = !state.revealEndings;
+    if (!state.revealEndings) {
+      options.replaceChildren();
+      endingList.replaceChildren();
+      return;
+    }
+
+    function select(label, values, current, update) {
+      const control = element('select');
+      control.append(element('option', '全部'));
+      control.firstElementChild.value = '';
+      for (const [id, text] of values) {
+        const option = element('option', text);
+        option.value = id;
+        control.append(option);
+      }
+      control.value = current;
+      control.addEventListener('change', () => {
+        update(control.value);
+        renderEndings(state);
+        options.querySelector('[data-filter="' + label + '"]')?.focus();
+      });
+      control.dataset.filter = label;
+      const field = element('label', label);
+      field.append(control);
+      return field;
+    }
+
+    const sections = [...new Set(endings.map(({ section }) => section).filter(Boolean))];
+    options.replaceChildren();
+    if (sections.length > 1) {
+      options.append(select('结局类型', sections.map((section) => [section, section]), state.endingSection,
+        (value) => { state.endingSection = value; }));
+    }
+    for (const [type, label] of Object.entries(routeNames)) {
+      const labels = new Map();
+      for (const entry of endings) for (const route of entry.routes || []) {
+        if (route.type === type) labels.set(route.id, route.label);
+      }
+      if (labels.size) options.append(select(label, labels, state.endingRoutes[type] || '',
+        (value) => { state.endingRoutes[type] = value; }));
+    }
+
+    const visible = endings.filter((entry) =>
+      (!state.endingSection || entry.section === state.endingSection) &&
+      Object.entries(state.endingRoutes).every(([type, id]) =>
+        !id || entry.routes?.some((route) => route.type === type && route.id === id)));
+    status.textContent = count.format(visible.length) + ' / ' + count.format(endings.length) + ' 个结局与后日谈';
+    const rows = visible.map((ending) => {
+      const listItem = element('li');
+      const control = button(undefined, () => {
+        state.ending = ending.id;
+        state.query = '';
+        query.value = '';
+        renderCharacters();
+        filter();
+        $('back-to-endings').focus({ preventScroll: true });
+      }, 'character-button');
+      const title = element('span', ending.zh || ending.en);
+      if (ending.en && ending.zh && ending.en !== ending.zh) {
+        const english = element('small', ending.en);
+        english.lang = 'en';
+        title.append(english);
+      }
+      control.append(title);
+      if (ending.section) control.append(element('small', ending.section, 'ending-section'));
+      listItem.append(control);
+      return listItem;
+    });
+    if (!rows.length) rows.push(element('li', '当前筛选没有结局。', 'empty-list'));
+    endingList.replaceChildren(...rows);
+  }
+
   function filter() {
     const state = gameState.get(active);
     const terms = normalize(state.query).trim().split(/\s+/u).filter(Boolean);
     const inCharacters = state.view === 'characters';
     const character = inCharacters && state.characters.get(state.character);
     let candidates;
-    if (character) {
+    if (state.view === 'endings') {
+      const ending = state.revealEndings && state.endings.get(state.ending);
+      candidates = ending ? state.rows.filter(({ record }) => ending.records.has(record.id)) : [];
+    } else if (character) {
       const scope = character.states.get(state.characterStatus) || character;
       candidates = state.rows.filter(({ record, nameText }) => state.relation === 'official'
         ? scope.related.has(record.id) && (!state.kind || scope.related.get(record.id).has(state.kind))
@@ -340,7 +511,10 @@
       candidates = inCharacters ? [] : state.rows.filter(({ record }) =>
         !state.category || (record.category || 'other') === state.category);
     }
-    results = terms.length ? candidates.filter(({ indexText }) => terms.every((term) => indexText.includes(term))) : candidates;
+    const aspect = state.view === 'endings' ? '' : state.aspect;
+    results = terms.length || aspect ? candidates.filter(({ record, indexText }) =>
+      (!aspect || state.aspects?.records?.[record.id]?.some(([id]) => id === aspect)) &&
+      terms.every((term) => indexText.includes(term))) : candidates;
     selected = results.length ? 0 : -1;
     renderList();
     list.scrollTop = 0;
@@ -354,13 +528,15 @@
     list.replaceChildren();
     $('pagination').hidden = results.length <= pageSize;
     const isCharacter = state.view === 'characters' && state.character;
-    const scope = isCharacter
+    const isEnding = state.view === 'endings' && state.ending;
+    const scope = isEnding ? '结局原文 · ' : isCharacter
       ? (state.relation === 'mentions' ? '名字提及' : '来源关联') + ' · '
       : state.category ? activeCategoryLabel(state, state.category) + ' · ' : '';
     if (!results.length) {
       status.textContent = state.corpus ? scope + '0 条' : '本机文字';
-      const empty = isCharacter && state.relation === 'official' && !state.query && !state.kind
-        ? '当前文件没有可关联的正文字段。可以查看名字提及。' : '没有匹配的文本。';
+      const empty = isEnding && !state.query ? '当前文字来源暂未匹配到这个结局的正文。'
+        : isCharacter && state.relation === 'official' && !state.query && !state.kind
+          ? '当前文件没有可关联的正文字段。可以查看名字提及。' : '没有匹配的文本。';
       list.append(element('li', state.corpus ? empty :
         '选择本机目录或文字文件后显示。', 'empty-list'));
       return;
@@ -389,6 +565,15 @@
         control.append(english);
       }
       if (!control.childNodes.length) control.append(element('span', record.source || '空白字段'));
+      const aspects = state.aspects?.records?.[record.id];
+      if (aspects?.length) {
+        const preferred = state.aspect ? [
+          ...aspects.filter(([id]) => id === state.aspect), ...aspects.filter(([id]) => id !== state.aspect),
+        ] : aspects;
+        const preview = preferred.slice(0, 3).map(([id, value]) => aspectLabel(state, id) + ' ' + value);
+        if (aspects.length > 3) preview.push('另有 ' + count.format(aspects.length - 3) + ' 项');
+        control.append(element('span', preview.join(' · '), 'aspect-preview'));
+      }
       item.append(control);
       batch.append(item);
     });
@@ -413,7 +598,7 @@
     const state = gameState.get(active);
     const record = results[selected]?.record;
     $('reader-empty').hidden = !state.corpus || Boolean(record) ||
-      (state.view === 'characters' && !state.character);
+      (state.view === 'characters' && !state.character) || (state.view === 'endings' && !state.ending);
     $('back-to-index').hidden = !record;
     $('reading').hidden = !record;
     if (!record) return;
@@ -426,6 +611,7 @@
       '第 ' + count.format(selected + 1) + ' 条',
       character?.label,
       characterStatus?.label,
+      state.view === 'endings' ? state.endings.get(state.ending)?.section : undefined,
       ...(kindsForLine ? [...kindsForLine].map((kind) => kinds[kind]) : []),
       activeCategoryLabel(state, record.category || 'other'),
       origin,
@@ -433,6 +619,7 @@
     const label = $('record-label');
     label.hidden = !record.label || record.label === record.zh || record.label === record.en;
     label.textContent = record.label || '';
+    showAspectValues($('record-aspects'), state, state.aspects?.records?.[record.id]);
     displayText('zh-text', record.zh, 'zh-CN');
     displayText('en-text', record.en, 'en');
     $('line-prev').disabled = selected === 0;
@@ -490,7 +677,8 @@
       const corpus = await adapters[game].read(replacement.values());
       if (state.ticket !== ticket) return;
       if (!corpus.records.length) throw new Error((corpus.notices || []).join(' ') || '所选文件没有可读的文字。');
-      if (!await prepareCorpus(game, state, ticket, corpus)) return;
+      const endings = await endingMetadata(game);
+      if (!await prepareCorpus(game, state, ticket, corpus, corpus.characters || [], endings, corpus.aspects)) return;
       state.files = replacement;
       state.fromHosted = false;
       state.skipHosted = true;
@@ -505,6 +693,7 @@
         if (game === active) {
           renderGroups();
           renderSources();
+          renderAspects(state);
           renderCharacters();
           filter();
         }
@@ -512,7 +701,7 @@
     }
   }
 
-  async function prepareCorpus(game, state, ticket, corpus, characterIndex = corpus.characters || []) {
+  async function prepareCorpus(game, state, ticket, corpus, characterIndex, endings, aspects) {
     const rows = corpus.records.map((record) => {
       const nameText = normalize([record.en, record.zh].join('\n'));
       return {
@@ -527,15 +716,18 @@
       states: (states || []).map(onlyPresent),
     });
     let characters = characterIndex.map(onlyPresent);
-    if (game === 'west' && window.WEST_CHARACTER_INDEX?.length) {
-      const { verifiedKinds } = await window.LOCAL_STORY_CORPUS.matchReferences(corpus.records,
-        window.WEST_CHARACTER_INDEX, (record) => record.en);
+    let endingMatches;
+    if (game === 'west') {
+      const westCharacters = window.WEST_CHARACTER_INDEX || [];
+      const { verifiedKinds, verifiedRecords } = await window.LOCAL_STORY_CORPUS.matchReferences(corpus.records,
+        [...westCharacters, ...endings], (record) => record.en);
+      endingMatches = verifiedRecords;
       const addRecords = ({ refs, ...entry }) => ({
         ...entry,
         records: [...verifiedKinds.get(entry.id) || []].flatMap(([record, types]) =>
           (types.size ? [...types] : ['other']).map((kind) => ({ id: record.id, kind }))),
       });
-      characters = window.WEST_CHARACTER_INDEX.map(({ states, ...character }) => ({
+      characters = westCharacters.map(({ states, ...character }) => ({
         ...addRecords(character),
         states: (states || []).map(addRecords),
       }));
@@ -543,21 +735,61 @@
     if (state.ticket !== ticket) return false;
     state.corpus = corpus;
     state.rows = rows;
+    state.aspects = aspects || null;
     state.characters = indexCharacters(characters);
+    state.endings = indexEndings(endings, records, endingMatches);
+    if (!state.endings.has(state.ending)) state.ending = '';
     if (!state.characters.has(state.character)) state.character = '';
     if (!state.characters.get(state.character)?.states.has(state.characterStatus)) state.characterStatus = '';
     return true;
   }
 
+  function readMetadata(path, version) {
+    if (!metadata.has(path)) metadata.set(path, (async () => {
+      try {
+        const response = await fetch('../hosted/' + path + '.json?v=' + version);
+        return response.ok ? await response.json() : null;
+      } catch {
+        return null;
+      }
+    })());
+    return metadata.get(path);
+  }
+
   async function hostedCharacters(game) {
     if (game === 'west') return null;
-    try {
-      const response = await fetch('../hosted/characters/' + game + '.json?v=7');
-      if (!response.ok) return null;
-      const index = await response.json();
-      return Array.isArray(index) ? index : null;
-    } catch {
-      return null;
+    const data = await readMetadata('characters/' + game, 7);
+    return Array.isArray(data) ? data : null;
+  }
+
+  async function hostedAspects(game) {
+    if (game !== 'cultist' && game !== 'hours') return null;
+    const data = await readMetadata('aspects/' + game, 8);
+    return data?.labels && data?.records ? data : null;
+  }
+
+  async function endingMetadata(game) {
+    if (game === 'west') return window.WEST_ENDINGS_INDEX || [];
+    if (!endingGames.has(game)) return [];
+    const data = await readMetadata('endings/' + game, 8);
+    return Array.isArray(data) ? data : [];
+  }
+
+  function indexEndings(entries, ids, matches) {
+    return new Map(entries.map((entry) => [entry.id, {
+      ...entry,
+      records: new Set(matches
+        ? (matches.get(entry.id) || []).map(({ id }) => id)
+        : (entry.records || []).filter((id) => ids.has(id))),
+    }]));
+  }
+
+  async function loadEndingMenu(game) {
+    const state = gameState.get(game);
+    const entries = await endingMetadata(game);
+    if (!state.corpus && entries.length && !state.endings.size) {
+      state.endings = indexEndings(entries, new Set());
+      if (game === active && state.view === 'endings') renderCharacters();
     }
   }
 
@@ -571,9 +803,11 @@
     renderSources();
     renderCharacters();
     try {
-      const [corpus, characters] = await Promise.all([hosted.get(game), hostedCharacters(game)]);
+      const [corpus, characters, endings, aspects] = await Promise.all([
+        hosted.get(game), hostedCharacters(game), endingMetadata(game), hostedAspects(game),
+      ]);
       if (state.ticket !== ticket) return;
-      if (!await prepareCorpus(game, state, ticket, corpus, characters || corpus.characters || [])) return;
+      if (!await prepareCorpus(game, state, ticket, corpus, characters || corpus.characters || [], endings, aspects)) return;
       state.fromHosted = true;
       state.feedback = '';
     } catch {
@@ -584,6 +818,7 @@
         if (game === active) {
           renderGroups();
           renderSources();
+          renderAspects(state);
           renderCharacters();
           filter();
         }
@@ -615,6 +850,13 @@
     state.role = '';
     state.characterQuery = '';
     state.characterLimit = pageSize;
+    state.ending = '';
+    state.revealEndings = false;
+    state.endingSection = '';
+    state.endingRoutes = {};
+    state.aspect = '';
+    state.aspects = null;
+    state.endings = new Map();
     state.fromHosted = false;
     state.skipHosted = true;
     state.loading = false;
@@ -623,7 +865,7 @@
     (chooseFolder.hidden ? chooseFiles : chooseFolder).focus();
   });
 
-  for (const [id, view] of [['all-texts', 'texts'], ['by-character', 'characters']]) {
+  for (const [id, view] of [['all-texts', 'texts'], ['by-character', 'characters'], ['by-ending', 'endings']]) {
     $(id).addEventListener('click', () => {
       const state = gameState.get(active);
       if (state.view === view && (view !== 'texts' || !state.category)) return;
@@ -634,6 +876,24 @@
       renderGroups();
       renderCharacters();
       filter();
+    });
+  }
+  $('ending-reveal').addEventListener('click', () => {
+    const state = gameState.get(active);
+    state.revealEndings = !state.revealEndings;
+    renderCharacters();
+    filter();
+  });
+  for (const [id, hide] of [['back-to-endings', false], ['ending-hide', true]]) {
+    $(id).addEventListener('click', () => {
+      const state = gameState.get(active);
+      state.ending = '';
+      if (hide) state.revealEndings = false;
+      state.query = '';
+      query.value = '';
+      renderCharacters();
+      filter();
+      $('ending-reveal').focus({ preventScroll: true });
     });
   }
   $('character-query').addEventListener('input', (event) => {
@@ -680,6 +940,10 @@
     target.scrollIntoView({ block: 'start' });
   });
 
+  $('aspect-filter').addEventListener('change', (event) => {
+    gameState.get(active).aspect = event.target.value;
+    filter();
+  });
   query.addEventListener('input', () => {
     gameState.get(active).query = query.value;
     filter();
@@ -705,6 +969,6 @@
   const mobile = matchMedia('(max-width: 650px)');
   $('shelf-nav').open = !mobile.matches;
   mobile.addEventListener('change', ({ matches }) => { $('shelf-nav').open = !matches; });
-  window.addEventListener('popstate', () => activate(fromLocation()));
-  activate(fromLocation());
+  window.addEventListener('popstate', () => activate(fromLocation(), true));
+  activate(fromLocation(), true);
 })();
