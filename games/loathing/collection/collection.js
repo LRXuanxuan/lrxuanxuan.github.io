@@ -30,6 +30,8 @@
   const chooseFolder = $('choose-folder');
   const chooseFiles = $('choose-files');
   const groups = $('groups');
+  const hosted = window.HOSTED_CORPUS;
+  const chooseHosted = $('choose-hosted');
   const count = new Intl.NumberFormat('zh-CN');
   const pageSize = 16;
   const normalize = (text) => String(text ?? '').normalize('NFKC').toLowerCase();
@@ -37,7 +39,7 @@
 
   const gameState = new Map(keys.map((id) => [id, {
     files: new Map(), corpus: null, category: '', query: '', mode: 'parallel',
-    rows: [], ticket: 0, loading: false, feedback: '',
+    rows: [], ticket: 0, loading: false, feedback: '', hosted: false, hostedSkipped: false,
   }]));
   const gameLinks = new Map();
   let active;
@@ -111,11 +113,14 @@
     const state = gameState.get(active);
     chooseFolder.disabled = state.loading;
     chooseFiles.disabled = state.loading;
+    chooseHosted.hidden = !hosted?.isUnlocked() || Boolean(state.corpus);
+    chooseHosted.disabled = state.loading;
     $('unload').hidden = !state.loading && !state.corpus;
     $('feedback').hidden = !state.feedback;
     $('feedback').textContent = state.feedback;
     $('inventory').hidden = !state.corpus;
     $('reader-intro').hidden = Boolean(state.corpus);
+    $('import-hint').textContent = (hosted?.isUnlocked() ? '托管全文已解锁。' : '解锁上方托管全文可直接阅读；也可以') + profiles[active].hint;
     $('source-details').hidden = !state.corpus;
     if (!state.corpus) return;
 
@@ -125,7 +130,12 @@
     $('inventory').textContent = count.format(state.rows.length) + ' 条文字 · ' +
       count.format(pairs) + ' 条中英配对 · ' + count.format(files.length) + ' 份文件';
     $('source-notices').replaceChildren(...(state.corpus.notices || []).map((note) => element('li', note)));
-    $('source-files').replaceChildren(...files.map((name) => element('li', name)));
+    const shownFiles = files.slice(0, 60);
+    const fileNodes = shownFiles.map((name) => element('li', name));
+    if (files.length > shownFiles.length) {
+      fileNodes.push(element('li', '另有 ' + count.format(files.length - shownFiles.length) + ' 份文件未逐条列出。'));
+    }
+    $('source-files').replaceChildren(...fileNodes);
   }
 
   function activate(id) {
@@ -148,6 +158,7 @@
     renderGroups();
     renderSources();
     filter();
+    loadHosted();
   }
 
   function filter() {
@@ -299,9 +310,46 @@
       state.corpus = corpus;
       state.rows = rows;
       state.feedback = '';
+      state.hosted = false;
+      state.hostedSkipped = true;
     } catch (error) {
       if (state.ticket === ticket) {
         state.feedback = error?.message || '读取未完成。请检查文件和游戏是否一致。';
+      }
+    } finally {
+      if (state.ticket === ticket) {
+        state.loading = false;
+        if (game === active) {
+          renderGroups();
+          renderSources();
+          filter();
+        }
+      }
+    }
+  }
+
+  async function loadHosted() {
+    if (!hosted) return;
+    const state = gameState.get(active);
+    if (!hosted.isUnlocked() || state.corpus || state.loading || state.hostedSkipped) return;
+    const game = active;
+    const ticket = ++state.ticket;
+    state.loading = true;
+    state.feedback = '正在从博客载入托管正文…';
+    renderSources();
+    try {
+      const corpus = await hosted.get(game);
+      if (state.ticket !== ticket) return;
+      state.corpus = corpus;
+      state.rows = corpus.records.map((record) => ({
+        record,
+        indexText: normalize([record.label, record.en, record.zh, record.source, record.context].join('\n')),
+      }));
+      state.hosted = true;
+      state.feedback = '';
+    } catch (error) {
+      if (state.ticket === ticket) {
+        state.feedback = '托管正文载入失败：' + (error?.message || error);
       }
     } finally {
       if (state.ticket === ticket) {
@@ -331,6 +379,8 @@
     state.query = '';
     state.loading = false;
     state.feedback = '';
+    state.hosted = false;
+    state.hostedSkipped = true;
     activate(active);
     (chooseFolder.hidden ? chooseFiles : chooseFolder).focus();
   });
@@ -360,6 +410,43 @@
   const mobile = matchMedia('(max-width: 650px)');
   $('shelf-nav').open = !mobile.matches;
   mobile.addEventListener('change', ({ matches }) => { $('shelf-nav').open = !matches; });
+  if (hosted) {
+    chooseHosted.addEventListener('click', () => {
+      const state = gameState.get(active);
+      state.hostedSkipped = false;
+      loadHosted();
+    });
+    hosted.ready().then(() => {
+      renderSources();
+      loadHosted();
+    });
+    window.addEventListener('hosted-unlocked', () => {
+      for (const state of gameState.values()) state.hostedSkipped = false;
+      renderSources();
+      loadHosted();
+    });
+    window.addEventListener('hosted-locked', () => {
+      let changed = false;
+      for (const state of gameState.values()) {
+        if (!state.hosted) continue;
+        state.ticket += 1;
+        state.corpus = null;
+        state.rows = [];
+        state.loading = false;
+        state.hosted = false;
+        state.feedback = '';
+        changed = true;
+      }
+      if (changed) {
+        renderGroups();
+        renderSources();
+        filter();
+      } else {
+        renderSources();
+      }
+    });
+  }
+
   window.addEventListener('popstate', () => activate(fromLocation()));
   activate(fromLocation());
 })();

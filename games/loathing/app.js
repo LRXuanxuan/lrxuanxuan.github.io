@@ -3,6 +3,7 @@
 
   const index = window.GAME_LIBRARY_INDEX;
   const { read, normalize } = window.LOCAL_STORY_CORPUS;
+  const hosted = window.HOSTED_CORPUS;
   const byId = new Map(index.map((entry) => [entry.id, entry]));
   const categoryNames = {
     places: '地点',
@@ -32,6 +33,7 @@
   const chooseFolder = $('choose-folder');
   const chooseFiles = $('choose-files');
   const unload = $('unload');
+  const chooseHosted = $('choose-hosted');
   const pageNumber = $('page-number');
 
   let corpus = null;
@@ -43,6 +45,8 @@
   let indexEntry = null;
   let loadTicket = 0;
   let loading = false;
+  let hostedLoaded = false;
+  let hostedSkipped = false;
 
   function element(tag, className, text) {
     const result = document.createElement(tag);
@@ -226,13 +230,15 @@
   function refreshImports() {
     chooseFolder.disabled = loading;
     chooseFiles.disabled = loading;
+    chooseHosted.hidden = !hosted?.isUnlocked() || Boolean(corpus);
+    chooseHosted.disabled = loading;
     unload.hidden = !loading && !corpus;
     $('inventory').hidden = !corpus;
     if (!corpus) return;
 
     const labels = [
       count.format(corpus.records.length) + ' 条正文',
-      count.format(corpus.files.length) + ' 个本机文件',
+      count.format(corpus.files.length) + ' 个来源文件',
     ];
     $('inventory').textContent = labels.join(' · ');
   }
@@ -328,6 +334,8 @@
       }
       importedFiles = candidates.filter((file) => accepted.has(file.name.toLowerCase()));
       corpus = imported;
+      hostedLoaded = false;
+      hostedSkipped = true;
       populateFilters();
       findResults();
       feedback(corpus.missing.length ? '还可以添加 ' + corpus.missing.join('、') + '。' : '');
@@ -336,6 +344,43 @@
     } finally {
       if (ticket === loadTicket) {
         input.value = '';
+        loading = false;
+        refreshImports();
+      }
+    }
+  }
+
+  async function loadHosted() {
+    if (!hosted || !hosted.isUnlocked() || corpus || loading || hostedSkipped) return;
+    const ticket = ++loadTicket;
+    loading = true;
+    feedback('正在从博客载入托管正文…');
+    refreshImports();
+    try {
+      const data = await hosted.get('loathing');
+      if (ticket !== loadTicket) return;
+      corpus = {
+        files: data.files,
+        originalCount: data.originalCount,
+        variantCount: data.variantCount,
+        overlayCount: data.overlayCount,
+        missing: data.missing || [],
+        records: data.records.map((record) => ({
+          english: record.en,
+          chinese: record.zh,
+          sources: record.sources || [],
+          contexts: record.contexts || [],
+          indexed: normalize([record.en || '', record.zh || '', ...(record.contexts || [])].join('\n')),
+        })),
+      };
+      hostedLoaded = true;
+      populateFilters();
+      findResults();
+      feedback('');
+    } catch (error) {
+      if (ticket === loadTicket) feedback('托管正文载入失败：' + (error?.message || error));
+    } finally {
+      if (ticket === loadTicket) {
         loading = false;
         refreshImports();
       }
@@ -354,6 +399,8 @@
     folderInput.value = '';
     fileInput.value = '';
     loading = false;
+    hostedLoaded = false;
+    hostedSkipped = true;
     feedback();
     populateFilters();
     refreshImports();
@@ -401,6 +448,34 @@
     });
   }
   $('about-button').addEventListener('click', () => $('about').showModal());
+
+  if (hosted) {
+    chooseHosted.addEventListener('click', () => {
+      hostedSkipped = false;
+      loadHosted();
+    });
+    hosted.ready().then(() => {
+      refreshImports();
+      loadHosted();
+    });
+    window.addEventListener('hosted-unlocked', () => {
+      hostedSkipped = false;
+      refreshImports();
+      loadHosted();
+    });
+    window.addEventListener('hosted-locked', () => {
+      if (!hostedLoaded) return;
+      loadTicket += 1;
+      corpus = null;
+      importedFiles = [];
+      hostedLoaded = false;
+      loading = false;
+      feedback();
+      populateFilters();
+      findResults();
+      refreshImports();
+    });
+  }
 
   const mobile = matchMedia('(max-width: 650px)');
   $('shelf-nav').open = !mobile.matches;
