@@ -162,60 +162,6 @@ input:not([type="checkbox"]), select { border: 1px solid var(--rule); border-rad
   .parallel[data-reading-mode="english"] .column-en { border-top: 0; }
 }
 
-/* Hosted corpus controls */
-.hosted-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: .45rem .9rem;
-  padding: .48rem clamp(1rem, 3vw, 2rem);
-  border-bottom: 1px solid var(--rule);
-  background: #17201a;
-  color: var(--muted);
-  font-size: .84rem;
-  line-height: 1.45;
-  text-align: center;
-}
-.hosted-bar[data-state="unlocked"] { background: #1d2a21; }
-.hosted-state { overflow-wrap: anywhere; }
-.hosted-bar .quiet { padding: .18rem .58rem; font-size: .8rem; }
-
-.hosted-dialog {
-  width: min(100% - 1.5rem, 470px);
-  max-height: 88dvh;
-  border: 1px solid var(--rule);
-  padding: 1.25rem 1.45rem;
-  background: var(--panel);
-  color: var(--ink);
-}
-.hosted-dialog::backdrop { background: rgb(13 17 14 / 78%); }
-.hosted-form { position: relative; display: grid; gap: .65rem; }
-.hosted-form h2 { margin: 0 2.2rem .1rem 0; font: 700 1.35rem/1.35 var(--serif); }
-.hosted-intro { margin: 0; color: var(--muted); font-size: .9rem; }
-.hosted-field { display: grid; gap: .32rem; color: var(--muted); font-size: .88rem; }
-.hosted-field input {
-  width: 100%;
-  padding: .46rem .55rem;
-  border: 1px solid var(--rule);
-  border-radius: 3px;
-  background: var(--inset);
-  color: var(--ink);
-  font: .98rem/1.4 ui-monospace, Consolas, monospace;
-  letter-spacing: .07em;
-}
-.hosted-remember { display: flex; align-items: center; gap: .45rem; color: var(--muted); font-size: .86rem; }
-.hosted-remember input { accent-color: var(--gold); }
-.hosted-error { min-height: 1.35rem; margin: 0; color: #f0a98f; font-size: .86rem; }
-.hosted-actions { display: flex; justify-content: flex-end; gap: .5rem; }
-.hosted-form .close { position: absolute; top: -.45rem; right: -.75rem; font-size: 1.2rem; line-height: 1; }
-
-@media (max-width: 510px) {
-  .hosted-bar { justify-content: space-between; text-align: left; }
-  .hosted-dialog { padding: 1.1rem 1rem; }
-}
-
-
 /* Cross-game navigation on the archive landing page */
 .game-nav {
   display: flex;
