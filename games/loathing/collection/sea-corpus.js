@@ -108,15 +108,150 @@
     });
   }
 
-  function reader(write) {
+  // These quality IDs replace one another in the same officer storyline.
+  const officerStates = [
+    [102994, 114971], [102991, 112681], [102984, 115750, 115753],
+    [102985, 109757, 109753], [109223, 115758, 115757], [102995, 112851],
+    [102989, 116060],
+  ];
+  const portCharacters = [
+    { en: 'Dark-Spectacled Admiral', zh: '黑墨镜将军', e: [120801, 176819], q: [109632, 102328] },
+    { en: 'Alarming Scholar', zh: '令人不安的学者', e: [141886, 144203], q: [110362] },
+    { en: 'Merchant Venturer', zh: '商人冒险家', e: [168040] },
+    { en: 'Cheery Man', zh: '笑脸叔', e: [230554, 231157], q: [124756, 124612, 110370] },
+    { en: 'Blind Bruiser', zh: '盲眼壮汉', q: [110363, 124602] },
+    { en: 'First Curator', zh: '首席监护官', e: [157004] },
+    { en: 'Wandering Parson', zh: '云游牧师', e: [246101] },
+  ];
+
+  function characterIndex(inputs) {
+    const entries = new Map();
+    const events = new Map();
+    const qualities = new Map();
+    const recordLinks = new Map();
+    const link = (map, key, id) => {
+      if (!key) return;
+      if (!map.has(key)) map.set(key, new Set());
+      map.get(key).add(id);
+    };
+    const labels = (entry, name) => {
+      if (!nonempty(name)) return;
+      const trimmed = name.trim();
+      const language = han.test(trimmed) ? 'zh' : 'en';
+      entry[language] ??= trimmed;
+    };
+    function add(id, role, name, parent) {
+      const entry = entries.get(id) || { id, role, parent, records: [] };
+      labels(entry, name);
+      entries.set(id, entry);
+      return entry;
+    }
+
+    const owned = new Map();
+    for (const { file, rows } of inputs) {
+      for (const row of rows) {
+        const native = keyOf(row);
+        const key = file.namespace + ':' + native;
+        if (file.name === 'qualities.json' && native !== null &&
+            (row.Category === 'Companion' || row.Category === 106)) {
+          const group = file.namespace === 'base' && officerStates.find((ids) => ids.includes(Number(native)));
+          const id = 'quality:' + key;
+          const parent = group ? 'officer:' + group[0] : undefined;
+          add(id, 'ally', row.Name, parent);
+          if (group && Number(native) === group[0]) add(parent, 'ally', row.Name);
+          link(qualities, key, id);
+          owned.set(file.name + ':' + key, id);
+        }
+        if (file.name === 'personas.json' && native !== null) {
+          const id = 'persona:' + key;
+          add(id, 'other', row.Name);
+          owned.set(file.name + ':' + key, id);
+        }
+        if (file.name === 'spawnedentities.json' && native !== null &&
+            [true, false].includes(row.Neutral) && nonempty(row.HumanName)) {
+          const id = 'spawn:' + key;
+          add(id, row.Neutral ? 'other' : 'enemy', row.HumanName);
+          owned.set(file.name + ':' + key, id);
+          for (const field of ['StartCombatEventId', 'KillQualityEventId', 'PacifyEventId']) {
+            if (row[field]) link(events, file.namespace + ':' + row[field], id);
+          }
+        }
+      }
+    }
+    const baseIds = new Set(inputs.filter(({ file }) => file.namespace === 'base').flatMap(({ file, rows }) =>
+      rows.map((row) => file.name + ':' + keyOf(row))));
+    for (const npc of portCharacters) {
+      const e = (npc.e || []).filter((id) => baseIds.has('events.json:' + id));
+      const q = (npc.q || []).filter((id) => baseIds.has('qualities.json:' + id));
+      if (!e.length && !q.length) continue;
+      const id = 'port:' + (npc.e?.[0] ?? npc.q[0]);
+      const entry = add(id, 'npc', npc.en);
+      labels(entry, npc.zh);
+      for (const key of e) link(events, 'base:' + key, id);
+      for (const key of q) link(qualities, 'base:' + key, id);
+    }
+    const related = (map, namespace, native) =>
+      map.get(namespace + ':' + native) || (namespace !== 'base' && map.get('base:' + native)) || [];
+    return {
+      owner(file, key) { return owned.get(file.name + ':' + file.namespace + ':' + key); },
+      event(namespace, id) { return related(events, namespace, id); },
+      quality(namespace, id) { return related(qualities, namespace, id); },
+      record(id, sources) {
+        for (const { characters, kinds } of sources.filter(Boolean)) {
+          for (const character of characters) {
+            const entry = entries.get(character);
+            for (const kind of kinds) link(recordLinks, character, JSON.stringify([id, kind]));
+            if (entry?.parent) for (const kind of kinds) link(recordLinks, entry.parent, JSON.stringify([id, kind]));
+          }
+        }
+      },
+      list() {
+        for (const [id, links] of recordLinks) {
+          const entry = entries.get(id);
+          if (entry) entry.records = [...links].map((value) => {
+            const [id, kind] = JSON.parse(value);
+            return { id, kind };
+          });
+        }
+        for (const entry of entries.values()) {
+          if (!entry.parent) continue;
+          const parent = entries.get(entry.parent);
+          if (parent) (parent.states ??= []).push(entry);
+        }
+        return [...entries.values()].filter((entry) => (!entry.parent || !entries.has(entry.parent)) && (entry.zh || entry.en));
+      }
+    };
+  }
+
+  function reader(write, characterIndex) {
+    function relations(row, scope) {
+      const ids = new Set(scope.characters);
+      for (const entry of [...array(row?.QualitiesRequired), ...array(row?.QualitiesAffected)]) {
+        for (const id of characterIndex.quality(scope.namespace, entry?.AssociatedQualityId)) ids.add(id);
+      }
+      return ids;
+    }
+
+    function textKinds(field, text, purpose) {
+      if (purpose === 'description') return [field === 'Name' || field === 'HumanName' ? 'other' : 'description'];
+      if (field === 'ButtonText' || (field === 'Name' && purpose === 'quest')) return ['quest'];
+      if (['Description', 'Teaser', 'CompletionMessage'].includes(field)) {
+        const types = ['narration'];
+        if (/(?:^|[。！？!?]\s+|<br\s*\/?>)\s*(?:["“「『])[^"“”」』]{2,}(?:["”」』])/u.test(text)) types.push('dialogue');
+        return types;
+      }
+      return ['other'];
+    }
+
     function fields(object, scope, fieldNames = ['Name', 'Description']) {
       if (!object || typeof object !== 'object') return;
-      const {category, path, stable, context} = scope;
+      const {category, path, stable, context, characters, purpose} = scope;
       const title = display(object, scope.title);
       for (const field of fieldNames) {
         if (!nonempty(object[field])) continue;
         write({
-          category, path: [...path, field], stable, context,
+          category, path: [...path, field], stable, context, characters,
+          kinds: textKinds(field, object[field], purpose),
           label: title ? title + ' · ' + (partNames[field] || field) : partNames[field] || field,
           text: object[field]
         });
@@ -126,7 +261,7 @@
     function child(parent, edge, row, position, category = parent.category) {
       const key = keyOf(row);
       return {
-        category,
+        ...parent, category,
         path: [...parent.path, edge, key ?? '@' + position],
         stable: parent.stable && key !== null,
         title: display(row, parent.title),
@@ -145,8 +280,12 @@
     }
 
     function requirements(row, scope) {
-      list(scope, '解锁条件', row.QualitiesRequired, requirement);
-      list(scope, '结果状态变化', row.QualitiesAffected, requirement);
+      function relatedField(field, nested) {
+        const own = characterIndex.quality(nested.namespace, field.AssociatedQualityId);
+        requirement(field, {...nested, characters: new Set([...nested.characters, ...own])});
+      }
+      list(scope, '解锁条件', row.QualitiesRequired, relatedField);
+      list(scope, '结果状态变化', row.QualitiesAffected, relatedField);
     }
 
     function eventCategory(category, fallback) {
@@ -156,15 +295,24 @@
       return fallback;
     }
 
-    function event(row, scope) {
+    function event(row, input) {
+      const anchored = characterIndex.event(input.namespace, row.Id);
+      const scope = {
+        ...input, purpose: input.category === 'outcomes' ? 'narration' : 'quest',
+        characters: new Set([...relations(row, input), ...anchored]),
+      };
       fields(row, scope, ['Name', 'Description', 'Teaser']);
       requirements(row, scope);
-      list(scope, '选择', row.ChildBranches, (branch, branchScope) => {
-        fields(branch, branchScope, ['Name', 'Description', 'ButtonText']);
+      list(scope, '选择', row.ChildBranches, (branch, baseBranch) => {
+        const branchScope = {...baseBranch, purpose: 'quest', characters: relations(branch, baseBranch)};
+        const outcomes = Object.entries(outcomeNames)
+          .filter(([key]) => branch[key] && typeof branch[key] === 'object');
+        const branchCharacters = new Set(branchScope.characters);
+        for (const [key] of outcomes) for (const id of relations(branch[key], branchScope)) branchCharacters.add(id);
+        fields(branch, {...branchScope, characters: branchCharacters}, ['Name', 'Description', 'ButtonText']);
         requirements(branch, branchScope);
-        for (const [key, label] of Object.entries(outcomeNames)) {
-          const result = branch[key];
-          if (result && typeof result === 'object') event(result, child(branchScope, label, result, 0, 'outcomes'));
+        for (const [key, label] of outcomes) {
+          event(branch[key], child(branchScope, label, branch[key], 0, 'outcomes'));
         }
       }, 'options');
     }
@@ -224,9 +372,12 @@
     return (file, row, index) => {
       if (!row || typeof row !== 'object') return;
       const key = keyOf(row);
+      const owned = characterIndex.owner(file, key);
       const scope = {
         category: file.group, path: [file.namespace, file.name, key ?? '@' + index],
-        stable: key !== null, title: display(row, '记录 ' + (index + 1)), context: ''
+        stable: key !== null, title: display(row, '记录 ' + (index + 1)), context: '',
+        namespace: file.namespace, purpose: owned ? 'description' : '',
+        characters: new Set(owned ? [owned] : []),
       };
       switch (file.name) {
         case 'events.json':
@@ -234,10 +385,11 @@
           break;
         case 'areas.json': area(row, scope); break;
         case 'qualities.json': {
-          const category = row.Category === 'Companion' ? 'officers'
+          const category = row.Category === 'Companion' || row.Category === 106 ? 'officers'
             : ['BasicAbility', 'SidebarAbility', 'SpecificAbility', 'Menace'].includes(row.Category)
               ? 'aspects' : scope.category;
-          quality(row, {...scope, category});
+          const characters = new Set([...scope.characters, ...characterIndex.quality(file.namespace, key)]);
+          quality(row, {...scope, category, characters});
           break;
         }
         case 'exchanges.json':
@@ -276,6 +428,7 @@
         notices.push('无法读取 ' + file.source + '。');
       }
     }
+    const sources = [];
     for (const file of inputs) {
       let rows;
       try {
@@ -288,16 +441,26 @@
         notices.push('未在 ' + file.source + ' 识别到正文记录。');
         continue;
       }
+      sources.push({file, rows});
+    }
+    const characters = characterIndex(sources);
+    for (const {file, rows} of sources) {
       const readRow = reader((row) => {
         used.add(file.source);
         const id = JSON.stringify(row.stable ? row.path : [...row.path, '@file', file.index]);
         const slot = slots.get(id) ?? {en: new Map(), zh: new Map()};
         const language = han.test(row.text) ? 'zh' : 'en';
         const candidate = slot[language].get(row.text);
-        if (candidate) candidate.sources.add(file.source);
-        else slot[language].set(row.text, {...row, sources: new Set([file.source]), fileIndex: file.index});
+        if (candidate) {
+          candidate.sources.add(file.source);
+          for (const id of row.characters) candidate.characters.add(id);
+          candidate.kinds = [...new Set([...candidate.kinds, ...row.kinds])];
+        } else {
+          slot[language].set(row.text, {...row, sources: new Set([file.source]),
+            characters: new Set(row.characters), fileIndex: file.index});
+        }
         slots.set(id, slot);
-      });
+      }, characters);
       rows.forEach((row, index) => readRow(file, row, index));
     }
     if (!used.size) throw new Error('请选择无光之海的 resources.assets，或游戏数据目录中 entities、geography 与 encyclopaedia 下的 JSON 文件。');
@@ -308,6 +471,7 @@
       const english = [...en.values()];
       const chinese = [...zh.values()];
       function add(englishRow, chineseRow, suffix) {
+        characters.record(id + suffix, [englishRow, chineseRow]);
         const row = chineseRow ?? englishRow;
         const source = [...new Set([...(chineseRow?.sources ?? []), ...(englishRow?.sources ?? [])])].join(' · ');
         records.push({
@@ -327,7 +491,7 @@
     notices.push(paired
       ? '中英仅在两个文件的同一稳定记录与字段各有唯一文本时并排。'
       : '当前文件未发现可用稳定记录与字段精确配对的中英文本。正文保留本机文件的原语言。');
-    return {records, files: [...used], notices, categories};
+    return {records, files: [...used], notices, categories, characters: characters.list()};
   }
 
   window.GAME_CORPUS_ADAPTERS ??= {};

@@ -21,6 +21,9 @@
     places: '地点', people: '角色', paths: '职业与路线', chapters: '章节',
     encounters: '随机事件', endings: '结局', aspects: '性相与属性', other: '其他正文',
   };
+  const roles = { enemy: '敌人', ally: '队友', npc: 'NPC', other: '其他角色' };
+  const kinds = { quest: '任务与分支', dialogue: '对话', narration: '旁白与结果', description: '角色描写', other: '其他字段' };
+  const characterOrder = new Intl.Collator('zh-CN');
   const $ = (id) => document.getElementById(id);
   const query = $('query');
   const list = $('record-list');
@@ -29,9 +32,9 @@
   const fileInput = $('file-input');
   const chooseFolder = $('choose-folder');
   const chooseFiles = $('choose-files');
-  const groups = $('groups');
-  const hosted = window.HOSTED_CORPUS;
   const chooseHosted = $('choose-hosted');
+  const hosted = window.HOSTED_CORPUS;
+  const groups = $('groups');
   const count = new Intl.NumberFormat('zh-CN');
   const pageSize = 16;
   const normalize = (text) => String(text ?? '').normalize('NFKC').toLowerCase();
@@ -39,7 +42,9 @@
 
   const gameState = new Map(keys.map((id) => [id, {
     files: new Map(), corpus: null, category: '', query: '', mode: 'parallel',
-    rows: [], ticket: 0, loading: false, feedback: '', hosted: false, hostedSkipped: false,
+    rows: [], characters: new Map(), view: 'texts', role: '', characterQuery: '',
+    characterLimit: pageSize, character: '', characterStatus: '', relation: 'official', kind: '',
+    ticket: 0, loading: false, fromHosted: false, skipHosted: false, feedback: '',
   }]));
   const gameLinks = new Map();
   let active;
@@ -97,8 +102,11 @@
     groups.replaceChildren(...options.map(([id, total]) => {
       const control = button(undefined, () => {
         state.category = id;
+        state.view = 'texts';
         renderGroups();
+        renderCharacters();
         filter();
+        if (matchMedia('(max-width: 650px)').matches) $('shelf-nav').open = false;
       });
       control.setAttribute('aria-current', String(state.category === id));
       control.append(
@@ -113,27 +121,28 @@
     const state = gameState.get(active);
     chooseFolder.disabled = state.loading;
     chooseFiles.disabled = state.loading;
-    chooseHosted.hidden = !hosted?.isUnlocked() || Boolean(state.corpus);
+    chooseHosted.hidden = !hosted || Boolean(state.corpus);
     chooseHosted.disabled = state.loading;
     $('unload').hidden = !state.loading && !state.corpus;
     $('feedback').hidden = !state.feedback;
     $('feedback').textContent = state.feedback;
     $('inventory').hidden = !state.corpus;
+    $('mobile-import').textContent = state.corpus ? '管理文件' : '导入本机文件';
     $('reader-intro').hidden = Boolean(state.corpus);
-    $('import-hint').textContent = '托管全文已公开，可直接阅读；也可以' + profiles[active].hint;
     $('source-details').hidden = !state.corpus;
     if (!state.corpus) return;
 
-    const files = state.corpus.files;
+    const files = state.corpus.files || [];
     const pairs = state.rows.filter(({ record }) => record.en !== null && record.en !== undefined &&
       record.zh !== null && record.zh !== undefined).length;
-    $('inventory').textContent = count.format(state.rows.length) + ' 条文字 · ' +
-      count.format(pairs) + ' 条中英配对 · ' + count.format(files.length) + ' 份文件';
+    $('inventory').textContent = (state.fromHosted ? '在线馆藏 · ' : '') + count.format(state.rows.length) + ' 条文字 · ' +
+      count.format(pairs) + ' 条中英配对 · ' + count.format(files.length) + ' 份来源';
+    $('unload').textContent = state.fromHosted ? '关闭在线正文' : '卸载本机正文';
     $('source-notices').replaceChildren(...(state.corpus.notices || []).map((note) => element('li', note)));
     const shownFiles = files.slice(0, 60);
     const fileNodes = shownFiles.map((name) => element('li', name));
     if (files.length > shownFiles.length) {
-      fileNodes.push(element('li', '另有 ' + count.format(files.length - shownFiles.length) + ' 份文件未逐条列出。'));
+      fileNodes.push(element('li', '另有 ' + count.format(files.length - shownFiles.length) + ' 份来源文件。'));
     }
     $('source-files').replaceChildren(...fileNodes);
   }
@@ -150,23 +159,188 @@
     document.title = profile.zh + ' · 异闻档案馆';
     $('game-title').textContent = profile.zh;
     $('game-title-en').textContent = profile.en;
-    $('import-hint').textContent = profile.hint;
+    $('import-hint').textContent = (hosted ? '在线正文免登录。使用本机正文时，' : '') + profile.hint;
     $('import-path').textContent = profile.path;
     $('source-details').open = false;
     query.value = state.query;
     setMode(state.mode);
     renderGroups();
     renderSources();
+    renderCharacters();
     filter();
-    loadHosted();
+    loadHosted(id);
+  }
+
+  function characterScope({ label, zh, en, aliases = [], records = [] }) {
+    const names = [...new Set([zh, label, en, ...aliases].filter(Boolean).map(normalize)
+      .filter((name) => name.trim().length > 1))];
+    const related = new Map();
+    for (const { id, kind } of records) {
+      if (!related.has(id)) related.set(id, new Set());
+      related.get(id).add(Object.hasOwn(kinds, kind) ? kind : 'other');
+    }
+    return { names, related };
+  }
+
+  function indexCharacters(input) {
+    const characters = new Map();
+    for (const character of input) {
+      if (!character.id || !Object.hasOwn(roles, character.role)) continue;
+      const label = character.zh || character.label || character.en;
+      if (!label) continue;
+      const states = new Map();
+      const allRoles = new Set([character.role]);
+      for (const state of character.states || []) {
+        const name = state.zh || state.label || state.en;
+        if (!state.id || !name) continue;
+        if (Object.hasOwn(roles, state.role)) allRoles.add(state.role);
+        states.set(state.id, { ...state, label: name, ...characterScope(state) });
+      }
+      const records = [...character.records || [], ...[...states.values()].flatMap((state) => state.records || [])];
+      const aliases = [...character.aliases || [], ...[...states.values()].flatMap(({ zh, label, en }) => [zh, label, en])];
+      characters.set(character.id, { ...character, label, states, allRoles,
+        ...characterScope({ ...character, label, records, aliases }) });
+    }
+    return new Map([...characters].sort(([, a], [, b]) => characterOrder.compare(a.label, b.label)));
+  }
+
+  function containsName(text, name) {
+    if (/\p{Script=Han}/u.test(name)) return text.includes(name);
+    let offset = text.indexOf(name);
+    while (offset !== -1) {
+      const word = /[\p{L}\p{N}_]/u;
+      if (!word.test(text[offset - 1] || '') && !word.test(text[offset + name.length] || '')) return true;
+      offset = text.indexOf(name, offset + name.length);
+    }
+    return false;
+  }
+
+  function renderCharacters() {
+    const state = gameState.get(active);
+    const inCharacters = state.view === 'characters';
+    const character = inCharacters && state.characters.get(state.character);
+    $('all-texts').setAttribute('aria-pressed', String(!inCharacters));
+    $('by-character').setAttribute('aria-pressed', String(inCharacters));
+    $('characters').hidden = !inCharacters;
+    $('character-picker').hidden = Boolean(character);
+    $('character-detail').hidden = !character;
+    $('search-form').hidden = inCharacters && !character;
+    $('result-status').hidden = inCharacters && !character;
+    list.hidden = inCharacters && !character;
+    if (!inCharacters) return;
+    if (character) {
+      const name = $('character-name');
+      name.replaceChildren(element('span', character.label));
+      if (character.en && character.en !== character.label) name.append(element('small', character.en));
+      name.append(element('small', [...character.allRoles].map((role) => roles[role]).join(' / '), 'character-role-label'));
+      const statusControls = $('character-statuses');
+      statusControls.hidden = !character.states.size;
+      statusControls.replaceChildren(...[['', '全部状态'], ...[...character.states]
+        .map(([id, state]) => [id, state.label + (state.role && state.role !== character.role ? ' · ' + roles[state.role] : '')])]
+        .map(([id, label]) => {
+          const control = button(label, () => {
+            state.characterStatus = id;
+            state.kind = '';
+            renderCharacters();
+            filter();
+            statusControls.querySelector('[aria-pressed="true"]')?.focus({ preventScroll: true });
+          }, 'quiet');
+          control.setAttribute('aria-pressed', String(id === state.characterStatus));
+          return control;
+        }));
+      for (const control of $('character-relations').querySelectorAll('button')) {
+        control.setAttribute('aria-pressed', String(control.dataset.relation === state.relation));
+      }
+      const possible = new Set();
+      const scope = character.states.get(state.characterStatus) || character;
+      for (const group of scope.related.values()) for (const kind of group) possible.add(kind);
+      const typeControls = $('character-kinds');
+      typeControls.hidden = state.relation !== 'official' || possible.size < 2;
+      typeControls.replaceChildren(...[['', '全部类型'], ...Object.entries(kinds).filter(([id]) => possible.has(id))]
+        .map(([id, label]) => {
+          const control = button(label, () => {
+            state.kind = id;
+            for (const entry of typeControls.querySelectorAll('button')) {
+              entry.setAttribute('aria-pressed', String(entry === control));
+            }
+            filter();
+          }, 'quiet');
+          control.setAttribute('aria-pressed', String(id === state.kind));
+          return control;
+        }));
+      return;
+    }
+
+    const roleCounts = new Map();
+    for (const { allRoles } of state.characters.values()) {
+      for (const role of allRoles) roleCounts.set(role, (roleCounts.get(role) || 0) + 1);
+    }
+    const roleBox = $('character-roles');
+    roleBox.replaceChildren(...[['', '全部'], ...Object.entries(roles)].map(([id, label]) => {
+      const total = id ? roleCounts.get(id) || 0 : state.characters.size;
+      const control = button(undefined, () => {
+        state.role = id;
+        state.characterLimit = pageSize;
+        renderCharacters();
+        $('character-roles').querySelector('[aria-pressed="true"]')?.focus({ preventScroll: true });
+      }, 'quiet');
+      control.setAttribute('aria-pressed', String(id === state.role));
+      control.append(element('span', label));
+      if (state.corpus) control.append(element('small', count.format(total)));
+      return control;
+    }));
+    const nameQuery = $('character-query');
+    nameQuery.value = state.characterQuery;
+    nameQuery.disabled = !state.corpus;
+    const terms = normalize(state.characterQuery).trim().split(/\s+/u).filter(Boolean);
+    const characters = [...state.characters.values()].filter(({ allRoles, names }) =>
+      (!state.role || allRoles.has(state.role)) && terms.every((term) => names.some((name) => name.includes(term))));
+    $('character-status').textContent = state.corpus
+      ? characters.length ? count.format(characters.length) + ' 位角色' : '当前文件中没有符合条件的角色。'
+      : state.loading ? '正在载入文字与角色…' : '载入在线正文或导入本机文件后可查看角色。';
+    $('character-list').replaceChildren(...characters.slice(0, state.characterLimit).map((character) => {
+      const item = element('li');
+      const control = button(undefined, () => {
+        state.character = character.id;
+        state.characterStatus = '';
+        state.relation = 'official';
+        state.kind = '';
+        state.query = '';
+        query.value = '';
+        renderCharacters();
+        filter();
+        $('back-to-characters').focus({ preventScroll: true });
+      }, 'character-button');
+      const names = element('span', character.label);
+      if (character.en && character.en !== character.label) {
+        const english = element('small', character.en);
+        english.lang = 'en';
+        names.append(english);
+      }
+      const role = state.role || character.role;
+      control.append(names, element('small', roles[role], 'character-role-label'));
+      item.append(control);
+      return item;
+    }));
+    $('more-characters').hidden = characters.length <= state.characterLimit;
   }
 
   function filter() {
     const state = gameState.get(active);
     const terms = normalize(state.query).trim().split(/\s+/u).filter(Boolean);
-    results = state.rows.filter(({ record, indexText }) =>
-      (!state.category || (record.category || 'other') === state.category) &&
-      terms.every((term) => indexText.includes(term)));
+    const inCharacters = state.view === 'characters';
+    const character = inCharacters && state.characters.get(state.character);
+    let candidates;
+    if (character) {
+      const scope = character.states.get(state.characterStatus) || character;
+      candidates = state.rows.filter(({ record, nameText }) => state.relation === 'official'
+        ? scope.related.has(record.id) && (!state.kind || scope.related.get(record.id).has(state.kind))
+        : !character.related.has(record.id) && scope.names.some((name) => containsName(nameText, name)));
+    } else {
+      candidates = inCharacters ? [] : state.rows.filter(({ record }) =>
+        !state.category || (record.category || 'other') === state.category);
+    }
+    results = terms.length ? candidates.filter(({ indexText }) => terms.every((term) => indexText.includes(term))) : candidates;
     selected = results.length ? 0 : -1;
     renderList();
     list.scrollTop = 0;
@@ -179,9 +353,15 @@
     const status = $('result-status');
     list.replaceChildren();
     $('pagination').hidden = results.length <= pageSize;
+    const isCharacter = state.view === 'characters' && state.character;
+    const scope = isCharacter
+      ? (state.relation === 'mentions' ? '名字提及' : '来源关联') + ' · '
+      : state.category ? activeCategoryLabel(state, state.category) + ' · ' : '';
     if (!results.length) {
-      status.textContent = state.corpus ? '0 条' : '本机文字';
-      list.append(element('li', state.corpus ? '没有匹配的文本。' :
+      status.textContent = state.corpus ? scope + '0 条' : '本机文字';
+      const empty = isCharacter && state.relation === 'official' && !state.query && !state.kind
+        ? '当前文件没有可关联的正文字段。可以查看名字提及。' : '没有匹配的文本。';
+      list.append(element('li', state.corpus ? empty :
         '选择本机目录或文字文件后显示。', 'empty-list'));
       return;
     }
@@ -190,8 +370,7 @@
     const start = page * pageSize;
     const pages = Math.ceil(results.length / pageSize);
     list.start = start + 1;
-    status.textContent = (state.category ? activeCategoryLabel(state, state.category) + ' · ' : '') +
-      count.format(results.length) + ' 条';
+    status.textContent = scope + count.format(results.length) + ' 条';
     const batch = document.createDocumentFragment();
     results.slice(start, start + pageSize).forEach(({ record }, offset) => {
       const position = start + offset;
@@ -233,13 +412,21 @@
   function renderReader() {
     const state = gameState.get(active);
     const record = results[selected]?.record;
-    $('reader-empty').hidden = !state.corpus || Boolean(record);
+    $('reader-empty').hidden = !state.corpus || Boolean(record) ||
+      (state.view === 'characters' && !state.character);
+    $('back-to-index').hidden = !record;
     $('reading').hidden = !record;
     if (!record) return;
 
     const origin = record.source || '';
+    const character = state.view === 'characters' ? state.characters.get(state.character) : undefined;
+    const characterStatus = character?.states.get(state.characterStatus);
+    const kindsForLine = state.relation === 'official' ? (characterStatus || character)?.related.get(record.id) : undefined;
     $('line-source').textContent = [
       '第 ' + count.format(selected + 1) + ' 条',
+      character?.label,
+      characterStatus?.label,
+      ...(kindsForLine ? [...kindsForLine].map((kind) => kinds[kind]) : []),
       activeCategoryLabel(state, record.category || 'other'),
       origin,
     ].filter(Boolean).join(' · ');
@@ -297,21 +484,17 @@
     state.loading = true;
     state.feedback = '正在读取本机文件…';
     renderSources();
+    renderCharacters();
 
     try {
       const corpus = await adapters[game].read(replacement.values());
       if (state.ticket !== ticket) return;
       if (!corpus.records.length) throw new Error((corpus.notices || []).join(' ') || '所选文件没有可读的文字。');
-      const rows = corpus.records.map((record) => ({
-        record,
-        indexText: normalize([record.label, record.en, record.zh, record.source, record.context].join('\n')),
-      }));
+      if (!await prepareCorpus(game, state, ticket, corpus)) return;
       state.files = replacement;
-      state.corpus = corpus;
-      state.rows = rows;
+      state.fromHosted = false;
+      state.skipHosted = true;
       state.feedback = '';
-      state.hosted = false;
-      state.hostedSkipped = true;
     } catch (error) {
       if (state.ticket === ticket) {
         state.feedback = error?.message || '读取未完成。请检查文件和游戏是否一致。';
@@ -322,41 +505,86 @@
         if (game === active) {
           renderGroups();
           renderSources();
+          renderCharacters();
           filter();
         }
       }
     }
   }
 
-  async function loadHosted() {
+  async function prepareCorpus(game, state, ticket, corpus, characterIndex = corpus.characters || []) {
+    const rows = corpus.records.map((record) => {
+      const nameText = normalize([record.en, record.zh].join('\n'));
+      return {
+        record, nameText,
+        indexText: [nameText, normalize([record.label, record.source, record.context].join('\n'))].join('\n'),
+      };
+    });
+    const records = new Set(rows.map(({ record }) => record.id));
+    const onlyPresent = ({ states, ...entry }) => ({
+      ...entry,
+      records: (entry.records || []).filter(({ id }) => records.has(id)),
+      states: (states || []).map(onlyPresent),
+    });
+    let characters = characterIndex.map(onlyPresent);
+    if (game === 'west' && window.WEST_CHARACTER_INDEX?.length) {
+      const { verifiedKinds } = await window.LOCAL_STORY_CORPUS.matchReferences(corpus.records,
+        window.WEST_CHARACTER_INDEX, (record) => record.en);
+      const addRecords = ({ refs, ...entry }) => ({
+        ...entry,
+        records: [...verifiedKinds.get(entry.id) || []].flatMap(([record, types]) =>
+          (types.size ? [...types] : ['other']).map((kind) => ({ id: record.id, kind }))),
+      });
+      characters = window.WEST_CHARACTER_INDEX.map(({ states, ...character }) => ({
+        ...addRecords(character),
+        states: (states || []).map(addRecords),
+      }));
+    }
+    if (state.ticket !== ticket) return false;
+    state.corpus = corpus;
+    state.rows = rows;
+    state.characters = indexCharacters(characters);
+    if (!state.characters.has(state.character)) state.character = '';
+    if (!state.characters.get(state.character)?.states.has(state.characterStatus)) state.characterStatus = '';
+    return true;
+  }
+
+  async function hostedCharacters(game) {
+    if (game === 'west') return null;
+    try {
+      const response = await fetch('../hosted/characters/' + game + '.json?v=7');
+      if (!response.ok) return null;
+      const index = await response.json();
+      return Array.isArray(index) ? index : null;
+    } catch {
+      return null;
+    }
+  }
+
+  async function loadHosted(game) {
     if (!hosted) return;
-    const state = gameState.get(active);
-    if (!hosted.isUnlocked() || state.corpus || state.loading || state.hostedSkipped) return;
-    const game = active;
+    const state = gameState.get(game);
+    if (state.corpus || state.loading || state.skipHosted) return;
     const ticket = ++state.ticket;
     state.loading = true;
-    state.feedback = '正在从博客载入托管正文…';
+    state.feedback = '正在载入在线正文…';
     renderSources();
+    renderCharacters();
     try {
-      const corpus = await hosted.get(game);
+      const [corpus, characters] = await Promise.all([hosted.get(game), hostedCharacters(game)]);
       if (state.ticket !== ticket) return;
-      state.corpus = corpus;
-      state.rows = corpus.records.map((record) => ({
-        record,
-        indexText: normalize([record.label, record.en, record.zh, record.source, record.context].join('\n')),
-      }));
-      state.hosted = true;
+      if (!await prepareCorpus(game, state, ticket, corpus, characters || corpus.characters || [])) return;
+      state.fromHosted = true;
       state.feedback = '';
-    } catch (error) {
-      if (state.ticket === ticket) {
-        state.feedback = '托管正文载入失败：' + (error?.message || error);
-      }
+    } catch {
+      if (state.ticket === ticket) state.feedback = '在线正文暂时无法读取。可以重试或选择本机文件。';
     } finally {
       if (state.ticket === ticket) {
         state.loading = false;
         if (game === active) {
           renderGroups();
           renderSources();
+          renderCharacters();
           filter();
         }
       }
@@ -367,6 +595,10 @@
   chooseFolder.hidden = !('webkitdirectory' in folderInput);
   chooseFolder.addEventListener('click', () => folderInput.click());
   chooseFiles.addEventListener('click', () => fileInput.click());
+  chooseHosted.addEventListener('click', () => {
+    gameState.get(active).skipHosted = false;
+    loadHosted(active);
+  });
   folderInput.addEventListener('change', () => readSelection(folderInput));
   fileInput.addEventListener('change', () => readSelection(fileInput));
   $('unload').addEventListener('click', () => {
@@ -375,14 +607,77 @@
     state.files = new Map();
     state.corpus = null;
     state.rows = [];
+    state.characters.clear();
     state.category = '';
     state.query = '';
+    state.character = '';
+    state.characterStatus = '';
+    state.role = '';
+    state.characterQuery = '';
+    state.characterLimit = pageSize;
+    state.fromHosted = false;
+    state.skipHosted = true;
     state.loading = false;
     state.feedback = '';
-    state.hosted = false;
-    state.hostedSkipped = true;
     activate(active);
     (chooseFolder.hidden ? chooseFiles : chooseFolder).focus();
+  });
+
+  for (const [id, view] of [['all-texts', 'texts'], ['by-character', 'characters']]) {
+    $(id).addEventListener('click', () => {
+      const state = gameState.get(active);
+      if (state.view === view && (view !== 'texts' || !state.category)) return;
+      state.view = view;
+      state.query = '';
+      if (view === 'texts') state.category = '';
+      query.value = '';
+      renderGroups();
+      renderCharacters();
+      filter();
+    });
+  }
+  $('character-query').addEventListener('input', (event) => {
+    const state = gameState.get(active);
+    state.characterQuery = event.target.value;
+    state.characterLimit = pageSize;
+    renderCharacters();
+  });
+  $('more-characters').addEventListener('click', () => {
+    const state = gameState.get(active);
+    const previousLimit = state.characterLimit;
+    state.characterLimit += pageSize;
+    renderCharacters();
+    $('character-list').querySelectorAll('button')[previousLimit]?.focus();
+  });
+  $('back-to-characters').addEventListener('click', () => {
+    const state = gameState.get(active);
+    state.character = '';
+    state.query = '';
+    query.value = '';
+    renderCharacters();
+    filter();
+    $('character-query').focus({ preventScroll: true });
+  });
+  for (const control of $('character-relations').querySelectorAll('button')) {
+    control.addEventListener('click', () => {
+      const state = gameState.get(active);
+      state.relation = control.dataset.relation;
+      state.kind = '';
+      renderCharacters();
+      filter();
+    });
+  }
+  $('back-to-index').addEventListener('click', (event) => {
+    event.preventDefault();
+    const target = list.querySelector('[aria-current="true"]') || $('text-index');
+    target.focus({ preventScroll: true });
+    target.scrollIntoView({ block: 'center' });
+  });
+  $('mobile-import').addEventListener('click', (event) => {
+    event.preventDefault();
+    const target = $('reader');
+    target.focus({ preventScroll: true });
+    target.scrollIntoView({ block: 'start' });
   });
 
   query.addEventListener('input', () => {
@@ -410,43 +705,6 @@
   const mobile = matchMedia('(max-width: 650px)');
   $('shelf-nav').open = !mobile.matches;
   mobile.addEventListener('change', ({ matches }) => { $('shelf-nav').open = !matches; });
-  if (hosted) {
-    chooseHosted.addEventListener('click', () => {
-      const state = gameState.get(active);
-      state.hostedSkipped = false;
-      loadHosted();
-    });
-    hosted.ready().then(() => {
-      renderSources();
-      loadHosted();
-    });
-    window.addEventListener('hosted-unlocked', () => {
-      for (const state of gameState.values()) state.hostedSkipped = false;
-      renderSources();
-      loadHosted();
-    });
-    window.addEventListener('hosted-locked', () => {
-      let changed = false;
-      for (const state of gameState.values()) {
-        if (!state.hosted) continue;
-        state.ticket += 1;
-        state.corpus = null;
-        state.rows = [];
-        state.loading = false;
-        state.hosted = false;
-        state.feedback = '';
-        changed = true;
-      }
-      if (changed) {
-        renderGroups();
-        renderSources();
-        filter();
-      } else {
-        renderSources();
-      }
-    });
-  }
-
   window.addEventListener('popstate', () => activate(fromLocation()));
   activate(fromLocation());
 })();

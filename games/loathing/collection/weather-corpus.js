@@ -141,8 +141,8 @@
     }
 
     function property(entity, name) {
-        const key = Object.keys(entity).find(candidate => candidate.toLowerCase() === name);
-        return entity[key];
+        const key = Object.keys(entity || {}).find(candidate => candidate.toLowerCase() === name);
+        return entity?.[key];
     }
 
     function makeCategory(game, group, file, entity, id) {
@@ -208,7 +208,7 @@
         return fields;
     }
 
-    function profile(data, file, game) {
+    function profile(data, file, game, entities) {
         if (file.plainText) {
             return [{
                 key: 'longform.' + file.relative, text: data, visible: true, context: '原生长篇文本',
@@ -233,6 +233,11 @@
                 const label = property(entity, 'label') ?? property(entity, 'name') ?? id ?? file.filename;
                 const category = makeCategory(game, group, file, entity, stableId);
                 const keyRoot = (group === 'cultures' ? group + '.ui' : group + '.' + stableId);
+                if (typeof id === 'string' && id.trim()) {
+                    const descriptor = entities.get(keyRoot) || { key: keyRoot, id: stableId, group, variants: [] };
+                    descriptor.variants.push({ entity, file, label });
+                    entities.set(keyRoot, descriptor);
+                }
                 for (const field of readFields(entity, file)) {
                     result.push({
                         ...field, key: keyRoot + '#' + field.key, category,
@@ -289,6 +294,195 @@
         return records;
     }
 
+    function characterIdentity(game, subject, variant) {
+        const { id } = subject;
+        const { entity, file } = variant;
+        const { filename } = file;
+        const aspects = property(entity, 'aspects');
+        const parent = String(property(entity, 'inherits') || '').toLowerCase();
+        const unique = String(property(entity, 'uniquenessgroup') || '').toLowerCase();
+        const has = (aspect) => Number(property(aspects, aspect)) > 0;
+        if (subject.group !== 'elements' || id.startsWith('_')) return null;
+
+        if (game === 'cultist') {
+            if (filename === 'followers' || filename === 'independent') {
+                const name = unique || 'uq' + id.replace(/_(?:r(?:_[cd])?|[abcdp](?:_\w+)?)$/, '');
+                return { name: 'cultist.' + name, role: filename === 'independent' ? 'enemy' : 'ally' };
+            }
+            if (filename === 'hirelings' || has('follower') && has('mortal')) return { name: id, role: 'ally' };
+            if (filename === 'hunters') return { name: id.replace(/prisoner$/, ''), role: /prisoner$/.test(id) ? 'other' : 'enemy' };
+            if (filename === 'long_elements' && /^(?:welland|tryphon|diarist|julian)(?:[_\.]|$)/.test(id)) {
+                return { name: id.replace(/(?:_unknown|\.defeated)$/, ''), role: 'enemy' };
+            }
+            if (filename === 'vault_locks' && id.startsWith('guardian_')) {
+                return { name: id.replace(/_pre$/, ''), role: 'enemy' };
+            }
+            if (filename === 'spirits') {
+                const name = id.replace(/^pre\./, '').replace(/\.(?:defunct|consumed)$/, '');
+                return { name, role: has('follower') ? 'ally' : 'other' };
+            }
+            if (filename === 'patrons') {
+                const name = unique || id.replace(/(?:commissionready|commission|ready|away|\.enroute)$/, '');
+                return { name, role: 'npc' };
+            }
+            if (filename === 'othernpcs' || id.endsWith('.mentor')) return { name: id, role: 'npc' };
+            if (filename === 'dlc_exile_exile_elements') {
+                if (/^rkx\.(?:scout|operative|enforcer|underboss|foe)(?:\.|$)/.test(id)) {
+                    return { name: id.split('.').slice(0, 2).join('.'), role: 'enemy' };
+                }
+                if (/^(?:ally|contact)\./.test(id)) {
+                    const name = id.replace(/^(?:ally|contact)\./, '').replace(/\.(?:fatigued|exhausted)$/, '');
+                    return { name: 'exile.' + (unique || name), role: id.startsWith('ally.') ? 'ally' : 'npc' };
+                }
+            }
+            return null;
+        }
+
+        if (/^dlc_hol_instituteaspects_(?:ally|foe)$/.test(filename) && !id.endsWith('.none')) {
+            return { name: 'faction.' + id.split('.').at(-1), role: id.startsWith('foe.') ? 'enemy' : 'ally' };
+        }
+        if (filename === 'assistance') {
+            const name = id.split('.')[1];
+            return name ? { name: 'villager.' + name, role: id.startsWith('assistance.') ? 'ally' : 'npc' } : null;
+        }
+        if (id === 'visiting.denzil') return { name: 'villager.blacksmith', role: 'npc' };
+        if (id === 'visiting.timothy') return { name: 'villager.rector', role: 'npc' };
+        if (parent.startsWith('_beast.')) {
+            const name = unique || id.replace(/^(?:savage\.)/, '').replace(/\.(?:hungry|tame|wild|living|perilous|chimeric)$/, '');
+            return { name: 'beast.' + name, role: has('cooperative') ? 'ally' : 'other' };
+        }
+        if (filename.startsWith('visitors') || /^_visit(?:ing|or)(?:\.|$)/.test(parent)) {
+            const wisp = /^wisp\.(?:(?:skin|trace)\.)?([a-z][a-z0-9]*)$/.exec(id);
+            if (wisp) return { name: 'visitor.' + wisp[1], role: 'other' };
+            const visitor = id.match(/^(?:embarking_|retired_|retiring_|visiting\.)?([a-z][a-z0-9]*)/);
+            if (!visitor) return null;
+            return { name: 'visitor.' + visitor[1], role: 'npc' };
+        }
+        return null;
+    }
+
+    const identityFields = new Set([
+        'requirements', 'reqs', 'extantreqs', 'effects', 'aspects', 'mutations', 'xtriggers',
+        'slots', 'decayto', 'linked', 'alt', 'internaldeck', 'deckeffects', 'successorneighbour',
+    ]);
+
+    function referenceTerms(subject) {
+        const terms = new Set([subject.id]);
+        function visit(value) {
+            if (typeof value === 'string' && /^[%a-z][\w.*-]*$/i.test(value)) terms.add(value.toLowerCase());
+            if (!value || typeof value !== 'object') return;
+            for (const [key, child] of Object.entries(value)) {
+                if (!/^\d+$|^(?:label|desc|description|comment|startdescription)$/i.test(key)) terms.add(key.toLowerCase());
+                if (!/^(?:label|desc|description|comment|startdescription)$/i.test(key)) visit(child);
+            }
+        }
+        for (const { entity } of subject.variants) {
+            for (const [key, value] of Object.entries(entity)) {
+                if (identityFields.has(key.toLowerCase())) visit(value);
+            }
+        }
+        return terms;
+    }
+
+    function isAdministrativeName(id) {
+        return /^(?:%?(?:acted|tx|address|callingcard)|wisp(?:\.skin|\.trace)?)\.([a-z][a-z0-9]*)(?:\.|$)/.exec(id)?.[1];
+    }
+
+    function relationKind(subject) {
+        if (subject.group === 'elements') return 'description';
+        if (subject.group === 'endings' || subject.group === 'legacies') return 'narration';
+        if (subject.group !== 'recipes') return 'other';
+        if (subject.variants.some(({ file }) => /commission|incident|explore|upgrade|village|hunt/.test(file.filename))) return 'quest';
+        if (subject.variants.some(({ entity }) => String(property(entity, 'actionid') || '').startsWith('talk'))) return 'dialogue';
+        return 'quest';
+    }
+
+    function addRelations(destination, rows, kind) {
+        for (const { id } of rows || []) destination.set(id, { id, kind });
+    }
+
+    function assembleCharacters(game, entities, records) {
+        const rowsFor = new Map();
+        for (const row of records) {
+            const key = row.id.split('#', 1)[0];
+            const rows = rowsFor.get(key) || [];
+            rows.push(row);
+            rowsFor.set(key, rows);
+        }
+
+        const characters = new Map();
+        const byState = new Map();
+        const byRecipe = new Map();
+        for (const subject of entities.values()) {
+            if (subject.group === 'recipes') byRecipe.set(subject.id, subject);
+            const identity = subject.variants.map(variant => characterIdentity(game, subject, variant)).find(Boolean);
+            if (!identity) continue;
+            const rows = rowsFor.get(subject.key);
+            if (!rows?.length) continue;
+            const card = characters.get(identity.name) || { states: new Map(), records: new Map() };
+            const title = rows.find(row => /#(?:label|name|title):/.test(row.id));
+            const state = { id: subject.id, label: title?.label || rows[0].label, zh: title?.zh, en: title?.en,
+                role: identity.role, records: new Map() };
+            addRelations(state.records, rows, 'description');
+            addRelations(card.records, rows, 'description');
+            card.states.set(state.id, state);
+            characters.set(identity.name, card);
+            byState.set(state.id, card);
+        }
+
+        const recipeOwners = new Map();
+        for (const subject of entities.values()) {
+            if ((subject.group === 'elements' && byState.has(subject.id)) || !rowsFor.has(subject.key)) continue;
+            const owners = new Map();
+            for (const term of referenceTerms(subject)) {
+                const id = byState.has(term) ? term : game === 'hours' ? isAdministrativeName(term) : null;
+                const owner = byState.get(id);
+                if (!owner) continue;
+                const relevant = owners.get(owner) || new Set();
+                relevant.add(id);
+                owners.set(owner, relevant);
+            }
+            const kind = relationKind(subject);
+            for (const [card, states] of owners) {
+                addRelations(card.records, rowsFor.get(subject.key), kind);
+                for (const state of states) addRelations(card.states.get(state).records, rowsFor.get(subject.key), kind);
+            }
+            if (subject.group === 'recipes' && owners.size) recipeOwners.set(subject.id, owners);
+        }
+
+        for (const [recipe, owners] of recipeOwners) {
+            const seen = new Set([recipe]);
+            const next = [byRecipe.get(recipe)];
+            for (const subject of next) {
+                const linked = subject.variants.flatMap(({ entity }) => ['linked', 'alt'].flatMap(key => property(entity, key) || []));
+                for (const edge of linked) {
+                    const target = String((typeof edge === 'string' ? edge : property(edge, 'id')) || '').toLowerCase();
+                    if (seen.has(target) || target.startsWith('_') || !byRecipe.has(target) || recipeOwners.has(target)) continue;
+                    seen.add(target);
+                    const child = byRecipe.get(target);
+                    next.push(child);
+                    const kind = relationKind(child);
+                    for (const [card, states] of owners) {
+                        addRelations(card.records, rowsFor.get(child.key), kind);
+                        for (const state of states) addRelations(card.states.get(state).records, rowsFor.get(child.key), kind);
+                    }
+                }
+            }
+        }
+
+        const plainState = (state) => ({ ...state, records: [...state.records.values()] });
+        return [...characters].map(([id, card]) => {
+            const states = [...card.states.values()];
+            const preferred = states.find(state => state.id === id || 'visitor.' + state.id === id) ||
+                states.find(state => state.role === 'ally') || states[0];
+            const aliases = new Set(states.flatMap(({ id, label, zh, en }) => [id, label, zh, en].filter(Boolean)));
+            return {
+                id, role: preferred.role, label: preferred.label, zh: preferred.zh, en: preferred.en,
+                aliases: [...aliases], states: states.map(plainState), records: [...card.records.values()],
+            };
+        });
+    }
+
     function adapter(game, categories) {
         return {
             async read(input) {
@@ -298,12 +492,13 @@
                 }
                 const english = new Map();
                 const chinese = new Map();
+                const entities = new Map();
                 const files = [];
                 const invalid = [];
                 for (const source of sources) {
                     try {
                         const data = await readData(source.file, source.plainText);
-                        addVariants(source.language === 'zh' ? chinese : english, profile(data, source, game));
+                        addVariants(source.language === 'zh' ? chinese : english, profile(data, source, game, entities));
                         files.push(source.path);
                     } catch {
                         invalid.push(source.path);
@@ -321,7 +516,7 @@
                     notices.push('有 ' + invalid.length + ' 份 JSON 无法读取或仍为下载占位，已跳过：' +
                         invalid.slice(0, 4).join('、') + (invalid.length > 4 ? ' 等。' : '。'));
                 }
-                return { records, files, notices, categories };
+                return { records, files, notices, categories, characters: assembleCharacters(game, entities, records) };
             },
         };
     }

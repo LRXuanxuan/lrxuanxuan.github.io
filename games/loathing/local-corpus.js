@@ -53,7 +53,50 @@
     }
   }
 
-  async function read(selection, { folder = false } = {}) {
+  async function matchReferences(records, entries, original = (record) => record.english) {
+    const wanted = new Map();
+    const scopes = entries.flatMap(({ id, refs = [], states = [] }) => [
+      { id, refs: [...refs, ...states.flatMap((state) => state.refs || [])] },
+      ...states,
+    ]);
+    for (const { refs = [] } of scopes) {
+      for (const [length, hash] of refs) {
+        if (!wanted.has(length)) wanted.set(length, new Map());
+        wanted.get(length).set(hash, []);
+      }
+    }
+    const verifiedRecords = new Map();
+    const verifiedKinds = new Map();
+    if (!wanted.size || !globalThis.crypto?.subtle) return { verifiedRecords, verifiedKinds };
+
+    const candidates = records.filter((record) => wanted.has(original(record)?.length));
+    const encoder = new TextEncoder();
+    for (let start = 0; start < candidates.length; start += 256) {
+      const matching = await Promise.all(candidates.slice(start, start + 256).map(async (record) => {
+        const english = original(record);
+        const digest = await globalThis.crypto.subtle.digest('SHA-256', encoder.encode(english));
+        const hash = Array.from(new Uint8Array(digest), (byte) => byte.toString(16).padStart(2, '0')).join('');
+        return [wanted.get(english.length).get(hash), record];
+      }));
+      for (const [bucket, record] of matching) bucket?.push(record);
+    }
+    for (const { id, refs = [] } of scopes) {
+      const matched = new Map();
+      for (const [length, hash, kind] of refs) {
+        for (const record of wanted.get(length)?.get(hash) || []) {
+          if (!matched.has(record)) matched.set(record, new Set());
+          if (kind) matched.get(record).add(kind);
+        }
+      }
+      if (matched.size) {
+        verifiedRecords.set(id, [...matched.keys()]);
+        verifiedKinds.set(id, matched);
+      }
+    }
+    return { verifiedRecords, verifiedKinds };
+  }
+
+  async function read(selection, { folder = false, indexEntries = [] } = {}) {
     const files = orderedFiles(selection, folder);
     const recordsByPair = new Map();
     const filesRead = [];
@@ -92,6 +135,7 @@
       };
     });
     return {
+      ...await matchReferences(records, indexEntries),
       files: filesRead,
       records,
       originalCount: variants.size,
@@ -101,5 +145,5 @@
     };
   }
 
-  window.LOCAL_STORY_CORPUS = { read, normalize };
+  window.LOCAL_STORY_CORPUS = { read, normalize, matchReferences };
 })();

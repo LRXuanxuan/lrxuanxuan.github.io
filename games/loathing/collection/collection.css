@@ -49,8 +49,111 @@
 .record-label { font: 680 1rem/1.5 var(--sans); margin: 0 0 .65rem; overflow-wrap: anywhere; }
 .record-button .field-label { color: var(--gold); font-size: .79rem; }
 #context-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+.collection-index-heading { display: flex; align-items: baseline; justify-content: space-between; gap: .4rem; }
+.mobile-import, .reader-back { display: none; text-decoration: none; }
+.index-view { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: .65rem; }
+.index-view button {
+  min-height: 40px;
+  padding: .35rem .24rem;
+  border: 1px solid var(--rule);
+  background: var(--inset);
+  color: var(--muted);
+  font-size: .9rem;
+}
+.index-view button + button { border-left: 0; }
+.index-view button[aria-pressed="true"] { background: var(--accent-surface); color: var(--gold); }
+.character-tools { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: .55rem; }
+.character-tools .quiet { padding-inline: .48rem; }
+.character-statuses .quiet { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+.character-tools small { margin-left: .25rem; font-size: .74rem; color: var(--muted); }
+#character-query {
+  width: 100%;
+  min-height: 40px;
+  border: 1px solid var(--rule);
+  color: var(--ink);
+  background: var(--inset);
+  padding: .48rem .62rem;
+  font: inherit;
+}
+.character-status { margin: .5rem 0; color: var(--muted); font-size: .84rem; }
+.character-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 -.26rem;
+  max-height: 48vh;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.character-list li + li { border-top: 1px solid var(--rule); }
+.character-button {
+  display: flex;
+  width: 100%;
+  min-height: 44px;
+  align-items: center;
+  justify-content: space-between;
+  gap: .4rem;
+  padding: .54rem .32rem;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  color: var(--ink);
+}
+.character-button:hover, .character-button:focus-visible { background: var(--accent-surface); color: var(--gold); }
+.character-button span, #character-name { overflow-wrap: anywhere; }
+.character-button span small, #character-name small:not(.character-role-label) {
+  display: block;
+  color: var(--muted);
+  font: .84rem/1.4 Georgia, serif;
+}
+.character-role-label {
+  flex: 0 0 auto;
+  color: var(--gold);
+  font: .75rem/1.35 var(--sans);
+  white-space: nowrap;
+}
+#character-name {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: .5rem;
+  align-items: baseline;
+  font: 700 1.1rem/1.4 var(--serif);
+  margin: .55rem 0;
+}
+#character-name span { min-width: 0; }
+#character-name small:not(.character-role-label) { min-width: 0; }
+.more-characters { margin-top: .4rem; width: 100%; }
+.collection-layout .reading-tools { row-gap: .55rem; }
+@media (max-width: 1070px) {
+  .reader-back {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: .38rem .92rem;
+    color: var(--gold);
+    border-bottom: 1px solid var(--rule);
+    font-size: .9rem;
+  }
+}
 @media (max-width: 650px) {
-  .game-nav { gap: .21rem .4rem; padding-inline: .74rem; }
-  .game-nav a { font-size: .85rem; }
+  .game-nav { gap: .2rem .5rem; padding: .26rem .74rem 0; }
+  .game-nav a { display: flex; align-items: center; min-height: 44px; font-size: .87rem; }
+  .collection-layout .index-top { padding: .7rem .72rem; }
+  .collection-layout .shelf-heading { padding-bottom: .5rem; }
+  .collection-layout .text-groups button { min-height: 44px; }
+  .index-view button, #character-query { min-height: 44px; }
+  #character-query, .collection-layout #query { font-size: 16px; }
+  .mobile-import { display: inline-flex; align-items: center; padding-inline: .5rem; white-space: nowrap; }
+  .collection-index-heading { align-items: center; margin-bottom: .5rem; }
+  .collection-index-heading h2 { margin: 0; }
+  .character-list { max-height: 40dvh; }
+  .collection-layout .record-list { max-height: min(36dvh, 15rem); }
+  .collection-layout .column { padding: .92rem .78rem 1rem; }
+  .collection-layout .column p { line-height: 1.78; }
+  .collection-layout .reading-tools .quiet { white-space: nowrap; }
+}
+@media (max-width: 375px) {
+  .collection-layout .reading-tools .modes,
+  .collection-layout .reading-tools .sequence { display: flex; flex-wrap: wrap; }
+  .index-view { margin-bottom: .55rem; }
 }
 
