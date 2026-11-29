@@ -120,7 +120,7 @@
     $('feedback').textContent = state.feedback;
     $('inventory').hidden = !state.corpus;
     $('reader-intro').hidden = Boolean(state.corpus);
-    $('import-hint').textContent = (hosted?.isUnlocked() ? '托管全文已解锁。' : '解锁上方托管全文可直接阅读；也可以') + profiles[active].hint;
+    $('import-hint').textContent = '托管全文已公开，可直接阅读；也可以' + profiles[active].hint;
     $('source-details').hidden = !state.corpus;
     if (!state.corpus) return;
 
