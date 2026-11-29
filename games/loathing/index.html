@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="./styles.css?v=3">
   <script defer src="./library-index.js"></script>
   <script defer src="./local-corpus.js"></script>
-  <script defer src="./app.js?v=3"></script>
+  <script defer src="./app.js?v=4"></script>
 </head>
 <body>
   <a class="skip" href="#reader">跳到正文</a>
@@ -29,11 +29,13 @@
       <header class="shelf-heading">
         <h1>憎恶之影</h1>
         <p lang="en">Shadows Over Loathing</p>
+        <p class="inventory"><a href="./collection/">游戏馆藏</a></p>
       </header>
       <details id="shelf-nav" class="shelf-nav" open>
-        <summary>按分类浏览</summary>
-        <nav aria-label="条目目录">
+        <summary>按关键词浏览</summary>
+        <nav aria-label="关键词索引">
           <button class="shelf-all" id="all-text" type="button" aria-current="true">全部正文</button>
+          <p class="inventory">从目录选择关键词，在已导入的正文中检索。</p>
           <div id="categories"></div>
         </nav>
         <label class="spoilers"><input id="show-spoilers" type="checkbox"> 显示剧透条目</label>
@@ -57,6 +59,11 @@
             <select id="scene-filter"><option value="">全部</option></select>
           </div>
         </div>
+        <details id="source-inventory" class="contexts" hidden>
+          <summary>查看收录范围</summary>
+          <p id="corpus-scope"></p>
+          <ul id="source-counts"></ul>
+        </details>
       </div>
       <div class="index-status" id="index-status" aria-live="polite"></div>
       <ol class="record-list" id="record-list" aria-label="文本检索结果"></ol>
@@ -85,13 +92,13 @@
           <input id="folder-input" type="file" webkitdirectory multiple hidden>
           <input id="file-input" type="file" accept=".json,application/json" multiple hidden>
           <button class="primary" id="choose-folder" type="button">选择汉化目录</button>
-          <button class="quiet" id="choose-files" type="button">选择 JSON</button>
+          <button class="quiet" id="choose-files" type="button">添加 JSON</button>
           <button class="quiet" id="unload" type="button" hidden>卸载</button>
         </div>
       </header>
       <p class="import-feedback" id="import-feedback" role="status" hidden></p>
       <div id="reader-intro" class="reader-intro">
-        <p>选择游戏安装目录中的 <code>BepInEx/plugins/Localization/ch</code>，或一次选中其中的四个 JSON 文件。</p>
+        <p>选择游戏安装目录中的 <code>BepInEx/plugins/Localization/ch</code>，或分次添加其中的 JSON 文件。</p>
         <p>文字可能包含剧透。浏览器会在当前标签页内读取文件。</p>
       </div>
       <p class="reader-intro" id="reader-empty" hidden></p>
@@ -131,7 +138,7 @@
     <form method="dialog"><button class="quiet close" type="submit" aria-label="关闭资料说明">×</button></form>
     <h2 id="about-title">资料说明</h2>
     <p>正文按导入文件逐条显示，保留换行、词形和占位符。中文来自所选社区汉化。场景覆盖文本有时只提供中文。</p>
-    <p>地点、NPC、路线、章节、事件和结局是检索入口。词典中多数文本没有场景或说话者标签，目录按关联词查找，文本列表按文件顺序排列。</p>
+    <p>地点、NPC、路线、章节、事件和结局是检索入口。词典中多数文本没有场景或说话者标签。目录按关联词查找，场景字段可用正文索引中的筛选器查看。来源数量按每个文件提供的不同文本对计，同一文本对可以出现在多个来源。</p>
     <p id="about-files" hidden></p>
     <ul>
       <li><a href="https://store.steampowered.com/app/1939160/Shadows_Over_Loathing/" target="_blank" rel="noopener noreferrer">《憎恶之影》Steam 商店</a></li>

@@ -35,6 +35,7 @@
   const pageNumber = $('page-number');
 
   let corpus = null;
+  let importedFiles = [];
   let results = [];
   let selected = -1;
   let sourceLabels = new Map();
@@ -237,12 +238,15 @@
   }
 
   function populateFilters() {
+    const previousSource = sourceFilter.value;
+    const previousScene = sceneFilter.value;
     sourceLabels = new Map(corpus?.files.map(({ name, label }) => [name, label]) || []);
-    sourceFilter.replaceChildren(new Option('全部', ''), ...Array.from(sourceLabels, ([name, label]) => new Option(label, name)));
+    const sourceCounts = new Map(Array.from(sourceLabels.keys(), (name) => [name, 0]));
     scenesByRecord = new Map();
     const scenes = new Set();
     const puzzles = new Set();
     for (const record of corpus?.records || []) {
+      for (const name of record.sources) sourceCounts.set(name, sourceCounts.get(name) + 1);
       const values = new Set();
       for (const context of record.contexts) {
         const scene = /^waas\.([^.]+)\./u.exec(context)?.[1];
@@ -257,7 +261,10 @@
       }
       if (values.size) scenesByRecord.set(record, Array.from(values));
     }
-    sceneFilter.replaceChildren(new Option('全部', ''));
+    sourceFilter.replaceChildren(new Option('全部来源', ''), ...Array.from(sourceLabels, ([name, label]) =>
+      new Option(label + '（' + count.format(sourceCounts.get(name)) + ' 条）', name)));
+    sourceFilter.value = sourceLabels.has(previousSource) ? previousSource : '';
+    sceneFilter.replaceChildren(new Option('全部场景', ''));
     if (scenes.size) {
       const group = document.createElement('optgroup');
       group.label = '场景编号';
@@ -270,17 +277,28 @@
       group.append(...Array.from(puzzles).sort().map((name) => new Option(puzzleFields[name], 'puzzle:' + name)));
       sceneFilter.append(group);
     }
+    if (Array.from(sceneFilter.options).some(({ value }) => value === previousScene)) {
+      sceneFilter.value = previousScene;
+    }
     $('filters').hidden = !corpus;
     $('scene-filter-wrap').hidden = !scenes.size && !puzzles.size;
+    $('source-inventory').hidden = !corpus;
     $('about-files').hidden = !corpus;
+    $('source-counts').replaceChildren(...Array.from(sourceLabels, ([name, label]) =>
+      element('li', '', label + ' · ' + name + ' · ' + count.format(sourceCounts.get(name)) + ' 条')));
     if (corpus) {
       const sizes = [
-        '已加载 ' + corpus.files.map(({ name }) => name).join('、') + '。',
-        '有 ' + count.format(corpus.originalCount) + ' 个不同英文键',
+        count.format(corpus.originalCount) + ' 个不同英文键',
+        count.format(corpus.variantCount) + ' 个英文键对应多种中文写法',
         count.format(corpus.overlayCount) + ' 条仅中文的场景文本',
         count.format(scenes.size) + ' 个带编号的场景',
       ];
-      $('about-files').textContent = sizes[0] + sizes.slice(1).join('、') + '。';
+      $('corpus-scope').textContent = sizes.join(' · ');
+      $('about-files').textContent = '已加载 ' + corpus.files.map(({ name }) => name).join('、') + '。';
+    } else {
+      $('source-inventory').open = false;
+      $('corpus-scope').textContent = '';
+      $('about-files').textContent = '';
     }
   }
 
@@ -296,14 +314,25 @@
     feedback('正在读取本机文件…');
     refreshImports();
     try {
-      const imported = await read(input.files, { folder });
+      const selection = Array.from(input.files);
+      const names = new Set(selection.map((file) => file.name.toLowerCase()));
+      const candidates = importedFiles.filter((file) => !names.has(file.name.toLowerCase())).concat(selection);
+      const imported = await read(candidates, { folder });
       if (ticket !== loadTicket) return;
+      const accepted = new Set(imported.files.map(({ name }) => name.toLowerCase()));
+      if (!selection.some((file) => accepted.has(file.name.toLowerCase()))) {
+        throw new Error('这次没有选中可识别的《憎恶之影》汉化文件。');
+      }
+      if (importedFiles.some((file) => !accepted.has(file.name.toLowerCase()))) {
+        throw new Error('这组文件不能与此前导入的文件一并读取。');
+      }
+      importedFiles = candidates.filter((file) => accepted.has(file.name.toLowerCase()));
       corpus = imported;
       populateFilters();
       findResults();
-      feedback(corpus.missing.length ? '未加载 ' + corpus.missing.join('、') + '。' : '');
+      feedback(corpus.missing.length ? '还可以添加 ' + corpus.missing.join('、') + '。' : '');
     } catch (error) {
-      if (ticket === loadTicket) feedback(error.message);
+      if (ticket === loadTicket) feedback(error.message + (corpus ? '此前导入的正文仍可阅读。' : ''));
     } finally {
       if (ticket === loadTicket) {
         input.value = '';
@@ -321,6 +350,7 @@
   unload.addEventListener('click', () => {
     loadTicket += 1;
     corpus = null;
+    importedFiles = [];
     folderInput.value = '';
     fileInput.value = '';
     loading = false;

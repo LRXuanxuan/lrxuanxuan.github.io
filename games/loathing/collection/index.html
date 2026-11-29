@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="异闻档案馆游戏馆藏。读取本机游戏文件并查阅原文、译文和文本来源。">
+  <meta name="theme-color" content="#1c2420">
+  <title>游戏馆藏 · 异闻档案馆</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../styles.css?v=4">
+  <link rel="stylesheet" href="./collection.css">
+  <script defer src="./west-corpus.js"></script>
+  <script defer src="./sea-corpus.js"></script>
+  <script defer src="./weather-corpus.js"></script>
+  <script defer src="./collection.js"></script>
+</head>
+<body>
+  <a class="skip" href="#reader">跳到正文</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="../"><img src="../assets/favicon.png" alt="" width="34" height="34"><span>异闻档案馆<small lang="en">THE FICTION CABINET</small></span></a>
+      <div class="masthead-links">
+        <a href="../../../favorites/#games">博客游戏书架</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="game-nav" id="game-nav" aria-label="游戏馆藏">
+    <a href="../">憎恶之影</a>
+  </nav>
+
+  <main class="layout collection-layout">
+    <aside class="shelf" aria-label="正文分组">
+      <header class="shelf-heading">
+        <h1 id="game-title">游戏馆藏</h1>
+        <p id="game-title-en" lang="en"></p>
+      </header>
+      <details id="shelf-nav" class="shelf-nav" open>
+        <summary>正文分组</summary>
+        <nav class="text-groups" id="groups" aria-label="正文分组"></nav>
+      </details>
+    </aside>
+
+    <section class="index" aria-labelledby="index-title">
+      <div class="index-top">
+        <h2 id="index-title">正文索引</h2>
+        <form id="search-form" role="search">
+          <label class="sr-only" for="query">检索游戏文本</label>
+          <input id="query" type="search" placeholder="输入中文、英文或字段名" autocomplete="off">
+        </form>
+      </div>
+      <p class="index-status" id="result-status" aria-live="polite"></p>
+      <ol class="record-list" id="record-list" aria-label="文本检索结果"></ol>
+      <nav class="pagination" id="pagination" aria-label="索引分页" hidden>
+        <button class="quiet" id="page-prev" type="button">上一页</button>
+        <form id="page-form">
+          <label class="sr-only" for="page-number">跳转页码</label>
+          <input id="page-number" type="number" min="1" step="1" inputmode="numeric" required title="输入页码后按回车">
+          <span id="page-total"></span>
+          <button class="sr-only" type="submit">跳转</button>
+        </form>
+        <button class="quiet" id="page-next" type="button">下一页</button>
+      </nav>
+    </section>
+
+    <article class="reader" id="reader" aria-label="游戏正文阅读区" tabindex="-1">
+      <header class="reader-top">
+        <div>
+          <h2>游戏正文</h2>
+          <p id="inventory" class="inventory" aria-live="polite" hidden></p>
+        </div>
+        <div class="import-actions">
+          <input id="folder-input" type="file" webkitdirectory multiple hidden>
+          <input id="file-input" type="file" accept=".json,.json5,.tsv,.csv,.txt,.assets,application/json,application/octet-stream" multiple hidden>
+          <button class="primary" id="choose-folder" type="button">选择本机目录</button>
+          <button class="quiet" id="choose-files" type="button">选择文件</button>
+          <button class="quiet" id="unload" type="button" hidden>卸载</button>
+        </div>
+      </header>
+      <p class="import-feedback" id="feedback" role="status" hidden></p>
+      <div class="reader-intro" id="reader-intro">
+        <p id="import-hint"></p>
+        <code id="import-path"></code>
+        <p class="local-note">文件在当前标签页内读取。可分批补选文件，切换游戏时保留已导入的文件。</p>
+      </div>
+      <details class="source-details" id="source-details" hidden>
+        <summary>本次导入的文件和范围</summary>
+        <ul id="source-notices"></ul>
+        <ul id="source-files"></ul>
+      </details>
+      <p class="reader-intro" id="reader-empty" hidden>没有与当前条件匹配的正文。</p>
+      <section class="reading" id="reading" aria-label="正文" hidden>
+        <div class="reading-tools">
+          <div class="modes" aria-label="显示语言">
+            <button class="quiet" type="button" data-mode="parallel" aria-pressed="true">中英对照</button>
+            <button class="quiet" type="button" data-mode="chinese" aria-pressed="false">中文</button>
+            <button class="quiet" type="button" data-mode="english" aria-pressed="false" lang="en">English</button>
+          </div>
+          <div class="sequence" aria-label="逐条阅读">
+            <button class="quiet" id="line-prev" type="button">上一条</button>
+            <button class="quiet" id="line-next" type="button">下一条</button>
+          </div>
+        </div>
+        <p class="provenance" id="line-source"></p>
+        <h3 class="record-label" id="record-label" hidden></h3>
+        <div class="parallel" id="parallel" data-reading-mode="parallel">
+          <section class="column column-zh" aria-labelledby="zh-label">
+            <h3 id="zh-label">中文</h3>
+            <p id="zh-text" lang="zh-CN"></p>
+          </section>
+          <section class="column column-en" aria-labelledby="en-label">
+            <h3 id="en-label" lang="en">English</h3>
+            <p id="en-text" lang="en"></p>
+          </section>
+        </div>
+        <details class="contexts" id="contexts" hidden>
+          <summary>字段与上下文</summary>
+          <p id="context-text"></p>
+        </details>
+      </section>
+      <noscript>启用 JavaScript 后可读取本机文本。</noscript>
+    </article>
+  </main>
+</body>
+</html>
