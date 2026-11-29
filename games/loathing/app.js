@@ -122,7 +122,10 @@
   });
   const categoriesById = new Map(categoryGroups.map((group) => [group.key, group]));
   const shortcuts = document.querySelectorAll('.shelf-shortcuts a');
-  for (const link of shortcuts) navigateIndexOnClick(link);
+  for (const link of shortcuts) {
+    link.hash = 'category=' + link.dataset.category;
+    navigateIndexOnClick(link);
+  }
 
   function visibleIndex(entry) {
     if (entry.category === 'endings') return spoilers.checked || endingsRevealed;
