@@ -3,14 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="从本机社区汉化文件查阅《憎恶之影》的游戏文本，支持中英对照、原文检索与条目索引。">
+  <meta name="description" content="在线查阅《憎恶之影》的中英对照游戏文本，支持原文检索、场景筛选与条目索引。">
   <meta name="theme-color" content="#1c2420">
   <title>憎恶之影 · 异闻档案馆</title>
   <link rel="icon" href="./assets/favicon.png">
-  <link rel="stylesheet" href="./styles.css?v=3">
+  <link rel="stylesheet" href="./styles.css?v=5">
   <script defer src="./library-index.js"></script>
   <script defer src="./local-corpus.js"></script>
-  <script defer src="./app.js?v=4"></script>
+  <script defer src="./hosted/hosted-corpus.js"></script>
+  <script defer src="./app.js?v=5"></script>
 </head>
 <body>
   <a class="skip" href="#reader">跳到正文</a>
@@ -91,6 +92,7 @@
         <div class="import-actions">
           <input id="folder-input" type="file" webkitdirectory multiple hidden>
           <input id="file-input" type="file" accept=".json,application/json" multiple hidden>
+          <button class="primary" id="choose-hosted" type="button" hidden>载入托管全文</button>
           <button class="primary" id="choose-folder" type="button">选择汉化目录</button>
           <button class="quiet" id="choose-files" type="button">添加 JSON</button>
           <button class="quiet" id="unload" type="button" hidden>卸载</button>
@@ -98,8 +100,8 @@
       </header>
       <p class="import-feedback" id="import-feedback" role="status" hidden></p>
       <div id="reader-intro" class="reader-intro">
-        <p>选择游戏安装目录中的 <code>BepInEx/plugins/Localization/ch</code>，或分次添加其中的 JSON 文件。</p>
-        <p>文字可能包含剧透。浏览器会在当前标签页内读取文件。</p>
+        <p>在页面顶部解锁托管全文，或选择游戏安装目录中的 <code>BepInEx/plugins/Localization/ch</code>，也可分次添加其中的 JSON 文件。</p>
+        <p>文字可能包含剧透。托管全文在浏览器内解密，本机文件不会上传。</p>
       </div>
       <p class="reader-intro" id="reader-empty" hidden></p>
       <section id="reading" class="reading" aria-label="正文" hidden>

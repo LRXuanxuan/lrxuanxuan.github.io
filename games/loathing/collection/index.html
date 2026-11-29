@@ -3,16 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="异闻档案馆游戏馆藏。读取本机游戏文件并查阅原文、译文和文本来源。">
+  <meta name="description" content="异闻档案馆游戏馆藏。在线查阅五款文本游戏的中英对照正文、原文检索与来源分组。">
   <meta name="theme-color" content="#1c2420">
   <title>游戏馆藏 · 异闻档案馆</title>
   <link rel="icon" href="../assets/favicon.png">
-  <link rel="stylesheet" href="../styles.css?v=4">
+  <link rel="stylesheet" href="../styles.css?v=5">
   <link rel="stylesheet" href="./collection.css">
   <script defer src="./west-corpus.js"></script>
   <script defer src="./sea-corpus.js"></script>
   <script defer src="./weather-corpus.js"></script>
-  <script defer src="./collection.js"></script>
+  <script defer src="../hosted/hosted-corpus.js"></script>
+  <script defer src="./collection.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#reader">跳到正文</a>
@@ -72,6 +73,7 @@
         <div class="import-actions">
           <input id="folder-input" type="file" webkitdirectory multiple hidden>
           <input id="file-input" type="file" accept=".json,.json5,.tsv,.csv,.txt,.assets,application/json,application/octet-stream" multiple hidden>
+          <button class="primary" id="choose-hosted" type="button" hidden>载入托管全文</button>
           <button class="primary" id="choose-folder" type="button">选择本机目录</button>
           <button class="quiet" id="choose-files" type="button">选择文件</button>
           <button class="quiet" id="unload" type="button" hidden>卸载</button>
@@ -81,10 +83,10 @@
       <div class="reader-intro" id="reader-intro">
         <p id="import-hint"></p>
         <code id="import-path"></code>
-        <p class="local-note">文件在当前标签页内读取。可分批补选文件，切换游戏时保留已导入的文件。</p>
+        <p class="local-note">托管全文在本机浏览器内解密，不上传你的文件；也可以选择本机目录或分批补选。切换游戏时保留已载入的内容。</p>
       </div>
       <details class="source-details" id="source-details" hidden>
-        <summary>本次导入的文件和范围</summary>
+        <summary>本次载入的文件和范围</summary>
         <ul id="source-notices"></ul>
         <ul id="source-files"></ul>
       </details>

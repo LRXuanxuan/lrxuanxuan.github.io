@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "algorithm": "AES-256-GCM",
+  "kdf": {
+    "name": "PBKDF2",
+    "hash": "SHA-256",
+    "iterations": 250000,
+    "salt": "Cm3nSOsyK234+kfZPgj74w=="
+  },
+  "check": {
+    "file": "check.bin",
+    "iv": "1sQE651+fkgRyVIP"
+  },
+  "games": {
+    "loathing": {
+      "label": "憎恶之影",
+      "en": "Shadows Over Loathing",
+      "file": "bundles/loathing.bin",
+      "iv": "nkvYRjnACskESH8U",
+      "bytes": 2404991,
+      "records": 47627,
+      "pairs": 47508
+    },
+    "west": {
+      "label": "憎恶之西",
+      "en": "West of Loathing",
+      "file": "bundles/west.bin",
+      "iv": "1hMqMtjtWXxiCV8K",
+      "bytes": 1805379,
+      "records": 33799,
+      "pairs": 33758
+    },
+    "sea": {
+      "label": "无光之海",
+      "en": "Sunless Sea",
+      "file": "bundles/sea.bin",
+      "iv": "TEt59XdeKbRkJb9K",
+      "bytes": 2971793,
+      "records": 28815,
+      "pairs": 22114
+    },
+    "cultist": {
+      "label": "密教模拟器",
+      "en": "Cultist Simulator",
+      "file": "bundles/cultist.bin",
+      "iv": "Pi1XiVgTvmcq8z6W",
+      "bytes": 1103690,
+      "records": 16389,
+      "pairs": 15388
+    },
+    "hours": {
+      "label": "司辰之书",
+      "en": "Book of Hours",
+      "file": "bundles/hours.bin",
+      "iv": "lITu000MhoOv6if1",
+      "bytes": 1535895,
+      "records": 20193,
+      "pairs": 19216
+    }
+  },
+  "totalRecords": 146823,
+  "totalPairs": 137984,
+  "builtAt": "2026-11-29T13:10:37.304Z"
+}
