@@ -496,7 +496,13 @@
       "report_entry_url": "/papers/reports/2026-12-01/#paper-757bc81645cc0bf6",
       "paper_url": "/papers/items/757bc81645cc0bf6/",
       "paper_report_url": "/papers/items/757bc81645cc0bf6/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-01-40fb3ee7670b001ba5eeec27/#paper-757bc81645cc0bf6",
+          "scope": "全文中文译文",
+          "title": "Low-complexity eigenvector prediction-based precoding matrix prediction in massive MIMO with mobility"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2308.12619",
         "https://arxiv.org/abs/2308.12619",
@@ -508,10 +514,10 @@
       ],
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/757bc81645cc0bf6/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-01-40fb3ee7670b001ba5eeec27/#paper-757bc81645cc0bf6",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "7d34ad8f882dc191",
@@ -51777,6 +51783,17 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-01",
+      "url": "/papers/translations/2026-12-01-40fb3ee7670b001ba5eeec27/",
+      "slug": "2026-12-01-40fb3ee7670b001ba5eeec27",
+      "scope": "全文中文译文",
+      "title": "Low-complexity eigenvector prediction-based precoding matrix prediction in massive MIMO with mobility",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_file": "paper.md",
+      "paper_id": "2308.12619",
+      "download": "/assets/papers/translations/2026-12-01-40fb3ee7670b001ba5eeec27.md"
+    },
     {
       "date": "2026-11-30",
       "url": "/papers/translations/2026-11-30-f344f61db4d967dab1df4aff/",
