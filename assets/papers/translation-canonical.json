@@ -5382,5 +5382,85 @@
   "full": true,
   "public": true,
   "label": "阅读全文翻译"
+ },
+ "757bc81645cc0bf6": {
+  "url": "/papers/translations/2026-12-01-40fb3ee7670b001ba5eeec27/",
+  "title": "移动大规模 MIMO 中基于低复杂度特征向量预测的预编码矩阵预测｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 13 页全节；编号公式 67 式；表格 17 行；参考文献英文原条目；许可：https://creativecommons.org/licenses/by/4.0/（署名 4.0）；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "25e47c796a18584b": {
+  "url": "/papers/translations/2026-12-01-40fb3ee7670b001ba5eeec27/",
+  "title": "移动大规模 MIMO 中基于低复杂度特征向量预测的预编码矩阵预测｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 13 页全节；编号公式 67 式；表格 17 行；参考文献英文原条目；许可：https://creativecommons.org/licenses/by/4.0/（署名 4.0）；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "8efac22a7a3e37d0": {
+  "url": "/papers/translations/2026-12-01-9ccd0eaa9df566acacb50062/",
+  "title": "基于超网络的非平稳信道预测框架｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 14 页全节；编号公式 15 式；表格 37 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "7d34ad8f882dc191": {
+  "url": "/papers/translations/2026-12-01-bd49933ef4d14667d2a31965/",
+  "title": "面向大规模 MIMO 系统的时空基展开时变信道跟踪｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 30 页全节；编号公式 80 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "b6803c19cdb397a4": {
+  "url": "/papers/translations/2026-12-01-40db3f1faa147c2d7cd9662e/",
+  "title": "基于实测传播数据的大规模 MIMO 性能评估｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 12 页全节；编号公式 7 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "1f75974e34e460a3": {
+  "url": "/papers/translations/2026-12-01-0f4eda9268d08253aedc14d4/",
+  "title": "样本高效的 Toeplitz 协方差估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 61 页全节；编号公式 47 式；表格 8 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "279ad273260e4c2a": {
+  "url": "/papers/translations/2026-12-01-fa57a490982f573c061656ab/",
+  "title": "稀疏尺采样下的固定阈值一位 Toeplitz 协方差估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 63 页全节；编号公式 220 式；表格 8 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "bd1d738b5e59236e": {
+  "url": "/papers/translations/2026-12-01-7a650b05c2a73a2e45370e8c/",
+  "title": "正则化渐消样本协方差矩阵｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 13 页全节；编号公式 60 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "21f1316030dc2c68": {
+  "url": "/papers/translations/2026-12-01-09d484a5a858f2fa9fd0762d/",
+  "title": "协方差矩阵的凸带化｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 43 页全节；编号公式 50 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "15606ca2dbfe2bd0": {
+  "url": "/papers/translations/2026-12-01-961cbf752e2f1503835b9693/",
+  "title": "Toeplitz 结构协方差矩阵极大似然估计的新方法及其雷达应用｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 15 页全节；编号公式 55 式；表格 12 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
  }
 }
