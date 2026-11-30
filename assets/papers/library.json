@@ -179,7 +179,13 @@
       "report_entry_url": "/papers/reports/2026-12-01/#paper-15606ca2dbfe2bd0",
       "paper_url": "/papers/items/15606ca2dbfe2bd0/",
       "paper_report_url": "/papers/items/15606ca2dbfe2bd0/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-01-961cbf752e2f1503835b9693/#paper-15606ca2dbfe2bd0",
+          "scope": "全文中文译文",
+          "title": "New Methods for MLE of Toeplitz Structured Covariance Matrices with Applications to RADAR Problems"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2307.03923",
         "https://arxiv.org/abs/2307.03923",
@@ -192,10 +198,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/15606ca2dbfe2bd0/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-01-961cbf752e2f1503835b9693/#paper-15606ca2dbfe2bd0",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "21f1316030dc2c68",
@@ -232,7 +238,13 @@
       "report_entry_url": "/papers/reports/2026-12-01/#paper-21f1316030dc2c68",
       "paper_url": "/papers/items/21f1316030dc2c68/",
       "paper_report_url": "/papers/items/21f1316030dc2c68/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-01-09d484a5a858f2fa9fd0762d/#paper-21f1316030dc2c68",
+          "scope": "全文中文译文",
+          "title": "Convex Banding of the Covariance Matrix"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1405.6210",
         "https://arxiv.org/abs/1405.6210",
@@ -247,10 +259,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/21f1316030dc2c68/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-01-09d484a5a858f2fa9fd0762d/#paper-21f1316030dc2c68",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "bd1d738b5e59236e",
@@ -287,7 +299,13 @@
       "report_entry_url": "/papers/reports/2026-12-01/#paper-bd1d738b5e59236e",
       "paper_url": "/papers/items/bd1d738b5e59236e/",
       "paper_report_url": "/papers/items/bd1d738b5e59236e/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-01-7a650b05c2a73a2e45370e8c/#paper-bd1d738b5e59236e",
+          "scope": "全文中文译文",
+          "title": "Regularized tapered sample covariance matrix"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2109.01353",
         "https://arxiv.org/abs/2109.01353",
@@ -302,10 +320,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/bd1d738b5e59236e/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-01-7a650b05c2a73a2e45370e8c/#paper-bd1d738b5e59236e",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "279ad273260e4c2a",
@@ -341,7 +359,13 @@
       "report_entry_url": "/papers/reports/2026-12-01/#paper-279ad273260e4c2a",
       "paper_url": "/papers/items/279ad273260e4c2a/",
       "paper_report_url": "/papers/items/279ad273260e4c2a/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-01-fa57a490982f573c061656ab/#paper-279ad273260e4c2a",
+          "scope": "全文中文译文",
+          "title": "Fixed-Threshold One-Bit Toeplitz Covariance Estimation under Sparse-Ruler Sampling"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2606.11110",
         "https://arxiv.org/abs/2606.11110",
@@ -353,10 +377,10 @@
       ],
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/279ad273260e4c2a/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-01-fa57a490982f573c061656ab/#paper-279ad273260e4c2a",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "1f75974e34e460a3",
@@ -392,7 +416,13 @@
       "report_entry_url": "/papers/reports/2026-12-01/#paper-1f75974e34e460a3",
       "paper_url": "/papers/items/1f75974e34e460a3/",
       "paper_report_url": "/papers/items/1f75974e34e460a3/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-01-0f4eda9268d08253aedc14d4/#paper-1f75974e34e460a3",
+          "scope": "全文中文译文",
+          "title": "Sample Efficient Toeplitz Covariance Estimation"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1905.05643",
         "https://arxiv.org/abs/1905.05643",
@@ -405,10 +435,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/1f75974e34e460a3/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-01-0f4eda9268d08253aedc14d4/#paper-1f75974e34e460a3",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "b6803c19cdb397a4",
@@ -444,7 +474,13 @@
       "report_entry_url": "/papers/reports/2026-12-01/#paper-b6803c19cdb397a4",
       "paper_url": "/papers/items/b6803c19cdb397a4/",
       "paper_report_url": "/papers/items/b6803c19cdb397a4/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-01-40db3f1faa147c2d7cd9662e/#paper-b6803c19cdb397a4",
+          "scope": "全文中文译文",
+          "title": "Massive MIMO performance evaluation based on measured propagation data"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1403.3376",
         "https://arxiv.org/abs/1403.3376",
@@ -457,10 +493,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/b6803c19cdb397a4/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-01-40db3f1faa147c2d7cd9662e/#paper-b6803c19cdb397a4",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "757bc81645cc0bf6",
@@ -553,7 +589,13 @@
       "report_entry_url": "/papers/reports/2026-12-01/#paper-7d34ad8f882dc191",
       "paper_url": "/papers/items/7d34ad8f882dc191/",
       "paper_report_url": "/papers/items/7d34ad8f882dc191/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-01-bd49933ef4d14667d2a31965/#paper-7d34ad8f882dc191",
+          "scope": "全文中文译文",
+          "title": "Time Varying Channel Tracking with Spatial and Temporal BEM for Massive MIMO Systems"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1802.10461",
         "https://arxiv.org/abs/1802.10461",
@@ -566,10 +608,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/7d34ad8f882dc191/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-01-bd49933ef4d14667d2a31965/#paper-7d34ad8f882dc191",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "8efac22a7a3e37d0",
@@ -605,7 +647,13 @@
       "report_entry_url": "/papers/reports/2026-12-01/#paper-8efac22a7a3e37d0",
       "paper_url": "/papers/items/8efac22a7a3e37d0/",
       "paper_report_url": "/papers/items/8efac22a7a3e37d0/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-01-9ccd0eaa9df566acacb50062/#paper-8efac22a7a3e37d0",
+          "scope": "全文中文译文",
+          "title": "A Hypernetwork Based Framework for Non-Stationary Channel Prediction"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2401.08338",
         "https://arxiv.org/abs/2401.08338",
@@ -618,10 +666,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/8efac22a7a3e37d0/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-01-9ccd0eaa9df566acacb50062/#paper-8efac22a7a3e37d0",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "25e47c796a18584b",
@@ -658,7 +706,13 @@
       "report_entry_url": "/papers/reports/2026-12-01/#paper-25e47c796a18584b",
       "paper_url": "/papers/items/25e47c796a18584b/",
       "paper_report_url": "/papers/items/25e47c796a18584b/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-01-0e826d26fb329cefe1ff5d27/#paper-25e47c796a18584b",
+          "scope": "全文中文译文",
+          "title": "Predicting Flat-Fading Channels via Meta-Learned Closed-Form Linear Filters and Equilibrium Propagation"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2110.00414",
         "https://arxiv.org/abs/2110.00414",
@@ -673,10 +727,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/25e47c796a18584b/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-01-0e826d26fb329cefe1ff5d27/#paper-25e47c796a18584b",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "24ece30c54793a7f",
@@ -51783,6 +51837,105 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-01",
+      "url": "/papers/translations/2026-12-01-fa57a490982f573c061656ab/",
+      "slug": "2026-12-01-fa57a490982f573c061656ab",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Fixed-Threshold One-Bit Toeplitz Covariance Estimation under Sparse-Ruler Sampling",
+      "paper_id": "2606.11110",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-01-fa57a490982f573c061656ab.md"
+    },
+    {
+      "date": "2026-12-01",
+      "url": "/papers/translations/2026-12-01-bd49933ef4d14667d2a31965/",
+      "slug": "2026-12-01-bd49933ef4d14667d2a31965",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Time Varying Channel Tracking with Spatial and Temporal BEM for Massive MIMO Systems",
+      "paper_id": "1802.10461",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-01-bd49933ef4d14667d2a31965.md"
+    },
+    {
+      "date": "2026-12-01",
+      "url": "/papers/translations/2026-12-01-9ccd0eaa9df566acacb50062/",
+      "slug": "2026-12-01-9ccd0eaa9df566acacb50062",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "A Hypernetwork Based Framework for Non-Stationary Channel Prediction",
+      "paper_id": "2401.08338",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-01-9ccd0eaa9df566acacb50062.md"
+    },
+    {
+      "date": "2026-12-01",
+      "url": "/papers/translations/2026-12-01-961cbf752e2f1503835b9693/",
+      "slug": "2026-12-01-961cbf752e2f1503835b9693",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "New Methods for MLE of Toeplitz Structured Covariance Matrices with Applications to RADAR Problems",
+      "paper_id": "2307.03923",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-01-961cbf752e2f1503835b9693.md"
+    },
+    {
+      "date": "2026-12-01",
+      "url": "/papers/translations/2026-12-01-7a650b05c2a73a2e45370e8c/",
+      "slug": "2026-12-01-7a650b05c2a73a2e45370e8c",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Regularized tapered sample covariance matrix",
+      "paper_id": "2109.01353",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-01-7a650b05c2a73a2e45370e8c.md"
+    },
+    {
+      "date": "2026-12-01",
+      "url": "/papers/translations/2026-12-01-40db3f1faa147c2d7cd9662e/",
+      "slug": "2026-12-01-40db3f1faa147c2d7cd9662e",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Massive MIMO performance evaluation based on measured propagation data",
+      "paper_id": "1403.3376",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-01-40db3f1faa147c2d7cd9662e.md"
+    },
+    {
+      "date": "2026-12-01",
+      "url": "/papers/translations/2026-12-01-0f4eda9268d08253aedc14d4/",
+      "slug": "2026-12-01-0f4eda9268d08253aedc14d4",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Sample Efficient Toeplitz Covariance Estimation",
+      "paper_id": "1905.05643",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-01-0f4eda9268d08253aedc14d4.md"
+    },
+    {
+      "date": "2026-12-01",
+      "url": "/papers/translations/2026-12-01-0e826d26fb329cefe1ff5d27/",
+      "slug": "2026-12-01-0e826d26fb329cefe1ff5d27",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Predicting Flat-Fading Channels via Meta-Learned Closed-Form Linear Filters and Equilibrium Propagation",
+      "paper_id": "2110.00414",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-01-0e826d26fb329cefe1ff5d27.md"
+    },
+    {
+      "date": "2026-12-01",
+      "url": "/papers/translations/2026-12-01-09d484a5a858f2fa9fd0762d/",
+      "slug": "2026-12-01-09d484a5a858f2fa9fd0762d",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Convex Banding of the Covariance Matrix",
+      "paper_id": "1405.6210",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-01-09d484a5a858f2fa9fd0762d.md"
+    },
     {
       "date": "2026-12-01",
       "url": "/papers/translations/2026-12-01-40fb3ee7670b001ba5eeec27/",
