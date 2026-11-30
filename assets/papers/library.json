@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "每日论文推荐.xlsx",
-  "source_sha256": "b19ff4fec0982dd9309ff1316917e128dc0594e4ef5d9a88b78f032b0248d4b6",
+  "source_sha256": "3f20592f5fdafd467edacab0cabdd8952dda15238c8dc2e55c73f33639eb55ee",
   "translation_progress": {
     "target": 315,
     "completed": 281,
@@ -23,7 +23,7 @@
   "sheets": [
     {
       "name": "每日论文推荐",
-      "count": 735,
+      "count": 745,
       "headers": [
         "日期",
         "标题",
@@ -45,7 +45,7 @@
       ]
     }
   ],
-  "total": 906,
+  "total": 916,
   "dates": [
     "2026-12-13",
     "2026-12-12",
@@ -55,6 +55,7 @@
     "2026-12-08",
     "2026-12-07",
     "2026-12-06",
+    "2026-12-01",
     "2026-11-30",
     "2026-11-29",
     "2026-11-28",
@@ -144,6 +145,533 @@
   ],
   "latest_date": "2026-12-13",
   "papers": [
+    {
+      "id": "15606ca2dbfe2bd0",
+      "date": "2026-12-01",
+      "title": "New Methods for MLE of Toeplitz Structured Covariance Matrices with Applications to RADAR Problems",
+      "sheet": "每日论文推荐",
+      "row": 746,
+      "fields": {
+        "日期": "2026-12-01",
+        "标题": "New Methods for MLE of Toeplitz Structured Covariance Matrices with Applications to RADAR Problems",
+        "内容": "Augusto Aubry、Prabhu Babu、Antonio De Maio、Massimo Rosamilia。样本少时，强制同间距协方差相等能否稳定估计？作者重写结构化最大似然问题，并用两种上界最小化算法迭代求解，可扩展至带状和分块结构。定理 3.2 给出目标单调性及对正定聚点的驻点性质；图 3 跟踪迭代目标，图 5 比较样本量变化时的带状协方差 MSE。",
+        "契合方向": "Toeplitz 约束下的似然估计",
+        "推荐理由": "可作结构约束基线。与仅要求带状的估计器共用建图帧，记录估计时延、同间距离散程度及零空间 NMSE。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Information Theory，正式发表。出版方登记的卷页或文章号 9277-9292",
+        "发表年份": "2024",
+        "论文下载链接": "https://arxiv.org/pdf/2307.03923",
+        "检索来源": "https://arxiv.org/abs/2307.03923\nhttps://doi.org/10.1109/tit.2024.3474977",
+        "筛选备注": "迭代保证限于驻点，且采用的结构可能与场地实测空间非平稳性不符。 原文第 7、10–11 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。作者论文与题名检索中未定位本文实现。 https://github.com/search?q=%22New+Methods+for+MLE+of+Toeplitz+Structured+Covariance+Matrices+with+Applications+to+RADAR+Problems%22+in%3Areadme&type=repositories",
+        "反馈匹配": "样本少时，强制同间距协方差相等能否稳定估计？",
+        "反馈权重说明": "可作结构约束基线。与仅要求带状的估计器共用建图帧，记录估计时延、同间距离散程度及零空间 NMSE。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2307.03923",
+        "检索来源": "https://arxiv.org/abs/2307.03923"
+      },
+      "report_url": "/papers/reports/2026-12-01/",
+      "report_section": "## 10. New Methods for MLE of Toeplitz Structured Covariance Matrices with Applications to RADAR Problems\n\nAugusto Aubry、Prabhu Babu、Antonio De Maio、Massimo Rosamilia · 2024 · IEEE Transactions on Information Theory。正式发表。出版方登记的卷页或文章号 9277-9292。[发表证据](https://doi.org/10.1109/tit.2024.3474977)\n\n**Toeplitz 约束下的似然估计**　样本少时，强制同间距协方差相等能否稳定估计？作者重写结构化最大似然问题，并用两种上界最小化算法迭代求解，可扩展至带状和分块结构。\n\n**原文结果**　定理 3.2 给出目标单调性及对正定聚点的驻点性质；图 3 跟踪迭代目标，图 5 比较样本量变化时的带状协方差 MSE。（第 7、10–11 页）\n\n**局限与迁移判断**　迭代保证限于驻点，且采用的结构可能与场地实测空间非平稳性不符。可作结构约束基线。与仅要求带状的估计器共用建图帧，记录估计时延、同间距离散程度及零空间 NMSE。\n\n**代码**　未发现公开代码。作者论文与题名检索中未定位本文实现。[审计入口](https://github.com/search?q=%22New+Methods+for+MLE+of+Toeplitz+Structured+Covariance+Matrices+with+Applications+to+RADAR+Problems%22+in%3Areadme&type=repositories) · [arXiv 2307.03923](https://arxiv.org/abs/2307.03923) · [原文 PDF，15 页](https://arxiv.org/pdf/2307.03923)",
+      "report_entry_url": "/papers/reports/2026-12-01/#paper-15606ca2dbfe2bd0",
+      "paper_url": "/papers/items/15606ca2dbfe2bd0/",
+      "paper_report_url": "/papers/items/15606ca2dbfe2bd0/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2307.03923",
+        "https://arxiv.org/abs/2307.03923",
+        "https://doi.org/10.1109/tit.2024.3474977",
+        "https://github.com/search?q=%22New+Methods+for+MLE+of+Toeplitz+Structured+Covariance+Matrices+with+Applications+to+RADAR+Problems%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2307.03923"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/15606ca2dbfe2bd0/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "21f1316030dc2c68",
+      "date": "2026-12-01",
+      "title": "Convex Banding of the Covariance Matrix",
+      "sheet": "每日论文推荐",
+      "row": 745,
+      "fields": {
+        "日期": "2026-12-01",
+        "标题": "Convex Banding of the Covariance Matrix",
+        "内容": "Jacob Bien、Florentina Bunea、Luo Xiao。相邻子载波强相关时，怎样让数据决定保留几条次对角线？作者对有序变量的样本协方差施加嵌套组惩罚，得到数据自适应的带状估计；同一条次对角线内仍可具有不同取值。在文中规定的可带化协方差类上，估计器在 Frobenius 范数和算子范数下达到相应的自适应速率，至多差对数因子。",
+        "契合方向": "有序变量的协方差带宽选择",
+        "推荐理由": "可用 R 包复核原算法。迁移至复 OFDM 需保持 Hermitian 结构，并用源验证帧选惩罚强度。",
+        "顶刊顶会/机构依据": "Journal of the American Statistical Association，正式发表。出版方登记的卷页或文章号 834-845",
+        "发表年份": "2016",
+        "论文下载链接": "https://arxiv.org/pdf/1405.6210",
+        "检索来源": "https://arxiv.org/abs/1405.6210\nhttps://doi.org/10.1080/01621459.2015.1058265",
+        "筛选备注": "变量顺序有物理含义才适用；论文正定性结论带有条件，用作 LMMSE 输入前应检查最小特征值。 原文第 1、5–7 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/cran/hierband",
+        "代码/数据状态": "完整开源实现。CRAN 镜像收录作者发布的 R 包，含估计器和交叉验证，GPL-3，未重跑论文实验。 https://github.com/cran/hierband",
+        "反馈匹配": "相邻子载波强相关时，怎样让数据决定保留几条次对角线？",
+        "反馈权重说明": "可用 R 包复核原算法。迁移至复 OFDM 需保持 Hermitian 结构，并用源验证帧选惩罚强度。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1405.6210",
+        "检索来源": "https://arxiv.org/abs/1405.6210",
+        "代码链接": "https://github.com/cran/hierband"
+      },
+      "report_url": "/papers/reports/2026-12-01/",
+      "report_section": "## 9. Convex Banding of the Covariance Matrix\n\nJacob Bien、Florentina Bunea、Luo Xiao · 2016 · Journal of the American Statistical Association。正式发表。出版方登记的卷页或文章号 834-845。[发表证据](https://doi.org/10.1080/01621459.2015.1058265)\n\n**有序变量的协方差带宽选择**　相邻子载波强相关时，怎样让数据决定保留几条次对角线？作者对有序变量的样本协方差施加嵌套组惩罚，得到数据自适应的带状估计；同一条次对角线内仍可具有不同取值。\n\n**原文结果**　在文中规定的可带化协方差类上，估计器在 Frobenius 范数和算子范数下达到相应的自适应速率，至多差对数因子。（第 1、5–7 页）\n\n**局限与迁移判断**　变量顺序有物理含义才适用；论文正定性结论带有条件，用作 LMMSE 输入前应检查最小特征值。可用 R 包复核原算法。迁移至复 OFDM 需保持 Hermitian 结构，并用源验证帧选惩罚强度。\n\n**代码**　完整开源实现。CRAN 镜像收录作者发布的 R 包，含估计器和交叉验证，GPL-3，未重跑论文实验。[审计入口](https://github.com/cran/hierband) · [arXiv 1405.6210](https://arxiv.org/abs/1405.6210) · [原文 PDF，43 页](https://arxiv.org/pdf/1405.6210)",
+      "report_entry_url": "/papers/reports/2026-12-01/#paper-21f1316030dc2c68",
+      "paper_url": "/papers/items/21f1316030dc2c68/",
+      "paper_report_url": "/papers/items/21f1316030dc2c68/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/1405.6210",
+        "https://arxiv.org/abs/1405.6210",
+        "https://doi.org/10.1080/01621459.2015.1058265",
+        "https://github.com/cran/hierband"
+      ],
+      "github": [
+        "https://github.com/cran/hierband"
+      ],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1405.6210"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/21f1316030dc2c68/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "bd1d738b5e59236e",
+      "date": "2026-12-01",
+      "title": "Regularized tapered sample covariance matrix",
+      "sheet": "每日论文推荐",
+      "row": 744,
+      "fields": {
+        "日期": "2026-12-01",
+        "标题": "Regularized tapered sample covariance matrix",
+        "内容": "Esa Ollila、Arnaud Breloy。局部有效样本少于信道维度时，应保留多远的相关性？Tabasco 对样本协方差逐元素加窗，再向同迹的缩放单位阵收缩，用数据估计带宽和收缩强度，推导涵盖实、复椭圆分布。定理 1 给定窗函数下使 Frobenius 风险最小的收缩系数；图 3、6 区分不同相关结构、样本量及高斯和重尾分布。",
+        "契合方向": "复协方差的加窗与收缩",
+        "推荐理由": "可直接复用 MATLAB 估计器作为 LMMSE 的协方差输入，在相同导频和噪声上比较原始样本协方差、仅加窗及加窗加收缩。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Signal Processing，正式发表。出版方登记的卷页或文章号 2306-2320",
+        "发表年份": "2022",
+        "论文下载链接": "https://arxiv.org/pdf/2109.01353",
+        "检索来源": "https://arxiv.org/abs/2109.01353\nhttps://doi.org/10.1109/tsp.2022.3169269",
+        "筛选备注": "理论要求有限四阶矩；协方差估计的最优风险与导频条件下的信道 NMSE 并非同一目标。 原文第 1、3–4、9–10 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/esollila/Tabasco",
+        "代码/数据状态": "完整开源实现。作者 MATLAB 核心估计器、工具箱和示例，MIT 许可，未重跑论文实验。 https://github.com/esollila/Tabasco",
+        "反馈匹配": "局部有效样本少于信道维度时，应保留多远的相关性？",
+        "反馈权重说明": "可直接复用 MATLAB 估计器作为 LMMSE 的协方差输入，在相同导频和噪声上比较原始样本协方差、仅加窗及加窗加收缩。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2109.01353",
+        "检索来源": "https://arxiv.org/abs/2109.01353",
+        "代码链接": "https://github.com/esollila/Tabasco"
+      },
+      "report_url": "/papers/reports/2026-12-01/",
+      "report_section": "## 8. Regularized tapered sample covariance matrix\n\nEsa Ollila、Arnaud Breloy · 2022 · IEEE Transactions on Signal Processing。正式发表。出版方登记的卷页或文章号 2306-2320。[发表证据](https://doi.org/10.1109/tsp.2022.3169269)\n\n**复协方差的加窗与收缩**　局部有效样本少于信道维度时，应保留多远的相关性？Tabasco 对样本协方差逐元素加窗，再向同迹的缩放单位阵收缩，用数据估计带宽和收缩强度，推导涵盖实、复椭圆分布。\n\n**原文结果**　定理 1 给定窗函数下使 Frobenius 风险最小的收缩系数；图 3、6 区分不同相关结构、样本量及高斯和重尾分布。（第 1、3–4、9–10 页）\n\n**局限与迁移判断**　理论要求有限四阶矩；协方差估计的最优风险与导频条件下的信道 NMSE 并非同一目标。可直接复用 MATLAB 估计器作为 LMMSE 的协方差输入，在相同导频和噪声上比较原始样本协方差、仅加窗及加窗加收缩。\n\n**代码**　完整开源实现。作者 MATLAB 核心估计器、工具箱和示例，MIT 许可，未重跑论文实验。[审计入口](https://github.com/esollila/Tabasco) · [arXiv 2109.01353](https://arxiv.org/abs/2109.01353) · [原文 PDF，13 页](https://arxiv.org/pdf/2109.01353)",
+      "report_entry_url": "/papers/reports/2026-12-01/#paper-bd1d738b5e59236e",
+      "paper_url": "/papers/items/bd1d738b5e59236e/",
+      "paper_report_url": "/papers/items/bd1d738b5e59236e/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2109.01353",
+        "https://arxiv.org/abs/2109.01353",
+        "https://doi.org/10.1109/tsp.2022.3169269",
+        "https://github.com/esollila/Tabasco"
+      ],
+      "github": [
+        "https://github.com/esollila/Tabasco"
+      ],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2109.01353"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/bd1d738b5e59236e/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "279ad273260e4c2a",
+      "date": "2026-12-01",
+      "title": "Fixed-Threshold One-Bit Toeplitz Covariance Estimation under Sparse-Ruler Sampling",
+      "sheet": "每日论文推荐",
+      "row": 743,
+      "fields": {
+        "日期": "2026-12-01",
+        "标题": "Fixed-Threshold One-Bit Toeplitz Covariance Estimation under Sparse-Ruler Sampling",
+        "内容": "Zhiyong Cheng、Shengyao Chen。低精度观测同时被多个坐标对复用，会怎样改变估计方差？作者只记录稀疏尺坐标是否超过固定非零阈值，先中心化二值观测，再由边缘比特和不同滞后的乘积估计尺度及相关性。对中心高斯 Toeplitz 模型，论文给出由各滞后覆盖决定的方差控制，并在白噪声邻域给出同阶下界。",
+        "契合方向": "固定阈值单比特协方差估计",
+        "推荐理由": "可作量化压力测试的理论参考，固定掩码后只改量化精度，检查覆盖薄弱间距的误差是否先增大。",
+        "顶刊顶会/机构依据": "arXiv，预印本/状态未确认。arXiv 官方条目和作者全文",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2606.11110",
+        "检索来源": "https://arxiv.org/abs/2606.11110",
+        "筛选备注": "原模型为实值高斯、固定阈值；直接分别量化复 CSI 的实部和虚部还需处理交叉协方差。 原文第 1–4 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。作者论文与题名检索中未定位本文实现；GitHub API 曾限流，结论限于公开可检索范围。 https://github.com/search?q=%22Fixed-Threshold+One-Bit+Toeplitz+Covariance+Estimation+under+Sparse-Ruler+Sampling%22+in%3Areadme&type=repositories",
+        "反馈匹配": "低精度观测同时被多个坐标对复用，会怎样改变估计方差？",
+        "反馈权重说明": "可作量化压力测试的理论参考，固定掩码后只改量化精度，检查覆盖薄弱间距的误差是否先增大。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2606.11110",
+        "检索来源": "https://arxiv.org/abs/2606.11110"
+      },
+      "report_url": "/papers/reports/2026-12-01/",
+      "report_section": "## 7. Fixed-Threshold One-Bit Toeplitz Covariance Estimation under Sparse-Ruler Sampling\n\nZhiyong Cheng、Shengyao Chen · 2026 · arXiv。预印本/状态未确认。arXiv 官方条目和作者全文。[发表证据](https://arxiv.org/abs/2606.11110)\n\n**固定阈值单比特协方差估计**　低精度观测同时被多个坐标对复用，会怎样改变估计方差？作者只记录稀疏尺坐标是否超过固定非零阈值，先中心化二值观测，再由边缘比特和不同滞后的乘积估计尺度及相关性。\n\n**原文结果**　对中心高斯 Toeplitz 模型，论文给出由各滞后覆盖决定的方差控制，并在白噪声邻域给出同阶下界。（第 1–4 页）\n\n**局限与迁移判断**　原模型为实值高斯、固定阈值；直接分别量化复 CSI 的实部和虚部还需处理交叉协方差。可作量化压力测试的理论参考，固定掩码后只改量化精度，检查覆盖薄弱间距的误差是否先增大。\n\n**代码**　未发现公开代码。作者论文与题名检索中未定位本文实现；GitHub API 曾限流，结论限于公开可检索范围。[审计入口](https://github.com/search?q=%22Fixed-Threshold+One-Bit+Toeplitz+Covariance+Estimation+under+Sparse-Ruler+Sampling%22+in%3Areadme&type=repositories) · [arXiv 2606.11110](https://arxiv.org/abs/2606.11110) · [原文 PDF，63 页](https://arxiv.org/pdf/2606.11110)",
+      "report_entry_url": "/papers/reports/2026-12-01/#paper-279ad273260e4c2a",
+      "paper_url": "/papers/items/279ad273260e4c2a/",
+      "paper_report_url": "/papers/items/279ad273260e4c2a/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2606.11110",
+        "https://arxiv.org/abs/2606.11110",
+        "https://github.com/search?q=%22Fixed-Threshold+One-Bit+Toeplitz+Covariance+Estimation+under+Sparse-Ruler+Sampling%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2606.11110"
+      ],
+      "hosted_pdfs": [],
+      "status": "预印本/状态未确认",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/279ad273260e4c2a/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "1f75974e34e460a3",
+      "date": "2026-12-01",
+      "title": "Sample Efficient Toeplitz Covariance Estimation",
+      "sheet": "每日论文推荐",
+      "row": 742,
+      "fields": {
+        "日期": "2026-12-01",
+        "标题": "Sample Efficient Toeplitz Covariance Estimation",
+        "内容": "Yonina C. Eldar、Jerry Li、Cameron Musco、Christopher Musco。每帧只读取部分坐标，怎样确定哪些协方差元素可合并估计？在 Toeplitz 假设下，同一间距的坐标对共享协方差；作者用稀疏尺选坐标，分别分析独立向量数与每向量读取量。定理 2.6 对覆盖全部间距的稀疏尺给出非渐近样本复杂度界。低秩情形另有更强结果，依赖额外谱结构。",
+        "契合方向": "稀疏采样与滞后覆盖",
+        "推荐理由": "作理论参考。先在独立建图轨迹估计相同间距内的离散程度，再决定能否把稀疏导频按间距合并。",
+        "顶刊顶会/机构依据": "ACM–SIAM SODA 2020，正式发表。出版方登记的卷页或文章号 378-397",
+        "发表年份": "2020",
+        "论文下载链接": "https://arxiv.org/pdf/1905.05643",
+        "检索来源": "https://arxiv.org/abs/1905.05643\nhttps://doi.org/10.1137/1.9781611975994.23",
+        "筛选备注": "结论依赖 Toeplitz 结构以及论文设定的采样分布。实际阵列的同间距天线对可有不同统计量。 原文第 2、5–8 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。作者论文与题名检索中未定位本文实现。 https://github.com/search?q=%22Sample+Efficient+Toeplitz+Covariance+Estimation%22+in%3Areadme&type=repositories",
+        "反馈匹配": "每帧只读取部分坐标，怎样确定哪些协方差元素可合并估计？",
+        "反馈权重说明": "作理论参考。先在独立建图轨迹估计相同间距内的离散程度，再决定能否把稀疏导频按间距合并。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1905.05643",
+        "检索来源": "https://arxiv.org/abs/1905.05643"
+      },
+      "report_url": "/papers/reports/2026-12-01/",
+      "report_section": "## 6. Sample Efficient Toeplitz Covariance Estimation\n\nYonina C. Eldar、Jerry Li、Cameron Musco、Christopher Musco · 2020 · ACM–SIAM SODA 2020。正式发表。出版方登记的卷页或文章号 378-397。[发表证据](https://doi.org/10.1137/1.9781611975994.23)\n\n**稀疏采样与滞后覆盖**　每帧只读取部分坐标，怎样确定哪些协方差元素可合并估计？在 Toeplitz 假设下，同一间距的坐标对共享协方差；作者用稀疏尺选坐标，分别分析独立向量数与每向量读取量。\n\n**原文结果**　定理 2.6 对覆盖全部间距的稀疏尺给出非渐近样本复杂度界。低秩情形另有更强结果，依赖额外谱结构。（第 2、5–8 页）\n\n**局限与迁移判断**　结论依赖 Toeplitz 结构以及论文设定的采样分布。实际阵列的同间距天线对可有不同统计量。作理论参考。先在独立建图轨迹估计相同间距内的离散程度，再决定能否把稀疏导频按间距合并。\n\n**代码**　未发现公开代码。作者论文与题名检索中未定位本文实现。[审计入口](https://github.com/search?q=%22Sample+Efficient+Toeplitz+Covariance+Estimation%22+in%3Areadme&type=repositories) · [arXiv 1905.05643](https://arxiv.org/abs/1905.05643) · [原文 PDF，61 页](https://arxiv.org/pdf/1905.05643)",
+      "report_entry_url": "/papers/reports/2026-12-01/#paper-1f75974e34e460a3",
+      "paper_url": "/papers/items/1f75974e34e460a3/",
+      "paper_report_url": "/papers/items/1f75974e34e460a3/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/1905.05643",
+        "https://arxiv.org/abs/1905.05643",
+        "https://doi.org/10.1137/1.9781611975994.23",
+        "https://github.com/search?q=%22Sample+Efficient+Toeplitz+Covariance+Estimation%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1905.05643"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/1f75974e34e460a3/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "b6803c19cdb397a4",
+      "date": "2026-12-01",
+      "title": "Massive MIMO performance evaluation based on measured propagation data",
+      "sheet": "每日论文推荐",
+      "row": 741,
+      "fields": {
+        "日期": "2026-12-01",
+        "标题": "Massive MIMO performance evaluation based on measured propagation data",
+        "内容": "Xiang Gao、Ove Edfors、Fredrik Rusek、Fredrik Tufvesson。同一用户组合下，阵列孔径和用户间距如何影响多用户可分离性？在 2.6 GHz 用 128 端口虚拟线阵和紧凑圆柱阵测量信道，分析奇异值分布并计算下行和速率。图 4 展示空间功率指纹，图 6–10 按用户是否相邻及传播条件比较容量。作者在部分实测配置中观察到接近独立瑞利基准的性能。",
+        "契合方向": "实测阵列与链路评价",
+        "推荐理由": "可借用实测分组评估，分别报告近邻用户与分散用户的速率和矩阵条件数，避免总体 NMSE 掩盖空间干扰。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Wireless Communications，正式发表。出版方登记的卷页或文章号 3899-3911",
+        "发表年份": "2015",
+        "论文下载链接": "https://arxiv.org/pdf/1403.3376",
+        "检索来源": "https://arxiv.org/abs/1403.3376\nhttps://doi.org/10.1109/twc.2015.2414413",
+        "筛选备注": "虚拟阵列依赖测量期间的稳定性。测得的 CSI 用于容量分析，未评价带噪历史导频预测。 原文第 2–4、7–11 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。作者论文与题名检索中未定位本文实现；GitHub API 曾限流，结论限于公开可检索范围。 https://github.com/search?q=%22Massive+MIMO+performance+evaluation+based+on+measured+propagation+data%22+in%3Areadme&type=repositories",
+        "反馈匹配": "同一用户组合下，阵列孔径和用户间距如何影响多用户可分离性？",
+        "反馈权重说明": "可借用实测分组评估，分别报告近邻用户与分散用户的速率和矩阵条件数，避免总体 NMSE 掩盖空间干扰。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1403.3376",
+        "检索来源": "https://arxiv.org/abs/1403.3376"
+      },
+      "report_url": "/papers/reports/2026-12-01/",
+      "report_section": "## 5. Massive MIMO performance evaluation based on measured propagation data\n\nXiang Gao、Ove Edfors、Fredrik Rusek、Fredrik Tufvesson · 2015 · IEEE Transactions on Wireless Communications。正式发表。出版方登记的卷页或文章号 3899-3911。[发表证据](https://doi.org/10.1109/twc.2015.2414413)\n\n**实测阵列与链路评价**　同一用户组合下，阵列孔径和用户间距如何影响多用户可分离性？在 2.6 GHz 用 128 端口虚拟线阵和紧凑圆柱阵测量信道，分析奇异值分布并计算下行和速率。\n\n**原文结果**　图 4 展示空间功率指纹，图 6–10 按用户是否相邻及传播条件比较容量。作者在部分实测配置中观察到接近独立瑞利基准的性能。（第 2–4、7–11 页）\n\n**局限与迁移判断**　虚拟阵列依赖测量期间的稳定性。测得的 CSI 用于容量分析，未评价带噪历史导频预测。可借用实测分组评估，分别报告近邻用户与分散用户的速率和矩阵条件数，避免总体 NMSE 掩盖空间干扰。\n\n**代码**　未发现公开代码。作者论文与题名检索中未定位本文实现；GitHub API 曾限流，结论限于公开可检索范围。[审计入口](https://github.com/search?q=%22Massive+MIMO+performance+evaluation+based+on+measured+propagation+data%22+in%3Areadme&type=repositories) · [arXiv 1403.3376](https://arxiv.org/abs/1403.3376) · [原文 PDF，12 页](https://arxiv.org/pdf/1403.3376)",
+      "report_entry_url": "/papers/reports/2026-12-01/#paper-b6803c19cdb397a4",
+      "paper_url": "/papers/items/b6803c19cdb397a4/",
+      "paper_report_url": "/papers/items/b6803c19cdb397a4/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/1403.3376",
+        "https://arxiv.org/abs/1403.3376",
+        "https://doi.org/10.1109/twc.2015.2414413",
+        "https://github.com/search?q=%22Massive+MIMO+performance+evaluation+based+on+measured+propagation+data%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1403.3376"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/b6803c19cdb397a4/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "757bc81645cc0bf6",
+      "date": "2026-12-01",
+      "title": "Low-complexity eigenvector prediction-based precoding matrix prediction in massive MIMO with mobility",
+      "sheet": "每日论文推荐",
+      "row": 740,
+      "fields": {
+        "日期": "2026-12-01",
+        "标题": "Low-complexity eigenvector prediction-based precoding matrix prediction in massive MIMO with mobility",
+        "内容": "Ziao Qin、Haifan Yin、Weidong Li。基站必须每个子帧重做一次奇异值分解吗？EGVP 周期采样信道特征向量，以复指数描述其展开权重；有 CSI 延迟时再用矩阵束方法外推信道。在作者的无延迟、完美 CSI 仿真中，相对逐时刻计算预编码，浮点运算约减少 80%，频谱效率维持相近水平。图 3、4 另比较有延迟方案。",
+        "契合方向": "预编码更新的计算代价",
+        "推荐理由": "可作计算预算对照，固定 SVD 更新间隔与 CSI 延迟，分别报告波束方向误差、运算量和速率。",
+        "顶刊顶会/机构依据": "arXiv，预印本/状态未确认。arXiv 官方条目和作者全文",
+        "发表年份": "2023",
+        "论文下载链接": "https://arxiv.org/pdf/2308.12619",
+        "检索来源": "https://arxiv.org/abs/2308.12619",
+        "筛选备注": "上述运算节省有明确的 CSI 条件；特征向量的公共相位与全复信道误差的物理意义不同。 原文第 1、3–4、8–9 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。作者论文与题名检索中未定位本文实现。 https://github.com/search?q=%22Low-complexity+eigenvector+prediction-based+precoding+matrix+prediction+in+massive+MIMO+with+mobility%22+in%3Areadme&type=repositories",
+        "反馈匹配": "基站必须每个子帧重做一次奇异值分解吗？",
+        "反馈权重说明": "可作计算预算对照，固定 SVD 更新间隔与 CSI 延迟，分别报告波束方向误差、运算量和速率。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2308.12619",
+        "检索来源": "https://arxiv.org/abs/2308.12619"
+      },
+      "report_url": "/papers/reports/2026-12-01/",
+      "report_section": "## 4. Low-complexity eigenvector prediction-based precoding matrix prediction in massive MIMO with mobility\n\nZiao Qin、Haifan Yin、Weidong Li · 2023 · arXiv。预印本/状态未确认。arXiv 官方条目和作者全文。[发表证据](https://arxiv.org/abs/2308.12619)\n\n**预编码更新的计算代价**　基站必须每个子帧重做一次奇异值分解吗？EGVP 周期采样信道特征向量，以复指数描述其展开权重；有 CSI 延迟时再用矩阵束方法外推信道。\n\n**原文结果**　在作者的无延迟、完美 CSI 仿真中，相对逐时刻计算预编码，浮点运算约减少 80%，频谱效率维持相近水平。图 3、4 另比较有延迟方案。（第 1、3–4、8–9 页）\n\n**局限与迁移判断**　上述运算节省有明确的 CSI 条件；特征向量的公共相位与全复信道误差的物理意义不同。可作计算预算对照，固定 SVD 更新间隔与 CSI 延迟，分别报告波束方向误差、运算量和速率。\n\n**代码**　未发现公开代码。作者论文与题名检索中未定位本文实现。[审计入口](https://github.com/search?q=%22Low-complexity+eigenvector+prediction-based+precoding+matrix+prediction+in+massive+MIMO+with+mobility%22+in%3Areadme&type=repositories) · [arXiv 2308.12619](https://arxiv.org/abs/2308.12619) · [原文 PDF，13 页](https://arxiv.org/pdf/2308.12619)",
+      "report_entry_url": "/papers/reports/2026-12-01/#paper-757bc81645cc0bf6",
+      "paper_url": "/papers/items/757bc81645cc0bf6/",
+      "paper_report_url": "/papers/items/757bc81645cc0bf6/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2308.12619",
+        "https://arxiv.org/abs/2308.12619",
+        "https://github.com/search?q=%22Low-complexity+eigenvector+prediction-based+precoding+matrix+prediction+in+massive+MIMO+with+mobility%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2308.12619"
+      ],
+      "hosted_pdfs": [],
+      "status": "预印本/状态未确认",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/757bc81645cc0bf6/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "7d34ad8f882dc191",
+      "date": "2026-12-01",
+      "title": "Time Varying Channel Tracking with Spatial and Temporal BEM for Massive MIMO Systems",
+      "sheet": "每日论文推荐",
+      "row": 739,
+      "fields": {
+        "日期": "2026-12-01",
+        "标题": "Time Varying Channel Tracking with Spatial and Temporal BEM for Massive MIMO Systems",
+        "内容": "Jianwei Zhao、Hongxiang Xie、Feifei Gao、Weimin Jia、Shi Jin、Hai Lin。导频预算有限时，哪些慢变空间参数可跨时刻复用？作者以空间和时间基展开分离角度支撑与增益，用 EM 学习运动模型，跟踪上行角度并利用角度互易性辅助下行。图 8、9 分别报告上下行 MSE，图 10 给出相同训练功率下的 BER；图 9 同时列出各方法实际使用的导频数。",
+        "契合方向": "角度跟踪与增益估计",
+        "推荐理由": "可作同帧结构化基线；做时域预测时，在目标时刻前截断所有更新，并同时对齐总能量与导频数。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Wireless Communications，正式发表。出版方登记的卷页或文章号 5653-5666",
+        "发表年份": "2018",
+        "论文下载链接": "https://arxiv.org/pdf/1802.10461",
+        "检索来源": "https://arxiv.org/abs/1802.10461\nhttps://doi.org/10.1109/twc.2018.2848259",
+        "筛选备注": "当前块仍用训练符号估计增益。未来帧预测需单列目标帧导频的可用性。 原文第 22–28 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。作者论文与题名检索中未定位本文实现。 https://github.com/search?q=%22Time+Varying+Channel+Tracking+with+Spatial+and+Temporal+BEM+for+Massive+MIMO+Systems%22+in%3Areadme&type=repositories",
+        "反馈匹配": "导频预算有限时，哪些慢变空间参数可跨时刻复用？",
+        "反馈权重说明": "可作同帧结构化基线；做时域预测时，在目标时刻前截断所有更新，并同时对齐总能量与导频数。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1802.10461",
+        "检索来源": "https://arxiv.org/abs/1802.10461"
+      },
+      "report_url": "/papers/reports/2026-12-01/",
+      "report_section": "## 3. Time Varying Channel Tracking with Spatial and Temporal BEM for Massive MIMO Systems\n\nJianwei Zhao、Hongxiang Xie、Feifei Gao、Weimin Jia、Shi Jin、Hai Lin · 2018 · IEEE Transactions on Wireless Communications。正式发表。出版方登记的卷页或文章号 5653-5666。[发表证据](https://doi.org/10.1109/twc.2018.2848259)\n\n**角度跟踪与增益估计**　导频预算有限时，哪些慢变空间参数可跨时刻复用？作者以空间和时间基展开分离角度支撑与增益，用 EM 学习运动模型，跟踪上行角度并利用角度互易性辅助下行。\n\n**原文结果**　图 8、9 分别报告上下行 MSE，图 10 给出相同训练功率下的 BER；图 9 同时列出各方法实际使用的导频数。（第 22–28 页）\n\n**局限与迁移判断**　当前块仍用训练符号估计增益。未来帧预测需单列目标帧导频的可用性。可作同帧结构化基线；做时域预测时，在目标时刻前截断所有更新，并同时对齐总能量与导频数。\n\n**代码**　未发现公开代码。作者论文与题名检索中未定位本文实现。[审计入口](https://github.com/search?q=%22Time+Varying+Channel+Tracking+with+Spatial+and+Temporal+BEM+for+Massive+MIMO+Systems%22+in%3Areadme&type=repositories) · [arXiv 1802.10461](https://arxiv.org/abs/1802.10461) · [原文 PDF，30 页](https://arxiv.org/pdf/1802.10461)",
+      "report_entry_url": "/papers/reports/2026-12-01/#paper-7d34ad8f882dc191",
+      "paper_url": "/papers/items/7d34ad8f882dc191/",
+      "paper_report_url": "/papers/items/7d34ad8f882dc191/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/1802.10461",
+        "https://arxiv.org/abs/1802.10461",
+        "https://doi.org/10.1109/twc.2018.2848259",
+        "https://github.com/search?q=%22Time+Varying+Channel+Tracking+with+Spatial+and+Temporal+BEM+for+Massive+MIMO+Systems%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1802.10461"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/7d34ad8f882dc191/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "8efac22a7a3e37d0",
+      "date": "2026-12-01",
+      "title": "A Hypernetwork Based Framework for Non-Stationary Channel Prediction",
+      "sheet": "每日论文推荐",
+      "row": 738,
+      "fields": {
+        "日期": "2026-12-01",
+        "标题": "A Hypernetwork Based Framework for Non-Stationary Channel Prediction",
+        "内容": "Guanzhang Liu、Zhengyang Hu、Lei Wang、Hongying Zhang、Jiang Xue、Michail Matthaiou。移动速度变化后，固定预测系数还能跟上信道吗？LPCNet 对历史 CSI 做差分并用超网络调节预测器参数；JLPCNet 的输出面向波束赋形。图 4 分开考察差分和权重调节；图 7、9 比较两种传播条件下固定时距的速度扫描和变速时的预测时距扫描。作者报告 LPCNet 在所测条件下改善 NMSE。",
+        "契合方向": "非平稳预测与波束赋形",
+        "推荐理由": "需改造观测端。用同一历史窗分别开启差分与权重调节，并在同一预编码器上检验 NMSE 能否转成速率收益。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Vehicular Technology，正式发表。出版方登记的卷页或文章号 8338-8351",
+        "发表年份": "2024",
+        "论文下载链接": "https://arxiv.org/pdf/2401.08338",
+        "检索来源": "https://arxiv.org/abs/2401.08338\nhttps://doi.org/10.1109/tvt.2024.3355557",
+        "筛选备注": "仿真中的 CSI 序列与含噪稀疏导频的可用信息有差别。 原文第 9–12 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。作者论文与题名检索中未定位本文实现；GitHub API 曾限流，结论限于公开可检索范围。 https://github.com/search?q=%22A+Hypernetwork+Based+Framework+for+Non-Stationary+Channel+Prediction%22+in%3Areadme&type=repositories",
+        "反馈匹配": "移动速度变化后，固定预测系数还能跟上信道吗？",
+        "反馈权重说明": "需改造观测端。用同一历史窗分别开启差分与权重调节，并在同一预编码器上检验 NMSE 能否转成速率收益。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2401.08338",
+        "检索来源": "https://arxiv.org/abs/2401.08338"
+      },
+      "report_url": "/papers/reports/2026-12-01/",
+      "report_section": "## 2. A Hypernetwork Based Framework for Non-Stationary Channel Prediction\n\nGuanzhang Liu、Zhengyang Hu、Lei Wang、Hongying Zhang、Jiang Xue、Michail Matthaiou · 2024 · IEEE Transactions on Vehicular Technology。正式发表。出版方登记的卷页或文章号 8338-8351。[发表证据](https://doi.org/10.1109/tvt.2024.3355557)\n\n**非平稳预测与波束赋形**　移动速度变化后，固定预测系数还能跟上信道吗？LPCNet 对历史 CSI 做差分并用超网络调节预测器参数；JLPCNet 的输出面向波束赋形。\n\n**原文结果**　图 4 分开考察差分和权重调节；图 7、9 比较两种传播条件下固定时距的速度扫描和变速时的预测时距扫描。作者报告 LPCNet 在所测条件下改善 NMSE。（第 9–12 页）\n\n**局限与迁移判断**　仿真中的 CSI 序列与含噪稀疏导频的可用信息有差别。需改造观测端。用同一历史窗分别开启差分与权重调节，并在同一预编码器上检验 NMSE 能否转成速率收益。\n\n**代码**　未发现公开代码。作者论文与题名检索中未定位本文实现；GitHub API 曾限流，结论限于公开可检索范围。[审计入口](https://github.com/search?q=%22A+Hypernetwork+Based+Framework+for+Non-Stationary+Channel+Prediction%22+in%3Areadme&type=repositories) · [arXiv 2401.08338](https://arxiv.org/abs/2401.08338) · [原文 PDF，14 页](https://arxiv.org/pdf/2401.08338)",
+      "report_entry_url": "/papers/reports/2026-12-01/#paper-8efac22a7a3e37d0",
+      "paper_url": "/papers/items/8efac22a7a3e37d0/",
+      "paper_report_url": "/papers/items/8efac22a7a3e37d0/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2401.08338",
+        "https://arxiv.org/abs/2401.08338",
+        "https://doi.org/10.1109/tvt.2024.3355557",
+        "https://github.com/search?q=%22A+Hypernetwork+Based+Framework+for+Non-Stationary+Channel+Prediction%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2401.08338"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/8efac22a7a3e37d0/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "25e47c796a18584b",
+      "date": "2026-12-01",
+      "title": "Predicting Flat-Fading Channels via Meta-Learned Closed-Form Linear Filters and Equilibrium Propagation",
+      "sheet": "每日论文推荐",
+      "row": 737,
+      "fields": {
+        "日期": "2026-12-01",
+        "标题": "Predicting Flat-Fading Channels via Meta-Learned Closed-Form Linear Filters and Equilibrium Propagation",
+        "内容": "Sangwoo Park、Osvaldo Simeone。只有一小段带噪信道估计，新帧里怎样拟合多步线性预测器？作者在其他帧上学习岭回归的正则化中心，再用新帧的历史样本求闭式解，另给出在线更新。图 2 固定历史窗 5、预测滞后 3，在随机最大多普勒设置下比较所需适配样本数；少样本时元学习预测误差接近已知统计量的 LMMSE。",
+        "契合方向": "短历史复信道预测",
+        "推荐理由": "可按公开脚本重建标量基线，再给所有比较方法相同的历史导频 LS 序列、窗口和预测时距。",
+        "顶刊顶会/机构依据": "ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)，正式发表。出版方登记的卷页或文章号 8817-8821",
+        "发表年份": "2022",
+        "论文下载链接": "https://arxiv.org/pdf/2110.00414",
+        "检索来源": "https://arxiv.org/abs/2110.00414\nhttps://doi.org/10.1109/icassp43922.2022.9746361",
+        "筛选备注": "实验对象是标量平坦衰落；跨天线、子载波的参数共享需另行验证。 原文第 2–4 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/kclip/scalar-channel-meta-prediction",
+        "代码/数据状态": "作者预告/部分代码。作者提供离线与在线入口、图 2–4 脚本，仓库未检出明确开源许可证。 https://github.com/kclip/scalar-channel-meta-prediction",
+        "反馈匹配": "只有一小段带噪信道估计，新帧里怎样拟合多步线性预测器？",
+        "反馈权重说明": "可按公开脚本重建标量基线，再给所有比较方法相同的历史导频 LS 序列、窗口和预测时距。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2110.00414",
+        "检索来源": "https://arxiv.org/abs/2110.00414",
+        "代码链接": "https://github.com/kclip/scalar-channel-meta-prediction"
+      },
+      "report_url": "/papers/reports/2026-12-01/",
+      "report_section": "## 1. Predicting Flat-Fading Channels via Meta-Learned Closed-Form Linear Filters and Equilibrium Propagation\n\nSangwoo Park、Osvaldo Simeone · 2022 · ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)。正式发表。出版方登记的卷页或文章号 8817-8821。[发表证据](https://doi.org/10.1109/icassp43922.2022.9746361)\n\n**短历史复信道预测**　只有一小段带噪信道估计，新帧里怎样拟合多步线性预测器？作者在其他帧上学习岭回归的正则化中心，再用新帧的历史样本求闭式解，另给出在线更新。\n\n**原文结果**　图 2 固定历史窗 5、预测滞后 3，在随机最大多普勒设置下比较所需适配样本数；少样本时元学习预测误差接近已知统计量的 LMMSE。（第 2–4 页）\n\n**局限与迁移判断**　实验对象是标量平坦衰落；跨天线、子载波的参数共享需另行验证。可按公开脚本重建标量基线，再给所有比较方法相同的历史导频 LS 序列、窗口和预测时距。\n\n**代码**　作者预告/部分代码。作者提供离线与在线入口、图 2–4 脚本，仓库未检出明确开源许可证。[审计入口](https://github.com/kclip/scalar-channel-meta-prediction) · [arXiv 2110.00414](https://arxiv.org/abs/2110.00414) · [原文 PDF，5 页](https://arxiv.org/pdf/2110.00414)",
+      "report_entry_url": "/papers/reports/2026-12-01/#paper-25e47c796a18584b",
+      "paper_url": "/papers/items/25e47c796a18584b/",
+      "paper_report_url": "/papers/items/25e47c796a18584b/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2110.00414",
+        "https://arxiv.org/abs/2110.00414",
+        "https://doi.org/10.1109/icassp43922.2022.9746361",
+        "https://github.com/kclip/scalar-channel-meta-prediction"
+      ],
+      "github": [
+        "https://github.com/kclip/scalar-channel-meta-prediction"
+      ],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2110.00414"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/25e47c796a18584b/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
     {
       "id": "24ece30c54793a7f",
       "date": "2026-11-30",
@@ -50244,6 +50772,17 @@
   ],
   "reports": [
     {
+      "date": "2026-12-01",
+      "url": "/papers/reports/2026-12-01/",
+      "source_file": "2026-12-01_每日前沿论文推荐.md",
+      "slug": "2026-12-01",
+      "covered_dates": [
+        "2026-12-01"
+      ],
+      "title": "12_1前沿论文推荐",
+      "download": "/assets/papers/reports/2026-12-01.md"
+    },
+    {
       "date": "2026-11-30",
       "url": "/papers/reports/2026-11-30/",
       "source_file": "2026-11-30_每日前沿论文推荐.md",
@@ -61293,9 +61832,9 @@
   "pdf_mode": "links_only",
   "workbook_table": {
     "url": "/papers/table/",
-    "source_sha256": "b19ff4fec0982dd9309ff1316917e128dc0594e4ef5d9a88b78f032b0248d4b6",
+    "source_sha256": "3f20592f5fdafd467edacab0cabdd8952dda15238c8dc2e55c73f33639eb55ee",
     "sheet": "每日论文推荐",
-    "row_count": 735,
+    "row_count": 745,
     "headers": [
       "日期",
       "标题",
