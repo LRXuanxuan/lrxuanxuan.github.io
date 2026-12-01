@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-02",
+    "url": "/papers/translations/2026-12-02-3811d0664d43e828c3b89d89/",
+    "slug": "2026-12-02-3811d0664d43e828c3b89d89",
+    "scope": "全文中文译文",
+    "title": "Channel Estimation using 5G Sounding Reference Signals: A Delay-Doppler Domain Approach",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "paper_ids": [
+      "d7ab918dc9bb1493"
+    ],
+    "qa_complete": true,
+    "primary_translation": true,
+    "coverage": "full"
+  },
+  {
     "date": "2026-12-01",
     "url": "/papers/translations/2026-12-01-40fb3ee7670b001ba5eeec27/",
     "slug": "2026-12-01-40fb3ee7670b001ba5eeec27",
