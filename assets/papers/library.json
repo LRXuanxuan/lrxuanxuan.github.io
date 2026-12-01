@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "每日论文推荐.xlsx",
-  "source_sha256": "3f20592f5fdafd467edacab0cabdd8952dda15238c8dc2e55c73f33639eb55ee",
+  "source_sha256": "17ea4a437e837e7e745e640b0ecfca348f366c9c703863effbc41a519742dec6",
   "translation_progress": {
     "target": 315,
     "completed": 281,
@@ -23,7 +23,7 @@
   "sheets": [
     {
       "name": "每日论文推荐",
-      "count": 745,
+      "count": 755,
       "headers": [
         "日期",
         "标题",
@@ -45,7 +45,7 @@
       ]
     }
   ],
-  "total": 916,
+  "total": 926,
   "dates": [
     "2026-12-13",
     "2026-12-12",
@@ -55,6 +55,7 @@
     "2026-12-08",
     "2026-12-07",
     "2026-12-06",
+    "2026-12-02",
     "2026-12-01",
     "2026-11-30",
     "2026-11-29",
@@ -145,6 +146,532 @@
   ],
   "latest_date": "2026-12-13",
   "papers": [
+    {
+      "id": "6cac6eabff1573dc",
+      "date": "2026-12-02",
+      "title": "Unified Generalization for Frequency-Domain Channel Extrapolation Across Near-Field and Far-Field Scenarios",
+      "sheet": "每日论文推荐",
+      "row": 756,
+      "fields": {
+        "日期": "2026-12-02",
+        "标题": "Unified Generalization for Frequency-Domain Channel Extrapolation Across Near-Field and Far-Field Scenarios",
+        "内容": "Haoyu Wang、Zhi Sun、Shuangfeng Han、Xiaoyun Wang、Zhaocheng Wang。相同的跨频估计器如何跨越近场与远场？由一个频带的阵列响应估计另一个频带，通过多簇分解、角度与时延特征分离、时延对齐复用跨场景信息。图 10 给出仿真到实测的比较，表 III 单列端到端运行时间增量；论文同时检查泛化与额外推理成本。",
+        "契合方向": "近远场跨域频域外推",
+        "推荐理由": "可改造为跨场地检验：源域选定对齐参数与模型，目标场地固定频带和输入预算，逐场地报告误差及延迟。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Wireless Communications，正式发表。出版方登记的卷页或文章号 24603-24618",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2606.28885",
+        "检索来源": "https://arxiv.org/abs/2606.28885\nhttps://doi.org/10.1109/twc.2026.3736999",
+        "筛选备注": "时延结构共享是方法假设，频域输入与历史导频的时间预测有不同的信息条件。 原文第 9–13 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。作者论文与题名检索中未定位本文实现；GitHub API 曾限流，结论限于公开可检索范围。 https://github.com/search?q=%22Unified+Generalization+for+Frequency-Domain+Channel+Extrapolation+Across+Near-Field+and+Far-Field+Scenarios%22+in%3Areadme&type=repositories",
+        "反馈匹配": "相同的跨频估计器如何跨越近场与远场？",
+        "反馈权重说明": "可改造为跨场地检验：源域选定对齐参数与模型，目标场地固定频带和输入预算，逐场地报告误差及延迟。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2606.28885",
+        "检索来源": "https://arxiv.org/abs/2606.28885"
+      },
+      "report_url": "/papers/reports/2026-12-02/",
+      "report_section": "## 10. Unified Generalization for Frequency-Domain Channel Extrapolation Across Near-Field and Far-Field Scenarios\n\nHaoyu Wang、Zhi Sun、Shuangfeng Han、Xiaoyun Wang、Zhaocheng Wang · 2026 · IEEE Transactions on Wireless Communications。正式发表。出版方登记的卷页或文章号 24603-24618。[发表证据](https://doi.org/10.1109/twc.2026.3736999)\n\n**近远场跨域频域外推**　相同的跨频估计器如何跨越近场与远场？由一个频带的阵列响应估计另一个频带，通过多簇分解、角度与时延特征分离、时延对齐复用跨场景信息。\n\n**原文结果**　图 10 给出仿真到实测的比较，表 III 单列端到端运行时间增量；论文同时检查泛化与额外推理成本。（第 9–13 页）\n\n**局限与迁移判断**　时延结构共享是方法假设，频域输入与历史导频的时间预测有不同的信息条件。可改造为跨场地检验：源域选定对齐参数与模型，目标场地固定频带和输入预算，逐场地报告误差及延迟。\n\n**代码**　未发现公开代码。作者论文与题名检索中未定位本文实现；GitHub API 曾限流，结论限于公开可检索范围。[审计入口](https://github.com/search?q=%22Unified+Generalization+for+Frequency-Domain+Channel+Extrapolation+Across+Near-Field+and+Far-Field+Scenarios%22+in%3Areadme&type=repositories) · [arXiv 2606.28885](https://arxiv.org/abs/2606.28885) · [原文 PDF，14 页](https://arxiv.org/pdf/2606.28885)",
+      "report_entry_url": "/papers/reports/2026-12-02/#paper-6cac6eabff1573dc",
+      "paper_url": "/papers/items/6cac6eabff1573dc/",
+      "paper_report_url": "/papers/items/6cac6eabff1573dc/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2606.28885",
+        "https://arxiv.org/abs/2606.28885",
+        "https://doi.org/10.1109/twc.2026.3736999",
+        "https://github.com/search?q=%22Unified+Generalization+for+Frequency-Domain+Channel+Extrapolation+Across+Near-Field+and+Far-Field+Scenarios%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2606.28885"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/6cac6eabff1573dc/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "adf68915feb35c43",
+      "date": "2026-12-02",
+      "title": "Channel Extrapolation in FDD Massive MIMO: Theoretical Analysis and Numerical Validation",
+      "sheet": "每日论文推荐",
+      "row": 755,
+      "fields": {
+        "日期": "2026-12-02",
+        "标题": "Channel Extrapolation in FDD Massive MIMO: Theoretical Analysis and Numerical Validation",
+        "内容": "François Rottenberg、Rui Wang、Jianzhong Zhang、Andreas F. Molisch。训练带宽和路径分辨率怎样限制未观测频带估计？从上行频带的多天线导频估计多径参数，再外推至下行频率；推导 MSE 下界，并用 SAGE 参数估计对照。路径充分分离时，简化下界的外推惩罚随频偏与有效训练带宽之比的平方增长；图 3 比较单天线和多天线情形。",
+        "契合方向": "跨频外推的误差下界",
+        "推荐理由": "可作稀疏频域导频基线，按归一化频偏和路径可分性分层，并保留带内估计作为参照。",
+        "顶刊顶会/机构依据": "2019 IEEE Global Communications Conference (GLOBECOM)，正式发表。出版方登记的卷页或文章号 1-7",
+        "发表年份": "2019",
+        "论文下载链接": "https://arxiv.org/pdf/1902.06844",
+        "检索来源": "https://arxiv.org/abs/1902.06844\nhttps://doi.org/10.1109/globecom38437.2019.9013411",
+        "筛选备注": "结论描述频域外推，不直接给出未来时刻复信道的误差界。 原文第 5–7 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。作者论文与题名检索中未定位本文实现；GitHub API 曾限流，结论限于公开可检索范围。 https://github.com/search?q=%22Channel+Extrapolation+in+FDD+Massive+MIMO%3A+Theoretical+Analysis+and+Numerical+Validation%22+in%3Areadme&type=repositories",
+        "反馈匹配": "训练带宽和路径分辨率怎样限制未观测频带估计？",
+        "反馈权重说明": "可作稀疏频域导频基线，按归一化频偏和路径可分性分层，并保留带内估计作为参照。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1902.06844",
+        "检索来源": "https://arxiv.org/abs/1902.06844"
+      },
+      "report_url": "/papers/reports/2026-12-02/",
+      "report_section": "## 9. Channel Extrapolation in FDD Massive MIMO: Theoretical Analysis and Numerical Validation\n\nFrançois Rottenberg、Rui Wang、Jianzhong Zhang、Andreas F. Molisch · 2019 · 2019 IEEE Global Communications Conference (GLOBECOM)。正式发表。出版方登记的卷页或文章号 1-7。[发表证据](https://doi.org/10.1109/globecom38437.2019.9013411)\n\n**跨频外推的误差下界**　训练带宽和路径分辨率怎样限制未观测频带估计？从上行频带的多天线导频估计多径参数，再外推至下行频率；推导 MSE 下界，并用 SAGE 参数估计对照。\n\n**原文结果**　路径充分分离时，简化下界的外推惩罚随频偏与有效训练带宽之比的平方增长；图 3 比较单天线和多天线情形。（第 5–7 页）\n\n**局限与迁移判断**　结论描述频域外推，不直接给出未来时刻复信道的误差界。可作稀疏频域导频基线，按归一化频偏和路径可分性分层，并保留带内估计作为参照。\n\n**代码**　未发现公开代码。作者论文与题名检索中未定位本文实现；GitHub API 曾限流，结论限于公开可检索范围。[审计入口](https://github.com/search?q=%22Channel+Extrapolation+in+FDD+Massive+MIMO%3A+Theoretical+Analysis+and+Numerical+Validation%22+in%3Areadme&type=repositories) · [arXiv 1902.06844](https://arxiv.org/abs/1902.06844) · [原文 PDF，8 页](https://arxiv.org/pdf/1902.06844)",
+      "report_entry_url": "/papers/reports/2026-12-02/#paper-adf68915feb35c43",
+      "paper_url": "/papers/items/adf68915feb35c43/",
+      "paper_report_url": "/papers/items/adf68915feb35c43/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/1902.06844",
+        "https://arxiv.org/abs/1902.06844",
+        "https://doi.org/10.1109/globecom38437.2019.9013411",
+        "https://github.com/search?q=%22Channel+Extrapolation+in+FDD+Massive+MIMO%3A+Theoretical+Analysis+and+Numerical+Validation%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1902.06844"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/adf68915feb35c43/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "3aa86156d7538588",
+      "date": "2026-12-02",
+      "title": "Channel estimation: unified view of optimal performance and pilot sequences",
+      "sheet": "每日论文推荐",
+      "row": 754,
+      "fields": {
+        "日期": "2026-12-02",
+        "标题": "Channel estimation: unified view of optimal performance and pilot sequences",
+        "内容": "Luc Le Magoarou、Stéphane Paquelet。导频应覆盖哪些局部信道变化方向？把复信道写成实参数的可微函数，由雅可比张成的实线性空间推导 Fisher 信息与 CRB，并据此构造功率受限的短导频。性能界取决于观测对局部变化空间的覆盖；文中给出最小导频长度和最优序列构造，并以物理多径模型说明。",
+        "契合方向": "参数信道的可观测性",
+        "推荐理由": "可作零空间诊断，把导频投影损失与局部信道变化方向配对，解释相同导频数下的估计难度。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Signal Processing，正式发表。出版方登记的卷页或文章号 5588-5601",
+        "发表年份": "2020",
+        "论文下载链接": "https://arxiv.org/pdf/2002.04481",
+        "检索来源": "https://arxiv.org/abs/2002.04481\nhttps://doi.org/10.1109/tsp.2020.3021559",
+        "筛选备注": "先验需要提供足够准确的局部变化空间，CRB 也不保证实际估计器达到该界。 原文第 4–9 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。作者论文与题名检索中未定位本文实现；GitHub API 曾限流，结论限于公开可检索范围。 https://github.com/search?q=%22Channel+estimation%3A+unified+view+of+optimal+performance+and+pilot+sequences%22+in%3Areadme&type=repositories",
+        "反馈匹配": "导频应覆盖哪些局部信道变化方向？",
+        "反馈权重说明": "可作零空间诊断，把导频投影损失与局部信道变化方向配对，解释相同导频数下的估计难度。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2002.04481",
+        "检索来源": "https://arxiv.org/abs/2002.04481"
+      },
+      "report_url": "/papers/reports/2026-12-02/",
+      "report_section": "## 8. Channel estimation: unified view of optimal performance and pilot sequences\n\nLuc Le Magoarou、Stéphane Paquelet · 2020 · IEEE Transactions on Signal Processing。正式发表。出版方登记的卷页或文章号 5588-5601。[发表证据](https://doi.org/10.1109/tsp.2020.3021559)\n\n**参数信道的可观测性**　导频应覆盖哪些局部信道变化方向？把复信道写成实参数的可微函数，由雅可比张成的实线性空间推导 Fisher 信息与 CRB，并据此构造功率受限的短导频。\n\n**原文结果**　性能界取决于观测对局部变化空间的覆盖；文中给出最小导频长度和最优序列构造，并以物理多径模型说明。（第 4–9 页）\n\n**局限与迁移判断**　先验需要提供足够准确的局部变化空间，CRB 也不保证实际估计器达到该界。可作零空间诊断，把导频投影损失与局部信道变化方向配对，解释相同导频数下的估计难度。\n\n**代码**　未发现公开代码。作者论文与题名检索中未定位本文实现；GitHub API 曾限流，结论限于公开可检索范围。[审计入口](https://github.com/search?q=%22Channel+estimation%3A+unified+view+of+optimal+performance+and+pilot+sequences%22+in%3Areadme&type=repositories) · [arXiv 2002.04481](https://arxiv.org/abs/2002.04481) · [原文 PDF，14 页](https://arxiv.org/pdf/2002.04481)",
+      "report_entry_url": "/papers/reports/2026-12-02/#paper-3aa86156d7538588",
+      "paper_url": "/papers/items/3aa86156d7538588/",
+      "paper_report_url": "/papers/items/3aa86156d7538588/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2002.04481",
+        "https://arxiv.org/abs/2002.04481",
+        "https://doi.org/10.1109/tsp.2020.3021559",
+        "https://github.com/search?q=%22Channel+estimation%3A+unified+view+of+optimal+performance+and+pilot+sequences%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2002.04481"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/3aa86156d7538588/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "2687e71c193ab3db",
+      "date": "2026-12-02",
+      "title": "Massive MIMO with Spatially Correlated Rician Fading Channels",
+      "sheet": "每日论文推荐",
+      "row": 753,
+      "fields": {
+        "日期": "2026-12-02",
+        "标题": "Massive MIMO with Spatially Correlated Rician Fading Channels",
+        "内容": "Özgecan Özdogan、Emil Björnson、Erik G. Larsson。视距均值和散射协方差分别提供多少估计信息？利用多小区上行导频，在确定性 LoS 均值与相关随机散射模型下比较 LS、逐元素 MMSE 和完整 MMSE，并用同一 MR 合并或预编码计算谱效。作者给出上下行闭式谱效；其数值设置中完整 MMSE 的谱效更高，阵列规模增大时与简化估计器的差距扩大。",
+        "契合方向": "相关莱斯信道估计",
+        "推荐理由": "可复用作者部分图的 MATLAB 脚本；迁移时仅用源域估均值与协方差，固定同一组导频，分开比较对角和非对角项。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Communications，正式发表。出版方登记的卷页或文章号 3234-3250",
+        "发表年份": "2019",
+        "论文下载链接": "https://arxiv.org/pdf/1805.07972",
+        "检索来源": "https://arxiv.org/abs/1805.07972\nhttps://doi.org/10.1109/tcomm.2019.2893221",
+        "筛选备注": "均值和二阶统计的可用性决定基线的实际信息预算。 原文第 9–12 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/emilbjornson/rician-massive-mimo",
+        "代码/数据状态": "作者预告/部分代码。作者 MATLAB 包明确覆盖部分数值结果与图，未重跑。 https://github.com/emilbjornson/rician-massive-mimo",
+        "反馈匹配": "视距均值和散射协方差分别提供多少估计信息？",
+        "反馈权重说明": "可复用作者部分图的 MATLAB 脚本；迁移时仅用源域估均值与协方差，固定同一组导频，分开比较对角和非对角项。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1805.07972",
+        "检索来源": "https://arxiv.org/abs/1805.07972",
+        "代码链接": "https://github.com/emilbjornson/rician-massive-mimo"
+      },
+      "report_url": "/papers/reports/2026-12-02/",
+      "report_section": "## 7. Massive MIMO with Spatially Correlated Rician Fading Channels\n\nÖzgecan Özdogan、Emil Björnson、Erik G. Larsson · 2019 · IEEE Transactions on Communications。正式发表。出版方登记的卷页或文章号 3234-3250。[发表证据](https://doi.org/10.1109/tcomm.2019.2893221)\n\n**相关莱斯信道估计**　视距均值和散射协方差分别提供多少估计信息？利用多小区上行导频，在确定性 LoS 均值与相关随机散射模型下比较 LS、逐元素 MMSE 和完整 MMSE，并用同一 MR 合并或预编码计算谱效。\n\n**原文结果**　作者给出上下行闭式谱效；其数值设置中完整 MMSE 的谱效更高，阵列规模增大时与简化估计器的差距扩大。（第 9–12 页）\n\n**局限与迁移判断**　均值和二阶统计的可用性决定基线的实际信息预算。可复用作者部分图的 MATLAB 脚本；迁移时仅用源域估均值与协方差，固定同一组导频，分开比较对角和非对角项。\n\n**代码**　作者预告/部分代码。作者 MATLAB 包明确覆盖部分数值结果与图，未重跑。[审计入口](https://github.com/emilbjornson/rician-massive-mimo) · [arXiv 1805.07972](https://arxiv.org/abs/1805.07972) · [原文 PDF，17 页](https://arxiv.org/pdf/1805.07972)",
+      "report_entry_url": "/papers/reports/2026-12-02/#paper-2687e71c193ab3db",
+      "paper_url": "/papers/items/2687e71c193ab3db/",
+      "paper_report_url": "/papers/items/2687e71c193ab3db/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/1805.07972",
+        "https://arxiv.org/abs/1805.07972",
+        "https://doi.org/10.1109/tcomm.2019.2893221",
+        "https://github.com/emilbjornson/rician-massive-mimo"
+      ],
+      "github": [
+        "https://github.com/emilbjornson/rician-massive-mimo"
+      ],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1805.07972"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/2687e71c193ab3db/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "7e5b1516d1b0be71",
+      "date": "2026-12-02",
+      "title": "Pilot Reuse for Massive MIMO Transmission over Spatially Correlated Rayleigh Fading Channels",
+      "sheet": "每日论文推荐",
+      "row": 752,
+      "fields": {
+        "日期": "2026-12-02",
+        "标题": "Pilot Reuse for Massive MIMO Transmission over Spatially Correlated Rayleigh Fading Channels",
+        "内容": "Li You、Xiqi Gao、Xiang-Gen Xia、Ni Ma、Yan Peng。什么条件下多个用户共用同一导频仍能分离信道？以多用户导频叠加观测估计各用户信道，用空间协方差安排复用用户，再联合设计鲁棒接收与预编码。在空间相关瑞利模型和文中条件下，同导频用户的到达角支撑互不重叠可使信道估计和 MSE 达到最小；仿真比较了净谱效。",
+        "契合方向": "导频复用与角域重叠",
+        "推荐理由": "可作多用户失配压力测试，固定导频与功率，按角域重叠量分层检查协方差先验的收益。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Wireless Communications，正式发表。出版方登记的卷页或文章号 3352-3366",
+        "发表年份": "2015",
+        "论文下载链接": "https://arxiv.org/pdf/1502.05433",
+        "检索来源": "https://arxiv.org/abs/1502.05433\nhttps://doi.org/10.1109/twc.2015.2404839",
+        "筛选备注": "角支撑分离结论依赖阵列和传播模型；单用户回放没有同导频干扰。 原文第 4–6、9–10 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。作者论文与题名检索中未定位本文实现。 https://github.com/search?q=%22Pilot+Reuse+for+Massive+MIMO+Transmission+over+Spatially+Correlated+Rayleigh+Fading+Channels%22+in%3Areadme&type=repositories",
+        "反馈匹配": "什么条件下多个用户共用同一导频仍能分离信道？",
+        "反馈权重说明": "可作多用户失配压力测试，固定导频与功率，按角域重叠量分层检查协方差先验的收益。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1502.05433",
+        "检索来源": "https://arxiv.org/abs/1502.05433"
+      },
+      "report_url": "/papers/reports/2026-12-02/",
+      "report_section": "## 6. Pilot Reuse for Massive MIMO Transmission over Spatially Correlated Rayleigh Fading Channels\n\nLi You、Xiqi Gao、Xiang-Gen Xia、Ni Ma、Yan Peng · 2015 · IEEE Transactions on Wireless Communications。正式发表。出版方登记的卷页或文章号 3352-3366。[发表证据](https://doi.org/10.1109/twc.2015.2404839)\n\n**导频复用与角域重叠**　什么条件下多个用户共用同一导频仍能分离信道？以多用户导频叠加观测估计各用户信道，用空间协方差安排复用用户，再联合设计鲁棒接收与预编码。\n\n**原文结果**　在空间相关瑞利模型和文中条件下，同导频用户的到达角支撑互不重叠可使信道估计和 MSE 达到最小；仿真比较了净谱效。（第 4–6、9–10 页）\n\n**局限与迁移判断**　角支撑分离结论依赖阵列和传播模型；单用户回放没有同导频干扰。可作多用户失配压力测试，固定导频与功率，按角域重叠量分层检查协方差先验的收益。\n\n**代码**　未发现公开代码。作者论文与题名检索中未定位本文实现。[审计入口](https://github.com/search?q=%22Pilot+Reuse+for+Massive+MIMO+Transmission+over+Spatially+Correlated+Rayleigh+Fading+Channels%22+in%3Areadme&type=repositories) · [arXiv 1502.05433](https://arxiv.org/abs/1502.05433) · [原文 PDF，14 页](https://arxiv.org/pdf/1502.05433)",
+      "report_entry_url": "/papers/reports/2026-12-02/#paper-7e5b1516d1b0be71",
+      "paper_url": "/papers/items/7e5b1516d1b0be71/",
+      "paper_report_url": "/papers/items/7e5b1516d1b0be71/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/1502.05433",
+        "https://arxiv.org/abs/1502.05433",
+        "https://doi.org/10.1109/twc.2015.2404839",
+        "https://github.com/search?q=%22Pilot+Reuse+for+Massive+MIMO+Transmission+over+Spatially+Correlated+Rayleigh+Fading+Channels%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1502.05433"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/7e5b1516d1b0be71/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "24c4157fffef1f22",
+      "date": "2026-12-02",
+      "title": "Optimal Covariance Change Point Localization in High Dimension",
+      "sheet": "每日论文推荐",
+      "row": 751,
+      "fields": {
+        "日期": "2026-12-02",
+        "标题": "Optimal Covariance Change Point Localization in High Dimension",
+        "内容": "Daren Wang、Yi Yu、Alessandro Rinaldo。怎样区分短窗估计波动与真实的统计变化？对独立、中心化、分段次高斯向量，先用独立样本估计变化方向，再在投影序列上做随机区间二分分割。WBSIP 的定位误差与跳变强度、最短稳定段和维度相关；作者给出一致定位条件及极小极大尺度分析。",
+        "契合方向": "高维协方差变点",
+        "推荐理由": "适合作离线变点参考。在线刷新只能使用时刻之前的证据，另报虚警、延迟与刷新成本。",
+        "顶刊顶会/机构依据": "Bernoulli，正式发表。出版方登记的卷页或文章号 554-575",
+        "发表年份": "2021",
+        "论文下载链接": "https://arxiv.org/pdf/1712.09912",
+        "检索来源": "https://arxiv.org/abs/1712.09912\nhttps://doi.org/10.3150/20-bej1249",
+        "筛选备注": "方法用到独立样本和离线区间。轨迹相邻 CSI 有相关性，事后分段使用未来帧。 原文第 14–20 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/HaotianXu/changepoints",
+        "代码/数据状态": "完整开源实现。作者参与维护的 GPL R 包提供 WBSIP.cov；本次核验函数文档与包来源，未重跑仿真。 https://github.com/HaotianXu/changepoints",
+        "反馈匹配": "怎样区分短窗估计波动与真实的统计变化？",
+        "反馈权重说明": "适合作离线变点参考。在线刷新只能使用时刻之前的证据，另报虚警、延迟与刷新成本。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1712.09912",
+        "检索来源": "https://arxiv.org/abs/1712.09912",
+        "代码链接": "https://github.com/HaotianXu/changepoints"
+      },
+      "report_url": "/papers/reports/2026-12-02/",
+      "report_section": "## 5. Optimal Covariance Change Point Localization in High Dimension\n\nDaren Wang、Yi Yu、Alessandro Rinaldo · 2021 · Bernoulli。正式发表。出版方登记的卷页或文章号 554-575。[发表证据](https://doi.org/10.3150/20-bej1249)\n\n**高维协方差变点**　怎样区分短窗估计波动与真实的统计变化？对独立、中心化、分段次高斯向量，先用独立样本估计变化方向，再在投影序列上做随机区间二分分割。\n\n**原文结果**　WBSIP 的定位误差与跳变强度、最短稳定段和维度相关；作者给出一致定位条件及极小极大尺度分析。（第 14–20 页）\n\n**局限与迁移判断**　方法用到独立样本和离线区间。轨迹相邻 CSI 有相关性，事后分段使用未来帧。适合作离线变点参考。在线刷新只能使用时刻之前的证据，另报虚警、延迟与刷新成本。\n\n**代码**　完整开源实现。作者参与维护的 GPL R 包提供 WBSIP.cov；本次核验函数文档与包来源，未重跑仿真。[审计入口](https://github.com/HaotianXu/changepoints) · [arXiv 1712.09912](https://arxiv.org/abs/1712.09912) · [原文 PDF，46 页](https://arxiv.org/pdf/1712.09912)",
+      "report_entry_url": "/papers/reports/2026-12-02/#paper-24c4157fffef1f22",
+      "paper_url": "/papers/items/24c4157fffef1f22/",
+      "paper_report_url": "/papers/items/24c4157fffef1f22/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/1712.09912",
+        "https://arxiv.org/abs/1712.09912",
+        "https://doi.org/10.3150/20-bej1249",
+        "https://github.com/HaotianXu/changepoints"
+      ],
+      "github": [
+        "https://github.com/HaotianXu/changepoints"
+      ],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1712.09912"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/24c4157fffef1f22/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "8da277595993aa26",
+      "date": "2026-12-02",
+      "title": "Massive MIMO Channel Prediction Via Meta-Learning and Deep Denoising: Is a Small Dataset Enough?",
+      "sheet": "每日论文推荐",
+      "row": 750,
+      "fields": {
+        "日期": "2026-12-02",
+        "标题": "Massive MIMO Channel Prediction Via Meta-Learning and Deep Denoising: Is a Small Dataset Enough?",
+        "内容": "Hwanjin Kim、Junil Choi、David J. Love。新环境只有少量带标签样本时，预测增益来自适配还是降噪？从历史信道样本预测后续信道，用 MAML 学习易于适配的参数，再用深度图像先验降低训练数据噪声。作者的仿真中，少样本微调可改善预测，低 SNR 时训练数据降噪还有额外收益。",
+        "契合方向": "跨环境少样本预测",
+        "推荐理由": "可在按时间隔离的支持集上做适配有无、降噪有无的双因素对照，并固定测试时距。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Wireless Communications，正式发表。出版方登记的卷页或文章号 9278-9290",
+        "发表年份": "2023",
+        "论文下载链接": "https://arxiv.org/pdf/2210.08770",
+        "检索来源": "https://arxiv.org/abs/2210.08770\nhttps://doi.org/10.1109/twc.2023.3269643",
+        "筛选备注": "目标域微调使用标签，评价要计入其取得时间及降噪开销。 原文第 7–10 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。作者论文与题名检索中未定位本文实现；GitHub API 曾限流，结论限于公开可检索范围。 https://github.com/search?q=%22Massive+MIMO+Channel+Prediction+Via+Meta-Learning+and+Deep+Denoising%3A+Is+a+Small+Dataset+Enough%3F%22+in%3Areadme&type=repositories",
+        "反馈匹配": "新环境只有少量带标签样本时，预测增益来自适配还是降噪？",
+        "反馈权重说明": "可在按时间隔离的支持集上做适配有无、降噪有无的双因素对照，并固定测试时距。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2210.08770",
+        "检索来源": "https://arxiv.org/abs/2210.08770"
+      },
+      "report_url": "/papers/reports/2026-12-02/",
+      "report_section": "## 4. Massive MIMO Channel Prediction Via Meta-Learning and Deep Denoising: Is a Small Dataset Enough?\n\nHwanjin Kim、Junil Choi、David J. Love · 2023 · IEEE Transactions on Wireless Communications。正式发表。出版方登记的卷页或文章号 9278-9290。[发表证据](https://doi.org/10.1109/twc.2023.3269643)\n\n**跨环境少样本预测**　新环境只有少量带标签样本时，预测增益来自适配还是降噪？从历史信道样本预测后续信道，用 MAML 学习易于适配的参数，再用深度图像先验降低训练数据噪声。\n\n**原文结果**　作者的仿真中，少样本微调可改善预测，低 SNR 时训练数据降噪还有额外收益。（第 7–10 页）\n\n**局限与迁移判断**　目标域微调使用标签，评价要计入其取得时间及降噪开销。可在按时间隔离的支持集上做适配有无、降噪有无的双因素对照，并固定测试时距。\n\n**代码**　未发现公开代码。作者论文与题名检索中未定位本文实现；GitHub API 曾限流，结论限于公开可检索范围。[审计入口](https://github.com/search?q=%22Massive+MIMO+Channel+Prediction+Via+Meta-Learning+and+Deep+Denoising%3A+Is+a+Small+Dataset+Enough%3F%22+in%3Areadme&type=repositories) · [arXiv 2210.08770](https://arxiv.org/abs/2210.08770) · [原文 PDF，11 页](https://arxiv.org/pdf/2210.08770)",
+      "report_entry_url": "/papers/reports/2026-12-02/#paper-8da277595993aa26",
+      "paper_url": "/papers/items/8da277595993aa26/",
+      "paper_report_url": "/papers/items/8da277595993aa26/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2210.08770",
+        "https://arxiv.org/abs/2210.08770",
+        "https://doi.org/10.1109/twc.2023.3269643",
+        "https://github.com/search?q=%22Massive+MIMO+Channel+Prediction+Via+Meta-Learning+and+Deep+Denoising%3A+Is+a+Small+Dataset+Enough%3F%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2210.08770"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/8da277595993aa26/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "b769a9343894cd52",
+      "date": "2026-12-02",
+      "title": "Impact of General Channel Aging Conditions on the Downlink Performance of Massive MIMO",
+      "sheet": "每日论文推荐",
+      "row": 749,
+      "fields": {
+        "日期": "2026-12-02",
+        "标题": "Impact of General Channel Aging Conditions on the Downlink Performance of Massive MIMO",
+        "内容": "Anastasios K. Papazafeiropoulos。速度相同，振荡器相位漂移会怎样改变下行速率？从上行训练获得的 CSI 出发，联合建模多普勒相关性和本振相位噪声，推导 MRT 和 RZF 预编码的下行 SINR 确定性等价。图 5 的参数范围内，多普勒对可达速率的影响大于相位噪声；随时延变化的 CSI 仍须结合预编码器评价。",
+        "契合方向": "信道老化与相位参考",
+        "推荐理由": "作为理论参考，按预测时距交叉扫描移动速度与公共相位噪声，并固定预编码与功率。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Vehicular Technology，正式发表。出版方登记的卷页或文章号 1428-1442",
+        "发表年份": "2017",
+        "论文下载链接": "https://arxiv.org/pdf/1605.07661",
+        "检索来源": "https://arxiv.org/abs/1605.07661\nhttps://doi.org/10.1109/tvt.2016.2570742",
+        "筛选备注": "大系统分析和指定振荡器模型限制了数值结论的适用范围。 原文第 3、8–10 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。作者论文与题名检索中未定位本文实现。 https://github.com/search?q=%22Impact+of+General+Channel+Aging+Conditions+on+the+Downlink+Performance+of+Massive+MIMO%22+in%3Areadme&type=repositories",
+        "反馈匹配": "速度相同，振荡器相位漂移会怎样改变下行速率？",
+        "反馈权重说明": "作为理论参考，按预测时距交叉扫描移动速度与公共相位噪声，并固定预编码与功率。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1605.07661",
+        "检索来源": "https://arxiv.org/abs/1605.07661"
+      },
+      "report_url": "/papers/reports/2026-12-02/",
+      "report_section": "## 3. Impact of General Channel Aging Conditions on the Downlink Performance of Massive MIMO\n\nAnastasios K. Papazafeiropoulos · 2017 · IEEE Transactions on Vehicular Technology。正式发表。出版方登记的卷页或文章号 1428-1442。[发表证据](https://doi.org/10.1109/tvt.2016.2570742)\n\n**信道老化与相位参考**　速度相同，振荡器相位漂移会怎样改变下行速率？从上行训练获得的 CSI 出发，联合建模多普勒相关性和本振相位噪声，推导 MRT 和 RZF 预编码的下行 SINR 确定性等价。\n\n**原文结果**　图 5 的参数范围内，多普勒对可达速率的影响大于相位噪声；随时延变化的 CSI 仍须结合预编码器评价。（第 3、8–10 页）\n\n**局限与迁移判断**　大系统分析和指定振荡器模型限制了数值结论的适用范围。作为理论参考，按预测时距交叉扫描移动速度与公共相位噪声，并固定预编码与功率。\n\n**代码**　未发现公开代码。作者论文与题名检索中未定位本文实现。[审计入口](https://github.com/search?q=%22Impact+of+General+Channel+Aging+Conditions+on+the+Downlink+Performance+of+Massive+MIMO%22+in%3Areadme&type=repositories) · [arXiv 1605.07661](https://arxiv.org/abs/1605.07661) · [原文 PDF，15 页](https://arxiv.org/pdf/1605.07661)",
+      "report_entry_url": "/papers/reports/2026-12-02/#paper-b769a9343894cd52",
+      "paper_url": "/papers/items/b769a9343894cd52/",
+      "paper_report_url": "/papers/items/b769a9343894cd52/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/1605.07661",
+        "https://arxiv.org/abs/1605.07661",
+        "https://doi.org/10.1109/tvt.2016.2570742",
+        "https://github.com/search?q=%22Impact+of+General+Channel+Aging+Conditions+on+the+Downlink+Performance+of+Massive+MIMO%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1605.07661"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/b769a9343894cd52/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "d7ab918dc9bb1493",
+      "date": "2026-12-02",
+      "title": "Channel Estimation using 5G Sounding Reference Signals: A Delay-Doppler Domain Approach",
+      "sheet": "每日论文推荐",
+      "row": 748,
+      "fields": {
+        "日期": "2026-12-02",
+        "标题": "Channel Estimation using 5G Sounding Reference Signals: A Delay-Doppler Domain Approach",
+        "内容": "Danilo Lelin Li、Ramtin Rabiee、Arman Farhang。末次导频之后，接收机靠哪些观测维持估计？用两时隙的 5G SRS 估计时延与多普勒，在无新导频的符号上外推；另设逐符号均衡和数据判决反馈以更新信道。仿真中初始两个含 SRS 的时隙支持随后超过 25 个 OFDM 符号的数据检测；图 6 逐符号给出 30 dB 下的估计误差。",
+        "契合方向": "稀疏探测与判决反馈",
+        "推荐理由": "适合改造成两条基线：固定末次 SRS 后纯外推，或逐符号获得相同的接收数据并反馈。两条曲线各自报告 NMSE 和 BER。",
+        "顶刊顶会/机构依据": "ICC 2026 - IEEE International Conference on Communications，正式发表。出版方登记的卷页或文章号 1-7",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2601.19784",
+        "检索来源": "https://arxiv.org/abs/2601.19784\nhttps://doi.org/10.1109/icc59461.2026.11588272",
+        "筛选备注": "反馈分支读取了后续接收数据，部署时存在判决误差传播。 原文第 1、6–7 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。作者论文与题名检索中未定位本文实现；GitHub API 曾限流，结论限于公开可检索范围。 https://github.com/search?q=%22Channel+Estimation+using+5G+Sounding+Reference+Signals%3A+A+Delay-Doppler+Domain+Approach%22+in%3Areadme&type=repositories",
+        "反馈匹配": "末次导频之后，接收机靠哪些观测维持估计？",
+        "反馈权重说明": "适合改造成两条基线：固定末次 SRS 后纯外推，或逐符号获得相同的接收数据并反馈。两条曲线各自报告 NMSE 和 BER。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2601.19784",
+        "检索来源": "https://arxiv.org/abs/2601.19784"
+      },
+      "report_url": "/papers/reports/2026-12-02/",
+      "report_section": "## 2. Channel Estimation using 5G Sounding Reference Signals: A Delay-Doppler Domain Approach\n\nDanilo Lelin Li、Ramtin Rabiee、Arman Farhang · 2026 · ICC 2026 - IEEE International Conference on Communications。正式发表。出版方登记的卷页或文章号 1-7。[发表证据](https://doi.org/10.1109/icc59461.2026.11588272)\n\n**稀疏探测与判决反馈**　末次导频之后，接收机靠哪些观测维持估计？用两时隙的 5G SRS 估计时延与多普勒，在无新导频的符号上外推；另设逐符号均衡和数据判决反馈以更新信道。\n\n**原文结果**　仿真中初始两个含 SRS 的时隙支持随后超过 25 个 OFDM 符号的数据检测；图 6 逐符号给出 30 dB 下的估计误差。（第 1、6–7 页）\n\n**局限与迁移判断**　反馈分支读取了后续接收数据，部署时存在判决误差传播。适合改造成两条基线：固定末次 SRS 后纯外推，或逐符号获得相同的接收数据并反馈。两条曲线各自报告 NMSE 和 BER。\n\n**代码**　未发现公开代码。作者论文与题名检索中未定位本文实现；GitHub API 曾限流，结论限于公开可检索范围。[审计入口](https://github.com/search?q=%22Channel+Estimation+using+5G+Sounding+Reference+Signals%3A+A+Delay-Doppler+Domain+Approach%22+in%3Areadme&type=repositories) · [arXiv 2601.19784](https://arxiv.org/abs/2601.19784) · [原文 PDF，7 页](https://arxiv.org/pdf/2601.19784)",
+      "report_entry_url": "/papers/reports/2026-12-02/#paper-d7ab918dc9bb1493",
+      "paper_url": "/papers/items/d7ab918dc9bb1493/",
+      "paper_report_url": "/papers/items/d7ab918dc9bb1493/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2601.19784",
+        "https://arxiv.org/abs/2601.19784",
+        "https://doi.org/10.1109/icc59461.2026.11588272",
+        "https://github.com/search?q=%22Channel+Estimation+using+5G+Sounding+Reference+Signals%3A+A+Delay-Doppler+Domain+Approach%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2601.19784"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/d7ab918dc9bb1493/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "15c7bf3380a15926",
+      "date": "2026-12-02",
+      "title": "Analysis of the Local Quasi-Stationarity of Measured Dual-Polarized MIMO Channels",
+      "sheet": "每日论文推荐",
+      "row": 747,
+      "fields": {
+        "日期": "2026-12-02",
+        "标题": "Analysis of the Local Quasi-Stationarity of Measured Dual-Polarized MIMO Channels",
+        "内容": "Adrian Ispas、Christian Schneider、Gerd Ascheid、Reiner Thomä。旧协方差沿轨迹能复用多远？作者在 2.53 GHz 城市宏小区双极化测量中，用沿途另一位置的统计量做估计和波束形成，按可容忍的 MSE 或 SNR 损失定义局部准平稳距离。部分设置下平均可复用数米；极化、阵元间距及所选损失都会改变距离。同一阈值在不同性能度量下得到的区域也不同。",
+        "契合方向": "实测信道的局部准平稳性",
+        "推荐理由": "可作刷新策略评价基线。对同一测试帧配对替换旧图与新图，测量错配代价，再决定哪些几何距离值得刷新。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Vehicular Technology，正式发表。出版方登记的卷页或文章号 3481-3493",
+        "发表年份": "2015",
+        "论文下载链接": "https://arxiv.org/pdf/1401.1138",
+        "检索来源": "https://arxiv.org/abs/1401.1138\nhttps://doi.org/10.1109/tvt.2014.2358942",
+        "筛选备注": "距离依赖测量几何、算法和容忍阈值。 原文第 21–29 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。作者论文与题名检索中未定位本文实现。 https://github.com/search?q=%22Analysis+of+the+Local+Quasi-Stationarity+of+Measured+Dual-Polarized+MIMO+Channels%22+in%3Areadme&type=repositories",
+        "反馈匹配": "旧协方差沿轨迹能复用多远？",
+        "反馈权重说明": "可作刷新策略评价基线。对同一测试帧配对替换旧图与新图，测量错配代价，再决定哪些几何距离值得刷新。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1401.1138",
+        "检索来源": "https://arxiv.org/abs/1401.1138"
+      },
+      "report_url": "/papers/reports/2026-12-02/",
+      "report_section": "## 1. Analysis of the Local Quasi-Stationarity of Measured Dual-Polarized MIMO Channels\n\nAdrian Ispas、Christian Schneider、Gerd Ascheid、Reiner Thomä · 2015 · IEEE Transactions on Vehicular Technology。正式发表。出版方登记的卷页或文章号 3481-3493。[发表证据](https://doi.org/10.1109/tvt.2014.2358942)\n\n**实测信道的局部准平稳性**　旧协方差沿轨迹能复用多远？作者在 2.53 GHz 城市宏小区双极化测量中，用沿途另一位置的统计量做估计和波束形成，按可容忍的 MSE 或 SNR 损失定义局部准平稳距离。\n\n**原文结果**　部分设置下平均可复用数米；极化、阵元间距及所选损失都会改变距离。同一阈值在不同性能度量下得到的区域也不同。（第 21–29 页）\n\n**局限与迁移判断**　距离依赖测量几何、算法和容忍阈值。可作刷新策略评价基线。对同一测试帧配对替换旧图与新图，测量错配代价，再决定哪些几何距离值得刷新。\n\n**代码**　未发现公开代码。作者论文与题名检索中未定位本文实现。[审计入口](https://github.com/search?q=%22Analysis+of+the+Local+Quasi-Stationarity+of+Measured+Dual-Polarized+MIMO+Channels%22+in%3Areadme&type=repositories) · [arXiv 1401.1138](https://arxiv.org/abs/1401.1138) · [原文 PDF，32 页](https://arxiv.org/pdf/1401.1138)",
+      "report_entry_url": "/papers/reports/2026-12-02/#paper-15c7bf3380a15926",
+      "paper_url": "/papers/items/15c7bf3380a15926/",
+      "paper_report_url": "/papers/items/15c7bf3380a15926/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/1401.1138",
+        "https://arxiv.org/abs/1401.1138",
+        "https://doi.org/10.1109/tvt.2014.2358942",
+        "https://github.com/search?q=%22Analysis+of+the+Local+Quasi-Stationarity+of+Measured+Dual-Polarized+MIMO+Channels%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1401.1138"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/15c7bf3380a15926/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
     {
       "id": "15606ca2dbfe2bd0",
       "date": "2026-12-01",
@@ -50832,6 +51359,17 @@
   ],
   "reports": [
     {
+      "date": "2026-12-02",
+      "url": "/papers/reports/2026-12-02/",
+      "source_file": "2026-12-02_每日前沿论文推荐.md",
+      "slug": "2026-12-02",
+      "covered_dates": [
+        "2026-12-02"
+      ],
+      "title": "12_2前沿论文推荐",
+      "download": "/assets/papers/reports/2026-12-02.md"
+    },
+    {
       "date": "2026-12-01",
       "url": "/papers/reports/2026-12-01/",
       "source_file": "2026-12-01_每日前沿论文推荐.md",
@@ -62002,9 +62540,9 @@
   "pdf_mode": "links_only",
   "workbook_table": {
     "url": "/papers/table/",
-    "source_sha256": "3f20592f5fdafd467edacab0cabdd8952dda15238c8dc2e55c73f33639eb55ee",
+    "source_sha256": "17ea4a437e837e7e745e640b0ecfca348f366c9c703863effbc41a519742dec6",
     "sheet": "每日论文推荐",
-    "row_count": 745,
+    "row_count": 755,
     "headers": [
       "日期",
       "标题",
