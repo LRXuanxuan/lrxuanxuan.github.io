@@ -55,7 +55,12 @@
       .replace(/&(amp|lt|gt|quot|apos|nbsp);/giu, (_, key) => replacements[key.toLowerCase()])
       .replace(/<(?:br\s*\/?|\/?p)>/giu, '\n')
       .replace(/<pct>/giu, '%')
-      .replace(/<\/?(?:i|b|u|s|color|size|link|sprite|font|alpha)(?:=[^<>]*|\s+[^<>]*)?>/giu, '')
+      .replace(/<sprite\s+name\s*=\s*["']?([\w.-]+)["']?\s*\/?>/giu, (_, id) => {
+        const label = records?.get('elements.' + id + '#label:1')?.[language];
+        if (!label) return '';
+        return language === 'en' ? '[' + label + ']' : '〔' + label + '〕';
+      })
+      .replace(/<\/?(?:i|b|u|s|color|size|link|sprite|font|alpha|align|voffset|smallcaps|mspace|uppercase)(?:=[^<>]*|\s+[^<>]*)?>/giu, '')
       .replace(/@(class|p)\|([^@\n]{1,250})@/giu, (_, token, alternatives) => {
         const choices = alternatives.split(',');
         if (token.toLowerCase() === 'class' && classIndex != null && choices[classIndex]) return choices[classIndex];
