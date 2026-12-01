@@ -5462,5 +5462,85 @@
   "full": true,
   "public": true,
   "label": "阅读全文翻译"
+ },
+ "15c7bf3380a15926": {
+  "url": "/papers/translations/2026-12-02-8c31d858d986bba2426ce01e/",
+  "title": "实测双极化 MIMO 信道的局部准平稳性分析｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 32 页全节；编号公式 31 式；表格 78 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "d7ab918dc9bb1493": {
+  "url": "/papers/translations/2026-12-02-3811d0664d43e828c3b89d89/",
+  "title": "基于 5G 探测参考信号的信道估计：时延–多普勒域方法｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 7 页全节；编号公式 32 式；无表格；参考文献英文原条目；许可：https://creativecommons.org/licenses/by/4.0/（署名 4.0）；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "b769a9343894cd52": {
+  "url": "/papers/translations/2026-12-02-20487e7c1d41e746094b0484/",
+  "title": "一般信道老化条件对大规模 MIMO 下行性能的影响｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 15 页全节；编号公式 73 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "8da277595993aa26": {
+  "url": "/papers/translations/2026-12-02-7452d881e92b189e4577ebf1/",
+  "title": "基于元学习与深度去噪的大规模 MIMO 信道预测：小数据集是否足够？｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 11 页全节；编号公式 24 式；表格 17 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "24c4157fffef1f22": {
+  "url": "/papers/translations/2026-12-02-a649711270ce62f49f3f2a4a/",
+  "title": "高维协方差变点的最优定位｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 46 页全节；编号公式 57 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "7e5b1516d1b0be71": {
+  "url": "/papers/translations/2026-12-02-9d49bc697d7d93bf74370727/",
+  "title": "空间相关 Rayleigh 衰落信道下大规模 MIMO 传输的导频复用｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 14 页全节；编号公式 82 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "2687e71c193ab3db": {
+  "url": "/papers/translations/2026-12-02-9d98ec4ec42cc586ba3bfb0e/",
+  "title": "空间相关 Rician 衰落信道下的大规模 MIMO｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 17 页全节；编号公式 112 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "3aa86156d7538588": {
+  "url": "/papers/translations/2026-12-02-29bf4c05fb70fc60e4bdc821/",
+  "title": "信道估计：最优性能与导频序列的统一视角｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 14 页全节；编号公式 38 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "adf68915feb35c43": {
+  "url": "/papers/translations/2026-12-02-557e3e2091219dc5469089dd/",
+  "title": "FDD 大规模 MIMO 信道外推：理论分析与数值验证｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 8 页全节；编号公式 8 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "6cac6eabff1573dc": {
+  "url": "/papers/translations/2026-12-02-769309d4f806b7d8d8305a38/",
+  "title": "近场与远场频域信道外推的统一泛化｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 14 页全节；编号公式 30 式；表格 10 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
  }
 }

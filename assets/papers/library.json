@@ -180,7 +180,13 @@
       "report_entry_url": "/papers/reports/2026-12-02/#paper-6cac6eabff1573dc",
       "paper_url": "/papers/items/6cac6eabff1573dc/",
       "paper_report_url": "/papers/items/6cac6eabff1573dc/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-02-769309d4f806b7d8d8305a38/#paper-6cac6eabff1573dc",
+          "scope": "全文中文译文",
+          "title": "Unified Generalization for Frequency-Domain Channel Extrapolation Across Near-Field and Far-Field Scenarios"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2606.28885",
         "https://arxiv.org/abs/2606.28885",
@@ -193,10 +199,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/6cac6eabff1573dc/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-02-769309d4f806b7d8d8305a38/#paper-6cac6eabff1573dc",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "adf68915feb35c43",
@@ -232,7 +238,13 @@
       "report_entry_url": "/papers/reports/2026-12-02/#paper-adf68915feb35c43",
       "paper_url": "/papers/items/adf68915feb35c43/",
       "paper_report_url": "/papers/items/adf68915feb35c43/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-02-557e3e2091219dc5469089dd/#paper-adf68915feb35c43",
+          "scope": "全文中文译文",
+          "title": "Channel Extrapolation in FDD Massive MIMO: Theoretical Analysis and Numerical Validation"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1902.06844",
         "https://arxiv.org/abs/1902.06844",
@@ -245,10 +257,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/adf68915feb35c43/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-02-557e3e2091219dc5469089dd/#paper-adf68915feb35c43",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "3aa86156d7538588",
@@ -284,7 +296,13 @@
       "report_entry_url": "/papers/reports/2026-12-02/#paper-3aa86156d7538588",
       "paper_url": "/papers/items/3aa86156d7538588/",
       "paper_report_url": "/papers/items/3aa86156d7538588/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-02-29bf4c05fb70fc60e4bdc821/#paper-3aa86156d7538588",
+          "scope": "全文中文译文",
+          "title": "Channel estimation: unified view of optimal performance and pilot sequences"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2002.04481",
         "https://arxiv.org/abs/2002.04481",
@@ -297,10 +315,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/3aa86156d7538588/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-02-29bf4c05fb70fc60e4bdc821/#paper-3aa86156d7538588",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "2687e71c193ab3db",
@@ -337,7 +355,13 @@
       "report_entry_url": "/papers/reports/2026-12-02/#paper-2687e71c193ab3db",
       "paper_url": "/papers/items/2687e71c193ab3db/",
       "paper_report_url": "/papers/items/2687e71c193ab3db/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-02-9d98ec4ec42cc586ba3bfb0e/#paper-2687e71c193ab3db",
+          "scope": "全文中文译文",
+          "title": "Massive MIMO with Spatially Correlated Rician Fading Channels"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1805.07972",
         "https://arxiv.org/abs/1805.07972",
@@ -352,10 +376,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/2687e71c193ab3db/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-02-9d98ec4ec42cc586ba3bfb0e/#paper-2687e71c193ab3db",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "7e5b1516d1b0be71",
@@ -391,7 +415,13 @@
       "report_entry_url": "/papers/reports/2026-12-02/#paper-7e5b1516d1b0be71",
       "paper_url": "/papers/items/7e5b1516d1b0be71/",
       "paper_report_url": "/papers/items/7e5b1516d1b0be71/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-02-9d49bc697d7d93bf74370727/#paper-7e5b1516d1b0be71",
+          "scope": "全文中文译文",
+          "title": "Pilot Reuse for Massive MIMO Transmission over Spatially Correlated Rayleigh Fading Channels"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1502.05433",
         "https://arxiv.org/abs/1502.05433",
@@ -404,10 +434,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/7e5b1516d1b0be71/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-02-9d49bc697d7d93bf74370727/#paper-7e5b1516d1b0be71",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "24c4157fffef1f22",
@@ -444,7 +474,13 @@
       "report_entry_url": "/papers/reports/2026-12-02/#paper-24c4157fffef1f22",
       "paper_url": "/papers/items/24c4157fffef1f22/",
       "paper_report_url": "/papers/items/24c4157fffef1f22/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-02-a649711270ce62f49f3f2a4a/#paper-24c4157fffef1f22",
+          "scope": "全文中文译文",
+          "title": "Optimal Covariance Change Point Localization in High Dimension"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1712.09912",
         "https://arxiv.org/abs/1712.09912",
@@ -459,10 +495,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/24c4157fffef1f22/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-02-a649711270ce62f49f3f2a4a/#paper-24c4157fffef1f22",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "8da277595993aa26",
@@ -498,7 +534,13 @@
       "report_entry_url": "/papers/reports/2026-12-02/#paper-8da277595993aa26",
       "paper_url": "/papers/items/8da277595993aa26/",
       "paper_report_url": "/papers/items/8da277595993aa26/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-02-7452d881e92b189e4577ebf1/#paper-8da277595993aa26",
+          "scope": "全文中文译文",
+          "title": "Massive MIMO Channel Prediction Via Meta-Learning and Deep Denoising: Is a Small Dataset Enough?"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2210.08770",
         "https://arxiv.org/abs/2210.08770",
@@ -511,10 +553,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/8da277595993aa26/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-02-7452d881e92b189e4577ebf1/#paper-8da277595993aa26",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "b769a9343894cd52",
@@ -550,7 +592,13 @@
       "report_entry_url": "/papers/reports/2026-12-02/#paper-b769a9343894cd52",
       "paper_url": "/papers/items/b769a9343894cd52/",
       "paper_report_url": "/papers/items/b769a9343894cd52/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-02-20487e7c1d41e746094b0484/#paper-b769a9343894cd52",
+          "scope": "全文中文译文",
+          "title": "Impact of General Channel Aging Conditions on the Downlink Performance of Massive MIMO"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1605.07661",
         "https://arxiv.org/abs/1605.07661",
@@ -563,10 +611,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/b769a9343894cd52/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-02-20487e7c1d41e746094b0484/#paper-b769a9343894cd52",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "d7ab918dc9bb1493",
@@ -660,7 +708,13 @@
       "report_entry_url": "/papers/reports/2026-12-02/#paper-15c7bf3380a15926",
       "paper_url": "/papers/items/15c7bf3380a15926/",
       "paper_report_url": "/papers/items/15c7bf3380a15926/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-02-8c31d858d986bba2426ce01e/#paper-15c7bf3380a15926",
+          "scope": "全文中文译文",
+          "title": "Analysis of the Local Quasi-Stationarity of Measured Dual-Polarized MIMO Channels"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1401.1138",
         "https://arxiv.org/abs/1401.1138",
@@ -673,10 +727,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/15c7bf3380a15926/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-02-8c31d858d986bba2426ce01e/#paper-15c7bf3380a15926",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "15606ca2dbfe2bd0",
@@ -52381,6 +52435,105 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-02",
+      "url": "/papers/translations/2026-12-02-a649711270ce62f49f3f2a4a/",
+      "slug": "2026-12-02-a649711270ce62f49f3f2a4a",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Optimal Covariance Change Point Localization in High Dimension",
+      "paper_id": "1712.09912",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-02-a649711270ce62f49f3f2a4a.md"
+    },
+    {
+      "date": "2026-12-02",
+      "url": "/papers/translations/2026-12-02-9d98ec4ec42cc586ba3bfb0e/",
+      "slug": "2026-12-02-9d98ec4ec42cc586ba3bfb0e",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Massive MIMO with Spatially Correlated Rician Fading Channels",
+      "paper_id": "1805.07972",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-02-9d98ec4ec42cc586ba3bfb0e.md"
+    },
+    {
+      "date": "2026-12-02",
+      "url": "/papers/translations/2026-12-02-9d49bc697d7d93bf74370727/",
+      "slug": "2026-12-02-9d49bc697d7d93bf74370727",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Pilot Reuse for Massive MIMO Transmission over Spatially Correlated Rayleigh Fading Channels",
+      "paper_id": "1502.05433",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-02-9d49bc697d7d93bf74370727.md"
+    },
+    {
+      "date": "2026-12-02",
+      "url": "/papers/translations/2026-12-02-8c31d858d986bba2426ce01e/",
+      "slug": "2026-12-02-8c31d858d986bba2426ce01e",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Analysis of the Local Quasi-Stationarity of Measured Dual-Polarized MIMO Channels",
+      "paper_id": "1401.1138",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-02-8c31d858d986bba2426ce01e.md"
+    },
+    {
+      "date": "2026-12-02",
+      "url": "/papers/translations/2026-12-02-769309d4f806b7d8d8305a38/",
+      "slug": "2026-12-02-769309d4f806b7d8d8305a38",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Unified Generalization for Frequency-Domain Channel Extrapolation Across Near-Field and Far-Field Scenarios",
+      "paper_id": "2606.28885",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-02-769309d4f806b7d8d8305a38.md"
+    },
+    {
+      "date": "2026-12-02",
+      "url": "/papers/translations/2026-12-02-7452d881e92b189e4577ebf1/",
+      "slug": "2026-12-02-7452d881e92b189e4577ebf1",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Massive MIMO Channel Prediction Via Meta-Learning and Deep Denoising: Is a Small Dataset Enough?",
+      "paper_id": "2210.08770",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-02-7452d881e92b189e4577ebf1.md"
+    },
+    {
+      "date": "2026-12-02",
+      "url": "/papers/translations/2026-12-02-557e3e2091219dc5469089dd/",
+      "slug": "2026-12-02-557e3e2091219dc5469089dd",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Channel Extrapolation in FDD Massive MIMO: Theoretical Analysis and Numerical Validation",
+      "paper_id": "1902.06844",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-02-557e3e2091219dc5469089dd.md"
+    },
+    {
+      "date": "2026-12-02",
+      "url": "/papers/translations/2026-12-02-29bf4c05fb70fc60e4bdc821/",
+      "slug": "2026-12-02-29bf4c05fb70fc60e4bdc821",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Channel estimation: unified view of optimal performance and pilot sequences",
+      "paper_id": "2002.04481",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-02-29bf4c05fb70fc60e4bdc821.md"
+    },
+    {
+      "date": "2026-12-02",
+      "url": "/papers/translations/2026-12-02-20487e7c1d41e746094b0484/",
+      "slug": "2026-12-02-20487e7c1d41e746094b0484",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Impact of General Channel Aging Conditions on the Downlink Performance of Massive MIMO",
+      "paper_id": "1605.07661",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-02-20487e7c1d41e746094b0484.md"
+    },
     {
       "date": "2026-12-02",
       "url": "/papers/translations/2026-12-02-3811d0664d43e828c3b89d89/",
