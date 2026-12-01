@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="在线查阅《憎恶之影》的中英对照游戏文本，支持原文检索、角色索引与结局索引。">
+  <meta name="description" content="查阅《憎恶之影》中英对照原文，按地图、人物、物件、事件和结局阅读，追踪角色支线与物件变化。">
   <meta name="theme-color" content="#1c2420">
   <title>憎恶之影 · 异闻档案馆</title>
   <link rel="icon" href="./assets/favicon.png">
@@ -13,7 +13,9 @@
   <script defer src="./endings-index.js?v=7"></script>
   <script defer src="./local-corpus.js?v=7"></script>
   <script defer src="./hosted/hosted-corpus.js?v=8"></script>
-  <script defer src="./app.js?v=8"></script>
+  <link rel="stylesheet" href="./browse/entry.css?v=10">
+  <script defer src="./browse/entry.js?v=10" data-page="shadows"></script>
+  <script defer src="./app.js?v=10"></script>
 </head>
 <body>
   <a class="skip" href="#reader">跳到正文</a>
@@ -169,8 +171,8 @@
   <dialog id="about" class="about" aria-labelledby="about-title">
     <form method="dialog"><button class="quiet close" type="submit" aria-label="关闭资料说明">×</button></form>
     <h2 id="about-title">资料说明</h2>
-    <p>正文按导入文件逐条显示，保留换行、词形和占位符。中文来自所选社区汉化。场景覆盖文本有时只提供中文。</p>
-    <p>角色按敌方、友方、NPC 和其他角色分列。关联原文按已核对的本机字段显示，关键词提及单独查看。带场景字段的正文可在索引中筛选。同一文本对可以出现在多个来源，计数按各文件分别统计。</p>
+    <p>默认从在线馆藏读取正文，中文采用社区汉化。也可以在「正文来源」选择本机词典。少数场景补译只有中文。</p>
+    <p>在地点目录展开街道可找到店铺。人物页可查任务、对话、旁白与结局。物件页可以对照剧情推进前后的名称、说明与效果。游戏中的动态词形在正文中展开，原始字串也可查阅。</p>
     <p id="about-files" hidden></p>
     <ul>
       <li><a href="https://store.steampowered.com/app/1939160/Shadows_Over_Loathing/" target="_blank" rel="noopener noreferrer">《憎恶之影》Steam 商店</a></li>

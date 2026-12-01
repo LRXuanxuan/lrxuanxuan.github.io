@@ -1,5 +1,6 @@
 (() => {
   'use strict';
+  if (window.ARCHIVE_STORY_ACTIVE) return;
 
   const profiles = {
     west: { zh: '憎恶之西', en: 'West of Loathing',
@@ -75,6 +76,7 @@
     link.href = '?game=' + encodeURIComponent(id);
     link.addEventListener('click', (event) => {
       if (event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      if (id !== 'sea') return;
       event.preventDefault();
       if (id !== active) history.pushState(null, '', link.href);
       activate(id);

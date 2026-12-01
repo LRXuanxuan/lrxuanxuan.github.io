@@ -1,5 +1,6 @@
 (() => {
   'use strict';
+  if (window.ARCHIVE_STORY_ACTIVE) return;
 
   const byId = new Map([
     ...(window.GAME_LIBRARY_INDEX || []),

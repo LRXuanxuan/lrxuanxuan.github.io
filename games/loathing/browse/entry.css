@@ -1,0 +1,27 @@
+.browse-reader { width: min(100%, 1520px); margin: 0 auto; padding: .8rem clamp(.75rem, 2.5vw, 2rem) 2rem; }
+.browse-bar { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; margin: .4rem 0 1rem; padding-bottom: .7rem; border-bottom: 1px solid var(--rule); }
+.browse-bar h1 { margin: 0; font: 700 1.7rem/1.3 var(--serif); }
+.browse-bar h1 small { display: inline-block; margin-left: .7rem; color: var(--muted); font: italic .96rem/1.4 Georgia,serif; }
+.browse-actions { display: flex; flex-wrap: wrap; gap: .2rem 1rem; align-items: baseline; }
+.browse-actions a, .browse-actions summary { color: var(--gold); font-size: .88rem; cursor: pointer; }
+.browse-actions details { position: relative; }
+.browse-source-options { position: absolute; top: 100%; right: 0; z-index: 5; width: 12rem; padding: .6rem; border: 1px solid var(--rule); background: var(--panel); }
+.browse-source-options p { margin: .15rem .15rem .5rem; color: var(--muted); font-size: .82rem; }
+.browse-source-options button { display: block; min-height: 38px; width: 100%; color: var(--ink); background: var(--inset); border: 1px solid var(--rule); margin-top: .22rem; cursor: pointer; }
+.browse-status { margin: 1rem 0; color: var(--muted); }
+@media(max-width:650px) {
+ .browse-bar { row-gap: .1rem; padding-bottom: .2rem; }
+ .browse-bar h1 small { margin-left: .5rem; font-size: .8rem; }
+ .browse-actions a, .browse-actions summary { min-height: 44px; display: inline-flex; align-items: center; }
+ .browse-actions summary::before { content: '▾'; margin-right: .22rem; }
+ .browse-actions { position: relative; }
+ .browse-actions details { position: static; }
+ .browse-source-options { right: 0; left: auto; width: min(12rem,100%); }
+ .browse-source-options button { min-height: 44px; }
+}
+.lb-browser:is([data-game="sea"],[data-game="hours"]) .lb-categories { grid-template-columns: minmax(0,1fr); }
+@media (max-width:650px) {
+  body:has(.browse-reader) .game-nav { flex-wrap: nowrap; gap: .18rem; overflow-x: auto; padding-top: .15rem; }
+  body:has(.browse-reader) .game-nav a { flex: 0 0 auto; padding-inline: .25rem; white-space: nowrap; }
+}
+
