@@ -427,6 +427,7 @@
       const li = element('li', 'lb-row');
       const meta = element('div', 'lb-row-meta');
       meta.append(element('span', 'lb-kind', [...entry.kinds].map((id) => kinds[id]).join(' · ')));
+      if (!record.en || !record.zh) meta.append(element('span', '', record.en ? '仅有英文记录' : '仅有中文记录'));
       if (entry.source !== selected) {
         meta.append(button(name(entry.source), 'lb-row-source', () => navigate(entry.source)));
       }
