@@ -1,0 +1,180 @@
+/* Use the active Chirpy color scheme, including its system-preference mode. */
+:root {
+  --corner-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Noto Serif CJK SC", "Songti SC", "STSong", "SimSun", serif;
+  --corner-paper: var(--main-bg);
+  --corner-rail: var(--sidebar-bg);
+  --corner-ink: var(--heading-color);
+  --corner-text: var(--text-color);
+  --corner-muted: var(--text-muted-color);
+  --corner-rule: var(--main-border-color);
+  --corner-leaf: var(--link-color);
+  --corner-wash: var(--sidebar-hover-bg);
+  --corner-brass: var(--toc-highlight);
+  --corner-card: var(--card-bg);
+  --corner-shadow: var(--card-shadow);
+}
+
+@supports (color: light-dark(white, black)) {
+  :root {
+    --corner-paper: light-dark(#faf9f5, #171d1b);
+    --corner-rail: light-dark(#eeefe8, #1c2420);
+    --corner-ink: light-dark(#202e29, #ebece2);
+    --corner-text: light-dark(#313e37, #d4dbd1);
+    --corner-muted: light-dark(#59655a, #acb7ab);
+    --corner-rule: light-dark(#cbd0c4, #38443d);
+    --corner-leaf: light-dark(#285743, #a6ceaf);
+    --corner-wash: light-dark(#dce5d7, #2c3d33);
+    --corner-brass: light-dark(#886a31, #d4b376);
+    --corner-card: light-dark(#fffefa, #202923);
+    --corner-shadow: 0 0 0 1px var(--corner-rule);
+  }
+}
+
+body {
+  --main-bg: var(--corner-paper);
+  --main-border-color: var(--corner-rule);
+  --heading-color: var(--corner-ink);
+  --text-color: var(--corner-text);
+  --text-muted-color: var(--corner-muted);
+  --text-muted-highlight-color: var(--corner-text);
+  --label-color: var(--corner-muted);
+  --link-color: var(--corner-leaf);
+  --link-underline-color: var(--corner-rule);
+  --blockquote-border-color: var(--corner-brass);
+  --blockquote-text-color: var(--corner-muted);
+  --toc-highlight: var(--corner-leaf);
+  --card-bg: var(--corner-card);
+  --card-header-bg: var(--corner-rail);
+  --card-hover-bg: var(--corner-wash);
+  --card-shadow: var(--corner-shadow);
+  --button-bg: var(--corner-card);
+  --btn-border-color: var(--corner-rule);
+  --btn-backtotop-border-color: var(--corner-rule);
+  --post-list-text-color: var(--corner-text);
+  --tb-odd-bg: var(--corner-rail);
+  --tb-even-bg: var(--corner-card);
+  --tb-border-color: var(--corner-rule);
+  --tag-border: var(--corner-rule);
+  --search-tag-bg: var(--corner-rail);
+  --footnote-target-bg: var(--corner-wash);
+}
+
+#sidebar {
+  --sidebar-bg: var(--corner-rail);
+  --sidebar-border-color: var(--corner-rule);
+  --sidebar-hover-bg: var(--corner-wash);
+  --sidebar-active-color: var(--corner-leaf);
+  --sidebar-muted-color: var(--corner-muted);
+  --sidebar-btn-bg: var(--corner-rail);
+  --sidebar-btn-color: var(--corner-leaf);
+  --menu-bg: var(--corner-paper);
+  --menu-border-color: var(--corner-rule);
+  --menu-active-color: var(--corner-leaf);
+  --menu-highlight-bg: var(--corner-wash);
+  border-inline-end: 1px solid var(--corner-rule);
+  font-family: system-ui, sans-serif;
+}
+
+#sidebar .profile-wrapper {
+  padding-inline: 2rem;
+  margin-block: clamp(1.5rem, 5vh, 3.5rem) 1.35rem;
+}
+
+#sidebar #avatar {
+  width: 4.5rem;
+  height: 4.5rem;
+  box-shadow: 0 0 0 3px var(--corner-rail), 0 0 0 4px var(--corner-brass);
+}
+
+#sidebar .site-title {
+  color: var(--corner-ink);
+  font: 500 1.65rem/1.12 var(--corner-serif);
+  letter-spacing: -.035em;
+  margin-top: 1.25rem;
+}
+
+#sidebar .site-subtitle {
+  color: var(--corner-muted);
+  height: auto;
+  font-size: .875rem;
+  line-height: 1.7;
+}
+
+#sidebar nav > .nav {
+  border-block-start: 1px solid var(--corner-rule);
+  margin-inline: 1.2rem;
+  padding-block-start: 1rem;
+}
+
+#sidebar ul li.nav-item {
+  padding-inline: 0;
+  opacity: 1;
+}
+
+#sidebar ul li.nav-item a.nav-link {
+  min-height: 2.65rem;
+  padding-inline: .9rem;
+  border-radius: .25rem;
+  font-weight: 500;
+}
+
+#sidebar ul li.nav-item.active > a.nav-link {
+  box-shadow: inset 3px 0 var(--corner-leaf);
+  font-weight: 650;
+}
+
+#sidebar ul li.nav-item a.nav-link i {
+  margin-inline-end: .95rem;
+}
+
+#topbar-wrapper {
+  --topbar-bg: var(--corner-paper);
+  --topbar-text-color: var(--corner-ink);
+  --search-border-color: var(--corner-rule);
+  --search-icon-color: var(--corner-muted);
+  --input-focus-border-color: var(--corner-leaf);
+  border-block-end: 1px solid var(--corner-rule);
+}
+
+#topbar-title {
+  font: 600 1.125rem/1.3 var(--corner-serif);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+#topbar #search {
+  border-radius: .35rem;
+}
+
+#topbar #search:focus-within {
+  outline: 2px solid var(--corner-leaf);
+  outline-offset: 2px;
+}
+
+:is(#sidebar, #topbar, main) :is(a, button, summary):focus-visible {
+  outline: 2px solid var(--corner-leaf);
+  outline-offset: 3px;
+}
+
+main > article > header > h1,
+main > article > .content > :is(h2, h3) {
+  font-family: var(--corner-serif);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+main > article > .content > :is(p, ul, ol, blockquote) {
+  line-height: 1.9;
+}
+
+/* The reader fills the selected control with the active link color. */
+main .stapledon-language-switch button[aria-pressed="true"] {
+  color: var(--corner-paper);
+}
+
+@media (max-width: 849px) {
+  #sidebar .profile-wrapper { margin-block: 1.75rem 1.1rem; }
+  #sidebar ul li.nav-item a.nav-link { min-height: 2.75rem; }
+  #sidebar-trigger, #search-trigger { min-width: 2.75rem; min-height: 2.75rem; }
+}

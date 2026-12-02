@@ -2,15 +2,19 @@
 layout: default
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v=20261110-poetry-lines">
+<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v=20261202-corner">
 <link rel="stylesheet" href="{{ '/assets/css/sign-aspects.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/sign-votes.css' | relative_url }}">
 
 <div class="rc-home">
   <section class="rc-hero" aria-labelledby="rc-home-title">
-    <p class="rc-eyebrow">WELCOME TO MY LITTLE CORNER</p>
-    <h1 id="rc-home-title">{{ site.title }}</h1>
-    <p class="rc-tagline">{{ site.tagline }}</p>
+    <header class="rc-cover">
+      <div class="rc-cover-copy">
+        <h1 id="rc-home-title">{{ site.title | escape }}</h1>
+        <p class="rc-tagline">{{ site.tagline | escape }}</p>
+      </div>
+      <img class="rc-cover-art" src="{{ '/assets/img/corner-observatory.svg' | relative_url }}" width="460" height="292" alt="">
+    </header>
     {% assign sign = site.data.daily_sign %}
     <section class="rc-daily-sign" data-date="{{ sign.date | escape }}" data-sign-id="{{ sign.id | escape }}" data-book="{{ sign.book | escape }}" data-author="{{ sign.author | escape }}" data-chapter="{{ sign.chapter | escape }}" data-reader-link="{{ sign.readerLink | escape }}" data-pool="{{ '/assets/data/quote-pool.json' | relative_url }}" data-aspect="{{ sign.aspect | default: 'lantern' | escape }}" data-source-type="{{ sign.sourceType | escape }}" data-release-date="{{ sign.releaseDate | escape }}" aria-labelledby="rc-sign-title">
       <div class="rc-sign-heading"><span id="rc-sign-title">日签</span> <time datetime="{{ sign.date }}">{{ sign.date | date: '%Y.%m.%d' }}</time></div>
@@ -60,28 +64,27 @@ layout: default
 
   <section class="rc-section" aria-labelledby="rc-sections-heading">
     <div class="rc-section-heading">
-      <h2 id="rc-sections-heading">这里有什么？</h2>
-      <p>几种不大相干的兴趣，凑成一个小小的私人角落。</p>
+      <h2 id="rc-sections-heading">站内目录</h2>
     </div>
     <div class="rc-card-grid">
       <a class="rc-card" href="{{ '/papers/' | relative_url }}">
         <span class="rc-card-icon" aria-hidden="true"><i class="fas fa-satellite-dish"></i></span>
-        <h3>科研与论文 <i class="fas fa-arrow-up-right-from-square rc-arrow" aria-hidden="true"></i></h3>
+        <h3>科研与论文</h3>
         <p>无线通信、信号处理、生成模型；每日论文记录与阅读资料。</p>
       </a>
       <a class="rc-card" href="{{ '/translations/' | relative_url }}">
         <span class="rc-card-icon" aria-hidden="true"><i class="fas fa-book-open"></i></span>
-        <h3>科幻与翻译 <i class="fas fa-arrow-up-right-from-square rc-arrow" aria-hidden="true"></i></h3>
+        <h3>科幻与翻译</h3>
         <p>斯特普尔顿、谢克里，以及由 LLM 翻译、整理成册的中文译本。</p>
       </a>
       <a class="rc-card" href="{{ '/favorites/' | relative_url }}">
         <span class="rc-card-icon" aria-hidden="true"><i class="fas fa-book-reader"></i></span>
-        <h3>书籍、音乐与游戏 <i class="fas fa-arrow-up-right-from-square rc-arrow" aria-hidden="true"></i></h3>
+        <h3>书籍、音乐与游戏</h3>
         <p>私人书籍、音乐与游戏 Top 10；另有每日一曲、一书、一影与往日推荐手帖。</p>
       </a>
       <a class="rc-card" href="{{ '/playthings/' | relative_url }}">
         <span class="rc-card-icon" aria-hidden="true"><i class="fas fa-dice"></i></span>
-        <h3>奇怪的小玩意 <i class="fas fa-arrow-up-right-from-square rc-arrow" aria-hidden="true"></i></h3>
+        <h3>奇怪的小玩意</h3>
         <p>收藏每天抽过的日签、照明之咪摇奖机，以及偶尔冒出来的小实验。</p>
       </a>
     </div>
