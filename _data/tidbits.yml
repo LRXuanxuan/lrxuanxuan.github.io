@@ -1,3 +1,24 @@
+- slug: "stapledon-interplanetary-man-drafts"
+  added_at: "2026-12-02T17:47:33+08:00"
+  title: "《星际人？》的幕后：克拉克的邀约与 41 页讲稿"
+  english: "Clarke’s Invitation and Stapledon’s 41-Page Typescript"
+  teaser: "克拉克把斯特普尔顿请上讲台。为这一场演讲，斯特普尔顿从 9 页提纲写到 41 页打字稿，还是拿墨水接着改。"
+  tags:
+    - "科幻文学"
+    - "斯特普尔顿"
+    - "日签彩蛋"
+  body: |
+    1948 年 10 月 9 日，奥拉夫·斯特普尔顿在伦敦的查令十字艺术学校给英国星际学会做了一场演讲，题目是《星际人？》。说服他来讲的，是阿瑟·C·克拉克。克拉克后来在一篇书评里提起这场演讲，还转述了传记作者罗伯特·克罗斯利查到的备稿细节：9 页提纲、两份反复修订的手写稿，最后是一份 41 页的打字稿，上面还有用墨水写下的修改。
+
+    12 月 2 日的日签摘自第四节。斯特普尔顿先问：如果行星很难改到适合人住，人能不能反过来适应行星？随后一句「或者更准确地说」，连这次倒转也修正了：两边也许可以同时改变。
+
+    这就是斯特普尔顿文风里好看的一处：他谈的是改变人类和行星这样大的事，句子却像在当面想问题。刚把一个念头说出口，就停一下，看看还能不能说得更准。
+  sources:
+    - label: "阿瑟·C·克拉克：《Last and First Man of Vision》，回忆邀约并转引克罗斯利对手稿的描述"
+      url: "https://www.timeshighereducation.com/books/last-and-first-man-of-vision/161949.article"
+    - label: "斯特普尔顿：《Interplanetary Man?》第四节及现场讨论，英国星际学会会刊 1948 年 11 月刊转录"
+      url: "https://www.fadedpage.com/books/20190705/html.php"
+
 - slug: "wang-fuzhi-jin-wei-donglin"
   added_at: "2026-12-01T19:47:39+08:00"
   title: "从晋、卫互伐到东林党：王夫之怎样读《春秋》"
