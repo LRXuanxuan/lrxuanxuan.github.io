@@ -5542,5 +5542,85 @@
   "full": true,
   "public": true,
   "label": "阅读全文翻译"
+ },
+ "d48ba412f9115db4": {
+  "url": "/papers/translations/2026-12-03-7417b1526ed2695899e6736d/",
+  "title": "LOS 移动信道下实时大规模 MIMO 系统的性能表征｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 10 页全节；编号公式 7 式；表格 12 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "904107a511d49fac": {
+  "url": "/papers/translations/2026-12-03-12867651df22294ea94c2abd/",
+  "title": "基于高斯过程回归的低开销 CSI 预测｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 5 页全节；编号公式 4 式；表格 18 行；参考文献英文原条目；许可：https://creativecommons.org/licenses/by/4.0/（署名 4.0）；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "2f2037b7b8a1706c": {
+  "url": "/papers/translations/2026-12-03-954d5229913d5c8a5d8357aa/",
+  "title": "移动 MIMO-OFDM 无线信道估计与预测的渐近误差界｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 12 页全节；编号公式 35 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "fa0deaa0539b84dc": {
+  "url": "/papers/translations/2026-12-03-80d8daa1e7167df1774794d2/",
+  "title": "用多载波分割双工缓解大规模 MIMO 系统的信道老化｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 14 页全节；编号公式 54 式；表格 18 行；参考文献英文原条目；许可：https://creativecommons.org/licenses/by/4.0/（署名 4.0）；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "537f58aebc49459a": {
+  "url": "/papers/translations/2026-12-03-2c49aed269118b3f5a0937c5/",
+  "title": "多用户大规模 MIMO 的无协调代价：高速率物联网的协调与非协调信道跟踪｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 31 页全节；编号公式 38 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "c1a4ef76bab86c5a": {
+  "url": "/papers/translations/2026-12-03-f9755a6f74c81ec51ce372b6/",
+  "title": "协方差矩阵不完美时无小区分布式大规模 MIMO 系统的频谱效率分析｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 9 页全节；编号公式 57 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "c0165e59107ff638": {
+  "url": "/papers/translations/2026-12-03-4d65d627bdded64975b559bf/",
+  "title": "基于集合论的 FDD 大规模 MIMO 信道协方差转换误差界｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 8 页全节；编号公式 20 式；表格 5 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "850f073224f015a6": {
+  "url": "/papers/translations/2026-12-03-15fda033e777880ef5c608a8/",
+  "title": "大规模协方差矩阵带状估计量的理论与实践优势｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 19 页全节；编号公式 21 式；表格 6 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "e59e1aeea33afacb": {
+  "url": "/papers/translations/2026-12-03-7c485fa2f6b18c3a4c6171b6/",
+  "title": "部分观测环境中的无线信道预测｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 5 页全节；编号公式 11 式；表格 5 行；参考文献英文原条目；许可：https://creativecommons.org/licenses/by/4.0/（署名 4.0）；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "42ed6b0531af6b5c": {
+  "url": "/papers/translations/2026-12-03-fac0129f0f4a3686db7fa35a/",
+  "title": "利用统计无线电地图为超可靠通信预测式选择传输速率｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 20 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
  }
 }

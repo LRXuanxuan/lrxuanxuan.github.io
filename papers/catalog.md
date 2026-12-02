@@ -11,6 +11,16 @@ toc: true
 
 ## 中英文译文
 
+- [利用统计无线电地图为超可靠通信预测式选择传输速率｜中文全文译文](/papers/translations/2026-12-03-fac0129f0f4a3686db7fa35a/) · 全文中文译文：标题、摘要、正文 6 页全节；编号公式 20 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；
+- [协方差矩阵不完美时无小区分布式大规模 MIMO 系统的频谱效率分析｜中文全文译文](/papers/translations/2026-12-03-f9755a6f74c81ec51ce372b6/) · 全文中文译文：标题、摘要、正文 9 页全节；编号公式 57 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；
+- [移动 MIMO-OFDM 无线信道估计与预测的渐近误差界｜中文全文译文](/papers/translations/2026-12-03-954d5229913d5c8a5d8357aa/) · 全文中文译文：标题、摘要、正文 12 页全节；编号公式 35 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；
+- [用多载波分割双工缓解大规模 MIMO 系统的信道老化｜中文全文译文](/papers/translations/2026-12-03-80d8daa1e7167df1774794d2/) · 全文中文译文：标题、摘要、正文 14 页全节；编号公式 54 式；表格 18 行；参考文献英文原条目；许可：https://creativecommons.org/licenses/by/4.0/（署名 4.0）；
+- [部分观测环境中的无线信道预测｜中文全文译文](/papers/translations/2026-12-03-7c485fa2f6b18c3a4c6171b6/) · 全文中文译文：标题、摘要、正文 5 页全节；编号公式 11 式；表格 5 行；参考文献英文原条目；许可：https://creativecommons.org/licenses/by/4.0/（署名 4.0）；
+- [LOS 移动信道下实时大规模 MIMO 系统的性能表征｜中文全文译文](/papers/translations/2026-12-03-7417b1526ed2695899e6736d/) · 全文中文译文：标题、摘要、正文 10 页全节；编号公式 7 式；表格 12 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；
+- [基于集合论的 FDD 大规模 MIMO 信道协方差转换误差界｜中文全文译文](/papers/translations/2026-12-03-4d65d627bdded64975b559bf/) · 全文中文译文：标题、摘要、正文 8 页全节；编号公式 20 式；表格 5 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；
+- [多用户大规模 MIMO 的无协调代价：高速率物联网的协调与非协调信道跟踪｜中文全文译文](/papers/translations/2026-12-03-2c49aed269118b3f5a0937c5/) · 全文中文译文：标题、摘要、正文 31 页全节；编号公式 38 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；
+- [大规模协方差矩阵带状估计量的理论与实践优势｜中文全文译文](/papers/translations/2026-12-03-15fda033e777880ef5c608a8/) · 全文中文译文：标题、摘要、正文 19 页全节；编号公式 21 式；表格 6 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；
+- [基于高斯过程回归的低开销 CSI 预测｜中文全文译文](/papers/translations/2026-12-03-12867651df22294ea94c2abd/) · 全文中文译文：标题、摘要、正文 5 页全节；编号公式 4 式；表格 18 行；参考文献英文原条目；许可：https://creativecommons.org/licenses/by/4.0/（署名 4.0）；
 - [高维协方差变点的最优定位｜中文全文译文](/papers/translations/2026-12-02-a649711270ce62f49f3f2a4a/) · 全文中文译文：标题、摘要、正文 46 页全节；编号公式 57 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；
 - [空间相关 Rician 衰落信道下的大规模 MIMO｜中文全文译文](/papers/translations/2026-12-02-9d98ec4ec42cc586ba3bfb0e/) · 全文中文译文：标题、摘要、正文 17 页全节；编号公式 112 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；
 - [空间相关 Rayleigh 衰落信道下大规模 MIMO 传输的导频复用｜中文全文译文](/papers/translations/2026-12-02-9d49bc697d7d93bf74370727/) · 全文中文译文：标题、摘要、正文 14 页全节；编号公式 82 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；

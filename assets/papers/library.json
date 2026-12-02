@@ -181,7 +181,13 @@
       "report_entry_url": "/papers/reports/2026-12-03/#paper-42ed6b0531af6b5c",
       "paper_url": "/papers/items/42ed6b0531af6b5c/",
       "paper_report_url": "/papers/items/42ed6b0531af6b5c/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-03-fac0129f0f4a3686db7fa35a/#paper-42ed6b0531af6b5c",
+          "scope": "全文中文译文",
+          "title": "Predictive Rate Selection for Ultra-Reliable Communication using Statistical Radio Maps"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2205.15030",
         "https://arxiv.org/abs/2205.15030",
@@ -194,10 +200,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/42ed6b0531af6b5c/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-03-fac0129f0f4a3686db7fa35a/#paper-42ed6b0531af6b5c",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "e59e1aeea33afacb",
@@ -291,7 +297,13 @@
       "report_entry_url": "/papers/reports/2026-12-03/#paper-850f073224f015a6",
       "paper_url": "/papers/items/850f073224f015a6/",
       "paper_report_url": "/papers/items/850f073224f015a6/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-03-15fda033e777880ef5c608a8/#paper-850f073224f015a6",
+          "scope": "全文中文译文",
+          "title": "On the theoretic and practical merits of the banding estimator for large covariance matrices"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1402.0844",
         "https://arxiv.org/abs/1402.0844",
@@ -303,10 +315,10 @@
       ],
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/850f073224f015a6/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-03-15fda033e777880ef5c608a8/#paper-850f073224f015a6",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "c0165e59107ff638",
@@ -342,7 +354,13 @@
       "report_entry_url": "/papers/reports/2026-12-03/#paper-c0165e59107ff638",
       "paper_url": "/papers/items/c0165e59107ff638/",
       "paper_report_url": "/papers/items/c0165e59107ff638/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-03-4d65d627bdded64975b559bf/#paper-c0165e59107ff638",
+          "scope": "全文中文译文",
+          "title": "Error Bounds for FDD Massive MIMO Channel Covariance Conversion with Set-Theoretic Methods"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1804.08461",
         "https://arxiv.org/abs/1804.08461",
@@ -355,10 +373,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/c0165e59107ff638/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-03-4d65d627bdded64975b559bf/#paper-c0165e59107ff638",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "c1a4ef76bab86c5a",
@@ -394,7 +412,13 @@
       "report_entry_url": "/papers/reports/2026-12-03/#paper-c1a4ef76bab86c5a",
       "paper_url": "/papers/items/c1a4ef76bab86c5a/",
       "paper_report_url": "/papers/items/c1a4ef76bab86c5a/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-03-f9755a6f74c81ec51ce372b6/#paper-c1a4ef76bab86c5a",
+          "scope": "全文中文译文",
+          "title": "Spectral Efficiency Analysis of Cell-free Distributed Massive MIMO Systems with Imperfect Covariance Matrix"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2108.10574",
         "https://arxiv.org/abs/2108.10574",
@@ -407,10 +431,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/c1a4ef76bab86c5a/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-03-f9755a6f74c81ec51ce372b6/#paper-c1a4ef76bab86c5a",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "537f58aebc49459a",
@@ -446,7 +470,13 @@
       "report_entry_url": "/papers/reports/2026-12-03/#paper-537f58aebc49459a",
       "paper_url": "/papers/items/537f58aebc49459a/",
       "paper_report_url": "/papers/items/537f58aebc49459a/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-03-2c49aed269118b3f5a0937c5/#paper-537f58aebc49459a",
+          "scope": "全文中文译文",
+          "title": "Price of Anarchy in Multiuser Massive MIMO: Coordinated versus Uncoordinated Channel Tracking for High-Rate Internet of Things"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2002.00488",
         "https://arxiv.org/abs/2002.00488",
@@ -459,10 +489,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/537f58aebc49459a/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-03-2c49aed269118b3f5a0937c5/#paper-537f58aebc49459a",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "fa0deaa0539b84dc",
@@ -556,7 +586,13 @@
       "report_entry_url": "/papers/reports/2026-12-03/#paper-2f2037b7b8a1706c",
       "paper_url": "/papers/items/2f2037b7b8a1706c/",
       "paper_report_url": "/papers/items/2f2037b7b8a1706c/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-03-954d5229913d5c8a5d8357aa/#paper-2f2037b7b8a1706c",
+          "scope": "全文中文译文",
+          "title": "An Asymptotic Bound on Estimation and Prediction of Mobile MIMO-OFDM Wireless Channels"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1407.6456",
         "https://arxiv.org/abs/1407.6456",
@@ -568,10 +604,10 @@
       ],
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/2f2037b7b8a1706c/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-03-954d5229913d5c8a5d8357aa/#paper-2f2037b7b8a1706c",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "904107a511d49fac",
@@ -668,7 +704,13 @@
       "report_entry_url": "/papers/reports/2026-12-03/#paper-d48ba412f9115db4",
       "paper_url": "/papers/items/d48ba412f9115db4/",
       "paper_report_url": "/papers/items/d48ba412f9115db4/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-03-7417b1526ed2695899e6736d/#paper-d48ba412f9115db4",
+          "scope": "全文中文译文",
+          "title": "Performance Characterization of a Real-Time Massive MIMO System with LOS Mobile Channels"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1701.08818",
         "https://arxiv.org/abs/1701.08818",
@@ -681,10 +723,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/d48ba412f9115db4/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-03-7417b1526ed2695899e6736d/#paper-d48ba412f9115db4",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "6cac6eabff1573dc",
@@ -52986,6 +53028,83 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-03",
+      "url": "/papers/translations/2026-12-03-fac0129f0f4a3686db7fa35a/",
+      "slug": "2026-12-03-fac0129f0f4a3686db7fa35a",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Predictive Rate Selection for Ultra-Reliable Communication using Statistical Radio Maps",
+      "paper_id": "2205.15030",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-03-fac0129f0f4a3686db7fa35a.md"
+    },
+    {
+      "date": "2026-12-03",
+      "url": "/papers/translations/2026-12-03-f9755a6f74c81ec51ce372b6/",
+      "slug": "2026-12-03-f9755a6f74c81ec51ce372b6",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Spectral Efficiency Analysis of Cell-free Distributed Massive MIMO Systems with Imperfect Covariance Matrix",
+      "paper_id": "2108.10574",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-03-f9755a6f74c81ec51ce372b6.md"
+    },
+    {
+      "date": "2026-12-03",
+      "url": "/papers/translations/2026-12-03-954d5229913d5c8a5d8357aa/",
+      "slug": "2026-12-03-954d5229913d5c8a5d8357aa",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "An Asymptotic Bound on Estimation and Prediction of Mobile MIMO-OFDM Wireless Channels",
+      "paper_id": "1407.6456",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-03-954d5229913d5c8a5d8357aa.md"
+    },
+    {
+      "date": "2026-12-03",
+      "url": "/papers/translations/2026-12-03-7417b1526ed2695899e6736d/",
+      "slug": "2026-12-03-7417b1526ed2695899e6736d",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Performance Characterization of a Real-Time Massive MIMO System with LOS Mobile Channels",
+      "paper_id": "1701.08818",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-03-7417b1526ed2695899e6736d.md"
+    },
+    {
+      "date": "2026-12-03",
+      "url": "/papers/translations/2026-12-03-4d65d627bdded64975b559bf/",
+      "slug": "2026-12-03-4d65d627bdded64975b559bf",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Error Bounds for FDD Massive MIMO Channel Covariance Conversion with Set-Theoretic Methods",
+      "paper_id": "1804.08461",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-03-4d65d627bdded64975b559bf.md"
+    },
+    {
+      "date": "2026-12-03",
+      "url": "/papers/translations/2026-12-03-2c49aed269118b3f5a0937c5/",
+      "slug": "2026-12-03-2c49aed269118b3f5a0937c5",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Price of Anarchy in Multiuser Massive MIMO: Coordinated versus Uncoordinated Channel Tracking for High-Rate Internet of Things",
+      "paper_id": "2002.00488",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-03-2c49aed269118b3f5a0937c5.md"
+    },
+    {
+      "date": "2026-12-03",
+      "url": "/papers/translations/2026-12-03-15fda033e777880ef5c608a8/",
+      "slug": "2026-12-03-15fda033e777880ef5c608a8",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "On the theoretic and practical merits of the banding estimator for large covariance matrices",
+      "paper_id": "1402.0844",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-03-15fda033e777880ef5c608a8.md"
+    },
     {
       "date": "2026-12-03",
       "url": "/papers/translations/2026-12-03-7c485fa2f6b18c3a4c6171b6/",
