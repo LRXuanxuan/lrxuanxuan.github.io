@@ -122,7 +122,7 @@
     }
   }
 
-  function prepareItemFamilies(nodes, catalog) {
+  function prepareItemFamilies(nodes, catalog, names) {
     if (!catalog?.families?.length) return () => {};
     const byId = new Map(nodes.map(node => [node.id,node]));
     const root = {id:'objects/story-states',category:'objects',zh:'随剧情变化的物件',en:'Objects through the story',refs:[]};
@@ -157,6 +157,7 @@
           refs:topic.refs.map(([index,kind]) => [...catalog.keys[index],kind])});
       }
     }
+    for (const node of inserted) if (names?.[node.id]) Object.assign(node,window.ARCHIVE_LABELS.rename(node,names));
     nodes.unshift(...inserted);
     return function connect() {
       for (const {node,members,scenes} of families) {
@@ -173,13 +174,14 @@
     };
   }
 
-  async function loathing(game, corpus, catalog, topics, itemStates) {
+  async function loathing(game, corpus, catalog, topics, itemStates, names) {
     const records = corpus.records.map((r,index) => ({
       id:index+1, en:r.en ?? r.english ?? '', zh:r.zh ?? r.chinese ?? '', contexts:r.contexts,
     }));
     const nodes = [...compact(catalog), ...charactersAndEndings(game)];
     if (topics) nodes.push(...compact(topics,'people'));
-    const connectItems = prepareItemFamilies(nodes,itemStates);
+    for (let i=0; i<nodes.length; i++) nodes[i] = window.ARCHIVE_LABELS.rename(nodes[i],names);
+    const connectItems = prepareItemFamilies(nodes,itemStates,names);
     const { verifiedKinds } = await window.LOCAL_STORY_CORPUS.matchReferences(records,nodes.map(n=>({
       id:n.id,refs:n.refs || [],
     })), r=>r.en);
@@ -215,11 +217,12 @@
     return {nodes,records};
   }
 
-  function weather(corpus, catalogs, aspects) {
+  function weather(corpus, catalogs, aspects, overrides) {
+    const labels = window.ARCHIVE_LABELS.aspectLabels(aspects,overrides);
     const records = corpus.records.map(row => {
       const values = aspects?.records?.[row.id];
-      return values ? {...row,aspects:values.map(([id,value])=>({
-        label:aspects.labels?.[id]?.zh || aspects.labels?.[id]?.en || id, value,
+      return values ? {...row,aspects:values.filter(([id])=>!labels[id]?.hidden).map(([id,value])=>({
+        ...labels[id],label:labels[id]?.zh || labels[id]?.en, value,
       }))} : row;
     });
     const indexed = new Map(records.map(row=>[row.id,row]));
@@ -258,6 +261,9 @@
     for (const node of nodes) {
       if (!node.compareStates) continue;
       node.compareStates = node.compareStates.map((state,index) => {
+        if (state.stats) state = {...state,stats:state.stats.filter(s=>!labels[s.id]?.hidden).map(stat=>({
+          ...stat,...labels[stat.id],label:labels[stat.id]?.zh || stat.label, en:labels[stat.id]?.en || stat.en,
+        }))};
         if (nodeIds.has(state.id)) return state;
         const id = node.id+'/state-'+(index+1);
         extra.push({id,parent:node.id,category:node.category,zh:state.zh,en:state.en,
@@ -266,7 +272,7 @@
         return {...state,id};
       });
     }
-    return {nodes:[...nodes,...extra],records};
+    return {nodes:[...nodes,...extra],records,aspectLabels:labels};
   }
   window.LOATHING_BROWSE_DATA = {loathing,weather};
 })();

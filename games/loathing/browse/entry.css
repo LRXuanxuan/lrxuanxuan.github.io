@@ -25,3 +25,13 @@
   body:has(.browse-reader) .game-nav a { flex: 0 0 auto; padding-inline: .25rem; white-space: nowrap; }
 }
 
+
+.archive-tag-switch { display: inline-flex; align-items: center; gap: .3rem; color: var(--muted); font: .84rem/1.4 var(--sans,system-ui); cursor: pointer; }
+.archive-tag-switch input { margin: 0; accent-color: var(--gold); }
+.archive-tag-en { display: inline-block; margin-inline-start: .4em; color: var(--muted); font: italic .88em/1.4 Georgia,serif; }
+.archive-tag-credit { margin-inline-start: .4em; color: var(--muted); font: .75rem/1.4 var(--sans,system-ui); }
+html:not(.tag-originals-on) :is(.archive-tag-en,.archive-tag-credit,.lb-item-en,.lb-subtitle) { display: none !important; }
+@media (max-width:650px) {
+  .archive-tag-switch { min-height: 44px; }
+  .masthead-inner:has(.archive-tag-switch), .masthead-links:has(.archive-tag-switch) { flex-wrap: wrap; }
+}

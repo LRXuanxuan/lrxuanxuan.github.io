@@ -14,7 +14,7 @@
     places: '地点',
     enemies: '敌方角色',
     allies: '友方角色',
-    people: 'NPC 角色',
+    people: '非玩家角色',
     'other-characters': '其他角色',
     paths: '职业与路线',
     chapters: '章节',
@@ -61,6 +61,7 @@
   const unload = $('unload');
   const pageNumber = $('page-number');
 
+  let sceneTitles = {};
   let corpus = null;
   let importedFiles = [];
   let results = [];
@@ -150,7 +151,7 @@
   }
 
   function stateName(state) {
-    return state.zh || state.en;
+    return window.ARCHIVE_LABELS.text(state.zh,state.en);
   }
 
   function selectedCharacterState() {
@@ -227,7 +228,8 @@
         group.action.textContent = endingsRevealed ? '隐藏结局' : '展开结局（含剧透）';
       }
       group.list.replaceChildren(...entries.map((entry) => {
-        const link = element('a', '', entry.zh);
+        const link = element('a', '', entry.zh || entry.en);
+        window.ARCHIVE_LABELS.original(link,entry.zh,entry.en);
         link.href = '#entry=' + encodeURIComponent(entry.id) +
           (group.key === entry.category ? '' : '&category=' + encodeURIComponent(group.key));
         link.title = [entry.en, entry.scope].filter(Boolean).join(' · ');
@@ -492,8 +494,14 @@
     sceneFilter.replaceChildren(new Option('全部场景', ''));
     if (scenes.size) {
       const group = document.createElement('optgroup');
-      group.label = '场景编号';
-      group.append(...Array.from(scenes).sort().map((name) => new Option(name, 'scene:' + name)));
+      group.label = '场景';
+      const options = Array.from(scenes, id => {
+        const label = sceneTitles[id];
+        const option = new Option(label ? window.ARCHIVE_LABELS.text(label.zh,label.en) : id,'scene:'+id);
+        option.title = [label?.en || id, label?.source==='editorial' ? '编目译名' : ''].filter(Boolean).join(' · ');
+        return option;
+      }).sort((a,b)=>a.text.localeCompare(b.text,'zh-CN'));
+      group.append(...options);
       sceneFilter.append(group);
     }
     if (puzzles.size) {
@@ -720,6 +728,17 @@
     });
   }
 
+  window.ARCHIVE_LABELS.metadata('shadows').then(meta => {
+    sceneTitles = meta.scenes || {};
+    for (const entry of index) {
+      Object.assign(entry,window.ARCHIVE_LABELS.rename(entry,meta.names));
+      for (const state of entry.states || []) Object.assign(state,window.ARCHIVE_LABELS.rename(state,meta.names));
+    }
+    populateFilters();
+    renderCatalog();
+    applyCharacterEvidence();
+  });
+  window.addEventListener('archive-tag-change', () => { populateFilters(); applyCharacterEvidence(); });
   const mobile = matchMedia('(max-width: 650px)');
   $('shelf-nav').open = !mobile.matches;
   mobile.addEventListener('change', ({ matches }) => { $('shelf-nav').open = !matches || Boolean(indexEntry || indexCategory); });

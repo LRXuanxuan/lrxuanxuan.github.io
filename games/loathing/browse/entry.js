@@ -15,6 +15,7 @@
   const active = Object.hasOwn(games,game) && (game!=='sea' || seaObjects) && !rawMode;
   window.ARCHIVE_STORY_ACTIVE = active;
   if (!active) {
+    if (Object.hasOwn(games,game)) window.ARCHIVE_LABELS.control(document.querySelector('.masthead-links'));
     if (game==='sea') {
       const link = document.createElement('a');
       link.className='quiet'; link.href='?game=sea&view=objects';
@@ -65,6 +66,7 @@
   const raw = element('a',weather?'全文、人物与性相':seaObjects?'全文与角色':'全文检索');
   raw.href = collection ? '?game='+game+'&view=raw' : '?view=raw';
   actions.append(raw);
+  window.ARCHIVE_LABELS.control(actions);
   if (weather) {
     const endings = element('a','结局索引');
     endings.href = '?game='+game+'&view=endings'; actions.append(endings);
@@ -92,18 +94,18 @@
   const frame = element('div');
   root.append(header,status,retry,frame);
   const css = element('link');
-  css.rel='stylesheet'; css.href=new URL('browser.css?v=10',directory);
+  css.rel='stylesheet'; css.href=new URL('browser.css?v=11',directory);
   document.head.append(css);
 
   let browser, selected, ticket=0, resources, localFiles=new Map();
   const readJSON = async (file) => {
-    const response = await fetch(new URL(file+'.json?v=10', directory));
+    const response = await fetch(new URL(file+'.json?v=11', directory));
     if (!response.ok) throw Error('游戏目录读取失败');
     return response.json();
   };
   function loadScripts(file) {
     return new Promise((resolve,reject) => {
-      const tag=element('script'); tag.src = new URL(file+'?v=10',directory);
+      const tag=element('script'); tag.src = new URL(file+'?v=11',directory);
       tag.onload=resolve; tag.onerror=()=>reject(Error('阅读界面读取失败')); document.head.append(tag);
     });
   }
@@ -112,7 +114,7 @@
   function resourcesForGame() {
     if (!resources) {
       resources = Promise.all([
-        loadScripts('browser.js'),loadScripts('data.js'), readJSON(seaObjects?'sea-states':game),
+        window.ARCHIVE_LABELS.metadata(game), loadScripts('browser.js'),loadScripts('data.js'), readJSON(seaObjects?'sea-states':game),
         game==='shadows' ? readJSON('character-topics') : game==='cultist' ? readJSON('exile') : null,
         weather ? readJSON('../hosted/aspects/'+game) : null,
         game==='shadows' ? readJSON('object-states') : game==='west' ? readJSON('west-states') : null,
@@ -140,12 +142,12 @@
         ? (game==='shadows' ? window.LOCAL_STORY_CORPUS.read(files.values(),{folder:true})
           : window.GAME_CORPUS_ADAPTERS[game].read(files.values()))
         : window.HOSTED_CORPUS.get(game==='shadows'?'loathing':game);
-      const [[,,catalog,extra,aspects,itemStates],corpus]=await Promise.all([resourcesForGame(),corpusPromise]);
+      const [[labels,,,catalog,extra,aspects,itemStates],corpus]=await Promise.all([resourcesForGame(),corpusPromise]);
       if (current!==ticket) return;
       if (!corpus.records.length) throw Error('所选文件中没有可读的正文');
       const data = weather || seaObjects
-        ? window.LOATHING_BROWSE_DATA.weather(corpus,[catalog,...(extra?[extra]:[])],files?corpus.aspects:aspects)
-        : await window.LOATHING_BROWSE_DATA.loathing(game,corpus,catalog,extra,itemStates);
+        ? window.LOATHING_BROWSE_DATA.weather(corpus,[catalog,...(extra?[extra]:[])],files?corpus.aspects:aspects,labels.aspects)
+        : await window.LOATHING_BROWSE_DATA.loathing(game,corpus,catalog,extra,itemStates,labels.names);
       if (current!==ticket) return;
       const initialId=selected || requestedNode() || Object.keys(categories||{places:1})[0];
       const options={game,title:games[game][0],...data,initialId,onSelect(id) {

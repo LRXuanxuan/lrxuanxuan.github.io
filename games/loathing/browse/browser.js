@@ -2,7 +2,7 @@
   'use strict';
 
   const standardCategories = { places: '地点', people: '人物', objects: '物件', events: '事件', endings: '结局' };
-  const standardRoles = { enemy: '敌方角色', ally: '队友', npc: 'NPC', other: '其他角色' };
+  const standardRoles = { enemy: '敌方角色', ally: '队友', npc: '非玩家角色', other: '其他角色' };
   const kinds = { quest: '任务', dialogue: '对话', choice: '选项', narration: '旁白', description: '描写', mention: '名字提及', other: '其他正文' };
   const pageSize = 16;
   const branchSize = 15;
@@ -24,7 +24,7 @@
     return node;
   }
 
-  function displayText(value, language, classIndex, records, hiddenConditions) {
+  function displayText(value, language, classIndex, records, hiddenConditions, aspectLabels) {
     const term = language === 'en' ? '[game value]' : '〔游戏变量〕';
     const variables = {
       firstname: ['主角名', 'first name'], lastname: ['主角姓氏', 'last name'],
@@ -40,7 +40,8 @@
         for (const match of alternatives.matchAll(/#([\w.:-]*)\|([\s\S]*?)(?=#[\w.:-]*\||$)/gu)) {
           const [, condition, body] = match;
           if (hiddenConditions?.includes(condition) || !body.trim()) continue;
-          const label = records?.get('elements.' + condition + '#label:1')?.[language];
+          const label = aspectLabels?.[condition]?.hidden ? '' :
+            aspectLabels?.[condition]?.[language] || records?.get('elements.' + condition + '#label:1')?.[language];
           const defaultLabel = language === 'en' ? 'Otherwise' : '其他情况';
           const name = label || (condition ? '' : defaultLabel);
           const prefix = !name ? '' : language === 'en' ? '[' + name + '] ' : '〔' + name + '〕';
@@ -56,7 +57,8 @@
       .replace(/<(?:br\s*\/?|\/?p)>/giu, '\n')
       .replace(/<pct>/giu, '%')
       .replace(/<sprite\s+name\s*=\s*["']?([\w.-]+)["']?\s*\/?>/giu, (_, id) => {
-        const label = records?.get('elements.' + id + '#label:1')?.[language];
+        const label = aspectLabels?.[id]?.hidden ? '' :
+          aspectLabels?.[id]?.[language] || records?.get('elements.' + id + '#label:1')?.[language];
         if (!label) return '';
         return language === 'en' ? '[' + label + ']' : '〔' + label + '〕';
       })
@@ -211,7 +213,7 @@
       const context = trail.findLast((node) => Number.isInteger(node?.classIndex));
       const classIndex = context?.classIndex ?? (path.some((id) => String(id).startsWith('dark-noel')) ? 2 : undefined);
       const hiddenConditions = trail.flatMap((node) => node?.hiddenConditions || []);
-      return displayText(value, language, classIndex, model.records, hiddenConditions);
+      return displayText(value, language, classIndex, model.records, hiddenConditions, settings.aspectLabels);
     }
 
     function navigate(id, route, notify = true, scroll = true) {
@@ -253,6 +255,7 @@
         english.lang = 'en';
         control.append(english);
       }
+      window.ARCHIVE_LABELS.credit(control,node.source);
       if (id === selected) control.setAttribute('aria-current', 'page');
       return control;
     }
@@ -390,9 +393,13 @@
     function aspectList(attributes) {
       const list = element('ul', 'lb-aspects');
       list.setAttribute('aria-label', '属性与数值');
-      for (const { label, value } of attributes || []) {
+      for (const { label, en, value, source } of attributes || []) {
         if (label && (Number.isFinite(value) || (typeof value === 'string' && value.trim()))) {
-          list.append(element('li', '', label + ' ' + value));
+          const badge = element('li', '', label + ' ' + value);
+          if (source === 'editorial' || source === 'related') badge.title = '编目名称';
+          window.ARCHIVE_LABELS.original(badge,label,en);
+          window.ARCHIVE_LABELS.credit(badge,source);
+          list.append(badge);
         }
       }
       return list;
@@ -593,6 +600,7 @@
       heading.textContent = blocked ? '结局' : name(selected);
       const en = model.nodes.get(selected)?.en;
       subtitle.textContent = en && normalize(en) !== normalize(heading.textContent) && !blocked ? en : '';
+      if (!blocked) window.ARCHIVE_LABELS.credit(subtitle,model.nodes.get(selected)?.source);
       subtitle.hidden = !subtitle.textContent;
       rows = blocked ? [] : gatherRows();
       renderDocument();

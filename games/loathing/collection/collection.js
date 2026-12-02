@@ -22,7 +22,7 @@
     places: '地点', people: '角色', paths: '职业与路线', chapters: '章节',
     encounters: '随机事件', endings: '结局', aspects: '性相与属性', other: '其他正文',
   };
-  const roles = { enemy: '敌人', ally: '队友', npc: 'NPC', other: '其他角色' };
+  const roles = { enemy: '敌人', ally: '队友', npc: '非玩家角色', other: '其他角色' };
   const kinds = { quest: '任务与分支', dialogue: '对话', narration: '旁白与结果', description: '角色描写', other: '其他字段' };
   const routeNames = { origin: '开局职业或出身', dedication: '皈依', path: '后续路线' };
   const endingGames = new Set(['west', 'cultist', 'hours']);
@@ -161,6 +161,7 @@
     if (fromUrl) {
       const view = new URLSearchParams(location.search).get('view');
       if (view === 'endings' && endingGames.has(id)) state.view = 'endings';
+      if (view === 'characters') state.view = 'characters';
     }
     const profile = profiles[id];
     for (const [key, link] of gameLinks) {
@@ -230,7 +231,7 @@
 
   function aspectLabel(state, id) {
     const label = state.aspects?.labels?.[id];
-    return label?.zh || label?.en || id;
+    return label?.zh || label?.en || '';
   }
 
   function renderAspects(state) {
@@ -244,7 +245,7 @@
     const all = element('option', '全部性相');
     all.value = '';
     control.replaceChildren(all, ...options.map(([id, label]) => {
-      const option = element('option', label);
+      const option = element('option', window.ARCHIVE_LABELS.text(label,state.aspects.labels[id]?.en));
       option.value = id;
       return option;
     }));
@@ -259,6 +260,8 @@
       badge.append(element('span', aspectLabel(state, id)), element('strong', String(value)));
       const translated = state.aspects?.labels?.[id]?.en;
       if (translated) badge.title = translated;
+      window.ARCHIVE_LABELS.original(badge,aspectLabel(state,id),translated);
+      window.ARCHIVE_LABELS.credit(badge,state.aspects?.labels?.[id]?.source);
       return badge;
     });
     if (offerStates) badges.push(element('li', '选择角色状态查看性相'));
@@ -289,7 +292,8 @@
     if (character) {
       const name = $('character-name');
       name.replaceChildren(element('span', character.label));
-      if (character.en && character.en !== character.label) name.append(element('small', character.en));
+      window.ARCHIVE_LABELS.original(name,character.label,character.en);
+      window.ARCHIVE_LABELS.credit(name,character.labelSource);
       name.append(element('small', [...character.allRoles].map((role) => roles[role]).join(' / '), 'character-role-label'));
       const statusControls = $('character-statuses');
       statusControls.hidden = !character.states.size;
@@ -377,9 +381,11 @@
       if (character.en && character.en !== character.label) {
         const english = element('small', character.en);
         english.lang = 'en';
+        english.className='archive-tag-en';
         names.append(english);
       }
       const role = state.role || character.role;
+      window.ARCHIVE_LABELS.credit(names,character.labelSource);
       control.append(names, element('small', roles[role], 'character-role-label'));
       item.append(control);
       return item;
@@ -398,6 +404,7 @@
       if (entry.en && entry.en !== label) {
         const subtitle = element('small', entry.en);
         subtitle.lang = 'en';
+        subtitle.className='archive-tag-en';
         heading.append(subtitle);
       }
       const routes = $('ending-routes');
@@ -405,7 +412,9 @@
       routes.replaceChildren(...(entry.routes || []).map((route) => {
         const item = element('li');
         const qualification = route.relation === 'required' ? ' · 必要' : route.relation === 'available' ? ' · 可进入' : '';
-        item.append(element('strong', route.label), ' · ' + (routeNames[route.type] || '路线') + qualification);
+        const tag=element('strong',route.label);
+        window.ARCHIVE_LABELS.original(tag,route.label,route.en);
+        item.append(tag, ' · ' + (routeNames[route.type] || '路线') + qualification);
         return item;
       }));
       return;
@@ -459,7 +468,7 @@
     for (const [type, label] of Object.entries(routeNames)) {
       const labels = new Map();
       for (const entry of endings) for (const route of entry.routes || []) {
-        if (route.type === type) labels.set(route.id, route.label);
+        if (route.type === type) labels.set(route.id, window.ARCHIVE_LABELS.text(route.label,route.en));
       }
       if (labels.size) options.append(select(label, labels, state.endingRoutes[type] || '',
         (value) => { state.endingRoutes[type] = value; }));
@@ -484,6 +493,7 @@
       if (ending.en && ending.zh && ending.en !== ending.zh) {
         const english = element('small', ending.en);
         english.lang = 'en';
+        english.className='archive-tag-en';
         title.append(english);
       }
       control.append(title);
@@ -556,7 +566,10 @@
       const control = button(undefined, () => selectResult(position, true), 'record-button');
       if (position === selected) control.setAttribute('aria-current', 'true');
       if (record.label && record.label !== record.zh && record.label !== record.en) {
-        control.append(element('span', record.label, 'field-label'));
+        const tag=element('span', record.label, 'field-label');
+        window.ARCHIVE_LABELS.original(tag,record.label,record.labelEn);
+        window.ARCHIVE_LABELS.credit(tag,record.labelSource);
+        control.append(tag);
       }
       if (record.zh !== null && record.zh !== undefined && record.zh !== '') {
         control.append(element('span', record.zh));
@@ -621,6 +634,8 @@
     const label = $('record-label');
     label.hidden = !record.label || record.label === record.zh || record.label === record.en;
     label.textContent = record.label || '';
+    window.ARCHIVE_LABELS.original(label,record.label,record.labelEn);
+    window.ARCHIVE_LABELS.credit(label,record.labelSource);
     showAspectValues($('record-aspects'), state, state.aspects?.records?.[record.id]);
     displayText('zh-text', record.zh, 'zh-CN');
     displayText('en-text', record.en, 'en');
@@ -703,17 +718,75 @@
     }
   }
 
+  function localizeWeatherRows(corpus) {
+    const fields = new Map(corpus.records.map(row => [row.id,row]));
+    const names = new Map();
+    const hasChinese = value => /\p{Script=Han}/u.test(value || '');
+    for (const row of corpus.records) {
+      if (!/#(?:label|name):1$/u.test(row.id) || !row.en || !hasChinese(row.zh)) continue;
+      const key = row.id.split('.')[0]+'|'+row.en;
+      if (!names.has(key)) names.set(key,row.zh);
+      else if (names.get(key)!==row.zh) names.set(key,null);
+    }
+    return row => {
+      const subject = row.id.split('#')[0], group = subject.split('.')[0];
+      if (group==='cultures' && row.label==='zh-hans') return {label:'简体中文',labelEn:'Simplified Chinese'};
+      const native = fields.get(subject+'#label:1') || fields.get(subject+'#name:1');
+      if (hasChinese(row.label)) return {label:row.label,labelEn:row.label===native?.zh ? native.en : null};
+      if (hasChinese(native?.zh)) return {label:native.zh,labelEn:native.en};
+      if (group==='settings') {
+        const hint = fields.get(subject+'#hint:1')?.en?.replace(/^#|#$/gu,'').toLowerCase();
+        const ui = hint && fields.get('cultures.ui#uilabels/'+hint+':1');
+        if (hasChinese(ui?.zh)) return {label:ui.zh,labelEn:ui.en};
+      }
+      const fromName = names.get(group+'|'+row.label);
+      if (fromName) return {label:fromName,labelEn:row.label};
+      // Unnamed entities often expose only their programming key. The group already has a translated caption.
+      const keyOnly = row.label && (subject.endsWith('.'+row.label.toLowerCase()) || /^(?:[-._]+|[\w.-]+_[\w.-]+)$/u.test(row.label));
+      if (/^-{2,}$/u.test(row.label || '') || (keyOnly && !native?.en)) return {label:corpus.categories?.[row.category] || '',labelEn:null};
+      return {label:row.label,labelEn:native?.en};
+    };
+  }
+
+  function seaTitle(record, meta, editorial) {
+    const label=record.label || '';
+    const separator=label.lastIndexOf(' · ');
+    const name=(separator<0?label:label.slice(0,separator)).trim();
+    const suffix=separator<0?'':label.slice(separator);
+    const zh=meta.perRecord?.[record.id] || meta.titles?.[name];
+    const shipOrPort = [' · 船名',' · 始发港',' · 目的港'].includes(suffix) && meta.names?.[record.en?.trim()];
+    if (shipOrPort) return {label:(zh || name)+suffix+' · '+shipOrPort,labelEn:record.en};
+    return zh ? {label:zh+suffix,labelEn:name,labelSource:editorial.has(name)?'editorial':null} : {label};
+  }
+
+  function visibleAspects(aspects, overrides) {
+    if (!aspects) return null;
+    const labels = window.ARCHIVE_LABELS.aspectLabels(aspects,overrides);
+    const visible = index => Object.fromEntries(Object.entries(index || {}).map(([id,values]) =>
+      [id,values.filter(([key]) => !labels[key]?.hidden && (labels[key]?.zh || labels[key]?.en))]));
+    return {...aspects,labels,records:visible(aspects.records),characters:visible(aspects.characters)};
+  }
+
   async function prepareCorpus(game, state, ticket, corpus, characterIndex, endings, aspects) {
-    const rows = corpus.records.map((record) => {
+    const meta = await window.ARCHIVE_LABELS.metadata(game);
+    if (state.ticket !== ticket) return false;
+    const weather = game === 'hours' || game === 'cultist';
+    const editorial = new Set(meta.editorial);
+    const weatherTitle = weather ? localizeWeatherRows(corpus) : null;
+    const rows = corpus.records.map((original) => {
+      const title = weather ? weatherTitle(original) : game === 'sea' ? seaTitle(original,meta,editorial) : null;
+      const record = title ? {...original,...title} : original;
       const nameText = normalize([record.en, record.zh].join('\n'));
       return {
         record, nameText,
-        indexText: [nameText, normalize([record.label, record.source, record.context].join('\n'))].join('\n'),
+        indexText: [nameText, normalize([record.label,record.labelEn,original.label, record.source, record.context].join('\n'))].join('\n'),
       };
     });
     const records = new Set(rows.map(({ record }) => record.id));
     const onlyPresent = ({ states, ...entry }) => ({
+      // The bundle and the local importer share the same native role ID.
       ...entry,
+      ...(game==='sea' && !entry.zh && meta.characters?.[entry.id] ? {zh:meta.characters[entry.id],labelSource:'editorial'} : {}),
       records: (entry.records || []).filter(({ id }) => records.has(id)),
       states: (states || []).map(onlyPresent),
     });
@@ -730,16 +803,16 @@
           (types.size ? [...types] : ['other']).map((kind) => ({ id: record.id, kind }))),
       });
       characters = westCharacters.map(({ states, ...character }) => ({
-        ...addRecords(character),
-        states: (states || []).map(addRecords),
+        ...window.ARCHIVE_LABELS.rename(addRecords(character),meta.names),
+        states: (states || []).map(state=>window.ARCHIVE_LABELS.rename(addRecords(state),meta.names)),
       }));
     }
     if (state.ticket !== ticket) return false;
     state.corpus = corpus;
     state.rows = rows;
-    state.aspects = aspects || null;
+    state.aspects = visibleAspects(aspects,meta.aspects);
     state.characters = indexCharacters(characters);
-    state.endings = indexEndings(endings, records, endingMatches);
+    state.endings = indexEndings(localizeEndings(game,endings,corpus.records,meta.names), records, endingMatches);
     if (!state.endings.has(state.ending)) state.ending = '';
     if (!state.characters.has(state.character)) state.character = '';
     if (!state.characters.get(state.character)?.states.has(state.characterStatus)) state.characterStatus = '';
@@ -775,6 +848,24 @@
     if (!endingGames.has(game)) return [];
     const data = await readMetadata('endings/' + game, 8);
     return Array.isArray(data) ? data : [];
+  }
+
+  function localizeEndings(game,endings,rows,names) {
+    const indexed=new Map(rows.map(row=>[row.id,row]));
+    const title=id=>indexed.get(id+'#label:1');
+    return endings.map(entry=>({
+      ...window.ARCHIVE_LABELS.rename(entry,names),
+      routes:(entry.routes || []).map(route=>{
+        if (game==='hours' && route.id.startsWith('journal.')) {
+          const origin=title('elements.memories.'+route.id.slice(8));
+          const journal=title('elements.'+route.id);
+          if (origin?.zh && journal?.zh) return {...route,label:origin.zh.replace(/^记忆[：:]\s*/u,'')+' · '+journal.zh,
+            en:origin.en && journal.en ? origin.en.replace(/^Memories:\s*(?:the\s+)?/iu,'')+' · '+journal.en : ''};
+        }
+        const legacy = game==='cultist' && route.id.startsWith('cultist.origin.') ? title('legacies.'+route.id.slice(14)) : null;
+        return legacy?.zh ? {...route,label:legacy.zh,en:legacy.en} : route;
+      })
+    }));
   }
 
   function indexEndings(entries, ids, matches) {
@@ -972,5 +1063,10 @@
   $('shelf-nav').open = !mobile.matches;
   mobile.addEventListener('change', ({ matches }) => { $('shelf-nav').open = !matches; });
   window.addEventListener('popstate', () => activate(fromLocation(), true));
+  window.addEventListener('archive-tag-change',()=>{
+    const state=gameState.get(active);
+    renderAspects(state);
+    if (state.view==='endings') renderEndings(state);
+  });
   activate(fromLocation(), true);
 })();
