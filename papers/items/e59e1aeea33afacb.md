@@ -9,7 +9,7 @@ toc: true
 {% raw %}
 [← 返回论文库](/papers/?paper=e59e1aeea33afacb)
 
-[本篇日报说明](/papers/items/e59e1aeea33afacb/#paper-report) · [全文翻译（待补齐）](/papers/items/e59e1aeea33afacb/#paper-translation)
+[本篇日报说明](/papers/items/e59e1aeea33afacb/#paper-report) · [阅读全文翻译](/papers/translations/2026-12-03-7c485fa2f6b18c3a4c6171b6/#paper-e59e1aeea33afacb)
 
 **推荐日期：** 2026-12-03 · **发表状态：** 正式发表
 
@@ -17,7 +17,7 @@ toc: true
 
 ## 本篇全文翻译
 
-本篇已列入全文翻译清单，尚未完成。完成并允许公开后，此入口将直达本篇全文译稿。
+本篇中文全文译稿已通过逐页核验，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 提供。[阅读全文翻译](/papers/translations/2026-12-03-7c485fa2f6b18c3a4c6171b6/#paper-e59e1aeea33afacb) · [下载 Markdown](/assets/papers/translations/2026-12-03-7c485fa2f6b18c3a4c6171b6.md)
 
 <span id="paper-report"></span>
 

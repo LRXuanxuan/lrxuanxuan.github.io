@@ -233,7 +233,13 @@
       "report_entry_url": "/papers/reports/2026-12-03/#paper-e59e1aeea33afacb",
       "paper_url": "/papers/items/e59e1aeea33afacb/",
       "paper_report_url": "/papers/items/e59e1aeea33afacb/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-03-7c485fa2f6b18c3a4c6171b6/#paper-e59e1aeea33afacb",
+          "scope": "全文中文译文",
+          "title": "Wireless Channel Prediction in Partially Observed Environments"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2207.00934",
         "https://arxiv.org/abs/2207.00934",
@@ -246,10 +252,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/e59e1aeea33afacb/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-03-7c485fa2f6b18c3a4c6171b6/#paper-e59e1aeea33afacb",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "850f073224f015a6",
@@ -492,7 +498,13 @@
       "report_entry_url": "/papers/reports/2026-12-03/#paper-fa0deaa0539b84dc",
       "paper_url": "/papers/items/fa0deaa0539b84dc/",
       "paper_report_url": "/papers/items/fa0deaa0539b84dc/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-03-80d8daa1e7167df1774794d2/#paper-fa0deaa0539b84dc",
+          "scope": "全文中文译文",
+          "title": "Multicarrier-Division Duplex for Solving the Channel Aging Problem in Massive MIMO Systems"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2204.13785",
         "https://arxiv.org/abs/2204.13785",
@@ -505,10 +517,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/fa0deaa0539b84dc/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-03-80d8daa1e7167df1774794d2/#paper-fa0deaa0539b84dc",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "2f2037b7b8a1706c",
@@ -596,7 +608,13 @@
       "report_entry_url": "/papers/reports/2026-12-03/#paper-904107a511d49fac",
       "paper_url": "/papers/items/904107a511d49fac/",
       "paper_report_url": "/papers/items/904107a511d49fac/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-03-12867651df22294ea94c2abd/#paper-904107a511d49fac",
+          "scope": "全文中文译文",
+          "title": "Low-Overhead CSI Prediction via Gaussian Process Regression"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2510.25390",
         "https://arxiv.org/abs/2510.25390",
@@ -611,10 +629,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/904107a511d49fac/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-03-12867651df22294ea94c2abd/#paper-904107a511d49fac",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "d48ba412f9115db4",
@@ -52968,6 +52986,39 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-03",
+      "url": "/papers/translations/2026-12-03-7c485fa2f6b18c3a4c6171b6/",
+      "slug": "2026-12-03-7c485fa2f6b18c3a4c6171b6",
+      "scope": "全文中文译文",
+      "title": "Wireless Channel Prediction in Partially Observed Environments",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_file": "paper.md",
+      "paper_id": "2207.00934",
+      "download": "/assets/papers/translations/2026-12-03-7c485fa2f6b18c3a4c6171b6.md"
+    },
+    {
+      "date": "2026-12-03",
+      "url": "/papers/translations/2026-12-03-80d8daa1e7167df1774794d2/",
+      "slug": "2026-12-03-80d8daa1e7167df1774794d2",
+      "scope": "全文中文译文",
+      "title": "Multicarrier-Division Duplex for Solving the Channel Aging Problem in Massive MIMO Systems",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_file": "paper.md",
+      "paper_id": "2204.13785",
+      "download": "/assets/papers/translations/2026-12-03-80d8daa1e7167df1774794d2.md"
+    },
+    {
+      "date": "2026-12-03",
+      "url": "/papers/translations/2026-12-03-12867651df22294ea94c2abd/",
+      "slug": "2026-12-03-12867651df22294ea94c2abd",
+      "scope": "全文中文译文",
+      "title": "Low-Overhead CSI Prediction via Gaussian Process Regression",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_file": "paper.md",
+      "paper_id": "2510.25390",
+      "download": "/assets/papers/translations/2026-12-03-12867651df22294ea94c2abd.md"
+    },
     {
       "date": "2026-12-02",
       "url": "/papers/translations/2026-12-02-a649711270ce62f49f3f2a4a/",
