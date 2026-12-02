@@ -2,18 +2,15 @@
 layout: default
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v=20261202-corner">
+<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v=20261202-masthead">
 <link rel="stylesheet" href="{{ '/assets/css/sign-aspects.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/sign-votes.css' | relative_url }}">
 
 <div class="rc-home">
   <section class="rc-hero" aria-labelledby="rc-home-title">
     <header class="rc-cover">
-      <div class="rc-cover-copy">
-        <h1 id="rc-home-title">{{ site.title | escape }}</h1>
-        <p class="rc-tagline">{{ site.tagline | escape }}</p>
-      </div>
-      <img class="rc-cover-art" src="{{ '/assets/img/corner-observatory.svg' | relative_url }}" width="460" height="292" alt="摊开的书上，一架射电望远镜朝向星图">
+      <h1 id="rc-home-title">{{ site.title | escape }}</h1>
+      <p class="rc-tagline">{{ site.tagline | escape }}</p>
     </header>
     {% assign sign = site.data.daily_sign %}
     <section class="rc-daily-sign" data-date="{{ sign.date | escape }}" data-sign-id="{{ sign.id | escape }}" data-book="{{ sign.book | escape }}" data-author="{{ sign.author | escape }}" data-chapter="{{ sign.chapter | escape }}" data-reader-link="{{ sign.readerLink | escape }}" data-pool="{{ '/assets/data/quote-pool.json' | relative_url }}" data-aspect="{{ sign.aspect | default: 'lantern' | escape }}" data-source-type="{{ sign.sourceType | escape }}" data-release-date="{{ sign.releaseDate | escape }}" aria-labelledby="rc-sign-title">

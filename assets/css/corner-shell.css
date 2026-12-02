@@ -1,6 +1,49 @@
 /* Use the active Chirpy color scheme, including its system-preference mode. */
 :root {
   --corner-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Noto Serif CJK SC", "Songti SC", "STSong", "SimSun", serif;
+  --corner-paper: #faf9f5;
+  --corner-rail: #eeefe8;
+  --corner-ink: #202e29;
+  --corner-text: #313e37;
+  --corner-muted: #59655a;
+  --corner-rule: #cbd0c4;
+  --corner-leaf: #285743;
+  --corner-wash: #dce5d7;
+  --corner-brass: #886a31;
+  --corner-card: #fffefa;
+}
+
+:root[data-bs-theme="dark"] {
+  --corner-paper: #171d1b;
+  --corner-rail: #1c2420;
+  --corner-ink: #ebece2;
+  --corner-text: #d4dbd1;
+  --corner-muted: #acb7ab;
+  --corner-rule: #38443d;
+  --corner-leaf: #a6ceaf;
+  --corner-wash: #2c3d33;
+  --corner-brass: #d4b376;
+  --corner-card: #202923;
+}
+
+/* Match the OS before Chirpy initializes or when scripting is disabled. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-bs-theme]) {
+    --corner-paper: #171d1b;
+    --corner-rail: #1c2420;
+    --corner-ink: #ebece2;
+    --corner-text: #d4dbd1;
+    --corner-muted: #acb7ab;
+    --corner-rule: #38443d;
+    --corner-leaf: #a6ceaf;
+    --corner-wash: #2c3d33;
+    --corner-brass: #d4b376;
+    --corner-card: #202923;
+  }
+}
+
+/* The blue pair uses the original Chirpy palette, including its component-specific colors. */
+html:root[data-corner-family="blue"] {
   --corner-paper: var(--main-bg);
   --corner-rail: var(--sidebar-bg);
   --corner-ink: var(--heading-color);
@@ -11,26 +54,9 @@
   --corner-wash: var(--sidebar-hover-bg);
   --corner-brass: var(--toc-highlight);
   --corner-card: var(--card-bg);
-  --corner-shadow: var(--card-shadow);
 }
 
-@supports (color: light-dark(white, black)) {
-  :root {
-    --corner-paper: light-dark(#faf9f5, #171d1b);
-    --corner-rail: light-dark(#eeefe8, #1c2420);
-    --corner-ink: light-dark(#202e29, #ebece2);
-    --corner-text: light-dark(#313e37, #d4dbd1);
-    --corner-muted: light-dark(#59655a, #acb7ab);
-    --corner-rule: light-dark(#cbd0c4, #38443d);
-    --corner-leaf: light-dark(#285743, #a6ceaf);
-    --corner-wash: light-dark(#dce5d7, #2c3d33);
-    --corner-brass: light-dark(#886a31, #d4b376);
-    --corner-card: light-dark(#fffefa, #202923);
-    --corner-shadow: 0 0 0 1px var(--corner-rule);
-  }
-}
-
-body {
+:root:not([data-corner-family="blue"]) body {
   --main-bg: var(--corner-paper);
   --main-border-color: var(--corner-rule);
   --heading-color: var(--corner-ink);
@@ -46,7 +72,7 @@ body {
   --card-bg: var(--corner-card);
   --card-header-bg: var(--corner-rail);
   --card-hover-bg: var(--corner-wash);
-  --card-shadow: var(--corner-shadow);
+  --card-shadow: 0 0 0 1px var(--corner-rule);
   --button-bg: var(--corner-card);
   --btn-border-color: var(--corner-rule);
   --btn-backtotop-border-color: var(--corner-rule);
@@ -59,7 +85,7 @@ body {
   --footnote-target-bg: var(--corner-wash);
 }
 
-#sidebar {
+:root:not([data-corner-family="blue"]) #sidebar {
   --sidebar-bg: var(--corner-rail);
   --sidebar-border-color: var(--corner-rule);
   --sidebar-hover-bg: var(--corner-wash);
@@ -71,7 +97,10 @@ body {
   --menu-border-color: var(--corner-rule);
   --menu-active-color: var(--corner-leaf);
   --menu-highlight-bg: var(--corner-wash);
-  border-inline-end: 1px solid var(--corner-rule);
+}
+
+#sidebar {
+  border-inline-end: 1px solid var(--sidebar-border-color);
   font-family: system-ui, sans-serif;
 }
 
@@ -127,12 +156,15 @@ body {
   margin-inline-end: .95rem;
 }
 
-#topbar-wrapper {
+:root:not([data-corner-family="blue"]) #topbar-wrapper {
   --topbar-bg: var(--corner-paper);
   --topbar-text-color: var(--corner-ink);
   --search-border-color: var(--corner-rule);
   --search-icon-color: var(--corner-muted);
   --input-focus-border-color: var(--corner-leaf);
+}
+
+#topbar-wrapper {
   border-block-end: 1px solid var(--corner-rule);
 }
 
@@ -155,6 +187,16 @@ body {
 :is(#sidebar, #topbar, main) :is(a, button, summary):focus-visible {
   outline: 2px solid var(--corner-leaf);
   outline-offset: 3px;
+}
+
+/* A common masthead for section indexes, book pages and research entries. */
+main > article > h1.dynamic-title {
+  border-block-start: 3px double var(--corner-leaf);
+  margin: .85rem 0 1.5rem;
+  padding: 1.1rem 0 0;
+  color: var(--corner-ink);
+  font: 600 clamp(1.8rem, 3vw, 2.75rem)/1.2 var(--corner-serif);
+  overflow-wrap: anywhere;
 }
 
 main > article > header > h1,

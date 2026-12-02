@@ -1,0 +1,102 @@
+/* Color the application frame independently of pigments, paper and card art. */
+:root[data-corner-tool] {
+  --frame-paper: #faf9f5;
+  --frame-panel: #fffefa;
+  --frame-rail: #eeefe8;
+  --frame-ink: #202e29;
+  --frame-muted: #59655a;
+  --frame-rule: #cbd0c4;
+  --frame-accent: #285743;
+  --frame-serif: Georgia, "Noto Serif CJK SC", "Songti SC", "STSong", "SimSun", serif;
+  color-scheme: light;
+}
+:root[data-corner-tool][data-bs-theme="dark"] {
+  --frame-paper: #171d1b;
+  --frame-panel: #202923;
+  --frame-rail: #1c2420;
+  --frame-ink: #ebece2;
+  --frame-muted: #acb7ab;
+  --frame-rule: #38443d;
+  --frame-accent: #a6ceaf;
+  color-scheme: dark;
+}
+:root[data-corner-tool][data-corner-family="blue"] {
+  --frame-paper: #f2f8ff;
+  --frame-panel: #fbfdff;
+  --frame-rail: #e6f1fc;
+  --frame-ink: #193451;
+  --frame-muted: #59718a;
+  --frame-rule: #d1e3f4;
+  --frame-accent: #1d5f9b;
+}
+:root[data-corner-tool][data-corner-family="blue"][data-bs-theme="dark"] {
+  --frame-paper: #0b1c30;
+  --frame-panel: #122a44;
+  --frame-rail: #0e2742;
+  --frame-ink: #ecf4ff;
+  --frame-muted: #9bafc5;
+  --frame-rule: #234260;
+  --frame-accent: #92c3ff;
+}
+
+[data-corner-tool="studio"] :is(.app-header, .tool-ribbon),
+[data-corner-tool="practice"] body > header {
+  --panel: var(--frame-panel);
+  --header: var(--frame-rail);
+  --surface: var(--frame-panel);
+  --input: var(--frame-panel);
+  --hover: var(--frame-rail);
+  --line: var(--frame-rule);
+  --text: var(--frame-ink);
+  --heading: var(--frame-ink);
+  --muted: var(--frame-muted);
+  --accent: var(--frame-accent);
+  --primary: var(--frame-accent);
+  --primary-text: var(--frame-paper);
+  color: var(--frame-ink);
+}
+[data-corner-tool="studio"] .app-header {
+  background: var(--frame-rail);
+}
+[data-corner-tool="studio"] .brand-mark,
+[data-corner-tool="studio"][data-bs-theme] #exportOpen {
+  color: var(--frame-panel);
+  background: var(--frame-accent);
+  border-color: var(--frame-accent);
+}
+[data-corner-tool] .brand h1 {
+  font-family: var(--frame-serif);
+  letter-spacing: .025em;
+}
+
+[data-corner-tool="download"] body {
+  --paper: var(--frame-paper);
+  --card: var(--frame-panel);
+  --ink: var(--frame-ink);
+  --muted: var(--frame-muted);
+  --line: var(--frame-rule);
+  --accent: var(--frame-accent);
+  --soft: var(--frame-rail);
+}
+[data-corner-tool="download"] :is(h1, h2) { font-family: var(--frame-serif); }
+[data-corner-tool="download"] .button.primary,
+[data-corner-tool="download"] .mark { background: var(--frame-accent); color: var(--frame-paper); }
+
+[data-corner-tool="fortune"] body {
+  margin: clamp(.8rem, 3vw, 2.25rem) auto;
+  background: var(--frame-paper);
+  color: var(--frame-ink);
+}
+[data-corner-tool="fortune"] #fortune-machine {
+  border: 1px solid var(--frame-rule);
+  border-radius: .5rem;
+  box-shadow: none;
+}
+[data-corner-tool="fortune"] #fortune-machine > header {
+  padding-block-end: .95rem;
+  margin-block-end: 1rem;
+  border-block-end: 1px solid #bca27670;
+}
+[data-corner-tool="fortune"] #fortune-machine .fm-intro { margin-bottom: 0; }
+[data-corner-tool="fortune"][data-corner-embedded] body { margin: 0; padding: 0; max-width: none; }
+[data-corner-tool="fortune"][data-corner-embedded] #fortune-machine { border: 0; border-radius: 0; }

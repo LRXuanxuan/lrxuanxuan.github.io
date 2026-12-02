@@ -1,0 +1,149 @@
+/* The catalogue, chapter lists and reader deliberately use the same book face. */
+main .content:has(> h3 a[href^="/translations/"]) > h2 {
+  margin: 2.75rem 0 1rem;
+  padding-block: .7rem .2rem;
+  border-top: 3px double var(--link-color);
+  font-family: var(--corner-serif);
+  font-size: clamp(1.45rem, 2.6vw, 1.9rem);
+  text-wrap: balance;
+}
+main .content:has(> h3 a[href^="/translations/"]) > h3 {
+  margin: 1.35rem 0 .35rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--main-border-color);
+  font: 600 1.22rem/1.5 var(--corner-serif);
+}
+main .content:has(> h3 a[href^="/translations/"]) > h3 a:not(.anchor) {
+  color: var(--heading-color);
+  text-decoration-color: var(--link-underline-color);
+}
+main .content:has(> h3 a[href^="/translations/"]) > h3 + p {
+  margin-bottom: .3rem;
+  color: var(--text-muted-color);
+}
+main .content:has(> h3 a[href^="/translations/"]) > blockquote {
+  border-inline-start: 3px solid var(--link-color);
+  padding: .9rem 1.15rem;
+  background: var(--card-header-bg);
+  font-size: .94rem;
+  line-height: 1.85;
+}
+main .content > :is(ul, ol):has(> li > a[href^="/translations/"]) {
+  columns: 18rem 2;
+  column-gap: 2rem;
+  padding: 0;
+  margin: 1rem 0 2rem;
+  list-style-position: inside;
+}
+main .content > ul:has(> li > a[href^="/translations/"]) { list-style: none; }
+main .content > :is(ul, ol):has(> li > a[href^="/translations/"]) > li {
+  break-inside: avoid;
+  margin: 0;
+  padding: .6rem .15rem;
+  border-bottom: 1px solid var(--main-border-color);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+main .content > ol:has(> li > a[href^="/translations/"]) > li::marker {
+  color: var(--text-muted-color);
+  font-family: var(--corner-serif);
+}
+main .stapledon-reader {
+  max-width: 68ch;
+  padding-block: .55rem 1rem;
+  font: 1.08rem/1.9 var(--corner-serif);
+  color: var(--text-color);
+}
+main .stapledon-reader .stapledon-body p {
+  margin: 0 0 1em;
+  line-height: 1.95;
+  text-align: start;
+}
+main .stapledon-reader .stapledon-body[lang="en"] p { line-height: 1.78; }
+main .stapledon-reader :is(h2, h3, h4) { margin-block: 1.8em .65em; font-family: var(--corner-serif); }
+main .stapledon-chapter-nav { padding: .85rem 0; gap: .55rem 1rem; }
+main .stapledon-language-switch {
+  border-radius: .3rem;
+  box-shadow: none;
+  background: var(--card-bg);
+}
+main .stapledon-language-switch button { min-height: 2.2rem; border-radius: .2rem; }
+main .rn-notebook { border-radius: .3rem; border-inline-start: 3px solid var(--link-color); }
+
+/* A ranked collection, with today's three reviews set in flexible columns. */
+main .fm-favorites .fm-heading {
+  border: 0;
+  border-block: 3px double var(--link-color);
+  border-bottom: 1px solid var(--main-border-color);
+  border-radius: 0;
+  background: none;
+  padding: 1.4rem 0 1rem;
+}
+main .fm-favorites :is(.fm-heading, .fm-section-title) h2 {
+  font: 600 clamp(1.4rem, 2.8vw, 1.95rem)/1.35 var(--corner-serif);
+  text-wrap: balance;
+}
+main .fm-favorites .fm-nav { gap: .35rem 1.1rem; margin-top: .9rem; }
+main .fm-favorites .fm-nav a {
+  border: 0;
+  border-bottom: 1px solid var(--main-border-color);
+  border-radius: 0;
+  padding: .45rem 0;
+  background: transparent;
+}
+main .fm-favorites .fm-section-title { border-bottom: 1px solid var(--main-border-color); padding-bottom: .85rem; flex-wrap: wrap; }
+main .fm-favorites .fm-list { border: 0; border-radius: 0; background: none; overflow: visible; }
+main .fm-favorites .fm-item { min-height: auto; gap: 1rem; padding: 1rem .1rem; align-items: baseline; }
+main .fm-favorites .fm-info h3 { font: 600 1.18rem/1.5 var(--corner-serif); }
+main .fm-favorites .fm-rank { flex-basis: 2rem; color: var(--link-color); font: italic 1.35rem/1 var(--corner-serif); }
+main .fm-favorites .rc-rec-list,
+main .fm-favorites .rc-rec-day .rc-rec-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: .8rem;
+}
+main .fm-favorites .rc-rec-list .rc-rec-entry {
+  padding: 1rem;
+  border: 0;
+  border-top: 2px solid var(--link-color);
+  border-radius: 0;
+  background: var(--card-header-bg);
+  box-shadow: none;
+  overflow-wrap: anywhere;
+}
+main .fm-favorites .rc-rec-entry .rc-rec-title { font: 600 1.1rem/1.52 var(--corner-serif); }
+main .fm-favorites .rc-rec-entry .rc-rec-note { font-size: .94rem; }
+main .fm-favorites :is(.rc-rec-history, .rc-rec-day) { border-radius: .25rem; }
+
+/* The archive aligns dates down the margin; an open entry reads as an essay. */
+main .rc-tidbits-overview { border-top: 3px double var(--link-color); padding-top: 1.15rem; }
+main .rc-tidbits-archive .rc-tidbits-intro { max-width: 42em; font: 1.08rem/1.85 var(--corner-serif); color: var(--text-color); }
+main .rc-tidbits-archive .rc-tidbit-summary { border-radius: .15rem; }
+main .rc-tidbits-archive:not(.is-reading) .rc-tidbit-summary {
+  display: grid;
+  grid-template-columns: 5.7rem minmax(0,1fr);
+  align-items: baseline;
+  gap: .32rem 1.1rem;
+}
+main .rc-tidbits-archive:not(.is-reading) .rc-tidbit-summary > :not(time) { grid-column: 2; }
+main .rc-tidbits-archive .rc-tidbit-summary time { font: .9rem/1.6 Georgia, serif; font-variant-numeric: tabular-nums; }
+main .rc-tidbits-archive .rc-tidbit-summary-title { margin: 0; font: 600 1.25rem/1.5 var(--corner-serif); }
+main .rc-tidbits-archive .rc-tidbit-brief { font-size: 1rem; line-height: 1.75; color: var(--text-muted-color); }
+main .rc-tidbits-archive.is-reading .rc-tidbit-summary-title {
+  margin-block: .4rem;
+  font-size: clamp(1.55rem, 3.2vw, 2.1rem);
+  text-wrap: balance;
+}
+main .rc-tidbit-full .rc-tidbit-body { max-width: 68ch; font-size: 1.04rem; line-height: 1.95; }
+main .rc-tidbit-body blockquote {
+  background: var(--card-header-bg);
+  border-inline-start: 3px solid var(--link-color);
+  margin-block: 1.3rem;
+  padding: .8rem 1rem;
+}
+main .rc-tidbit-body blockquote > :first-child { margin-top: 0; }
+main .rc-tidbit-body blockquote > :last-child { margin-bottom: 0; }
+@media (max-width: 600px) {
+  main .rc-tidbits-archive:not(.is-reading) .rc-tidbit-summary { grid-template-columns: minmax(0, 1fr); }
+  main .rc-tidbits-archive:not(.is-reading) .rc-tidbit-summary > :not(time) { grid-column: 1; }
+}

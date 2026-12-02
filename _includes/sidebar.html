@@ -57,31 +57,30 @@
         <button
           type="button"
           class="btn btn-link nav-link"
-          aria-label="Switch Mode"
+          aria-label="网站配色"
+          aria-expanded="false"
+          title="网站配色"
           id="mode-toggle"
           data-bs-toggle="dropdown"
         >
           {{- icon_light -}}
           {{- icon_dark -}}
           {{- icon_system -}}
+          <span class="corner-picker-label">配色</span>
         </button>
-        <ul class="dropdown-menu rounded-3 mb-1 p-1">
-          <li>
-            <button class="dropdown-item d-flex align-items-center" type="button" data-theme-mode="light">
-              {{- icon_light -}}
-              {{- site.data.locales[lang].theme.light -}}
-            </button>
-          </li>
-          <li>
-            <button class="dropdown-item d-flex align-items-center" type="button" data-theme-mode="dark">
-              {{- icon_dark -}}
-              {{- site.data.locales[lang].theme.dark -}}
-            </button>
-          </li>
-          <li>
-            <button class="dropdown-item d-flex align-items-center" type="button" data-theme-mode="system">
-              {{- icon_system -}}
-              {{- site.data.locales[lang].theme.system -}}
+        <ul class="dropdown-menu rounded-3 mb-1 p-1" aria-label="选择网站配色">
+          {% assign palettes = 'paper:light:纸白,ink:dark:墨绿,sky:light:浅蓝,ocean:dark:深蓝' | split: ',' %}
+          {% for palette in palettes %}
+            {% assign option = palette | split: ':' %}
+            <li>
+              <button class="dropdown-item d-flex align-items-center" type="button" data-theme-mode="{{ option[1] }}" data-corner-palette="{{ option[0] }}" aria-pressed="false">
+                <span class="corner-swatch" aria-hidden="true"></span>{{ option[2] }}
+              </button>
+            </li>
+          {% endfor %}
+          <li class="corner-system-option">
+            <button class="dropdown-item d-flex align-items-center" type="button" data-theme-mode="system" data-corner-palette="system" aria-pressed="false">
+              {{- icon_system -}}{{- site.data.locales[lang].theme.system -}}
             </button>
           </li>
         </ul>

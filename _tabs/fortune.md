@@ -14,7 +14,7 @@ permalink: /fortune/
 <style>
 .fortune-page{width:100%;max-width:100%}
 .fortune-page .fortune-intro{font-size:.92rem}
-#fortune-embed{width:100%;min-height:780px;border:0;border-radius:12px;display:block;background:#f4f1e8}
+#fortune-embed{width:100%;min-height:24rem;border:0;display:block;background:var(--main-bg)}
 </style>
 
 <script>
@@ -25,8 +25,9 @@ permalink: /fortune/
     try {
       const d = frame.contentDocument;
       if (!d) return;
-      const height = Math.max(d.body.scrollHeight, d.documentElement.scrollHeight);
-      frame.style.height = Math.max(height + 36, 780) + 'px';
+      const board = d.getElementById('fortune-machine');
+      if (!board) return;
+      frame.style.height = Math.ceil(board.getBoundingClientRect().bottom + frame.contentWindow.scrollY + 2) + 'px';
     } catch (e) {
       frame.style.height = '1100px';
       frame.setAttribute('scrolling', 'auto');
@@ -36,8 +37,7 @@ permalink: /fortune/
     resize();
     try {
       const obs = new ResizeObserver(resize);
-      obs.observe(frame.contentDocument.body);
-      obs.observe(frame.contentDocument.documentElement);
+      obs.observe(frame.contentDocument.getElementById('fortune-machine'));
     } catch (e) {
       frame.setAttribute('scrolling', 'auto');
     }

@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>照明之咪摇奖机</title><style>body{background:#f4f1e8;color:#152134;max-width:1120px;margin:36px auto;padding:0 14px;font-family:system-ui}a{color:#725324}</style><style>
+<!doctype html><html lang="zh-CN" data-corner-tool="fortune"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>照明之咪摇奖机</title><style>body{background:#f4f1e8;color:#152134;max-width:1120px;margin:36px auto;padding:0 14px;font-family:system-ui}a{color:#725324}</style><style>
 
 #fortune-machine {--fm-bg:#111a24;--fm-panel:#1b2836;--fm-paper:#f2ead9;--fm-ink:#273240;--fm-accent:#c8a869;--fm-muted:#afb8bf;--fm-border:#bca276; font-family:"Noto Serif SC","Songti SC",Georgia,serif; font-size:15px; line-height:1.75; color:var(--fm-paper); background: radial-gradient(circle at 70% 0%,#344052 0,#111a24 65%); padding:clamp(17px,4vw,42px); border-radius:18px; box-shadow:0 12px 44px #0a121b30;}
 #fortune-machine *,#fortune-machine *:before,#fortune-machine *:after{box-sizing:border-box}
@@ -40,7 +40,9 @@
 @keyframes fmReveal{from{opacity:0;transform:translateY(13px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:520px){#fortune-machine{border-radius:10px;padding:17px 13px}#fortune-machine .fm-results{grid-template-columns:1fr}#fortune-machine .fm-art img{max-width:270px}}
 
-</style></head><body>
+</style><script src="assets/drawing-studio/corner-frame.js"></script>
+<link rel="stylesheet" href="assets/drawing-studio/corner-frame.css">
+</head><body>
 <section id="fortune-machine" data-cards-url="assets/fortune/cards.json" data-asset-base="assets/fortune">
  <header><p class="fm-eyebrow">THE WATCHMAN'S DECK · 1.1.4β</p><h2>照明之咪摇奖机</h2><p class="fm-intro">以问为引，以牌为答。81 张牌、四种朝向。</p></header>
  <label for="fm-question">你想询问什么？</label><textarea id="fm-question" maxlength="300" placeholder="例如：接下来一段时间的运势如何？"></textarea>

@@ -12,8 +12,7 @@
   padding: .85rem 0 3rem;
   color: var(--rc-ink);
 }
-:root[data-mode="dark"] .rc-home,
-:root[data-bs-theme="dark"] .rc-home {
+:where(:root[data-mode="dark"], :root[data-bs-theme="dark"]) .rc-home {
   --rc-paper: #182723;
   --rc-ink: #e6ede2;
   --rc-muted: #b4c4ba;
@@ -23,7 +22,7 @@
   --rc-gold: #c9ab75;
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-mode]):not([data-bs-theme]) .rc-home {
+  :where(:root:not([data-mode]):not([data-bs-theme])) .rc-home {
     --rc-paper: #182723;
     --rc-ink: #e6ede2;
     --rc-muted: #b4c4ba;
@@ -33,43 +32,37 @@
     --rc-gold: #c9ab75;
   }
 }
+html[data-corner-family="blue"] .rc-home {
+  --rc-paper: var(--main-bg);
+  --rc-ink: var(--heading-color);
+  --rc-muted: var(--text-muted-color);
+  --rc-accent: var(--link-color);
+  --rc-rule: var(--main-border-color);
+  --rc-wash: var(--card-hover-bg);
+  --rc-gold: var(--toc-highlight);
+}
 
 .rc-home .rc-cover {
-  display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
-  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .65rem 1.3rem;
   border-block-start: 3px double var(--rc-accent);
-  padding: clamp(.8rem, 3cqw, 2rem) 0;
+  padding: clamp(1.15rem, 3.8cqw, 2.3rem) 0;
 }
-.rc-cover-copy { position: relative; z-index: 1; }
 .rc-home .rc-cover h1 {
   color: var(--rc-ink);
-  font: normal clamp(2.75rem, 9.5cqw, 5.7rem)/.98 var(--rc-serif);
+  font: normal clamp(2.25rem, 8.6cqw, 4.9rem)/1.04 var(--rc-serif);
   letter-spacing: -.055em;
   margin: 0;
   text-wrap: balance;
 }
 .rc-home .rc-tagline {
-  margin: 1.05rem 0 0;
+  margin: 0;
   font: 1rem/1.7 var(--rc-serif);
   color: var(--rc-muted);
   letter-spacing: .08em;
-}
-/* Chirpy surrounds homepage images with a cropped thumbnail after Liquid renders. */
-.rc-home .rc-cover > .preview-img {
-  align-self: center;
-  height: auto;
-  aspect-ratio: auto;
-  border-radius: 0;
-  background: transparent;
-  overflow: visible;
-}
-.rc-home .rc-cover > .preview-img::before { content: none; }
-.rc-home .rc-cover-art {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 0;
 }
 .rc-home .rc-daily-sign {
   position: relative;
@@ -105,6 +98,8 @@
 .rc-home .rc-sign-stanza + .rc-sign-stanza { margin-top: .85em; }
 .rc-home .rc-sign-source {
   color: var(--rc-muted);
+  text-align: end;
+  overflow-wrap: anywhere;
   font-size: .9rem;
   line-height: 1.7;
   margin: .25rem 0 1rem;
@@ -227,10 +222,6 @@
 @container (max-width: 33rem) {
   .rc-home .rc-card-grid { grid-template-columns: 1fr; }
   .rc-home a.rc-card { padding-block: 1rem; }
-  .rc-home .rc-cover { padding-block: 1rem; }
-  .rc-home .rc-tagline { margin-top: .7rem; font-size: .92rem; letter-spacing: .025em; }
-}
-@container (max-width: 22rem) {
-  .rc-home .rc-cover h1 { font-size: 2.35rem; }
-  .rc-home .rc-cover { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); }
+  .rc-home .rc-cover { flex-direction: column; gap: .4rem; padding-block: 1rem; }
+  .rc-home .rc-tagline { font-size: .92rem; letter-spacing: .025em; }
 }
