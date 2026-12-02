@@ -9,7 +9,7 @@ toc: true
 {% raw %}
 [← 返回论文库](/papers/?paper=c1a4ef76bab86c5a)
 
-[本篇日报说明](/papers/items/c1a4ef76bab86c5a/#paper-report) · [全文翻译（待补齐）](/papers/items/c1a4ef76bab86c5a/#paper-translation)
+[本篇日报说明](/papers/items/c1a4ef76bab86c5a/#paper-report) · [阅读全文翻译](/papers/translations/2026-12-03-f9755a6f74c81ec51ce372b6/)
 
 **推荐日期：** 2026-12-03 · **发表状态：** 正式发表
 
