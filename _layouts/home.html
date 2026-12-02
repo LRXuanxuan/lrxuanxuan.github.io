@@ -13,7 +13,7 @@ layout: default
         <h1 id="rc-home-title">{{ site.title | escape }}</h1>
         <p class="rc-tagline">{{ site.tagline | escape }}</p>
       </div>
-      <img class="rc-cover-art" src="{{ '/assets/img/corner-observatory.svg' | relative_url }}" width="460" height="292" alt="">
+      <img class="rc-cover-art" src="{{ '/assets/img/corner-observatory.svg' | relative_url }}" width="460" height="292" alt="摊开的书上，一架射电望远镜朝向星图">
     </header>
     {% assign sign = site.data.daily_sign %}
     <section class="rc-daily-sign" data-date="{{ sign.date | escape }}" data-sign-id="{{ sign.id | escape }}" data-book="{{ sign.book | escape }}" data-author="{{ sign.author | escape }}" data-chapter="{{ sign.chapter | escape }}" data-reader-link="{{ sign.readerLink | escape }}" data-pool="{{ '/assets/data/quote-pool.json' | relative_url }}" data-aspect="{{ sign.aspect | default: 'lantern' | escape }}" data-source-type="{{ sign.sourceType | escape }}" data-release-date="{{ sign.releaseDate | escape }}" aria-labelledby="rc-sign-title">

@@ -55,6 +55,16 @@
   color: var(--rc-muted);
   letter-spacing: .08em;
 }
+/* Chirpy surrounds homepage images with a cropped thumbnail after Liquid renders. */
+.rc-home .rc-cover > .preview-img {
+  align-self: center;
+  height: auto;
+  aspect-ratio: auto;
+  border-radius: 0;
+  background: transparent;
+  overflow: visible;
+}
+.rc-home .rc-cover > .preview-img::before { content: none; }
 .rc-home .rc-cover-art {
   display: block;
   width: 100%;
