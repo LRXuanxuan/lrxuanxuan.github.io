@@ -34,6 +34,8 @@
   let toneScratch = null, toneScope = 'all';
   let art, ref, activePointer = null, refPointer = null, spacePan = false, busy = 0;
   let view = { zoom: 1, x: 0, y: 0 }, refView = { zoom: 1, x: 0, y: 0 };
+  const fitMargin = 56;
+  let wholePageView = true, zoomBeforeFold = null, handledViewportSize = null;
   let tool = 'brush', brush = 'gpen', ink = '#263544', size = 8, opacity = 1, stabilizer = 20;
   let textureScale = 1, textureDensity = 1, watercolorWater = .5;
   let watercolorEdge = .3, watercolorBloom = .2, watercolorVariation = .25;
@@ -438,10 +440,53 @@
   function fit() {
     if (!art) return;
     const r = viewport.getBoundingClientRect(), w = r.width || 640, h = r.height || 480;
-    view.zoom = clamp(Math.min((w - 56) / art.width, (h - 56) / art.height), 0.03, 8);
+    wholePageView = true;
+    zoomBeforeFold = null;
+    view.zoom = clamp(Math.min((w - fitMargin) / art.width, (h - fitMargin) / art.height), 0.03, 8);
     view.x = (w - art.width * view.zoom) / 2; view.y = (h - art.height * view.zoom) / 2; updateView();
   }
+  function toggleTopbar() {
+    if (!art || busy || activePointer) return;
+    const button = $('toggleTopbar'), before = viewport.getBoundingClientRect();
+    const fold = !$('studioHeader').hidden;
+    $('studioHeader').hidden = $('studioRibbon').hidden = fold;
+    const action = fold ? '展开' : '收起';
+    button.querySelector('.topbar-action').textContent = action;
+    button.title = action + '顶栏';
+    button.setAttribute('aria-label', button.title);
+    button.setAttribute('aria-expanded', String(!fold));
+
+    const after = viewport.getBoundingClientRect();
+    // This synchronous update owns this particular resize; other layout changes still use fit().
+    handledViewportSize = after;
+    if (!fold && wholePageView) { fit(); return; }
+
+    let next = zoomBeforeFold ?? view.zoom;
+    if (fold) {
+      zoomBeforeFold = view.zoom;
+      next = clamp(view.zoom * Math.max(1, after.height - fitMargin) /
+        Math.max(1, before.height - fitMargin), 0.03, 24);
+    } else {
+      zoomBeforeFold = null;
+    }
+    // Preserve the point on the artwork at the viewport center, including after a manual pan.
+    const ratio = next / view.zoom;
+    view.x = after.width / 2 - (before.width / 2 - view.x) * ratio;
+    view.y = after.height / 2 - (before.height / 2 - view.y) * ratio;
+    view.zoom = next;
+    updateView();
+  }
+  function resizeArtworkView() {
+    if (handledViewportSize) {
+      const previous = handledViewportSize, current = viewport.getBoundingClientRect();
+      handledViewportSize = null;
+      if (previous.width === current.width && previous.height === current.height) return;
+    }
+    if (!activePointer) fit();
+  }
   function zoomTo(next, anchorX, anchorY) {
+    wholePageView = false;
+    zoomBeforeFold = null;
     const r = viewport.getBoundingClientRect(); next = clamp(next, 0.03, 24);
     const x = anchorX == null ? r.width / 2 : anchorX, y = anchorY == null ? r.height / 2 : anchorY;
     view.x = x - (x - view.x) * next / view.zoom; view.y = y - (y - view.y) * next / view.zoom; view.zoom = next; updateView();
@@ -989,7 +1034,13 @@
   function pointerMove(e) {
     cursor(e); if (!activePointer || e.pointerId !== activePointer.id) return;
     e.preventDefault();
-    if (activePointer.kind === 'pan') { view.x = activePointer.x + e.clientX - activePointer.clientX; view.y = activePointer.y + e.clientY - activePointer.clientY; updateView(); return; }
+    if (activePointer.kind === 'pan') {
+      wholePageView = false;
+      view.x = activePointer.x + e.clientX - activePointer.clientX;
+      view.y = activePointer.y + e.clientY - activePointer.clientY;
+      updateView();
+      return;
+    }
     const layer = art.layers.find(l => l.id === activePointer.layerId); if (!layer) return;
     if (activePointer.kind === 'move') { const p = documentPoint(e); layer.x = activePointer.x + p.x - activePointer.origin.x; layer.y = activePointer.y + p.y - activePointer.origin.y; requestRender(); return; }
     if (activePointer.kind === 'shape-edit') { activePointer.pendingEdit = { point: strokePoint(e, layer), shift: e.shiftKey }; requestRender(); return; }
@@ -2012,6 +2063,10 @@
         if (resized) fit();
       }, '更改画布尺寸');
     });
+    if (document.documentElement.hasAttribute('data-web-studio')) {
+      on('toggleTopbar', 'click', toggleTopbar);
+      $('toggleTopbar').hidden = false;
+    }
     on('zoomIn', 'click', () => zoomTo(view.zoom * 1.25)); on('zoomOut', 'click', () => zoomTo(view.zoom / 1.25)); on('zoomLabel', 'click', () => zoomTo(1)); on('fitCanvas', 'click', fit);
     viewport.addEventListener('pointerdown', e => { try { pointerDown(e); } catch (error) { activePointer = null; notify(error); } });
     viewport.addEventListener('pointermove', e => { try { pointerMove(e); } catch (error) { finishPointer(); notify(error); } });
@@ -2152,9 +2207,9 @@
     document.addEventListener('keyup', e => { if (e.key === ' ') { spacePan = false; viewport.dataset.cursor = tool; } });
     window.addEventListener('beforeunload', e => { finishPointer(); settleTransactions(); if (sessionUsed && revision > Math.max(savedRevision, fileSavedRevision)) { e.preventDefault(); e.returnValue = ''; } });
     if (window.ResizeObserver) {
-      new ResizeObserver(() => { if (!activePointer) fit(); }).observe(viewport);
+      new ResizeObserver(resizeArtworkView).observe(viewport);
       new ResizeObserver(resizeReferenceView).observe(refPort);
-    } else window.addEventListener('resize', () => { fit(); resizeReferenceView(); });
+    } else window.addEventListener('resize', () => { resizeArtworkView(); resizeReferenceView(); });
   }
   async function initialize() {
     if (!Core?.brushPresets || !window.DrawingExpressiveBrushes || !window.DrawingWatercolor || !window.spectral || !window.DrawingChuishiBrushes || !window.DrawingChuishiData || !window.DrawingHaiguaiData || !window.DrawingDongdongData || !Marks || !Strokes || !window.DrawingPalettes || !window.DrawingPaletteMap || !window.DrawingColorLibrary || !window.DrawingCanvasPresets || !window.DrawingPaper || !window.DrawingColorControls || !window.DrawingReference || !window.DrawingStorage) { notify('画板组件未加载完整，请刷新页面。'); return; }

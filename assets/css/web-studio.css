@@ -130,3 +130,27 @@
   .canvas-surface, .reference-empty .empty-glyph { outline: 1px solid CanvasText; }
   .canvas-viewport { background-image: none; }
 }
+
+.canvas-toolbar #toggleTopbar {
+  display: inline-flex;
+  align-items: center;
+  background: var(--ws-panel);
+  border: 1px solid var(--ws-rule);
+  color: var(--ws-ink);
+}
+#toggleTopbar .topbar-chevron {
+  width: 7px;
+  height: 7px;
+  margin: 3px .45em 0 0;
+  border: solid currentColor;
+  border-width: 1.5px 0 0 1.5px;
+  transform: rotate(45deg);
+}
+#toggleTopbar[aria-expanded="false"] .topbar-chevron {
+  margin-block: 0 3px;
+  transform: rotate(225deg);
+}
+@media (max-width: 480px) {
+  #toggleTopbar .topbar-action { display: none; }
+  .canvas-toolbar #toggleTopbar { padding-inline: 5px; }
+}

@@ -38,16 +38,17 @@
   <script src="assets/drawing-studio/canvas-presets.js?v=20261123-ctl472-landscape-1" defer></script>
   <script src="assets/drawing-studio/textures/paper001.js?v=1" defer></script>
   <script src="assets/drawing-studio/paper.js?v=20261121-9" defer></script>
-  <script src="assets/drawing-studio/app.js?v=20261123-reference-keep-1" defer></script>
+  <script src="assets/drawing-studio/app.js?v=20261203-fold-topbar" defer></script>
 <script src="assets/drawing-studio/corner-frame.js"></script>
 <link rel="stylesheet" href="assets/drawing-studio/corner-frame.css">
 <script>
   // The packaged studios inject their native adapter in the head before this page loads.
   if (!window.DrawingDesktop && /^https?:$/.test(location.protocol)) {
+    document.documentElement.dataset.webStudio = '';
     for (const name of ['web-studio', 'web-studio-toolbar', 'web-studio-panels']) {
       const sheet = document.createElement('link');
       sheet.rel = 'stylesheet';
-      sheet.href = 'assets/css/' + name + '.css';
+      sheet.href = 'assets/css/' + name + '.css?v=20261203-fold-topbar';
       sheet.setAttribute('blocking', 'render');
       document.head.append(sheet);
     }
@@ -85,7 +86,7 @@
     <symbol id="si-down" viewBox="0 0 24 24"><path d="M12 4v16M6 14l6 6 6-6"/></symbol>
     <symbol id="si-delete" viewBox="0 0 24 24"><path d="M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7"/></symbol>
   </defs></svg>
-  <header class="app-header">
+  <header id="studioHeader" class="app-header">
     <div class="brand"><span class="brand-mark" aria-hidden="true"><svg class="studio-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#si-brand"/></svg></span><h1>轻绘 <span>本地画室</span></h1></div>
     <nav aria-label="网站导航" class="site-nav"><a href="playthings/">小玩意</a><a data-studio-switch title="切换到配对的练习室标签页，保留当前画作" href="color-block-studio.html">归纳练习室 ↗</a><a href="drawing-desktop.html">下载桌面版</a></nav>
     <div class="header-actions">
@@ -99,7 +100,7 @@
     </div>
   </header>
 
-  <div class="tool-ribbon" role="toolbar" aria-label="绘画工具">
+  <div id="studioRibbon" class="tool-ribbon" role="toolbar" aria-label="绘画工具">
     <div class="tool-group" id="tools">
       <button data-tool="brush" aria-pressed="true" title="画笔 B"><svg class="studio-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#si-brush"/></svg>画笔</button>
       <button data-tool="eraser" aria-pressed="false" title="橡皮 E"><svg class="studio-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#si-eraser"/></svg>橡皮</button>
@@ -157,7 +158,7 @@
     </aside>
 
     <section class="drawing-area" aria-label="绘画区域">
-      <div class="canvas-toolbar"><div><button id="showReference" aria-pressed="true" title="显示或隐藏参考面板">参考</button><span id="documentSize">1400 × 875</span><button type="button" id="wastebasket" aria-label="废纸篓，丢掉当前作品" aria-haspopup="dialog" title="废纸篓 · 丢掉整幅作品"><svg class="studio-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3.5 6.5h17M9 6.2V4h6v2.2M6 7.1l1.1 13h9.8l1.1-13M10.5 10v6.8M13.5 10v6.8"/></svg></button></div><div class="view-controls"><button id="zoomOut" aria-label="缩小画布">−</button><button id="zoomLabel" title="切换到100%">100%</button><button id="zoomIn" aria-label="放大画布">＋</button><button id="fitCanvas">适应</button><button id="showSettings" aria-pressed="true" title="显示或隐藏画笔图层面板">面板</button></div></div>
+      <div class="canvas-toolbar"><div><button type="button" id="toggleTopbar" aria-controls="studioHeader studioRibbon" aria-expanded="true" aria-label="收起顶栏" title="收起顶栏" hidden><span class="topbar-chevron" aria-hidden="true"></span><span class="topbar-action">收起</span>顶栏</button><button id="showReference" aria-pressed="true" title="显示或隐藏参考面板">参考</button><span id="documentSize">1400 × 875</span><button type="button" id="wastebasket" aria-label="废纸篓，丢掉当前作品" aria-haspopup="dialog" title="废纸篓 · 丢掉整幅作品"><svg class="studio-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3.5 6.5h17M9 6.2V4h6v2.2M6 7.1l1.1 13h9.8l1.1-13M10.5 10v6.8M13.5 10v6.8"/></svg></button></div><div class="view-controls"><button id="zoomOut" aria-label="缩小画布">−</button><button id="zoomLabel" title="切换到100%">100%</button><button id="zoomIn" aria-label="放大画布">＋</button><button id="fitCanvas">适应</button><button id="showSettings" aria-pressed="true" title="显示或隐藏画笔图层面板">面板</button></div></div>
       <div class="canvas-viewport" id="canvasViewport" tabindex="0" aria-label="画布，使用数位板或鼠标绘画">
         <div class="canvas-surface" id="canvasSurface"><canvas id="drawingCanvas" width="1400" height="875" aria-label="当前画作"></canvas><div id="shapeSelection" class="shape-selection" aria-hidden="true" hidden><svg id="shapeGuide" focusable="false" aria-hidden="true"><polygon id="shapeGuideOutline" fill="none"/></svg><span data-corner="nw"></span><span data-corner="ne"></span><span data-corner="sw"></span><span data-corner="se"></span></div></div>
         <div class="brush-cursor" id="brushCursor" hidden></div>
