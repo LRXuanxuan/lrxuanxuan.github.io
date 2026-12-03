@@ -1,0 +1,136 @@
+/* File commands sit on a dark ink rail; drawing controls stay beside the paper. */
+html[data-corner-tool="studio"] .app-header {
+  --command-bg: var(--ws-ink);
+  --command-ink: var(--ws-panel);
+  --command-rule: color-mix(in srgb, var(--command-ink) 28%, var(--command-bg));
+  --command-hover: color-mix(in srgb, var(--command-ink) 13%, var(--command-bg));
+  background: var(--command-bg);
+  color: var(--command-ink);
+  border-color: var(--command-rule);
+}
+html[data-corner-tool="studio"][data-bs-theme="dark"] .app-header {
+  --command-bg: var(--ws-panel);
+  --command-ink: var(--ws-ink);
+}
+.app-header .brand { color: var(--command-ink); }
+.app-header .brand h1 {
+  color: inherit;
+  font-family: "Iowan Old Style", Georgia, "Songti SC", "STSong", SimSun, serif;
+  font-weight: 700;
+  letter-spacing: .07em;
+}
+.app-header .brand h1 span {
+  color: var(--command-ink);
+  opacity: .8;
+  letter-spacing: .09em;
+}
+html[data-corner-tool="studio"] .app-header .brand-mark {
+  border: 1px solid var(--command-rule);
+  border-radius: 3px;
+  color: var(--command-ink);
+  background: var(--command-hover);
+}
+.app-header .site-nav a {
+  color: var(--command-ink);
+  text-underline-offset: .25em;
+}
+.app-header .site-nav a:hover { text-decoration: underline; }
+.app-header .header-actions button {
+  color: var(--command-ink);
+  border-color: transparent;
+  border-radius: 3px;
+  background: transparent;
+  white-space: nowrap;
+  box-shadow: none;
+}
+.app-header .header-actions button:is(:hover, [aria-pressed="true"]) {
+  border-color: var(--command-rule);
+  background: var(--command-hover);
+}
+html[data-corner-tool="studio"][data-bs-theme] .header-actions #exportOpen {
+  background: var(--command-ink);
+  color: var(--command-bg);
+  border-color: var(--command-ink);
+  font-weight: 650;
+}
+.app-header :is(a, button):focus-visible { outline: 2px solid var(--command-ink); outline-offset: -2px; }
+.app-header #exportOpen:focus-visible { outline-color: var(--command-bg); }
+
+html[data-corner-tool="studio"] .tool-ribbon {
+  background: var(--ws-raised);
+  color: var(--ws-ink);
+  border-bottom: 1px solid var(--ws-rule);
+}
+.tool-ribbon .tool-group button, .tool-ribbon .history-actions button {
+  border-color: transparent;
+  border-radius: 3px;
+  color: var(--ws-ink);
+  background: transparent;
+}
+.tool-ribbon :is(.tool-group, .history-actions) button:hover:enabled {
+  background: var(--ws-tint);
+  color: var(--ws-accent);
+}
+.tool-ribbon .tool-group button[aria-pressed="true"],
+.tool-ribbon .tool-group button[aria-pressed="true"]:hover {
+  color: var(--ws-bg);
+  background: var(--ws-accent);
+  box-shadow: none;
+  font-weight: 650;
+}
+.tool-ribbon .ribbon-divider { background: var(--ws-rule); }
+.tool-ribbon .inline-field { color: var(--ws-muted); }
+.tool-ribbon :is(select, input[type="number"]) {
+  color: var(--ws-ink);
+  border: 1px solid var(--ws-rule);
+  border-radius: 3px;
+  background-color: var(--ws-panel);
+}
+.tool-ribbon #inkColor {
+  border: 1px solid var(--ws-rule);
+  border-radius: 50%;
+  background: var(--ws-panel);
+  padding: 3px;
+  width: 26px;
+  height: 26px;
+  cursor: pointer;
+}
+.tool-ribbon #inkColor::-webkit-color-swatch-wrapper { padding: 0; }
+.tool-ribbon #inkColor::-webkit-color-swatch { border: 0; border-radius: 50%; }
+.tool-ribbon #inkColor::-moz-color-swatch { border: 0; border-radius: 50%; }
+.tool-ribbon .brush-opacity input { accent-color: var(--ws-accent); }
+.tool-ribbon :is(button, input, select):focus-visible { outline: 2px solid var(--ws-accent); outline-offset: 1px; }
+
+@media (min-width: 1151px) {
+  .app-header .site-nav { border-inline-start: 1px solid var(--command-rule); padding-inline-start: .85rem; }
+}
+@media (min-width: 651px) {
+  .tool-ribbon .tool-group button:is([data-tool="shape"], [data-tool="move"]) { position: relative; }
+  .tool-ribbon .tool-group button:is([data-tool="shape"], [data-tool="move"])::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: -2px;
+    inset-block: 22%;
+    border-inline-start: 1px solid var(--ws-rule);
+    pointer-events: none;
+  }
+}
+/* Erasing adds a second selector. Give it room for its value and keep undo nearby. */
+@media (min-width: 480px) and (max-width: 650px) {
+  .tool-ribbon:has(#eraserModeField:not([hidden])) {
+    grid-template-columns: minmax(80px, 1.4fr) 60px 28px auto minmax(44px, 1fr) auto;
+  }
+}
+@media (max-width: 479px) {
+  .tool-ribbon:has(#eraserModeField:not([hidden])) {
+    grid-template-columns: minmax(76px, 1.4fr) minmax(56px, 1fr) 28px minmax(76px, 1.1fr);
+  }
+  .tool-ribbon:has(#eraserModeField:not([hidden])) .history-actions {
+    grid-area: 2 / 4;
+    justify-self: end;
+  }
+  .tool-ribbon:has(#eraserModeField:not([hidden])) .inline-field {
+    grid-row: 3;
+  }
+  .tool-ribbon:has(#eraserModeField:not([hidden])) .brush-opacity { grid-column: 2 / -1; }
+}

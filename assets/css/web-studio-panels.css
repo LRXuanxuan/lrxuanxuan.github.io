@@ -1,0 +1,166 @@
+/* The inspector shares the studio frame, while samples retain their own paper and ink. */
+#settingsPanel {
+  background: var(--ws-panel);
+  border-color: var(--ws-rule);
+}
+
+#settingsPanel > .panel-title {
+  min-height: 3rem;
+  margin-bottom: 0;
+  padding-block: .45rem;
+  background: var(--ws-soft);
+  border-bottom: 1px solid var(--ws-rule);
+}
+
+#settingsPanel > .panel-title h2 {
+  color: var(--ws-ink);
+  font: 600 1.08rem/1.4 var(--frame-serif);
+  letter-spacing: .07em;
+}
+
+#settingsPanel > .panel-title .check { color: var(--ws-muted); }
+#settingsPanel .settings-scroll { scrollbar-color: var(--ws-rule) var(--ws-panel); }
+
+#settingsPanel .panel-section { border-top-color: var(--ws-rule); }
+#settingsPanel .panel-section > summary {
+  color: var(--ws-ink);
+  font-weight: 650;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+#settingsPanel .panel-section > summary:hover,
+#settingsPanel .panel-section[open] > summary {
+  color: var(--ws-accent);
+}
+
+#settingsPanel .panel-section > summary::after { border-color: currentColor; }
+
+#settingsPanel .summary-count {
+  margin-inline-start: .45rem;
+  color: var(--ws-muted);
+  font-size: .85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+#settingsPanel .field,
+#settingsPanel .check {
+  color: var(--ws-ink);
+  line-height: 1.5;
+}
+
+#settingsPanel .field output {
+  color: var(--ws-accent);
+  font: 500 .85rem/1.35 ui-monospace, Consolas, monospace;
+}
+
+/* Keep the brush sample on the same paper when the hovered control changes color. */
+#settingsPanel #brushPreview {
+  background: repeating-conic-gradient(#fff 0 25%, #edf0f1 0 50%) 0 0 / 14px 14px;
+}
+
+#settingsPanel .segmented {
+  padding: 2px;
+  border-radius: .4rem;
+  background: var(--ws-soft);
+}
+
+#settingsPanel .segmented button {
+  border-radius: .28rem;
+  color: var(--ws-muted);
+}
+
+#settingsPanel .segmented button[aria-pressed="true"] {
+  background: var(--ws-raised);
+  border-color: var(--ws-rule);
+  color: var(--ws-accent);
+  font-weight: 650;
+}
+
+#settingsPanel .layer-row {
+  background: var(--ws-raised);
+  border-radius: .3rem;
+}
+
+#settingsPanel .layer-row.active {
+  border-color: var(--ws-rule);
+  background: var(--ws-tint);
+  box-shadow: inset 3px 0 var(--ws-accent);
+}
+
+#settingsPanel :is(button, input, select, textarea, summary):focus-visible,
+dialog :is(button, input, select, summary):focus-visible {
+  outline: 2px solid var(--ws-accent);
+  outline-offset: 2px;
+}
+
+dialog {
+  border-color: var(--ws-rule);
+  border-radius: .65rem;
+  padding: clamp(1rem, 2.5vw, 1.65rem);
+  background: var(--ws-panel);
+  color: var(--ws-ink);
+  box-shadow: 0 1px 4px rgb(0 0 0 / 12%), 0 20px 60px -18px rgb(0 0 0 / 35%);
+}
+
+dialog::backdrop { background: rgb(14 20 18 / 45%); }
+dialog .dialog-title {
+  margin-bottom: 1.2rem;
+  padding-bottom: .85rem;
+  border-bottom: 1px solid var(--ws-rule);
+}
+
+dialog .dialog-title h2 {
+  color: var(--ws-ink);
+  font: 600 1.42rem/1.35 var(--frame-serif);
+  letter-spacing: .025em;
+}
+
+dialog .dialog-title button {
+  min-width: 2.25rem;
+  min-height: 2.25rem;
+  border-radius: .35rem;
+  color: var(--ws-muted);
+}
+
+dialog .dialog-title button:hover {
+  background: var(--ws-soft);
+  color: var(--ws-ink);
+}
+
+dialog .field { color: var(--ws-ink); line-height: 1.5; }
+dialog .hint { color: var(--ws-muted); line-height: 1.65; }
+
+dialog .primary {
+  background: var(--ws-accent);
+  border-color: var(--ws-accent);
+  color: var(--ws-panel);
+  font-weight: 650;
+}
+
+#brushGallery h3 {
+  margin-block: 1.25rem .55rem;
+  font-size: 1rem;
+  font-weight: 650;
+  color: var(--ws-ink);
+}
+
+#brushGallery .brush-grid button {
+  color: var(--ws-muted);
+  border-radius: .35rem;
+  background: var(--ws-raised);
+}
+
+#brushGallery .brush-grid button[aria-pressed="true"] {
+  color: var(--ws-accent);
+  background: var(--ws-tint);
+  border-color: var(--ws-accent);
+}
+
+#brushGallery .brush-grid button[aria-pressed="true"] span { font-weight: 650; }
+#helpDialog .help-content h3 { color: var(--ws-ink); font-size: 1.08rem; }
+#helpDialog .help-content p { color: var(--ws-ink); }
+
+@media (pointer: coarse) {
+  dialog .dialog-title button { min-width: 2.8rem; min-height: 2.8rem; }
+}

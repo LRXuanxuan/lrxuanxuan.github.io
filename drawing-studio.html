@@ -41,6 +41,18 @@
   <script src="assets/drawing-studio/app.js?v=20261123-reference-keep-1" defer></script>
 <script src="assets/drawing-studio/corner-frame.js"></script>
 <link rel="stylesheet" href="assets/drawing-studio/corner-frame.css">
+<script>
+  // The packaged studios inject their native adapter in the head before this page loads.
+  if (!window.DrawingDesktop && /^https?:$/.test(location.protocol)) {
+    for (const name of ['web-studio', 'web-studio-toolbar', 'web-studio-panels']) {
+      const sheet = document.createElement('link');
+      sheet.rel = 'stylesheet';
+      sheet.href = 'assets/css/' + name + '.css';
+      sheet.setAttribute('blocking', 'render');
+      document.head.append(sheet);
+    }
+  }
+</script>
 </head>
 <body>
   <svg class="studio-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0"><defs>

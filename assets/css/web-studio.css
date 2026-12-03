@@ -1,0 +1,132 @@
+/* Shared frame colors come from the blog. Pigments and canvas layers keep their own values. */
+:root[data-corner-tool="studio"] {
+  --ws-bg: var(--frame-paper);
+  --ws-panel: var(--frame-panel);
+  --ws-raised: var(--frame-panel);
+  --ws-soft: var(--frame-rail);
+  --ws-rule: var(--frame-rule);
+  --ws-ink: var(--frame-ink);
+  --ws-muted: var(--frame-muted);
+  --ws-accent: var(--frame-accent);
+  --ws-tint: color-mix(in srgb, var(--ws-accent) 11%, var(--ws-panel));
+  --ws-mat: #dddedb;
+  --ws-mat-dot: #c4c6c2;
+  --ws-sheet-edge: rgb(48 52 47 / 16%);
+  --ws-sheet-shadow: rgb(42 45 40 / 14%);
+  --bg: var(--ws-bg);
+  --panel: var(--ws-panel);
+  --surface: var(--ws-raised);
+  --text: var(--ws-ink);
+  --muted: var(--ws-muted);
+  --line: var(--ws-rule);
+  --accent: var(--ws-accent);
+  --accent-soft: var(--ws-tint);
+  --hover: var(--ws-soft);
+}
+:root[data-corner-tool="studio"][data-bs-theme="dark"] {
+  --ws-mat: #262827;
+  --ws-mat-dot: #333634;
+  --ws-sheet-edge: rgb(0 0 0 / 38%);
+  --ws-sheet-shadow: rgb(0 0 0 / 27%);
+}
+
+.canvas-viewport {
+  background-color: var(--ws-mat);
+  background-image: radial-gradient(circle, var(--ws-mat-dot) .65px, transparent .85px);
+  background-size: 16px 16px;
+}
+.canvas-surface {
+  box-shadow: 0 0 0 1px var(--ws-sheet-edge), 0 3px 5px -3px var(--ws-sheet-shadow),
+    0 10px 22px -7px var(--ws-sheet-shadow);
+}
+.drawing-area .canvas-toolbar {
+  background: var(--ws-bg);
+  color: var(--ws-muted);
+  border-color: var(--ws-rule);
+}
+.canvas-toolbar button { border-color: transparent; border-radius: .35rem; color: var(--ws-muted); }
+.canvas-toolbar button:is(:hover, :focus-visible) { background: var(--ws-soft); color: var(--ws-ink); }
+.canvas-toolbar button[aria-pressed="true"] { background: var(--ws-tint); border-color: transparent; color: var(--ws-accent); }
+.canvas-toolbar #documentSize, .canvas-toolbar #zoomLabel {
+  font: 500 .92rem/1.25 ui-monospace, Consolas, monospace;
+  color: var(--ws-muted);
+}
+.canvas-toolbar .view-controls { gap: 1px; }
+.canvas-toolbar #fitCanvas { margin-inline: .35rem; }
+.drawing-area .status-bar {
+  background: var(--ws-bg);
+  border-top-color: var(--ws-rule);
+  font-variant-numeric: tabular-nums;
+}
+.status-bar #saveStatus { padding-inline-start: .7rem; border-inline-start: 1px solid var(--ws-rule); }
+.canvas-viewport .canvas-hint {
+  right: auto;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: calc(100% - 1.5rem);
+  width: max-content;
+  margin: 0;
+  padding: .25rem .75rem;
+  border-radius: 1rem;
+  background: var(--ws-bg);
+  color: var(--ws-muted);
+  line-height: 1.45;
+}
+
+.reference-panel { border-inline-end-color: var(--ws-rule); }
+.reference-panel > .panel-title {
+  background: var(--ws-soft);
+  border-bottom-color: var(--ws-rule);
+}
+.reference-panel .panel-title h2, .reference-panel .palette-title h3 {
+  color: var(--ws-ink);
+  font-family: var(--frame-serif);
+  font-size: 1.08rem;
+  letter-spacing: .07em;
+}
+#referenceOpen { background: var(--ws-soft); border-color: var(--ws-rule); color: var(--ws-ink); }
+#referenceOpen:hover { background: var(--ws-tint); border-color: var(--ws-accent); }
+.reference-panel .segmented { background: var(--ws-soft); border: 0; padding: 3px; }
+.reference-panel .segmented button { color: var(--ws-muted); }
+.reference-panel .segmented button[aria-pressed="true"] {
+  background: var(--ws-panel);
+  box-shadow: 0 1px 3px var(--ws-sheet-edge);
+  color: var(--ws-accent);
+  border-color: transparent;
+  font-weight: 650;
+}
+.reference-content:not(.has-reference) .reference-view {
+  background: var(--ws-bg);
+  border: 1px dashed var(--ws-rule);
+  border-radius: 5px;
+}
+.reference-empty { gap: .6rem; }
+.reference-empty .empty-glyph {
+  width: 46px;
+  height: 46px;
+  margin-bottom: .25rem;
+  border-radius: 50%;
+  border: 0;
+  background: var(--ws-tint);
+  color: var(--ws-accent);
+}
+.reference-empty .empty-glyph .studio-icon { width: 24px; height: 24px; }
+.reference-empty strong {
+  font: 600 1.2rem/1.45 var(--frame-serif);
+  color: var(--ws-ink);
+  letter-spacing: .05em;
+}
+.reference-empty p { color: var(--ws-muted); }
+.reference-empty a { font-size: .92rem; color: var(--ws-accent); text-underline-offset: .22em; }
+.reference-view-tools button { background: transparent; border-color: transparent; color: var(--ws-muted); }
+.reference-view-tools button:hover { background: var(--ws-soft); }
+.reference-view-tools [aria-pressed="true"] { background: var(--ws-tint); color: var(--ws-accent); }
+.reference-bottom .compact-details summary { color: var(--ws-ink); font-size: .92rem; }
+.reference-view-tools button, .reference-bottom .file-caption { font-size: .92rem; }
+@media (min-width: 901px) {
+  .drawing-area .status-bar { font-size: .9rem; }
+}
+@media (forced-colors: active) {
+  .canvas-surface, .reference-empty .empty-glyph { outline: 1px solid CanvasText; }
+  .canvas-viewport { background-image: none; }
+}
