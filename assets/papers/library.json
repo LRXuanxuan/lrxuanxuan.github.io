@@ -183,7 +183,13 @@
       "report_entry_url": "/papers/reports/2026-12-04/#paper-8c9995ed7a573d38",
       "paper_url": "/papers/items/8c9995ed7a573d38/",
       "paper_report_url": "/papers/items/8c9995ed7a573d38/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-04-5cbe514125808e391845bc24/#paper-8c9995ed7a573d38",
+          "scope": "全文中文译文",
+          "title": "Covariance-Guided DFT Beam Selection for Beamspace ESPRIT in Hybrid mmWave Sensor Arrays"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2512.00898",
         "https://arxiv.org/abs/2512.00898",
@@ -198,10 +204,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/8c9995ed7a573d38/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-04-5cbe514125808e391845bc24/#paper-8c9995ed7a573d38",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "1d902d8a8cc7bb89",
@@ -237,7 +243,13 @@
       "report_entry_url": "/papers/reports/2026-12-04/#paper-1d902d8a8cc7bb89",
       "paper_url": "/papers/items/1d902d8a8cc7bb89/",
       "paper_report_url": "/papers/items/1d902d8a8cc7bb89/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-04-907d6288ec83f03724048409/#paper-1d902d8a8cc7bb89",
+          "scope": "全文中文译文",
+          "title": "A Block Sparsity Based Estimator for mmWave Massive MIMO Channels with Beam Squint"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1904.12272",
         "https://arxiv.org/abs/1904.12272",
@@ -250,10 +262,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/1d902d8a8cc7bb89/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-04-907d6288ec83f03724048409/#paper-1d902d8a8cc7bb89",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "fbd60774e5ba6c9e",
@@ -347,7 +359,13 @@
       "report_entry_url": "/papers/reports/2026-12-04/#paper-c3449e749981439c",
       "paper_url": "/papers/items/c3449e749981439c/",
       "paper_report_url": "/papers/items/c3449e749981439c/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-04-f2cba9b4885e20a932e87593/#paper-c3449e749981439c",
+          "scope": "全文中文译文",
+          "title": "Learning-Aided Beam Prediction in mmWave MU-MIMO Systems for High-Speed Railway"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2206.15095",
         "https://arxiv.org/abs/2206.15095",
@@ -360,10 +378,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/c3449e749981439c/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-04-f2cba9b4885e20a932e87593/#paper-c3449e749981439c",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "a203736aaf800acb",
@@ -399,7 +417,13 @@
       "report_entry_url": "/papers/reports/2026-12-04/#paper-a203736aaf800acb",
       "paper_url": "/papers/items/a203736aaf800acb/",
       "paper_report_url": "/papers/items/a203736aaf800acb/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-04-62995cdeacd94d174d93aa93/#paper-a203736aaf800acb",
+          "scope": "全文中文译文",
+          "title": "Channel Estimation under Large Doppler Shifts and Channel Aging in NOMA-Based Air-Ground Communications"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2510.13563",
         "https://arxiv.org/abs/2510.13563",
@@ -412,10 +436,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/a203736aaf800acb/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-04-62995cdeacd94d174d93aa93/#paper-a203736aaf800acb",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "c67985d0e9928848",
@@ -451,7 +475,13 @@
       "report_entry_url": "/papers/reports/2026-12-04/#paper-c67985d0e9928848",
       "paper_url": "/papers/items/c67985d0e9928848/",
       "paper_report_url": "/papers/items/c67985d0e9928848/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-04-e834918e3d0a0bb0e376be23/#paper-c67985d0e9928848",
+          "scope": "全文中文译文",
+          "title": "EM-Based Channel Estimation for mMIMO LEO SATCOM Under Imperfect Doppler Compensation"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2505.14118",
         "https://arxiv.org/abs/2505.14118",
@@ -464,10 +494,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/c67985d0e9928848/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-04-e834918e3d0a0bb0e376be23/#paper-c67985d0e9928848",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "27f6c03567336572",
@@ -503,7 +533,13 @@
       "report_entry_url": "/papers/reports/2026-12-04/#paper-27f6c03567336572",
       "paper_url": "/papers/items/27f6c03567336572/",
       "paper_report_url": "/papers/items/27f6c03567336572/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-04-480ec5971411eb586facbc0b/#paper-27f6c03567336572",
+          "scope": "全文中文译文",
+          "title": "Fast Position-Aided MIMO Beam Training via Noisy Tensor Completion"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2008.02333",
         "https://arxiv.org/abs/2008.02333",
@@ -516,10 +552,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/27f6c03567336572/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-04-480ec5971411eb586facbc0b/#paper-27f6c03567336572",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "b83c0fb6a23d54d5",
@@ -674,7 +710,13 @@
       "report_entry_url": "/papers/reports/2026-12-04/#paper-1595fd422b2bc25c",
       "paper_url": "/papers/items/1595fd422b2bc25c/",
       "paper_report_url": "/papers/items/1595fd422b2bc25c/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-04-f1107036d55c90501d622827/#paper-1595fd422b2bc25c",
+          "scope": "全文中文译文",
+          "title": "In-Context Calibration of AI-Generated Radio Maps from Sparse Measurements"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2612.02118",
         "https://arxiv.org/abs/2612.02118",
@@ -686,10 +728,10 @@
       ],
       "hosted_pdfs": [],
       "status": "在投",
-      "translation_status": "running",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/1595fd422b2bc25c/#paper-translation",
-      "full_translation_label": "全文翻译（进行中）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-04-f1107036d55c90501d622827/#paper-1595fd422b2bc25c",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "42ed6b0531af6b5c",
@@ -53583,6 +53625,83 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-04",
+      "url": "/papers/translations/2026-12-04-f2cba9b4885e20a932e87593/",
+      "slug": "2026-12-04-f2cba9b4885e20a932e87593",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Learning-Aided Beam Prediction in mmWave MU-MIMO Systems for High-Speed Railway",
+      "paper_id": "2206.15095",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-04-f2cba9b4885e20a932e87593.md"
+    },
+    {
+      "date": "2026-12-04",
+      "url": "/papers/translations/2026-12-04-f1107036d55c90501d622827/",
+      "slug": "2026-12-04-f1107036d55c90501d622827",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "In-Context Calibration of AI-Generated Radio Maps from Sparse Measurements",
+      "paper_id": "2612.02118",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-04-f1107036d55c90501d622827.md"
+    },
+    {
+      "date": "2026-12-04",
+      "url": "/papers/translations/2026-12-04-e834918e3d0a0bb0e376be23/",
+      "slug": "2026-12-04-e834918e3d0a0bb0e376be23",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "EM-Based Channel Estimation for mMIMO LEO SATCOM Under Imperfect Doppler Compensation",
+      "paper_id": "2505.14118",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-04-e834918e3d0a0bb0e376be23.md"
+    },
+    {
+      "date": "2026-12-04",
+      "url": "/papers/translations/2026-12-04-907d6288ec83f03724048409/",
+      "slug": "2026-12-04-907d6288ec83f03724048409",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "A Block Sparsity Based Estimator for mmWave Massive MIMO Channels with Beam Squint",
+      "paper_id": "1904.12272",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-04-907d6288ec83f03724048409.md"
+    },
+    {
+      "date": "2026-12-04",
+      "url": "/papers/translations/2026-12-04-62995cdeacd94d174d93aa93/",
+      "slug": "2026-12-04-62995cdeacd94d174d93aa93",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Channel Estimation under Large Doppler Shifts and Channel Aging in NOMA-Based Air-Ground Communications",
+      "paper_id": "2510.13563",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-04-62995cdeacd94d174d93aa93.md"
+    },
+    {
+      "date": "2026-12-04",
+      "url": "/papers/translations/2026-12-04-5cbe514125808e391845bc24/",
+      "slug": "2026-12-04-5cbe514125808e391845bc24",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Covariance-Guided DFT Beam Selection for Beamspace ESPRIT in Hybrid mmWave Sensor Arrays",
+      "paper_id": "2512.00898",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-04-5cbe514125808e391845bc24.md"
+    },
+    {
+      "date": "2026-12-04",
+      "url": "/papers/translations/2026-12-04-480ec5971411eb586facbc0b/",
+      "slug": "2026-12-04-480ec5971411eb586facbc0b",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Fast Position-Aided MIMO Beam Training via Noisy Tensor Completion",
+      "paper_id": "2008.02333",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "download": "/assets/papers/translations/2026-12-04-480ec5971411eb586facbc0b.md"
+    },
     {
       "date": "2026-12-04",
       "url": "/papers/translations/2026-12-04-7c1bd198aa345bfb899a3bb0/",

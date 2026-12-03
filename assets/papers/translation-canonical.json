@@ -5622,5 +5622,85 @@
   "full": true,
   "public": true,
   "label": "阅读全文翻译"
+ },
+ "1595fd422b2bc25c": {
+  "url": "/papers/translations/2026-12-04-f1107036d55c90501d622827/",
+  "title": "利用稀疏测量对 AI 生成的无线电地图进行上下文校准｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 33 页全节；编号公式 24 式；表格 31 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "aeda667f6f8717a5": {
+  "url": "/papers/translations/2026-12-04-b25b606d7a64a6e5f522b12a/",
+  "title": "存在位置不确定性时用于毫米波通信波束对齐的无线电地图｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 7 页全节；编号公式 33 式；无表格；参考文献英文原条目；许可：版权未确认（无开源许可；按用户 2026-11-15 常设授权发布，权利人可要求移除）；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "b83c0fb6a23d54d5": {
+  "url": "/papers/translations/2026-12-04-18923ac249bc34ed703cbc20/",
+  "title": "利用场景特定无线射线追踪和功率时延谱对齐进行多阶段位置优化｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 16 式；无表格；参考文献英文原条目；许可：https://creativecommons.org/licenses/by/4.0/（署名 4.0）；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "27f6c03567336572": {
+  "url": "/papers/translations/2026-12-04-480ec5971411eb586facbc0b/",
+  "title": "利用含噪张量补全进行快速位置辅助 MIMO 波束训练｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 13 页全节；编号公式 41 式；表格 8 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "c67985d0e9928848": {
+  "url": "/papers/translations/2026-12-04-e834918e3d0a0bb0e376be23/",
+  "title": "多普勒补偿不完善时基于 EM 的大规模 MIMO 低轨卫星通信信道估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 27 式；表格 19 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "a203736aaf800acb": {
+  "url": "/papers/translations/2026-12-04-62995cdeacd94d174d93aa93/",
+  "title": "基于 NOMA 的空地通信中大多普勒频移与信道老化下的信道估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 7 页全节；编号公式 9 式；表格 12 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "c3449e749981439c": {
+  "url": "/papers/translations/2026-12-04-f2cba9b4885e20a932e87593/",
+  "title": "面向高速铁路毫米波多用户 MIMO 系统的学习辅助波束预测｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 14 页全节；编号公式 64 式；表格 26 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "fbd60774e5ba6c9e": {
+  "url": "/papers/translations/2026-12-04-7c1bd198aa345bfb899a3bb0/",
+  "title": "基于时延和多普勒特性的 60 GHz 与 80 GHz 车对车信道比较｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 7 页全节；编号公式 5 式；表格 24 行；参考文献英文原条目；许可：https://creativecommons.org/licenses/by/4.0/（署名 4.0）；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "1d902d8a8cc7bb89": {
+  "url": "/papers/translations/2026-12-04-907d6288ec83f03724048409/",
+  "title": "考虑波束偏斜的毫米波大规模 MIMO 信道块稀疏估计器｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 13 页全节；编号公式 66 式；无表格；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "8c9995ed7a573d38": {
+  "url": "/papers/translations/2026-12-04-5cbe514125808e391845bc24/",
+  "title": "混合毫米波传感阵列波束域 ESPRIT 的协方差引导 DFT 波束选择｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 13 页全节；编号公式 42 式；表格 23 行；参考文献英文原条目；许可：https://arxiv.org/licenses/nonexclusive-distrib/1.0/；本译稿按用户 2026-11-15 常设授权发布，原文许可保持不变，权利人如有异议可移除；",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
  }
 }
