@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "每日论文推荐.xlsx",
-  "source_sha256": "fc17c0abcaf14777a0146af1696ea1a1ceb268ee99e739d77a0862e05dd48765",
+  "source_sha256": "3a861458114d81699e55313cc8c4d746971a587b6d51bb0ad8c0e78a8b9f7573",
   "translation_progress": {
     "target": 315,
     "completed": 281,
@@ -23,7 +23,7 @@
   "sheets": [
     {
       "name": "每日论文推荐",
-      "count": 765,
+      "count": 775,
       "headers": [
         "日期",
         "标题",
@@ -45,7 +45,7 @@
       ]
     }
   ],
-  "total": 936,
+  "total": 946,
   "dates": [
     "2026-12-13",
     "2026-12-12",
@@ -55,6 +55,7 @@
     "2026-12-08",
     "2026-12-07",
     "2026-12-06",
+    "2026-12-04",
     "2026-12-03",
     "2026-12-02",
     "2026-12-01",
@@ -147,6 +148,531 @@
   ],
   "latest_date": "2026-12-13",
   "papers": [
+    {
+      "id": "8c9995ed7a573d38",
+      "date": "2026-12-04",
+      "title": "Covariance-Guided DFT Beam Selection for Beamspace ESPRIT in Hybrid mmWave Sensor Arrays",
+      "sheet": "每日论文推荐",
+      "row": 776,
+      "fields": {
+        "日期": "2026-12-04",
+        "标题": "Covariance-Guided DFT Beam Selection for Beamspace ESPRIT in Hybrid mmWave Sensor Arrays",
+        "内容": "Rıfat Volkan Şenyuva。固定射频链和训练波束数后，样本协方差能否帮助选到有角度分辨力的波束？由短训练估计协方差，用非负最小二乘及 Toeplitz 半正定投影降噪，在扇区内选连续 DFT 波束，再用相邻波束对作 ESPRIT 测角。在 32 元阵列、3 条路径的蒙特卡洛仿真中，协方差引导改善了部分信噪比下的角度误差与失效率。约 2 dB 以下，粗扇区指派错误会使精细阶段劣于粗估计。",
+        "契合方向": "协方差引导的有限波束选择",
+        "推荐理由": "可直接复核运行入口；迁移时可将粗估计保留为覆盖不足时的回退项，另测固定导频下的复信道 NMSE。",
+        "顶刊顶会/机构依据": "IEEE Sensors Journal，正式发表。出版方登记的卷页或文章号 21475-21485",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2512.00898",
+        "检索来源": "https://arxiv.org/abs/2512.00898\nhttps://doi.org/10.1109/jsen.2026.3700043",
+        "筛选备注": "选择依赖可用的相邻波束对，论文指标是到达角误差。低信噪比下缩小候选集也可能放大先前的误判。 原文第 7–11 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/rvsenyuva/CovGuided-ESPRIT",
+        "代码/数据状态": "完整开源实现。已核对 MIT 许可、MATLAB 实验入口及作者归档 10.5281/zenodo.19553631，未重跑实验。 https://github.com/rvsenyuva/CovGuided-ESPRIT",
+        "反馈匹配": "固定射频链和训练波束数后，样本协方差能否帮助选到有角度分辨力的波束？",
+        "反馈权重说明": "可直接复核运行入口；迁移时可将粗估计保留为覆盖不足时的回退项，另测固定导频下的复信道 NMSE。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2512.00898",
+        "检索来源": "https://arxiv.org/abs/2512.00898",
+        "代码链接": "https://github.com/rvsenyuva/CovGuided-ESPRIT"
+      },
+      "report_url": "/papers/reports/2026-12-04/",
+      "report_section": "## 10. Covariance-Guided DFT Beam Selection for Beamspace ESPRIT in Hybrid mmWave Sensor Arrays\n\nRıfat Volkan Şenyuva · 2026 · IEEE Sensors Journal。正式发表。出版方登记的卷页或文章号 21475-21485。[发表证据](https://doi.org/10.1109/jsen.2026.3700043)\n\n**协方差引导的有限波束选择**　固定射频链和训练波束数后，样本协方差能否帮助选到有角度分辨力的波束？由短训练估计协方差，用非负最小二乘及 Toeplitz 半正定投影降噪，在扇区内选连续 DFT 波束，再用相邻波束对作 ESPRIT 测角。\n\n**原文结果**　在 32 元阵列、3 条路径的蒙特卡洛仿真中，协方差引导改善了部分信噪比下的角度误差与失效率。约 2 dB 以下，粗扇区指派错误会使精细阶段劣于粗估计。（第 7–11 页）\n\n**局限与迁移判断**　选择依赖可用的相邻波束对，论文指标是到达角误差。低信噪比下缩小候选集也可能放大先前的误判。可直接复核运行入口；迁移时可将粗估计保留为覆盖不足时的回退项，另测固定导频下的复信道 NMSE。\n\n**代码**　完整开源实现。已核对 MIT 许可、MATLAB 实验入口及作者归档 10.5281/zenodo.19553631，未重跑实验。[审计入口](https://github.com/rvsenyuva/CovGuided-ESPRIT) · [arXiv 2512.00898](https://arxiv.org/abs/2512.00898) · [原文 PDF，13 页](https://arxiv.org/pdf/2512.00898)",
+      "report_entry_url": "/papers/reports/2026-12-04/#paper-8c9995ed7a573d38",
+      "paper_url": "/papers/items/8c9995ed7a573d38/",
+      "paper_report_url": "/papers/items/8c9995ed7a573d38/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2512.00898",
+        "https://arxiv.org/abs/2512.00898",
+        "https://doi.org/10.1109/jsen.2026.3700043",
+        "https://github.com/rvsenyuva/CovGuided-ESPRIT"
+      ],
+      "github": [
+        "https://github.com/rvsenyuva/CovGuided-ESPRIT"
+      ],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2512.00898"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/8c9995ed7a573d38/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "1d902d8a8cc7bb89",
+      "date": "2026-12-04",
+      "title": "A Block Sparsity Based Estimator for mmWave Massive MIMO Channels with Beam Squint",
+      "sheet": "每日论文推荐",
+      "row": 775,
+      "fields": {
+        "日期": "2026-12-04",
+        "标题": "A Block Sparsity Based Estimator for mmWave Massive MIMO Channels with Beam Squint",
+        "内容": "Mingjin Wang、Feifei Gao、Mark F. Flanagan、Nir Shlezinger、Yonina C. Eldar。跨子载波复用同一角域支撑时，宽带波束偏斜会怎样破坏信道恢复？以频率相关导向矢量刻画移位块稀疏性，联合估计离网角度、时延及复增益，并利用角度–时延互易性辅助 FDD 下行估计。图 6–10 的仿真表明，当带宽或阵列规模使波束偏斜明显时，显式建模可改善角度与信道估计；文中也观察到时延估计的均方误差对所考察的带宽变化较不敏感。",
+        "契合方向": "宽带阵列波束偏斜与角时延估计",
+        "推荐理由": "可作物理模型消融。固定历史邻域、导频和路径数，仅改变导向矢量的频率依赖，检查未测子载波的误差是否源于字典失配。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Signal Processing，正式发表。出版方登记的卷页或文章号 49-64",
+        "发表年份": "2020",
+        "论文下载链接": "https://arxiv.org/pdf/1904.12272",
+        "检索来源": "https://arxiv.org/abs/1904.12272\nhttps://doi.org/10.1109/tsp.2019.2956677",
+        "筛选备注": "依赖参数化多径和阵列响应，迁移到非校准阵列或弥散散射时需单独验证。 原文第 10–12 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。论文及公开题名、编号检索未定位到本文作者实现。 https://github.com/search?q=%22A+Block+Sparsity+Based+Estimator+for+mmWave+Massive+MIMO+Channels+with+Beam+Squint%22+in%3Areadme&type=repositories",
+        "反馈匹配": "跨子载波复用同一角域支撑时，宽带波束偏斜会怎样破坏信道恢复？",
+        "反馈权重说明": "可作物理模型消融。固定历史邻域、导频和路径数，仅改变导向矢量的频率依赖，检查未测子载波的误差是否源于字典失配。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1904.12272",
+        "检索来源": "https://arxiv.org/abs/1904.12272"
+      },
+      "report_url": "/papers/reports/2026-12-04/",
+      "report_section": "## 9. A Block Sparsity Based Estimator for mmWave Massive MIMO Channels with Beam Squint\n\nMingjin Wang、Feifei Gao、Mark F. Flanagan、Nir Shlezinger、Yonina C. Eldar · 2020 · IEEE Transactions on Signal Processing。正式发表。出版方登记的卷页或文章号 49-64。[发表证据](https://doi.org/10.1109/tsp.2019.2956677)\n\n**宽带阵列波束偏斜与角时延估计**　跨子载波复用同一角域支撑时，宽带波束偏斜会怎样破坏信道恢复？以频率相关导向矢量刻画移位块稀疏性，联合估计离网角度、时延及复增益，并利用角度–时延互易性辅助 FDD 下行估计。\n\n**原文结果**　图 6–10 的仿真表明，当带宽或阵列规模使波束偏斜明显时，显式建模可改善角度与信道估计；文中也观察到时延估计的均方误差对所考察的带宽变化较不敏感。（第 10–12 页）\n\n**局限与迁移判断**　依赖参数化多径和阵列响应，迁移到非校准阵列或弥散散射时需单独验证。可作物理模型消融。固定历史邻域、导频和路径数，仅改变导向矢量的频率依赖，检查未测子载波的误差是否源于字典失配。\n\n**代码**　未发现公开代码。论文及公开题名、编号检索未定位到本文作者实现。[审计入口](https://github.com/search?q=%22A+Block+Sparsity+Based+Estimator+for+mmWave+Massive+MIMO+Channels+with+Beam+Squint%22+in%3Areadme&type=repositories) · [arXiv 1904.12272](https://arxiv.org/abs/1904.12272) · [原文 PDF，13 页](https://arxiv.org/pdf/1904.12272)",
+      "report_entry_url": "/papers/reports/2026-12-04/#paper-1d902d8a8cc7bb89",
+      "paper_url": "/papers/items/1d902d8a8cc7bb89/",
+      "paper_report_url": "/papers/items/1d902d8a8cc7bb89/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/1904.12272",
+        "https://arxiv.org/abs/1904.12272",
+        "https://doi.org/10.1109/tsp.2019.2956677",
+        "https://github.com/search?q=%22A+Block+Sparsity+Based+Estimator+for+mmWave+Massive+MIMO+Channels+with+Beam+Squint%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1904.12272"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/1d902d8a8cc7bb89/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "fbd60774e5ba6c9e",
+      "date": "2026-12-04",
+      "title": "Comparison of 60 GHz and 80 GHz Vehicle-to-Vehicle Channels Using Delay and Doppler Characteristics",
+      "sheet": "每日论文推荐",
+      "row": 774,
+      "fields": {
+        "日期": "2026-12-04",
+        "标题": "Comparison of 60 GHz and 80 GHz Vehicle-to-Vehicle Channels Using Delay and Doppler Characteristics",
+        "内容": "Ales Prokes、Tomas Mikulasek、Josef Vychodil、Radek Zavorka、Jiri Blumenstein、Jaroslaw Wojtun、Jan M. Kelner、Cezary Ziolkowski、Aniruddha Chandra。如何用实测时变冲激响应界定一个可共用统计量的时间窗？作者比较车辆相向行驶时 60 与 80 GHz 的实测冲激响应，提取时延和多普勒扩展，并用滑窗估计平稳区间。表 II 及结论显示两频段总体趋势接近；按全时延–多普勒谱统计时，80 GHz 的扩展略大、平稳区间较短。以 50 个冲激响应为步长时，平稳区间的时间分辨率为 6.25 ms。",
+        "契合方向": "车车实测与局部平稳时间",
+        "推荐理由": "适合作时间窗诊断依据。冻结窗长和阈值后分场景检验预测误差，再单独评价相位漂移与链路指标。",
+        "顶刊顶会/机构依据": "2025 IEEE Future Networks World Forum (FNWF)，正式发表。出版方登记的卷页或文章号 1-7",
+        "发表年份": "2025",
+        "论文下载链接": "https://arxiv.org/pdf/2603.17817",
+        "检索来源": "https://arxiv.org/abs/2603.17817\nhttps://doi.org/10.1109/fnwf66845.2025.11317288",
+        "筛选备注": "两频段的天线和反射条件也影响比较。统计量的平稳时长不能直接换算成逐帧复 CSI 的可预测时距。 原文第 3–6 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。论文及公开题名、编号检索未定位到本文作者实现，GitHub API 部分请求限流，已补查公开索引。 https://github.com/search?q=%22Comparison+of+60+GHz+and+80+GHz+Vehicle-to-Vehicle+Channels+Using+Delay+and+Doppler+Characteristics%22+in%3Areadme&type=repositories",
+        "反馈匹配": "如何用实测时变冲激响应界定一个可共用统计量的时间窗？",
+        "反馈权重说明": "适合作时间窗诊断依据。冻结窗长和阈值后分场景检验预测误差，再单独评价相位漂移与链路指标。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2603.17817",
+        "检索来源": "https://arxiv.org/abs/2603.17817"
+      },
+      "report_url": "/papers/reports/2026-12-04/",
+      "report_section": "## 8. Comparison of 60 GHz and 80 GHz Vehicle-to-Vehicle Channels Using Delay and Doppler Characteristics\n\nAles Prokes、Tomas Mikulasek、Josef Vychodil、Radek Zavorka、Jiri Blumenstein、Jaroslaw Wojtun、Jan M. Kelner、Cezary Ziolkowski、Aniruddha Chandra · 2025 · 2025 IEEE Future Networks World Forum (FNWF)。正式发表。出版方登记的卷页或文章号 1-7。[发表证据](https://doi.org/10.1109/fnwf66845.2025.11317288)\n\n**车车实测与局部平稳时间**　如何用实测时变冲激响应界定一个可共用统计量的时间窗？作者比较车辆相向行驶时 60 与 80 GHz 的实测冲激响应，提取时延和多普勒扩展，并用滑窗估计平稳区间。\n\n**原文结果**　表 II 及结论显示两频段总体趋势接近；按全时延–多普勒谱统计时，80 GHz 的扩展略大、平稳区间较短。以 50 个冲激响应为步长时，平稳区间的时间分辨率为 6.25 ms。（第 3–6 页）\n\n**局限与迁移判断**　两频段的天线和反射条件也影响比较。统计量的平稳时长不能直接换算成逐帧复 CSI 的可预测时距。适合作时间窗诊断依据。冻结窗长和阈值后分场景检验预测误差，再单独评价相位漂移与链路指标。\n\n**代码**　未发现公开代码。论文及公开题名、编号检索未定位到本文作者实现，GitHub API 部分请求限流，已补查公开索引。[审计入口](https://github.com/search?q=%22Comparison+of+60+GHz+and+80+GHz+Vehicle-to-Vehicle+Channels+Using+Delay+and+Doppler+Characteristics%22+in%3Areadme&type=repositories) · [arXiv 2603.17817](https://arxiv.org/abs/2603.17817) · [原文 PDF，7 页](https://arxiv.org/pdf/2603.17817)",
+      "report_entry_url": "/papers/reports/2026-12-04/#paper-fbd60774e5ba6c9e",
+      "paper_url": "/papers/items/fbd60774e5ba6c9e/",
+      "paper_report_url": "/papers/items/fbd60774e5ba6c9e/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2603.17817",
+        "https://arxiv.org/abs/2603.17817",
+        "https://doi.org/10.1109/fnwf66845.2025.11317288",
+        "https://github.com/search?q=%22Comparison+of+60+GHz+and+80+GHz+Vehicle-to-Vehicle+Channels+Using+Delay+and+Doppler+Characteristics%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2603.17817"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/fbd60774e5ba6c9e/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "c3449e749981439c",
+      "date": "2026-12-04",
+      "title": "Learning-Aided Beam Prediction in mmWave MU-MIMO Systems for High-Speed Railway",
+      "sheet": "每日论文推荐",
+      "row": 773,
+      "fields": {
+        "日期": "2026-12-04",
+        "标题": "Learning-Aided Beam Prediction in mmWave MU-MIMO Systems for High-Speed Railway",
+        "内容": "Fan Meng、Shengheng Liu、Yongming Huang、Zhaohua Lu。轨迹已知时，历史观测可以支持多长时间的波束管理？由历史下行导频、时延和多普勒测量估计列车位置与速度，再利用轨道及运动模型预测未来波束方向和幅度，并据此设计混合波束。表 VI 的 20 终端仿真中，波束预测与常规对齐跟踪的开销分别为 0.391% 与 16.1%，相应平均有效吞吐量为 209.53 与 177.49 Mbps。",
+        "契合方向": "运动约束下的未来波束预测",
+        "推荐理由": "可借其含训练开销的有效吞吐量指标，并按推理时是否提供运动信息设计两个独立对照。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Communications，正式发表。出版方登记的卷页或文章号 693-706",
+        "发表年份": "2022",
+        "论文下载链接": "https://arxiv.org/pdf/2206.15095",
+        "检索来源": "https://arxiv.org/abs/2206.15095\nhttps://doi.org/10.1109/tcomm.2021.3124963",
+        "筛选备注": "结果依赖轨道约束、运动模型及额外测量。波束方向和幅度的预测不足以确定一般未来复信道的相位。 原文第 3–4、10–11 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。论文及公开题名、编号检索未定位到本文作者实现。 https://github.com/search?q=%22Learning-Aided+Beam+Prediction+in+mmWave+MU-MIMO+Systems+for+High-Speed+Railway%22+in%3Areadme&type=repositories",
+        "反馈匹配": "轨迹已知时，历史观测可以支持多长时间的波束管理？",
+        "反馈权重说明": "可借其含训练开销的有效吞吐量指标，并按推理时是否提供运动信息设计两个独立对照。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2206.15095",
+        "检索来源": "https://arxiv.org/abs/2206.15095"
+      },
+      "report_url": "/papers/reports/2026-12-04/",
+      "report_section": "## 7. Learning-Aided Beam Prediction in mmWave MU-MIMO Systems for High-Speed Railway\n\nFan Meng、Shengheng Liu、Yongming Huang、Zhaohua Lu · 2022 · IEEE Transactions on Communications。正式发表。出版方登记的卷页或文章号 693-706。[发表证据](https://doi.org/10.1109/tcomm.2021.3124963)\n\n**运动约束下的未来波束预测**　轨迹已知时，历史观测可以支持多长时间的波束管理？由历史下行导频、时延和多普勒测量估计列车位置与速度，再利用轨道及运动模型预测未来波束方向和幅度，并据此设计混合波束。\n\n**原文结果**　表 VI 的 20 终端仿真中，波束预测与常规对齐跟踪的开销分别为 0.391% 与 16.1%，相应平均有效吞吐量为 209.53 与 177.49 Mbps。（第 3–4、10–11 页）\n\n**局限与迁移判断**　结果依赖轨道约束、运动模型及额外测量。波束方向和幅度的预测不足以确定一般未来复信道的相位。可借其含训练开销的有效吞吐量指标，并按推理时是否提供运动信息设计两个独立对照。\n\n**代码**　未发现公开代码。论文及公开题名、编号检索未定位到本文作者实现。[审计入口](https://github.com/search?q=%22Learning-Aided+Beam+Prediction+in+mmWave+MU-MIMO+Systems+for+High-Speed+Railway%22+in%3Areadme&type=repositories) · [arXiv 2206.15095](https://arxiv.org/abs/2206.15095) · [原文 PDF，14 页](https://arxiv.org/pdf/2206.15095)",
+      "report_entry_url": "/papers/reports/2026-12-04/#paper-c3449e749981439c",
+      "paper_url": "/papers/items/c3449e749981439c/",
+      "paper_report_url": "/papers/items/c3449e749981439c/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2206.15095",
+        "https://arxiv.org/abs/2206.15095",
+        "https://doi.org/10.1109/tcomm.2021.3124963",
+        "https://github.com/search?q=%22Learning-Aided+Beam+Prediction+in+mmWave+MU-MIMO+Systems+for+High-Speed+Railway%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2206.15095"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/c3449e749981439c/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "a203736aaf800acb",
+      "date": "2026-12-04",
+      "title": "Channel Estimation under Large Doppler Shifts and Channel Aging in NOMA-Based Air-Ground Communications",
+      "sheet": "每日论文推荐",
+      "row": 772,
+      "fields": {
+        "日期": "2026-12-04",
+        "标题": "Channel Estimation under Large Doppler Shifts and Channel Aging in NOMA-Based Air-Ground Communications",
+        "内容": "Ayten Gürbüz、Giuseppe Caire、Michael Walter。复用同一份导频信道估计时，它在不同飞行阶段还能支持多久的数据检测？在飞行测量参数化的空地模型上比较导频序列、频偏预补偿和两种多用户检测器，按距离估计时刻的时间统计中断概率。图 3 的巡航条件下，用户数不超过 8 时，中断概率至少在前 600 ms 近似不变；起降条件下增长更快，约 10 ms 后 ZF 的中断概率低于文中的 VMS 检测器。",
+        "契合方向": "信道老化与检测中断",
+        "推荐理由": "可直接采用保持末次估计的基线定义，按同一预测时距比较不同预测器的 NMSE 和固定检测器中断率。",
+        "顶刊顶会/机构依据": "IEEE VTC 2026-Fall，已接受待刊。作者在 arXiv 注明已录用，DLR 机构库状态为 akzeptierter Beitrag",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2510.13563",
+        "检索来源": "https://arxiv.org/abs/2510.13563\nhttps://elib.dlr.de/226633/",
+        "筛选备注": "结果来自场景化仿真，与多普勒扩展、飞行阶段及检测器有关；文中保持旧估计，并未学习未来复信道。 原文第 5–7 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。论文及公开题名、编号检索未定位到本文作者实现，GitHub API 部分请求限流，已补查公开索引。 https://github.com/search?q=%22Channel+Estimation+under+Large+Doppler+Shifts+and+Channel+Aging+in+NOMA-Based+Air-Ground+Communications%22+in%3Areadme&type=repositories",
+        "反馈匹配": "复用同一份导频信道估计时，它在不同飞行阶段还能支持多久的数据检测？",
+        "反馈权重说明": "可直接采用保持末次估计的基线定义，按同一预测时距比较不同预测器的 NMSE 和固定检测器中断率。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2510.13563",
+        "检索来源": "https://arxiv.org/abs/2510.13563"
+      },
+      "report_url": "/papers/reports/2026-12-04/",
+      "report_section": "## 6. Channel Estimation under Large Doppler Shifts and Channel Aging in NOMA-Based Air-Ground Communications\n\nAyten Gürbüz、Giuseppe Caire、Michael Walter · 2026 · IEEE VTC 2026-Fall。已接受待刊。作者在 arXiv 注明已录用，DLR 机构库状态为 akzeptierter Beitrag。[发表证据](https://elib.dlr.de/226633/)\n\n**信道老化与检测中断**　复用同一份导频信道估计时，它在不同飞行阶段还能支持多久的数据检测？在飞行测量参数化的空地模型上比较导频序列、频偏预补偿和两种多用户检测器，按距离估计时刻的时间统计中断概率。\n\n**原文结果**　图 3 的巡航条件下，用户数不超过 8 时，中断概率至少在前 600 ms 近似不变；起降条件下增长更快，约 10 ms 后 ZF 的中断概率低于文中的 VMS 检测器。（第 5–7 页）\n\n**局限与迁移判断**　结果来自场景化仿真，与多普勒扩展、飞行阶段及检测器有关；文中保持旧估计，并未学习未来复信道。可直接采用保持末次估计的基线定义，按同一预测时距比较不同预测器的 NMSE 和固定检测器中断率。\n\n**代码**　未发现公开代码。论文及公开题名、编号检索未定位到本文作者实现，GitHub API 部分请求限流，已补查公开索引。[审计入口](https://github.com/search?q=%22Channel+Estimation+under+Large+Doppler+Shifts+and+Channel+Aging+in+NOMA-Based+Air-Ground+Communications%22+in%3Areadme&type=repositories) · [arXiv 2510.13563](https://arxiv.org/abs/2510.13563) · [原文 PDF，7 页](https://arxiv.org/pdf/2510.13563)",
+      "report_entry_url": "/papers/reports/2026-12-04/#paper-a203736aaf800acb",
+      "paper_url": "/papers/items/a203736aaf800acb/",
+      "paper_report_url": "/papers/items/a203736aaf800acb/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2510.13563",
+        "https://arxiv.org/abs/2510.13563",
+        "https://elib.dlr.de/226633/",
+        "https://github.com/search?q=%22Channel+Estimation+under+Large+Doppler+Shifts+and+Channel+Aging+in+NOMA-Based+Air-Ground+Communications%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2510.13563"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/a203736aaf800acb/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "c67985d0e9928848",
+      "date": "2026-12-04",
+      "title": "EM-Based Channel Estimation for mMIMO LEO SATCOM Under Imperfect Doppler Compensation",
+      "sheet": "每日论文推荐",
+      "row": 771,
+      "fields": {
+        "日期": "2026-12-04",
+        "标题": "EM-Based Channel Estimation for mMIMO LEO SATCOM Under Imperfect Doppler Compensation",
+        "内容": "Abdollah Masoud Darya、Saeed Abdallah。导频结束后若允许读取数据符号，接收机能否跟踪补偿后仍然变化的信道？作者用导频给出初值，再用 EM 迭代软符号信息，用离散勒让德多项式基限制块内信道轨迹。仿真帧含 5 个导频符号和随后的 50 个数据符号。图 1 的配置下，SNR 高于 −2 dB 时，EM 的 NMSE 低于所列对照。作者用同一 MMSE 均衡器和最小距离判决同时比较 SER，并在图 2 检查迭代收益。",
+        "契合方向": "残余多普勒与数据辅助信道估计",
+        "推荐理由": "可作数据反馈参照，锁定时距、相位参考与测试帧，单独报告允许软判决反馈后的额外收益及迭代成本。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Vehicular Technology，正式发表。出版方登记的卷页或文章号 6852-6857",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2505.14118",
+        "检索来源": "https://arxiv.org/abs/2505.14118\nhttps://doi.org/10.1109/tvt.2025.3620415",
+        "筛选备注": "估计器读取当前数据段的接收样本。只给截至最后导频的观测时，原接收机的信息条件不成立。 原文第 4–6 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。论文及公开题名、编号检索未定位到本文作者实现，GitHub API 部分请求限流，已补查公开索引。 https://github.com/search?q=%22EM-Based+Channel+Estimation+for+mMIMO+LEO+SATCOM+Under+Imperfect+Doppler+Compensation%22+in%3Areadme&type=repositories",
+        "反馈匹配": "导频结束后若允许读取数据符号，接收机能否跟踪补偿后仍然变化的信道？",
+        "反馈权重说明": "可作数据反馈参照，锁定时距、相位参考与测试帧，单独报告允许软判决反馈后的额外收益及迭代成本。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2505.14118",
+        "检索来源": "https://arxiv.org/abs/2505.14118"
+      },
+      "report_url": "/papers/reports/2026-12-04/",
+      "report_section": "## 5. EM-Based Channel Estimation for mMIMO LEO SATCOM Under Imperfect Doppler Compensation\n\nAbdollah Masoud Darya、Saeed Abdallah · 2026 · IEEE Transactions on Vehicular Technology。正式发表。出版方登记的卷页或文章号 6852-6857。[发表证据](https://doi.org/10.1109/tvt.2025.3620415)\n\n**残余多普勒与数据辅助信道估计**　导频结束后若允许读取数据符号，接收机能否跟踪补偿后仍然变化的信道？作者用导频给出初值，再用 EM 迭代软符号信息，用离散勒让德多项式基限制块内信道轨迹。仿真帧含 5 个导频符号和随后的 50 个数据符号。\n\n**原文结果**　图 1 的配置下，SNR 高于 −2 dB 时，EM 的 NMSE 低于所列对照。作者用同一 MMSE 均衡器和最小距离判决同时比较 SER，并在图 2 检查迭代收益。（第 4–6 页）\n\n**局限与迁移判断**　估计器读取当前数据段的接收样本。只给截至最后导频的观测时，原接收机的信息条件不成立。可作数据反馈参照，锁定时距、相位参考与测试帧，单独报告允许软判决反馈后的额外收益及迭代成本。\n\n**代码**　未发现公开代码。论文及公开题名、编号检索未定位到本文作者实现，GitHub API 部分请求限流，已补查公开索引。[审计入口](https://github.com/search?q=%22EM-Based+Channel+Estimation+for+mMIMO+LEO+SATCOM+Under+Imperfect+Doppler+Compensation%22+in%3Areadme&type=repositories) · [arXiv 2505.14118](https://arxiv.org/abs/2505.14118) · [原文 PDF，6 页](https://arxiv.org/pdf/2505.14118)",
+      "report_entry_url": "/papers/reports/2026-12-04/#paper-c67985d0e9928848",
+      "paper_url": "/papers/items/c67985d0e9928848/",
+      "paper_report_url": "/papers/items/c67985d0e9928848/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2505.14118",
+        "https://arxiv.org/abs/2505.14118",
+        "https://doi.org/10.1109/tvt.2025.3620415",
+        "https://github.com/search?q=%22EM-Based+Channel+Estimation+for+mMIMO+LEO+SATCOM+Under+Imperfect+Doppler+Compensation%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2505.14118"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/c67985d0e9928848/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "27f6c03567336572",
+      "date": "2026-12-04",
+      "title": "Fast Position-Aided MIMO Beam Training via Noisy Tensor Completion",
+      "sheet": "每日论文推荐",
+      "row": 770,
+      "fields": {
+        "日期": "2026-12-04",
+        "标题": "Fast Position-Aided MIMO Beam Training via Noisy Tensor Completion",
+        "内容": "Tzu-Hsuan Chou、Nicolo Michelusi、David J. Love、James V. Krogmeier。历史测绘遗漏部分位置和波束时，怎样缩小在线扫束范围？HNTC 联合利用空间平滑性和张量低秩性，补全位置与波束索引对应的接收功率。BSS 选择候选波束，分组策略处理带噪位置。60 GHz QuaDRiGa 仿真中，测量 40% 的位置、在线训练 2% 的波束时，正确对齐率为 91%，同配置的位置辅助对照为 54%。",
+        "契合方向": "不完整位置与波束功率张量",
+        "推荐理由": "可作地图覆盖不足的功率域基线。与第 2 篇成对阅读，可分别检验补全历史空缺和处理位置误差的收益。",
+        "顶刊顶会/机构依据": "IEEE Journal of Selected Topics in Signal Processing，正式发表。出版方登记的卷页或文章号 774-788",
+        "发表年份": "2021",
+        "论文下载链接": "https://arxiv.org/pdf/2008.02333",
+        "检索来源": "https://arxiv.org/abs/2008.02333\nhttps://doi.org/10.1109/jstsp.2021.3063837",
+        "筛选备注": "目标是波束功率排序。正确对齐率取决于码本、场景和采样比例，未给出未测方向的复相位。 原文第 9–12 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。论文及公开题名、编号检索未定位到本文作者实现。 https://github.com/search?q=%22Fast+Position-Aided+MIMO+Beam+Training+via+Noisy+Tensor+Completion%22+in%3Areadme&type=repositories",
+        "反馈匹配": "历史测绘遗漏部分位置和波束时，怎样缩小在线扫束范围？",
+        "反馈权重说明": "可作地图覆盖不足的功率域基线。与第 2 篇成对阅读，可分别检验补全历史空缺和处理位置误差的收益。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2008.02333",
+        "检索来源": "https://arxiv.org/abs/2008.02333"
+      },
+      "report_url": "/papers/reports/2026-12-04/",
+      "report_section": "## 4. Fast Position-Aided MIMO Beam Training via Noisy Tensor Completion\n\nTzu-Hsuan Chou、Nicolo Michelusi、David J. Love、James V. Krogmeier · 2021 · IEEE Journal of Selected Topics in Signal Processing。正式发表。出版方登记的卷页或文章号 774-788。[发表证据](https://doi.org/10.1109/jstsp.2021.3063837)\n\n**不完整位置与波束功率张量**　历史测绘遗漏部分位置和波束时，怎样缩小在线扫束范围？HNTC 联合利用空间平滑性和张量低秩性，补全位置与波束索引对应的接收功率。BSS 选择候选波束，分组策略处理带噪位置。\n\n**原文结果**　60 GHz QuaDRiGa 仿真中，测量 40% 的位置、在线训练 2% 的波束时，正确对齐率为 91%，同配置的位置辅助对照为 54%。（第 9–12 页）\n\n**局限与迁移判断**　目标是波束功率排序。正确对齐率取决于码本、场景和采样比例，未给出未测方向的复相位。可作地图覆盖不足的功率域基线。与第 2 篇成对阅读，可分别检验补全历史空缺和处理位置误差的收益。\n\n**代码**　未发现公开代码。论文及公开题名、编号检索未定位到本文作者实现。[审计入口](https://github.com/search?q=%22Fast+Position-Aided+MIMO+Beam+Training+via+Noisy+Tensor+Completion%22+in%3Areadme&type=repositories) · [arXiv 2008.02333](https://arxiv.org/abs/2008.02333) · [原文 PDF，13 页](https://arxiv.org/pdf/2008.02333)",
+      "report_entry_url": "/papers/reports/2026-12-04/#paper-27f6c03567336572",
+      "paper_url": "/papers/items/27f6c03567336572/",
+      "paper_report_url": "/papers/items/27f6c03567336572/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2008.02333",
+        "https://arxiv.org/abs/2008.02333",
+        "https://doi.org/10.1109/jstsp.2021.3063837",
+        "https://github.com/search?q=%22Fast+Position-Aided+MIMO+Beam+Training+via+Noisy+Tensor+Completion%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2008.02333"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/27f6c03567336572/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "b83c0fb6a23d54d5",
+      "date": "2026-12-04",
+      "title": "Multi-Stage Location Optimization Through Power Delay Profile Alignment Using Site-Specific Wireless Ray Tracing",
+      "sheet": "每日论文推荐",
+      "row": 769,
+      "fields": {
+        "日期": "2026-12-04",
+        "标题": "Multi-Stage Location Optimization Through Power Delay Profile Alignment Using Site-Specific Wireless Ray Tracing",
+        "内容": "Mingjun Ying、Peijie Ma、Dipankar Shakya、Theodore S. Rappaport。仿真和实测功率时延谱不符时，收发机坐标偏差能解释多少？对比实测与射线追踪的全向功率时延谱，通过分阶段网格搜索与 Powell 优化修正收发位置。数据来自 6.75 与 16.95 GHz 城市微小区测量。表 I 中，LOS 与 NLOS 的复合损失分别降低 42.28% 和 13.52%，峰值功率绝对误差分别减少 0.96 和 0.74 dB。",
+        "契合方向": "实测位置偏差与射线追踪校准",
+        "推荐理由": "可作离线建图的位置误差诊断：历史测绘阶段对齐坐标，冻结后在独立路线评价地图收益。",
+        "顶刊顶会/机构依据": "GLOBECOM 2025 - 2025 IEEE Global Communications Conference，正式发表。出版方登记的卷页或文章号 5169-5174",
+        "发表年份": "2025",
+        "论文下载链接": "https://arxiv.org/pdf/2509.11923",
+        "检索来源": "https://arxiv.org/abs/2509.11923\nhttps://doi.org/10.1109/globecom59602.2025.11432293",
+        "筛选备注": "定位修正用到了该链路的实测谱。校准拟合指标不能作为在未知目标点上预测复信道的精度。 原文第 4–6 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。论文及公开题名、编号检索未定位到本文作者实现，GitHub API 部分请求限流，已补查公开索引。 https://github.com/search?q=%22Multi-Stage+Location+Optimization+Through+Power+Delay+Profile+Alignment+Using+Site-Specific+Wireless+Ray+Tracing%22+in%3Areadme&type=repositories",
+        "反馈匹配": "仿真和实测功率时延谱不符时，收发机坐标偏差能解释多少？",
+        "反馈权重说明": "可作离线建图的位置误差诊断：历史测绘阶段对齐坐标，冻结后在独立路线评价地图收益。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2509.11923",
+        "检索来源": "https://arxiv.org/abs/2509.11923"
+      },
+      "report_url": "/papers/reports/2026-12-04/",
+      "report_section": "## 3. Multi-Stage Location Optimization Through Power Delay Profile Alignment Using Site-Specific Wireless Ray Tracing\n\nMingjun Ying、Peijie Ma、Dipankar Shakya、Theodore S. Rappaport · 2025 · GLOBECOM 2025 - 2025 IEEE Global Communications Conference。正式发表。出版方登记的卷页或文章号 5169-5174。[发表证据](https://doi.org/10.1109/globecom59602.2025.11432293)\n\n**实测位置偏差与射线追踪校准**　仿真和实测功率时延谱不符时，收发机坐标偏差能解释多少？对比实测与射线追踪的全向功率时延谱，通过分阶段网格搜索与 Powell 优化修正收发位置。数据来自 6.75 与 16.95 GHz 城市微小区测量。\n\n**原文结果**　表 I 中，LOS 与 NLOS 的复合损失分别降低 42.28% 和 13.52%，峰值功率绝对误差分别减少 0.96 和 0.74 dB。（第 4–6 页）\n\n**局限与迁移判断**　定位修正用到了该链路的实测谱。校准拟合指标不能作为在未知目标点上预测复信道的精度。可作离线建图的位置误差诊断：历史测绘阶段对齐坐标，冻结后在独立路线评价地图收益。\n\n**代码**　未发现公开代码。论文及公开题名、编号检索未定位到本文作者实现，GitHub API 部分请求限流，已补查公开索引。[审计入口](https://github.com/search?q=%22Multi-Stage+Location+Optimization+Through+Power+Delay+Profile+Alignment+Using+Site-Specific+Wireless+Ray+Tracing%22+in%3Areadme&type=repositories) · [arXiv 2509.11923](https://arxiv.org/abs/2509.11923) · [原文 PDF，6 页](https://arxiv.org/pdf/2509.11923)",
+      "report_entry_url": "/papers/reports/2026-12-04/#paper-b83c0fb6a23d54d5",
+      "paper_url": "/papers/items/b83c0fb6a23d54d5/",
+      "paper_report_url": "/papers/items/b83c0fb6a23d54d5/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2509.11923",
+        "https://arxiv.org/abs/2509.11923",
+        "https://doi.org/10.1109/globecom59602.2025.11432293",
+        "https://github.com/search?q=%22Multi-Stage+Location+Optimization+Through+Power+Delay+Profile+Alignment+Using+Site-Specific+Wireless+Ray+Tracing%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2509.11923"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/b83c0fb6a23d54d5/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "aeda667f6f8717a5",
+      "date": "2026-12-04",
+      "title": "Radio Maps for Beam Alignment in mmWave Communications with Location Uncertainty",
+      "sheet": "每日论文推荐",
+      "row": 768,
+      "fields": {
+        "日期": "2026-12-04",
+        "标题": "Radio Maps for Beam Alignment in mmWave Communications with Location Uncertainty",
+        "内容": "Tien Ngoc Ha、Daniel Romero、Roberto López-Valcarce。测绘位置和终端报告位置都有误差时，优先探测哪些波束对？MABEL 预测各波束对的接收功率，LOREN 在预测中纳入位置误差分布。两者均先按预测排序，再实际探测预算内的波束对。图 7–8 比较已探测波束对中的最高真实接收功率。增大训练或测试位置误差后，MABEL 退化更明显，LOREN 的排序对这两类误差较稳健。",
+        "契合方向": "定位误差与有限预算波束探测",
+        "推荐理由": "作者实现可直接复核波束排序；迁移到稀疏导频时可只替换单位置查图与位置分布平均，固定实际探测预算，以隔离位置误差的作用。",
+        "顶刊顶会/机构依据": "2024 IEEE 99th Vehicular Technology Conference (VTC2024-Spring)，正式发表。出版方登记的卷页或文章号 1-7",
+        "发表年份": "2024",
+        "论文下载链接": "https://arxiv.org/pdf/2402.16156",
+        "检索来源": "https://arxiv.org/abs/2402.16156\nhttps://doi.org/10.1109/vtc2024-spring62846.2024.10683362",
+        "筛选备注": "验证使用射线追踪信道。贝叶斯步骤包含近似，误差分布与码本改变后需要重估。 原文第 5–7 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/TienNgocHa/beam_training",
+        "代码/数据状态": "完整开源实现。已核对 MIT 许可、波束选择器、数据与实验入口，未重跑实验。 https://github.com/TienNgocHa/beam_training",
+        "反馈匹配": "测绘位置和终端报告位置都有误差时，优先探测哪些波束对？",
+        "反馈权重说明": "作者实现可直接复核波束排序；迁移到稀疏导频时可只替换单位置查图与位置分布平均，固定实际探测预算，以隔离位置误差的作用。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2402.16156",
+        "检索来源": "https://arxiv.org/abs/2402.16156",
+        "代码链接": "https://github.com/TienNgocHa/beam_training"
+      },
+      "report_url": "/papers/reports/2026-12-04/",
+      "report_section": "## 2. Radio Maps for Beam Alignment in mmWave Communications with Location Uncertainty\n\nTien Ngoc Ha、Daniel Romero、Roberto López-Valcarce · 2024 · 2024 IEEE 99th Vehicular Technology Conference (VTC2024-Spring)。正式发表。出版方登记的卷页或文章号 1-7。[发表证据](https://doi.org/10.1109/vtc2024-spring62846.2024.10683362)\n\n**定位误差与有限预算波束探测**　测绘位置和终端报告位置都有误差时，优先探测哪些波束对？MABEL 预测各波束对的接收功率，LOREN 在预测中纳入位置误差分布。两者均先按预测排序，再实际探测预算内的波束对。\n\n**原文结果**　图 7–8 比较已探测波束对中的最高真实接收功率。增大训练或测试位置误差后，MABEL 退化更明显，LOREN 的排序对这两类误差较稳健。（第 5–7 页）\n\n**局限与迁移判断**　验证使用射线追踪信道。贝叶斯步骤包含近似，误差分布与码本改变后需要重估。作者实现可直接复核波束排序；迁移到稀疏导频时可只替换单位置查图与位置分布平均，固定实际探测预算，以隔离位置误差的作用。\n\n**代码**　完整开源实现。已核对 MIT 许可、波束选择器、数据与实验入口，未重跑实验。[审计入口](https://github.com/TienNgocHa/beam_training) · [arXiv 2402.16156](https://arxiv.org/abs/2402.16156) · [原文 PDF，7 页](https://arxiv.org/pdf/2402.16156)",
+      "report_entry_url": "/papers/reports/2026-12-04/#paper-aeda667f6f8717a5",
+      "paper_url": "/papers/items/aeda667f6f8717a5/",
+      "paper_report_url": "/papers/items/aeda667f6f8717a5/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2402.16156",
+        "https://arxiv.org/abs/2402.16156",
+        "https://doi.org/10.1109/vtc2024-spring62846.2024.10683362",
+        "https://github.com/TienNgocHa/beam_training"
+      ],
+      "github": [
+        "https://github.com/TienNgocHa/beam_training"
+      ],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2402.16156"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/aeda667f6f8717a5/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "1595fd422b2bc25c",
+      "date": "2026-12-04",
+      "title": "In-Context Calibration of AI-Generated Radio Maps from Sparse Measurements",
+      "sheet": "每日论文推荐",
+      "row": 767,
+      "fields": {
+        "日期": "2026-12-04",
+        "标题": "In-Context Calibration of AI-Generated Radio Maps from Sparse Measurements",
+        "内容": "Zhicheng Qiu、Ruisi He、Petar Popovski、Osvaldo Simeone。只有少量带位置的路径增益测量时，仿真地图的误差能否靠邻近测量修正？ICC-AIRMap-GP 在地图残差上拟合空间高斯过程，ICC-AIRMap-CA 将校准点作为交叉注意力的输入。作者分别留出校准点之间的样本和路线外推段。表 I 中，校园场景有 128 个校准点时，全局仿射校准、残差 GP、仅用测量的 GP 和交叉注意力的插值 RMSE 分别为 4.49、2.36、2.20、2.60 dB。该场景外推时，交叉注意力为 5.05 dB，全局校准为 6.05 dB；该预算排除了校准点不足的 TX3。",
+        "契合方向": "少量实测校准路径增益地图",
+        "推荐理由": "适合迁移其分区评估：用同一批校准点比较有图与无图，再按最近校准距离报告误差。用于复信道时要另建相位和导频观测模型。",
+        "顶刊顶会/机构依据": "arXiv，在投。作者在 arXiv Comments 注明已投稿 IEEE 期刊",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2612.02118",
+        "检索来源": "https://arxiv.org/abs/2612.02118",
+        "筛选备注": "目标是标量路径增益。插值表里仅用测量的 GP 也很强，较低误差不能直接归因于先验地图。 原文第 20–24 页。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。论文及公开题名、编号检索未定位到本文作者实现，GitHub API 部分请求限流，已补查公开索引。 https://github.com/search?q=%22In-Context+Calibration+of+AI-Generated+Radio+Maps+from+Sparse+Measurements%22+in%3Areadme&type=repositories",
+        "反馈匹配": "只有少量带位置的路径增益测量时，仿真地图的误差能否靠邻近测量修正？",
+        "反馈权重说明": "适合迁移其分区评估：用同一批校准点比较有图与无图，再按最近校准距离报告误差。用于复信道时要另建相位和导频观测模型。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2612.02118",
+        "检索来源": "https://arxiv.org/abs/2612.02118"
+      },
+      "report_url": "/papers/reports/2026-12-04/",
+      "report_section": "## 1. In-Context Calibration of AI-Generated Radio Maps from Sparse Measurements\n\nZhicheng Qiu、Ruisi He、Petar Popovski、Osvaldo Simeone · 2026 · arXiv。在投。作者在 arXiv Comments 注明已投稿 IEEE 期刊。[发表证据](https://arxiv.org/abs/2612.02118)\n\n**少量实测校准路径增益地图**　只有少量带位置的路径增益测量时，仿真地图的误差能否靠邻近测量修正？ICC-AIRMap-GP 在地图残差上拟合空间高斯过程，ICC-AIRMap-CA 将校准点作为交叉注意力的输入。作者分别留出校准点之间的样本和路线外推段。\n\n**原文结果**　表 I 中，校园场景有 128 个校准点时，全局仿射校准、残差 GP、仅用测量的 GP 和交叉注意力的插值 RMSE 分别为 4.49、2.36、2.20、2.60 dB。该场景外推时，交叉注意力为 5.05 dB，全局校准为 6.05 dB；该预算排除了校准点不足的 TX3。（第 20–24 页）\n\n**局限与迁移判断**　目标是标量路径增益。插值表里仅用测量的 GP 也很强，较低误差不能直接归因于先验地图。适合迁移其分区评估：用同一批校准点比较有图与无图，再按最近校准距离报告误差。用于复信道时要另建相位和导频观测模型。\n\n**代码**　未发现公开代码。论文及公开题名、编号检索未定位到本文作者实现，GitHub API 部分请求限流，已补查公开索引。[审计入口](https://github.com/search?q=%22In-Context+Calibration+of+AI-Generated+Radio+Maps+from+Sparse+Measurements%22+in%3Areadme&type=repositories) · [arXiv 2612.02118](https://arxiv.org/abs/2612.02118) · [原文 PDF，33 页](https://arxiv.org/pdf/2612.02118)",
+      "report_entry_url": "/papers/reports/2026-12-04/#paper-1595fd422b2bc25c",
+      "paper_url": "/papers/items/1595fd422b2bc25c/",
+      "paper_report_url": "/papers/items/1595fd422b2bc25c/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2612.02118",
+        "https://arxiv.org/abs/2612.02118",
+        "https://github.com/search?q=%22In-Context+Calibration+of+AI-Generated+Radio+Maps+from+Sparse+Measurements%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2612.02118"
+      ],
+      "hosted_pdfs": [],
+      "status": "在投",
+      "translation_status": "running",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/1595fd422b2bc25c/#paper-translation",
+      "full_translation_label": "全文翻译（进行中）"
+    },
     {
       "id": "42ed6b0531af6b5c",
       "date": "2026-12-03",
@@ -52001,6 +52527,17 @@
   ],
   "reports": [
     {
+      "date": "2026-12-04",
+      "url": "/papers/reports/2026-12-04/",
+      "source_file": "2026-12-04_每日前沿论文推荐.md",
+      "slug": "2026-12-04",
+      "covered_dates": [
+        "2026-12-04"
+      ],
+      "title": "12_4前沿论文推荐",
+      "download": "/assets/papers/reports/2026-12-04.md"
+    },
+    {
       "date": "2026-12-03",
       "url": "/papers/reports/2026-12-03/",
       "source_file": "2026-12-03_每日前沿论文推荐.md",
@@ -63413,9 +63950,9 @@
   "pdf_mode": "links_only",
   "workbook_table": {
     "url": "/papers/table/",
-    "source_sha256": "fc17c0abcaf14777a0146af1696ea1a1ceb268ee99e739d77a0862e05dd48765",
+    "source_sha256": "3a861458114d81699e55313cc8c4d746971a587b6d51bb0ad8c0e78a8b9f7573",
     "sheet": "每日论文推荐",
-    "row_count": 765,
+    "row_count": 775,
     "headers": [
       "日期",
       "标题",
