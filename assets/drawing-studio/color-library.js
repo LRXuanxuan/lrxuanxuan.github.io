@@ -46,7 +46,7 @@
     function makeButton(color, label = color.code) {
       const button = document.createElement('button');
       button.type = 'button'; button.textContent = label; button.dataset.color = color.hex;
-      button.title = [...new Set([color.code, color.name, color.officialName, color.hex.toUpperCase()].filter(Boolean))].join(' · ');
+      button.title = [...new Set([color.code, color.pantoneCode ? 'PANTONE ' + color.pantoneCode : '', color.name, color.officialName, color.hex.toUpperCase()].filter(Boolean))].join(' · ');
       button.setAttribute('aria-label', button.title);
       button.setAttribute('aria-pressed', String(color.hex === getInk()));
       button.style.setProperty('--swatch', color.hex);
@@ -81,7 +81,7 @@
     function syncInk() {
       const hex = getInk(), preset = palettes.find(p => p.id === menu.value);
       const color = basics.find(c => c.hex === hex) || (preset && preset.swatches.find(c => c.hex === hex)) || byHex.get(hex), saved = favorites.includes(hex);
-      byId('inkReadout').textContent = color ? [...new Set([color.code, color.name].filter(Boolean))].join(' · ') : hex.toUpperCase();
+      byId('inkReadout').textContent = color ? [...new Set([color.code, color.pantoneCode ? 'PANTONE ' + color.pantoneCode : '', color.name].filter(Boolean))].join(' · ') : hex.toUpperCase();
       byId('rememberColor').textContent = saved ? '移出收藏' : '收藏当前色';
       byId('rememberColor').title = (saved ? '移除 ' : '在此浏览器收藏 ') + hex.toUpperCase();
     }
