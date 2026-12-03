@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-04",
+    "url": "/papers/translations/2026-12-04-7c1bd198aa345bfb899a3bb0/",
+    "slug": "2026-12-04-7c1bd198aa345bfb899a3bb0",
+    "scope": "全文中文译文",
+    "title": "Comparison of 60 GHz and 80 GHz Vehicle-to-Vehicle Channels Using Delay and Doppler Characteristics",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "paper_ids": [
+      "fbd60774e5ba6c9e"
+    ],
+    "qa_complete": true,
+    "primary_translation": true,
+    "coverage": "full"
+  },
+  {
+    "date": "2026-12-04",
+    "url": "/papers/translations/2026-12-04-18923ac249bc34ed703cbc20/",
+    "slug": "2026-12-04-18923ac249bc34ed703cbc20",
+    "scope": "全文中文译文",
+    "title": "Multi-Stage Location Optimization Through Power Delay Profile Alignment Using Site-Specific Wireless Ray Tracing",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "paper_ids": [
+      "b83c0fb6a23d54d5"
+    ],
+    "qa_complete": true,
+    "primary_translation": true,
+    "coverage": "full"
+  },
+  {
+    "date": "2026-12-04",
+    "url": "/papers/translations/2026-12-04-b25b606d7a64a6e5f522b12a/",
+    "slug": "2026-12-04-b25b606d7a64a6e5f522b12a",
+    "scope": "全文中文译文",
+    "title": "Radio Maps for Beam Alignment in mmWave Communications with Location Uncertainty",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "paper_ids": [
+      "aeda667f6f8717a5"
+    ],
+    "qa_complete": true,
+    "primary_translation": true,
+    "coverage": "full"
+  },
+  {
     "date": "2026-12-03",
     "url": "/papers/translations/2026-12-03-7c485fa2f6b18c3a4c6171b6/",
     "slug": "2026-12-03-7c485fa2f6b18c3a4c6171b6",
