@@ -154,3 +154,8 @@
   #toggleTopbar .topbar-action { display: none; }
   .canvas-toolbar #toggleTopbar { padding-inline: 5px; }
 }
+@media (pointer: coarse) and (max-width: 380px) {
+  .drawing-area .canvas-toolbar { padding-inline: 3px; gap: 2px; }
+  .canvas-toolbar > div:first-child { gap: 2px; }
+  .canvas-toolbar #fitCanvas { margin-inline: 0; }
+}
