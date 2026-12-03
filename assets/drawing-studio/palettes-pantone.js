@@ -36,7 +36,7 @@
     [2003, '14-4811', 'Aqua Sky', '#9bcacf'],
     [2002, '19-1664', 'True Red', '#c24553'],
     [2001, '17-2031', 'Fuchsia Rose', '#cc6787'],
-    [2000, '15-4020', 'Cerulean Blue', '#adbd d7'.replace(' ', '')]
+    [2000, '15-4020', 'Cerulean Blue', '#adbdd7']
   ];
   const swatches = records.map(([year, pantoneCode, name, hex]) => ({
     code: String(year),
