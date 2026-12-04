@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "每日论文推荐.xlsx",
-  "source_sha256": "3a861458114d81699e55313cc8c4d746971a587b6d51bb0ad8c0e78a8b9f7573",
+  "source_sha256": "d706946427e4318eeff5603c015d9b93b49c8563558715ca76f09ef97b4c2b65",
   "translation_progress": {
     "target": 315,
     "completed": 281,
@@ -23,7 +23,7 @@
   "sheets": [
     {
       "name": "每日论文推荐",
-      "count": 775,
+      "count": 780,
       "headers": [
         "日期",
         "标题",
@@ -45,7 +45,7 @@
       ]
     }
   ],
-  "total": 946,
+  "total": 951,
   "dates": [
     "2026-12-13",
     "2026-12-12",
@@ -55,6 +55,7 @@
     "2026-12-08",
     "2026-12-07",
     "2026-12-06",
+    "2026-12-05",
     "2026-12-04",
     "2026-12-03",
     "2026-12-02",
@@ -148,6 +149,253 @@
   ],
   "latest_date": "2026-12-13",
   "papers": [
+    {
+      "id": "4eb7ec4eaa1ef9f1",
+      "date": "2026-12-05",
+      "title": "How Much Can We Gain from Channel Knowledge Map for Environment-Aware Communications?",
+      "sheet": "每日论文推荐",
+      "row": 781,
+      "fields": {
+        "日期": "2026-12-05",
+        "标题": "How Much Can We Gain from Channel Knowledge Map for Environment-Aware Communications?",
+        "内容": "Qixing Guan、Xiaoli Xu、Yong Zeng、Rui Zhang。按位置条件分布、距离条件分布或全局统计 CSI 分别优化功率分配。紧功率预算下，前两种策略的频谱效率最高约为全局统计基线的 6 倍和约 4 倍，预算放宽后比值趋近 1。",
+        "契合方向": "位置条件信息的容量价值",
+        "推荐理由": "收益取决于功率预算与信道分布。适合用作先验粒度的理论参照；估计误差和后续功率分配收益应分别评估。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，已接受待刊。主会议程 Reconfigurable Intelligent Surfaces - RISSE-P，论文集编号 2026007081",
+        "发表年份": "2026",
+        "论文下载链接": "",
+        "检索来源": "https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2026",
+        "筛选备注": "收益取决于功率预算与信道分布。适合用作先验粒度的理论参照；估计误差和后续功率分配收益应分别评估。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22How+Much+Can+We+Gain+from+Channel+Knowledge+Map+for+Environment-Aware+Communications%3F%22+in%3Areadme&type=repositories",
+        "反馈匹配": "位置条件信息的容量价值",
+        "反馈权重说明": "收益取决于功率预算与信道分布。适合用作先验粒度的理论参照；估计误差和后续功率分配收益应分别评估。"
+      },
+      "hyperlinks": {
+        "检索来源": "https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2026"
+      },
+      "report_url": "/papers/reports/2026-12-05/",
+      "report_section": "## 10. How Much Can We Gain from Channel Knowledge Map for Environment-Aware Communications?\n\nQixing Guan、Xiaoli Xu、Yong Zeng、Rui Zhang · IEEE GLOBECOM 2026 主会 · 位置条件信息的容量价值\n\n按位置条件分布、距离条件分布或全局统计 CSI 分别优化功率分配。紧功率预算下，前两种策略的频谱效率最高约为全局统计基线的 6 倍和约 4 倍，预算放宽后比值趋近 1。\n\n收益取决于功率预算与信道分布。适合用作先验粒度的理论参照；估计误差和后续功率分配收益应分别评估。\n\n主会论文集 2026007081.pdf。[公开来源](https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2026) · [未发现公开代码](https://github.com/search?q=%22How+Much+Can+We+Gain+from+Channel+Knowledge+Map+for+Environment-Aware+Communications%3F%22+in%3Areadme&type=repositories)",
+      "report_entry_url": "/papers/reports/2026-12-05/#paper-4eb7ec4eaa1ef9f1",
+      "paper_url": "/papers/items/4eb7ec4eaa1ef9f1/",
+      "paper_report_url": "/papers/items/4eb7ec4eaa1ef9f1/#paper-report",
+      "translations": [],
+      "links": [
+        "https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2026",
+        "https://github.com/search?q=%22How+Much+Can+We+Gain+from+Channel+Knowledge+Map+for+Environment-Aware+Communications%3F%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2026"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/4eb7ec4eaa1ef9f1/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "9946e1b44e562f0e",
+      "date": "2026-12-05",
+      "title": "Autoencoder Enabled Channel Charting with Transfer Learning for Environmental Dynamics",
+      "sheet": "每日论文推荐",
+      "row": 780,
+      "fields": {
+        "日期": "2026-12-05",
+        "标题": "Autoencoder Enabled Channel Charting with Transfer Learning for Environmental Dynamics",
+        "内容": "Xinze Li、Pere Garau Burguera、Hanan Al-Tous、Olav Tirkkonen。在自编码器中联合优化重构、Sammon 邻域保持及最大均值差异。表 II 中，环境 A 的完整自编码器邻居保持率为 0.68，TCA 为 0.48；环境 B 的 PCA 在全局应力指标 KS 上反而更低。",
+        "契合方向": "环境变化下的信道图谱迁移",
+        "推荐理由": "射线追踪图谱的局部几何改善能否降低接收机误差仍待验证。固定邻域样本预算，比较旧坐标与迁移坐标选邻后的未测波束误差。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，已接受待刊。主会议程 Wireless Communications - WC-P1，论文集编号 2026008618",
+        "发表年份": "2026",
+        "论文下载链接": "",
+        "检索来源": "https://research.aalto.fi/fi/publications/autoencoder-enabled-channel-charting-with-transfer-learning-for-e/",
+        "筛选备注": "射线追踪图谱的局部几何改善能否降低接收机误差仍待验证。固定邻域样本预算，比较旧坐标与迁移坐标选邻后的未测波束误差。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Autoencoder+Enabled+Channel+Charting+with+Transfer+Learning+for+Environmental+Dynamics%22+in%3Areadme&type=repositories",
+        "反馈匹配": "环境变化下的信道图谱迁移",
+        "反馈权重说明": "射线追踪图谱的局部几何改善能否降低接收机误差仍待验证。固定邻域样本预算，比较旧坐标与迁移坐标选邻后的未测波束误差。"
+      },
+      "hyperlinks": {
+        "检索来源": "https://research.aalto.fi/fi/publications/autoencoder-enabled-channel-charting-with-transfer-learning-for-e/"
+      },
+      "report_url": "/papers/reports/2026-12-05/",
+      "report_section": "## 9. Autoencoder Enabled Channel Charting with Transfer Learning for Environmental Dynamics\n\nXinze Li、Pere Garau Burguera、Hanan Al-Tous、Olav Tirkkonen · IEEE GLOBECOM 2026 主会 · 环境变化下的信道图谱迁移\n\n在自编码器中联合优化重构、Sammon 邻域保持及最大均值差异。表 II 中，环境 A 的完整自编码器邻居保持率为 0.68，TCA 为 0.48；环境 B 的 PCA 在全局应力指标 KS 上反而更低。\n\n射线追踪图谱的局部几何改善能否降低接收机误差仍待验证。固定邻域样本预算，比较旧坐标与迁移坐标选邻后的未测波束误差。\n\n主会论文集 2026008618.pdf。[公开来源](https://research.aalto.fi/fi/publications/autoencoder-enabled-channel-charting-with-transfer-learning-for-e/) · [未发现公开代码](https://github.com/search?q=%22Autoencoder+Enabled+Channel+Charting+with+Transfer+Learning+for+Environmental+Dynamics%22+in%3Areadme&type=repositories)",
+      "report_entry_url": "/papers/reports/2026-12-05/#paper-9946e1b44e562f0e",
+      "paper_url": "/papers/items/9946e1b44e562f0e/",
+      "paper_report_url": "/papers/items/9946e1b44e562f0e/#paper-report",
+      "translations": [],
+      "links": [
+        "https://research.aalto.fi/fi/publications/autoencoder-enabled-channel-charting-with-transfer-learning-for-e/",
+        "https://github.com/search?q=%22Autoencoder+Enabled+Channel+Charting+with+Transfer+Learning+for+Environmental+Dynamics%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://research.aalto.fi/fi/publications/autoencoder-enabled-channel-charting-with-transfer-learning-for-e/"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/9946e1b44e562f0e/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "49011127c03d1b77",
+      "date": "2026-12-05",
+      "title": "Channel Knowledge Map Construction via Codebook-Aware Neural Radiance Field Rendering",
+      "sheet": "每日论文推荐",
+      "row": 779,
+      "fields": {
+        "日期": "2026-12-05",
+        "标题": "Channel Knowledge Map Construction via Codebook-Aware Neural Radiance Field Rendering",
+        "内容": "Wenhao Lu、Kequan Zhou、Zihe Zhao、Shengli Liu、Yunlong Cai、Guanding Yu。BeamRF 以发射机布局和波束码字为条件，用辐射场渲染各波束 RSS。图 5 给基线也提供了位置和码字；消融中移除波束条件重标定导致误差累积分布右移最明显。",
+        "契合方向": "码本条件下的波束功率图",
+        "推荐理由": "输出是波束功率。保持测绘点与码本相同，可先检验先验对波束排序的帮助；恢复复信道还需要相位信息。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，已接受待刊。主会议程 Cognitive Radio and AI-Enabled Networks - CRAEN-5，论文集编号 2026007535",
+        "发表年份": "2026",
+        "论文下载链接": "",
+        "检索来源": "https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2026",
+        "筛选备注": "输出是波束功率。保持测绘点与码本相同，可先检验先验对波束排序的帮助；恢复复信道还需要相位信息。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Channel+Knowledge+Map+Construction+via+Codebook-Aware+Neural+Radiance+Field+Rendering%22+in%3Areadme&type=repositories",
+        "反馈匹配": "码本条件下的波束功率图",
+        "反馈权重说明": "输出是波束功率。保持测绘点与码本相同，可先检验先验对波束排序的帮助；恢复复信道还需要相位信息。"
+      },
+      "hyperlinks": {
+        "检索来源": "https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2026"
+      },
+      "report_url": "/papers/reports/2026-12-05/",
+      "report_section": "## 8. Channel Knowledge Map Construction via Codebook-Aware Neural Radiance Field Rendering\n\nWenhao Lu、Kequan Zhou、Zihe Zhao、Shengli Liu、Yunlong Cai、Guanding Yu · IEEE GLOBECOM 2026 主会 · 码本条件下的波束功率图\n\nBeamRF 以发射机布局和波束码字为条件，用辐射场渲染各波束 RSS。图 5 给基线也提供了位置和码字；消融中移除波束条件重标定导致误差累积分布右移最明显。\n\n输出是波束功率。保持测绘点与码本相同，可先检验先验对波束排序的帮助；恢复复信道还需要相位信息。\n\n主会论文集 2026007535.pdf。[公开来源](https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2026) · [未发现公开代码](https://github.com/search?q=%22Channel+Knowledge+Map+Construction+via+Codebook-Aware+Neural+Radiance+Field+Rendering%22+in%3Areadme&type=repositories)",
+      "report_entry_url": "/papers/reports/2026-12-05/#paper-49011127c03d1b77",
+      "paper_url": "/papers/items/49011127c03d1b77/",
+      "paper_report_url": "/papers/items/49011127c03d1b77/#paper-report",
+      "translations": [],
+      "links": [
+        "https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2026",
+        "https://github.com/search?q=%22Channel+Knowledge+Map+Construction+via+Codebook-Aware+Neural+Radiance+Field+Rendering%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2026"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/49011127c03d1b77/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "683a556ce135c169",
+      "date": "2026-12-05",
+      "title": "Wavelet-Enhanced Representation Alignment for Channel Prediction with Large Language Models",
+      "sheet": "每日论文推荐",
+      "row": 778,
+      "fields": {
+        "日期": "2026-12-05",
+        "标题": "Wavelet-Enhanced Representation Alignment for Channel Prediction with Large Language Models",
+        "内容": "Xinxin Xie、Yitong Liu、Zhen Liu、Hao Qu、Hongwen Yang。WT-LLM 在冻结主干前联合嵌入 CSI 的实部、虚部，用二维小波分解和重构细化历史特征。图 5 从 UMa 转到未见 UMi 时，10 km/h 下相对 SCA-LLM 的 NMSE 最多改善 2.93 dB，60 km/h 下为 0.24–0.83 dB。",
+        "契合方向": "历史 CSI 的多尺度预测",
+        "推荐理由": "结果来自 QuaDRiGa 仿真。固定预测时距、噪声和主干，单独切换小波前端，再检查含噪稀疏导频下的预测误差。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，已接受待刊。主会议程 Machine Learning for Communications and Networking - MLCN-P2，论文集编号 2026006883",
+        "发表年份": "2026",
+        "论文下载链接": "",
+        "检索来源": "https://github.com/Realxuanjing/WT-LLM",
+        "筛选备注": "结果来自 QuaDRiGa 仿真。固定预测时距、噪声和主干，单独切换小波前端，再检查含噪稀疏导频下的预测误差。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/Realxuanjing/WT-LLM",
+        "代码/数据状态": "完整开源实现。https://github.com/Realxuanjing/WT-LLM",
+        "反馈匹配": "历史 CSI 的多尺度预测",
+        "反馈权重说明": "结果来自 QuaDRiGa 仿真。固定预测时距、噪声和主干，单独切换小波前端，再检查含噪稀疏导频下的预测误差。"
+      },
+      "hyperlinks": {
+        "检索来源": "https://github.com/Realxuanjing/WT-LLM",
+        "代码链接": "https://github.com/Realxuanjing/WT-LLM"
+      },
+      "report_url": "/papers/reports/2026-12-05/",
+      "report_section": "## 7. Wavelet-Enhanced Representation Alignment for Channel Prediction with Large Language Models\n\nXinxin Xie、Yitong Liu、Zhen Liu、Hao Qu、Hongwen Yang · IEEE GLOBECOM 2026 主会 · 历史 CSI 的多尺度预测\n\nWT-LLM 在冻结主干前联合嵌入 CSI 的实部、虚部，用二维小波分解和重构细化历史特征。图 5 从 UMa 转到未见 UMi 时，10 km/h 下相对 SCA-LLM 的 NMSE 最多改善 2.93 dB，60 km/h 下为 0.24–0.83 dB。\n\n结果来自 QuaDRiGa 仿真。固定预测时距、噪声和主干，单独切换小波前端，再检查含噪稀疏导频下的预测误差。\n\n主会论文集 2026006883.pdf。[公开来源](https://github.com/Realxuanjing/WT-LLM) · [完整开源实现](https://github.com/Realxuanjing/WT-LLM)",
+      "report_entry_url": "/papers/reports/2026-12-05/#paper-683a556ce135c169",
+      "paper_url": "/papers/items/683a556ce135c169/",
+      "paper_report_url": "/papers/items/683a556ce135c169/#paper-report",
+      "translations": [],
+      "links": [
+        "https://github.com/Realxuanjing/WT-LLM"
+      ],
+      "github": [
+        "https://github.com/Realxuanjing/WT-LLM"
+      ],
+      "pdf_sources": [
+        "https://github.com/Realxuanjing/WT-LLM"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/683a556ce135c169/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "eb78ba93444a123e",
+      "date": "2026-12-05",
+      "title": "Joint Representation and Construction of Channel Knowledge Map: A Physics-Aware Approach via Beamspace Sparsity and Disentangled Attention",
+      "sheet": "每日论文推荐",
+      "row": 777,
+      "fields": {
+        "日期": "2026-12-05",
+        "标题": "Joint Representation and Construction of Channel Knowledge Map: A Physics-Aware Approach via Beamspace Sparsity and Disentangled Attention",
+        "内容": "Xingyu Tang、Sixu Xiao、Di Wu、Dingcheng Yang、Yong Zeng。利用波束域稀疏性和共轭对称性压缩空间相关矩阵，再分别建模信道内容与相对位置。仿真中保留三条代表性对角线时保留了 91.2% 能量，存储维度减少超过 90%。",
+        "契合方向": "协方差地图的压缩与重建",
+        "推荐理由": "矩阵能量保留率与信道估计误差是两种指标。固定建图样本及估计器，比较压缩前后导频未测方向的 NMSE。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，已接受待刊。主会议程 Big Data - SAC-BD-3，论文集编号 2026007060",
+        "发表年份": "2026",
+        "论文下载链接": "",
+        "检索来源": "https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2026",
+        "筛选备注": "矩阵能量保留率与信道估计误差是两种指标。固定建图样本及估计器，比较压缩前后导频未测方向的 NMSE。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Joint+Representation+and+Construction+of+Channel+Knowledge+Map%3A+A+Physics-Aware+Approach+via+Beamspace+Sparsity+and+Disentangled+Attention%22+in%3Areadme&type=repositories",
+        "反馈匹配": "协方差地图的压缩与重建",
+        "反馈权重说明": "矩阵能量保留率与信道估计误差是两种指标。固定建图样本及估计器，比较压缩前后导频未测方向的 NMSE。"
+      },
+      "hyperlinks": {
+        "检索来源": "https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2026"
+      },
+      "report_url": "/papers/reports/2026-12-05/",
+      "report_section": "## 6. Joint Representation and Construction of Channel Knowledge Map: A Physics-Aware Approach via Beamspace Sparsity and Disentangled Attention\n\nXingyu Tang、Sixu Xiao、Di Wu、Dingcheng Yang、Yong Zeng · IEEE GLOBECOM 2026 主会 · 协方差地图的压缩与重建\n\n利用波束域稀疏性和共轭对称性压缩空间相关矩阵，再分别建模信道内容与相对位置。仿真中保留三条代表性对角线时保留了 91.2% 能量，存储维度减少超过 90%。\n\n矩阵能量保留率与信道估计误差是两种指标。固定建图样本及估计器，比较压缩前后导频未测方向的 NMSE。\n\n主会论文集 2026007060.pdf。[公开来源](https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2026) · [未发现公开代码](https://github.com/search?q=%22Joint+Representation+and+Construction+of+Channel+Knowledge+Map%3A+A+Physics-Aware+Approach+via+Beamspace+Sparsity+and+Disentangled+Attention%22+in%3Areadme&type=repositories)",
+      "report_entry_url": "/papers/reports/2026-12-05/#paper-eb78ba93444a123e",
+      "paper_url": "/papers/items/eb78ba93444a123e/",
+      "paper_report_url": "/papers/items/eb78ba93444a123e/#paper-report",
+      "translations": [],
+      "links": [
+        "https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2026",
+        "https://github.com/search?q=%22Joint+Representation+and+Construction+of+Channel+Knowledge+Map%3A+A+Physics-Aware+Approach+via+Beamspace+Sparsity+and+Disentangled+Attention%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://www.comsoc.org/conferences-events/ieee-global-communications-conference-2026"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/eb78ba93444a123e/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
     {
       "id": "8c9995ed7a573d38",
       "date": "2026-12-04",
@@ -52587,6 +52835,17 @@
   ],
   "reports": [
     {
+      "date": "2026-12-05",
+      "url": "/papers/reports/2026-12-05/",
+      "source_file": "2026-12-05_每日前沿论文推荐.md",
+      "slug": "2026-12-05",
+      "covered_dates": [
+        "2026-12-05"
+      ],
+      "title": "2026 年 12 月 5 日｜GLOBECOM 主会专题",
+      "download": "/assets/papers/reports/2026-12-05.md"
+    },
+    {
       "date": "2026-12-04",
       "url": "/papers/reports/2026-12-04/",
       "source_file": "2026-12-04_每日前沿论文推荐.md",
@@ -64120,9 +64379,9 @@
   "pdf_mode": "links_only",
   "workbook_table": {
     "url": "/papers/table/",
-    "source_sha256": "3a861458114d81699e55313cc8c4d746971a587b6d51bb0ad8c0e78a8b9f7573",
+    "source_sha256": "d706946427e4318eeff5603c015d9b93b49c8563558715ca76f09ef97b4c2b65",
     "sheet": "每日论文推荐",
-    "row_count": 775,
+    "row_count": 780,
     "headers": [
       "日期",
       "标题",
