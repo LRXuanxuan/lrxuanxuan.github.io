@@ -27,6 +27,19 @@ toc: false
 
   <div class="pl-intro"><span class="pl-eyebrow">DAILY RESEARCH READING</span><h2>每天一点，积累一条研究线索。</h2><p>无线通信、信号处理与生成模型。点击论文标题查看本篇推荐、证据、原文与代码，直接进入对应日报条目及译文。</p></div>
 
+  <section id="pl-pinned" aria-label="置顶：GLOBECOM 2026 已录用论文" style="border:1px solid rgba(180,140,60,.45);background:linear-gradient(180deg,rgba(255,246,224,.92),rgba(255,255,255,.94));border-radius:12px;padding:14px 16px;margin:14px 0 6px;">
+    <p style="margin:0 0 6px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.75;">置顶 · 临时</p>
+    <h3 style="margin:0 0 8px;font-size:18px;">GLOBECOM 2026 已录用（5 篇）</h3>
+    <ul style="margin:0;padding-left:18px;line-height:1.75;">
+      <li><a href="/papers/items/561d9277fd19604f/">Latency Minimization for Federated Learning in User-Centric Cell-Free MIMO Networks with Adaptive Model Splitting and User Association</a></li>
+      <li><a href="/papers/items/f178549011694dc5/">Deep-Unfolded Accelerated Projected Gradient for Energy-Efficient Cell-Free Massive MIMO</a></li>
+      <li><a href="/papers/items/0120cf82f11c111a/">Message Passing Enhanced Diffusion Models for Joint Channel Estimation and Data Detection in Massive MIMO Systems</a></li>
+      <li><a href="/papers/items/60289e2636b430b4/">Cross-Modal Attention for Environment-Aided Channel Estimation in MIMO-OFDM Systems</a></li>
+      <li><a href="/papers/items/bdd7ab7902a8bb91/">SRF: Pilot-Aware Surrogate Refinement for Flow-Based MIMO Channel Estimation</a></li>
+    </ul>
+    <p style="margin:8px 0 0;font-size:13px;opacity:.85;"><a href="/papers/reports/2026-12-05/">查看本期专题日报（10 篇，均附全文中文译稿）</a> · 正式出版后移除置顶。</p>
+  </section>
+
   <div id="pl-stats" class="pl-stats" aria-live="polite">正在加载论文记录…</div>
 
   <nav class="pl-nav" aria-label="论文库视图"><button type="button" data-view="papers" class="active">论文</button><button type="button" data-view="reports">每日报告</button><button type="button" data-view="translations">中英文译文</button><a href="{{ '/papers/table/' | relative_url }}">推荐表格</a><a href="{{ '/papers/catalog/' | relative_url }}">全部目录</a></nav>
