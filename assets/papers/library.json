@@ -185,7 +185,13 @@
       "report_entry_url": "/papers/reports/2026-12-14/#paper-67f5afea03142bd0",
       "paper_url": "/papers/items/67f5afea03142bd0/",
       "paper_report_url": "/papers/items/67f5afea03142bd0/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-14-bead95e05c125ad6512314a5/#paper-67f5afea03142bd0",
+          "scope": "全文中文译文",
+          "title": "Conditional Endpoint Flow Matching for Pilot-Adaptive MIMO Channel Estimation"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-01-7th-workshop-emerging-topics-6g-communications-0#:~:text=Conditional%20Endpoint%20Flow%20Matching%20for%20Pilot-Adaptive%20MIMO%20Channel%20Estimation",
         "https://globecom2026.ieee-globecom.org/events/ws-01-7th-workshop-emerging-topics-6g-communications-0",
@@ -197,10 +203,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/67f5afea03142bd0/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-14-bead95e05c125ad6512314a5/#paper-67f5afea03142bd0",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "49a6363b0e54ccaf",
@@ -237,7 +243,13 @@
       "report_entry_url": "/papers/reports/2026-12-14/#paper-49a6363b0e54ccaf",
       "paper_url": "/papers/items/49a6363b0e54ccaf/",
       "paper_report_url": "/papers/items/49a6363b0e54ccaf/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-14-5fa7a8b3c5a8b15be48b0326/#paper-49a6363b0e54ccaf",
+          "scope": "全文中文译文",
+          "title": "Parallel-Measurement Interpolant Flow Matching for Massive MIMO Channel Estimation"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-07-ai-flow-towards-ubiquitous-intelligence-era-large-foundation-models#:~:text=Parallel-Measurement%20Interpolant%20Flow%20Matching%20for%20Massive%20MIMO%20Channel%20Estimation",
         "https://globecom2026.ieee-globecom.org/events/ws-07-ai-flow-towards-ubiquitous-intelligence-era-large-foundation-models",
@@ -249,10 +261,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/49a6363b0e54ccaf/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-14-5fa7a8b3c5a8b15be48b0326/#paper-49a6363b0e54ccaf",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "2096de7011cdf939",
@@ -289,7 +301,13 @@
       "report_entry_url": "/papers/reports/2026-12-14/#paper-2096de7011cdf939",
       "paper_url": "/papers/items/2096de7011cdf939/",
       "paper_report_url": "/papers/items/2096de7011cdf939/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-14-726dc5bd3ebf71665360de09/#paper-2096de7011cdf939",
+          "scope": "全文中文译文",
+          "title": "DRIFT: Joint Channel Estimation and Prediction towards Pilotless 6G Non-Terrestrial Networks"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2605.31065",
         "https://globecom2026.ieee-globecom.org/events/ssc-p3-topics-ssc-interactive",
@@ -303,10 +321,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/2096de7011cdf939/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-14-726dc5bd3ebf71665360de09/#paper-2096de7011cdf939",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "12b176fea2b5748b",
@@ -343,7 +361,13 @@
       "report_entry_url": "/papers/reports/2026-12-14/#paper-12b176fea2b5748b",
       "paper_url": "/papers/items/12b176fea2b5748b/",
       "paper_report_url": "/papers/items/12b176fea2b5748b/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-14-dc9273a365a5c55407c8aed8/#paper-12b176fea2b5748b",
+          "scope": "全文中文译文",
+          "title": "CNeRF: Phase-Aware Complex-Valued Neural Radiance Fields for MIMO CSI Prediction"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/mwn-8-channel-estimation-and-wireless-sensing#:~:text=CNeRF%3A%20Phase-Aware%20Complex-Valued%20Neural%20Radiance%20Fields%20for%20MIMO%20CSI%20Prediction",
         "https://globecom2026.ieee-globecom.org/events/mwn-8-channel-estimation-and-wireless-sensing",
@@ -355,10 +379,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/12b176fea2b5748b/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-14-dc9273a365a5c55407c8aed8/#paper-12b176fea2b5748b",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "c9019d8a95659955",
@@ -395,7 +419,13 @@
       "report_entry_url": "/papers/reports/2026-12-14/#paper-c9019d8a95659955",
       "paper_url": "/papers/items/c9019d8a95659955/",
       "paper_report_url": "/papers/items/c9019d8a95659955/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-14-a606d6c69fdfa6d8ee8efee8/#paper-c9019d8a95659955",
+          "scope": "全文中文译文",
+          "title": "DDSNet: Doppler Spectrum-Aware Conditional LMMSE Channel Estimation for High-Mobility OFDM Uplink"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/wc-p1-channel-estimation-detection-and-learning-wireless-systems-interactive#:~:text=DDSNet%3A%20Doppler%20Spectrum-Aware%20Conditional%20LMMSE%20Channel%20Estimation%20for%20High-Mobility%20OFDM%20Uplink",
         "https://globecom2026.ieee-globecom.org/events/wc-p1-channel-estimation-detection-and-learning-wireless-systems-interactive",
@@ -407,10 +437,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/c9019d8a95659955/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-14-a606d6c69fdfa6d8ee8efee8/#paper-c9019d8a95659955",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "2bbdff895454f31e",
@@ -447,7 +477,13 @@
       "report_entry_url": "/papers/reports/2026-12-14/#paper-2bbdff895454f31e",
       "paper_url": "/papers/items/2bbdff895454f31e/",
       "paper_report_url": "/papers/items/2bbdff895454f31e/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-14-324ea76c8d0663911bb4815d/#paper-2bbdff895454f31e",
+          "scope": "全文中文译文",
+          "title": "Sparse Channel Estimation for Pixel Antennas: Addressing the Pilot Rank Deficiency"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2605.18516",
         "https://globecom2026.ieee-globecom.org/events/spc-6-pixel-and-movable-antenna-systems",
@@ -461,10 +497,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/2bbdff895454f31e/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-14-324ea76c8d0663911bb4815d/#paper-2bbdff895454f31e",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "4b14462658aeebaa",
@@ -501,7 +537,13 @@
       "report_entry_url": "/papers/reports/2026-12-14/#paper-4b14462658aeebaa",
       "paper_url": "/papers/items/4b14462658aeebaa/",
       "paper_report_url": "/papers/items/4b14462658aeebaa/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-14-d002fcd416e7035d46ec0b8f/#paper-4b14462658aeebaa",
+          "scope": "全文中文译文",
+          "title": "Physical–Neural Radio Map Calibration for Imperfect Ray-Tracing Digital Twins"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-23-5th-ieee-globecom-workshop-digital-twins-over-nextg-wireless-networks#:~:text=Physical%E2%80%93Neural%20Radio%20Map%20Calibration%20for%20Imperfect%20Ray-Tracing%20Digital%20Twins",
         "https://globecom2026.ieee-globecom.org/events/ws-23-5th-ieee-globecom-workshop-digital-twins-over-nextg-wireless-networks",
@@ -513,10 +555,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/4b14462658aeebaa/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-14-d002fcd416e7035d46ec0b8f/#paper-4b14462658aeebaa",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "abeb6c48e899b2a6",
@@ -553,7 +595,13 @@
       "report_entry_url": "/papers/reports/2026-12-14/#paper-abeb6c48e899b2a6",
       "paper_url": "/papers/items/abeb6c48e899b2a6/",
       "paper_report_url": "/papers/items/abeb6c48e899b2a6/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-14-f869a23fc194a36398ceb175/#paper-abeb6c48e899b2a6",
+          "scope": "全文中文译文",
+          "title": "Simultaneous Multi-Grid Low-Altitude Localized Statistical Channel Modeling: A Spatial Similarity-Based Approach"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/sac-ac-5-channel-modeling-ris-spectrum-low-altitude-networks#:~:text=Simultaneous%20Multi-Grid%20Low-Altitude%20Localized%20Statistical%20Channel%20Modeling%3A%20A%20Spatial%20Similarity-Based%20Approach",
         "https://globecom2026.ieee-globecom.org/events/sac-ac-5-channel-modeling-ris-spectrum-low-altitude-networks",
@@ -565,10 +613,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/abeb6c48e899b2a6/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-14-f869a23fc194a36398ceb175/#paper-abeb6c48e899b2a6",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "c5d72dc168021829",
@@ -605,7 +653,13 @@
       "report_entry_url": "/papers/reports/2026-12-14/#paper-c5d72dc168021829",
       "paper_url": "/papers/items/c5d72dc168021829/",
       "paper_report_url": "/papers/items/c5d72dc168021829/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-14-42fc23a428998ba4b4bc87a9/#paper-c5d72dc168021829",
+          "scope": "全文中文译文",
+          "title": "Doppler Prior Adaptation for BEM Channel Estimation in AFDM over Doubly Selective Channels"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond#:~:text=Doppler%20Prior%20Adaptation%20for%20BEM%20Channel%20Estimation%20in%20AFDM%20over%20Doubly%20Selective%20Channels",
         "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond",
@@ -617,10 +671,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/c5d72dc168021829/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-14-42fc23a428998ba4b4bc87a9/#paper-c5d72dc168021829",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "67283010e4f25a67",
@@ -657,7 +711,13 @@
       "report_entry_url": "/papers/reports/2026-12-14/#paper-67283010e4f25a67",
       "paper_url": "/papers/items/67283010e4f25a67/",
       "paper_report_url": "/papers/items/67283010e4f25a67/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-14-30923e6718f6f13e05f53219/#paper-67283010e4f25a67",
+          "scope": "全文中文译文",
+          "title": "Multi-Time Wireless Channel Measurements and Similarity Analysis at 6.7 GHz Band"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-15-5th-workshop-propagation-channel-models-and-evaluation-methodologies-6g-0#:~:text=Multi-Time%20Wireless%20Channel%20Measurements%20and%20Similarity%20Analysis%20at%206.7%20GHz%20Band",
         "https://globecom2026.ieee-globecom.org/events/ws-15-5th-workshop-propagation-channel-models-and-evaluation-methodologies-6g-0",
@@ -669,10 +729,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "running",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/67283010e4f25a67/#paper-translation",
-      "full_translation_label": "全文翻译（进行中）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-14-30923e6718f6f13e05f53219/#paper-67283010e4f25a67",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "40a29e61c6b09dcc",
@@ -54715,6 +54775,116 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-14",
+      "url": "/papers/translations/2026-12-14-f869a23fc194a36398ceb175/",
+      "slug": "2026-12-14-f869a23fc194a36398ceb175",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Simultaneous Multi-Grid Low-Altitude Localized Statistical Channel Modeling: A Spatial Similarity-Based Approach",
+      "paper_id": "gc26-2026008638",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-14-f869a23fc194a36398ceb175.md"
+    },
+    {
+      "date": "2026-12-14",
+      "url": "/papers/translations/2026-12-14-dc9273a365a5c55407c8aed8/",
+      "slug": "2026-12-14-dc9273a365a5c55407c8aed8",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "CNeRF: Phase-Aware Complex-Valued Neural Radiance Fields for MIMO CSI Prediction",
+      "paper_id": "gc26-2026008524",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-14-dc9273a365a5c55407c8aed8.md"
+    },
+    {
+      "date": "2026-12-14",
+      "url": "/papers/translations/2026-12-14-d002fcd416e7035d46ec0b8f/",
+      "slug": "2026-12-14-d002fcd416e7035d46ec0b8f",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Physical–Neural Radio Map Calibration for Imperfect Ray-Tracing Digital Twins",
+      "paper_id": "gc26-2026009469",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-14-d002fcd416e7035d46ec0b8f.md"
+    },
+    {
+      "date": "2026-12-14",
+      "url": "/papers/translations/2026-12-14-bead95e05c125ad6512314a5/",
+      "slug": "2026-12-14-bead95e05c125ad6512314a5",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Conditional Endpoint Flow Matching for Pilot-Adaptive MIMO Channel Estimation",
+      "paper_id": "gc26-2026009426",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-14-bead95e05c125ad6512314a5.md"
+    },
+    {
+      "date": "2026-12-14",
+      "url": "/papers/translations/2026-12-14-a606d6c69fdfa6d8ee8efee8/",
+      "slug": "2026-12-14-a606d6c69fdfa6d8ee8efee8",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "DDSNet: Doppler Spectrum-Aware Conditional LMMSE Channel Estimation for High-Mobility OFDM Uplink",
+      "paper_id": "gc26-2026006782",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-14-a606d6c69fdfa6d8ee8efee8.md"
+    },
+    {
+      "date": "2026-12-14",
+      "url": "/papers/translations/2026-12-14-726dc5bd3ebf71665360de09/",
+      "slug": "2026-12-14-726dc5bd3ebf71665360de09",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "DRIFT: Joint Channel Estimation and Prediction towards Pilotless 6G Non-Terrestrial Networks",
+      "paper_id": "gc26-2026007042",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-14-726dc5bd3ebf71665360de09.md"
+    },
+    {
+      "date": "2026-12-14",
+      "url": "/papers/translations/2026-12-14-5fa7a8b3c5a8b15be48b0326/",
+      "slug": "2026-12-14-5fa7a8b3c5a8b15be48b0326",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Parallel-Measurement Interpolant Flow Matching for Massive MIMO Channel Estimation",
+      "paper_id": "gc26-2026009143",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-14-5fa7a8b3c5a8b15be48b0326.md"
+    },
+    {
+      "date": "2026-12-14",
+      "url": "/papers/translations/2026-12-14-42fc23a428998ba4b4bc87a9/",
+      "slug": "2026-12-14-42fc23a428998ba4b4bc87a9",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Doppler Prior Adaptation for BEM Channel Estimation in AFDM over Doubly Selective Channels",
+      "paper_id": "gc26-2026009371",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-14-42fc23a428998ba4b4bc87a9.md"
+    },
+    {
+      "date": "2026-12-14",
+      "url": "/papers/translations/2026-12-14-324ea76c8d0663911bb4815d/",
+      "slug": "2026-12-14-324ea76c8d0663911bb4815d",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Sparse Channel Estimation for Pixel Antennas: Addressing the Pilot Rank Deficiency",
+      "paper_id": "gc26-2026006928",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-14-324ea76c8d0663911bb4815d.md"
+    },
+    {
+      "date": "2026-12-14",
+      "url": "/papers/translations/2026-12-14-30923e6718f6f13e05f53219/",
+      "slug": "2026-12-14-30923e6718f6f13e05f53219",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Multi-Time Wireless Channel Measurements and Similarity Analysis at 6.7 GHz Band",
+      "paper_id": "gc26-2026009497",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-14-30923e6718f6f13e05f53219.md"
+    },
     {
       "date": "2026-12-05",
       "url": "/papers/translations/2026-12-05-f668a5943eed37769b432eec/",
