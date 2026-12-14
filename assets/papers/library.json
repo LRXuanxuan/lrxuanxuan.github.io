@@ -186,7 +186,13 @@
       "report_entry_url": "/papers/reports/2026-12-15/#paper-58ebef19d3cd77e0",
       "paper_url": "/papers/items/58ebef19d3cd77e0/",
       "paper_report_url": "/papers/items/58ebef19d3cd77e0/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-15-1c0413a7eeb125075f27c2f5/#paper-58ebef19d3cd77e0",
+          "scope": "全文中文译文",
+          "title": "Fire and Forget Pilots: A Transformer-Based Approach for Dynamic Wireless Channel Tracking"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive#:~:text=Fire%20and%20Forget%20Pilots%3A%20A%20Transformer-Based%20Approach%20for%20Dynamic%20Wireless%20Channel%20Tracking",
         "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive",
@@ -198,10 +204,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/58ebef19d3cd77e0/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-15-1c0413a7eeb125075f27c2f5/#paper-58ebef19d3cd77e0",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "3bae08c42808f516",
@@ -238,7 +244,13 @@
       "report_entry_url": "/papers/reports/2026-12-15/#paper-3bae08c42808f516",
       "paper_url": "/papers/items/3bae08c42808f516/",
       "paper_report_url": "/papers/items/3bae08c42808f516/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-15-4665283bf8fe7793ac7f8b07/#paper-3bae08c42808f516",
+          "scope": "全文中文译文",
+          "title": "Physical-Informed Generative AI Agent for Online CSI Prediction in Dynamic Wireless Networks"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-40-ieee-globecom-workshop-generative-ai-empowered-next-generation-networks-0#:~:text=Physical-Informed%20Generative%20AI%20Agent%20for%20Online%20CSI%20Prediction%20in%20Dynamic%20Wireless%20Networks",
         "https://globecom2026.ieee-globecom.org/events/ws-40-ieee-globecom-workshop-generative-ai-empowered-next-generation-networks-0",
@@ -250,10 +262,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/3bae08c42808f516/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-15-4665283bf8fe7793ac7f8b07/#paper-3bae08c42808f516",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "6e904a15b59cb4e5",
@@ -290,7 +302,13 @@
       "report_entry_url": "/papers/reports/2026-12-15/#paper-6e904a15b59cb4e5",
       "paper_url": "/papers/items/6e904a15b59cb4e5/",
       "paper_report_url": "/papers/items/6e904a15b59cb4e5/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-15-19de5c09186564b5446677de/#paper-6e904a15b59cb4e5",
+          "scope": "全文中文译文",
+          "title": "UL-Assisted Parametric CSI Feedback and Prediction for FDD Systems"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2610.14649",
         "https://globecom2026.ieee-globecom.org/events/ws-01-7th-workshop-emerging-topics-6g-communications-0",
@@ -304,10 +322,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/6e904a15b59cb4e5/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-15-19de5c09186564b5446677de/#paper-6e904a15b59cb4e5",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "c9e77798b819c326",
@@ -344,7 +362,13 @@
       "report_entry_url": "/papers/reports/2026-12-15/#paper-c9e77798b819c326",
       "paper_url": "/papers/items/c9e77798b819c326/",
       "paper_report_url": "/papers/items/c9e77798b819c326/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-15-1e8f1a84a743fe3ef3aa4210/#paper-c9e77798b819c326",
+          "scope": "全文中文译文",
+          "title": "Predictive Active Sampling for Movable-Antenna-Aided Near-Field Wideband Channel Tracking"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-05-5th-intelligent-movable-and-reconfigurable-antennas-future-wireless-communication-and#:~:text=Predictive%20Active%20Sampling%20for%20Movable-Antenna-Aided%20Near-Field%20Wideband%20Channel%20Tracking",
         "https://globecom2026.ieee-globecom.org/events/ws-05-5th-intelligent-movable-and-reconfigurable-antennas-future-wireless-communication-and",
@@ -356,10 +380,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/c9e77798b819c326/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-15-1e8f1a84a743fe3ef3aa4210/#paper-c9e77798b819c326",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "2a87018b83f5d2f4",
@@ -396,7 +420,13 @@
       "report_entry_url": "/papers/reports/2026-12-15/#paper-2a87018b83f5d2f4",
       "paper_url": "/papers/items/2a87018b83f5d2f4/",
       "paper_report_url": "/papers/items/2a87018b83f5d2f4/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-15-306bd3a8b1d38eeefeffa735/#paper-2a87018b83f5d2f4",
+          "scope": "全文中文译文",
+          "title": "From Few Shots to Few Pilots: Normalized-Momentum MAML for Adaptive Channel Estimation"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-01-7th-workshop-emerging-topics-6g-communications-0#:~:text=From%20Few%20Shots%20to%20Few%20Pilots%3A%20Normalized-Momentum%20MAML%20for%20Adaptive%20Channel%20Estimation",
         "https://globecom2026.ieee-globecom.org/events/ws-01-7th-workshop-emerging-topics-6g-communications-0",
@@ -408,10 +438,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/2a87018b83f5d2f4/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-15-306bd3a8b1d38eeefeffa735/#paper-2a87018b83f5d2f4",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "90fd24213b6fa703",
@@ -448,7 +478,13 @@
       "report_entry_url": "/papers/reports/2026-12-15/#paper-90fd24213b6fa703",
       "paper_url": "/papers/items/90fd24213b6fa703/",
       "paper_report_url": "/papers/items/90fd24213b6fa703/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-15-54eda940da00f9fd8aa4ce64/#paper-90fd24213b6fa703",
+          "scope": "全文中文译文",
+          "title": "AI Powered Unified Low-Overhead Reference Signal Pattern Generation and Channel Estimation for XL-MIMO Systems"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems#:~:text=AI%20Powered%20Unified%20Low-Overhead%20Reference%20Signal%20Pattern%20Generation%20and%20Channel%20Estimation%20for%20XL-MIMO%20Systems",
         "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems",
@@ -460,10 +496,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/90fd24213b6fa703/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-15-54eda940da00f9fd8aa4ce64/#paper-90fd24213b6fa703",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "6f68f38303e12a0f",
@@ -500,7 +536,13 @@
       "report_entry_url": "/papers/reports/2026-12-15/#paper-6f68f38303e12a0f",
       "paper_url": "/papers/items/6f68f38303e12a0f/",
       "paper_report_url": "/papers/items/6f68f38303e12a0f/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-15-7cdedfc84681062433bc18bf/#paper-6f68f38303e12a0f",
+          "scope": "全文中文译文",
+          "title": "JEPA-Inspired Latent Field Prediction for Sparse-Pilot MIMO-OFDM Channel Reconstruction"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2610.37391",
         "https://globecom2026.ieee-globecom.org/events/ws-35-edge-intelligence-meets-ai-native-ran-theory-algorithm-and-implementation-0",
@@ -514,10 +556,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/6f68f38303e12a0f/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-15-7cdedfc84681062433bc18bf/#paper-6f68f38303e12a0f",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "759b72f3a7792397",
@@ -554,7 +596,13 @@
       "report_entry_url": "/papers/reports/2026-12-15/#paper-759b72f3a7792397",
       "paper_url": "/papers/items/759b72f3a7792397/",
       "paper_report_url": "/papers/items/759b72f3a7792397/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-15-0efa284fc1e32bb1f4e778f8/#paper-759b72f3a7792397",
+          "scope": "全文中文译文",
+          "title": "Location-Aided Masked Autoencoder for Channel Reconstruction under Varying Pilot Densities"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/craen-p-topics-craen-interactive#:~:text=Location-Aided%20Masked%20Autoencoder%20for%20Channel%20Reconstruction%20under%20Varying%20Pilot%20Densities",
         "https://globecom2026.ieee-globecom.org/events/craen-p-topics-craen-interactive",
@@ -566,10 +614,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/759b72f3a7792397/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-15-0efa284fc1e32bb1f4e778f8/#paper-759b72f3a7792397",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "889510f07dcad7c8",
@@ -606,7 +654,13 @@
       "report_entry_url": "/papers/reports/2026-12-15/#paper-889510f07dcad7c8",
       "paper_url": "/papers/items/889510f07dcad7c8/",
       "paper_report_url": "/papers/items/889510f07dcad7c8/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-15-8203f6e79258e6ac67004825/#paper-889510f07dcad7c8",
+          "scope": "全文中文译文",
+          "title": "Improving Channel Estimation of Movable Antenna-Based 6G UM-MIMO Systems via Channel Maps"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/spc-6-pixel-and-movable-antenna-systems#:~:text=Improving%20Channel%20Estimation%20of%20Movable%20Antenna-Based%206G%20UM-MIMO%20Systems%20via%20Channel%20Maps",
         "https://globecom2026.ieee-globecom.org/events/spc-6-pixel-and-movable-antenna-systems",
@@ -618,10 +672,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/889510f07dcad7c8/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-15-8203f6e79258e6ac67004825/#paper-889510f07dcad7c8",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "fde119c31acbca2b",
@@ -658,7 +712,13 @@
       "report_entry_url": "/papers/reports/2026-12-15/#paper-fde119c31acbca2b",
       "paper_url": "/papers/items/fde119c31acbca2b/",
       "paper_report_url": "/papers/items/fde119c31acbca2b/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-15-6e274b885cde01ad23e6cd7f/#paper-fde119c31acbca2b",
+          "scope": "全文中文译文",
+          "title": "Reference-Aided Partial-Port CSI Reconstruction for AI/Non-AI Coexistence in X-MIMO Systems"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems#:~:text=Reference-Aided%20Partial-Port%20CSI%20Reconstruction%20for%20AI%2FNon-AI%20Coexistence%20in%20X-MIMO%20Systems",
         "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems",
@@ -670,10 +730,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/fde119c31acbca2b/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-15-6e274b885cde01ad23e6cd7f/#paper-fde119c31acbca2b",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "67f5afea03142bd0",
@@ -55311,6 +55371,116 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-15",
+      "url": "/papers/translations/2026-12-15-8203f6e79258e6ac67004825/",
+      "slug": "2026-12-15-8203f6e79258e6ac67004825",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Improving Channel Estimation of Movable Antenna-Based 6G UM-MIMO Systems via Channel Maps",
+      "paper_id": "gc26-2026007683",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-15-8203f6e79258e6ac67004825.md"
+    },
+    {
+      "date": "2026-12-15",
+      "url": "/papers/translations/2026-12-15-7cdedfc84681062433bc18bf/",
+      "slug": "2026-12-15-7cdedfc84681062433bc18bf",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "JEPA-Inspired Latent Field Prediction for Sparse-Pilot MIMO-OFDM Channel Reconstruction",
+      "paper_id": "gc26-2026009611",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-15-7cdedfc84681062433bc18bf.md"
+    },
+    {
+      "date": "2026-12-15",
+      "url": "/papers/translations/2026-12-15-6e274b885cde01ad23e6cd7f/",
+      "slug": "2026-12-15-6e274b885cde01ad23e6cd7f",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Reference-Aided Partial-Port CSI Reconstruction for AI/Non-AI Coexistence in X-MIMO Systems",
+      "paper_id": "gc26-2026008587",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-15-6e274b885cde01ad23e6cd7f.md"
+    },
+    {
+      "date": "2026-12-15",
+      "url": "/papers/translations/2026-12-15-54eda940da00f9fd8aa4ce64/",
+      "slug": "2026-12-15-54eda940da00f9fd8aa4ce64",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "AI Powered Unified Low-Overhead Reference Signal Pattern Generation and Channel Estimation for XL-MIMO Systems",
+      "paper_id": "gc26-2026007129",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-15-54eda940da00f9fd8aa4ce64.md"
+    },
+    {
+      "date": "2026-12-15",
+      "url": "/papers/translations/2026-12-15-4665283bf8fe7793ac7f8b07/",
+      "slug": "2026-12-15-4665283bf8fe7793ac7f8b07",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Physical-Informed Generative AI Agent for Online CSI Prediction in Dynamic Wireless Networks",
+      "paper_id": "gc26-2026009432",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-15-4665283bf8fe7793ac7f8b07.md"
+    },
+    {
+      "date": "2026-12-15",
+      "url": "/papers/translations/2026-12-15-306bd3a8b1d38eeefeffa735/",
+      "slug": "2026-12-15-306bd3a8b1d38eeefeffa735",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "From Few Shots to Few Pilots: Normalized-Momentum MAML for Adaptive Channel Estimation",
+      "paper_id": "gc26-2026009152",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-15-306bd3a8b1d38eeefeffa735.md"
+    },
+    {
+      "date": "2026-12-15",
+      "url": "/papers/translations/2026-12-15-1e8f1a84a743fe3ef3aa4210/",
+      "slug": "2026-12-15-1e8f1a84a743fe3ef3aa4210",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Predictive Active Sampling for Movable-Antenna-Aided Near-Field Wideband Channel Tracking",
+      "paper_id": "gc26-2026009131",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-15-1e8f1a84a743fe3ef3aa4210.md"
+    },
+    {
+      "date": "2026-12-15",
+      "url": "/papers/translations/2026-12-15-1c0413a7eeb125075f27c2f5/",
+      "slug": "2026-12-15-1c0413a7eeb125075f27c2f5",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Fire and Forget Pilots: A Transformer-Based Approach for Dynamic Wireless Channel Tracking",
+      "paper_id": "gc26-2026008212",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-15-1c0413a7eeb125075f27c2f5.md"
+    },
+    {
+      "date": "2026-12-15",
+      "url": "/papers/translations/2026-12-15-19de5c09186564b5446677de/",
+      "slug": "2026-12-15-19de5c09186564b5446677de",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "UL-Assisted Parametric CSI Feedback and Prediction for FDD Systems",
+      "paper_id": "gc26-2026009117",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-15-19de5c09186564b5446677de.md"
+    },
+    {
+      "date": "2026-12-15",
+      "url": "/papers/translations/2026-12-15-0efa284fc1e32bb1f4e778f8/",
+      "slug": "2026-12-15-0efa284fc1e32bb1f4e778f8",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Location-Aided Masked Autoencoder for Channel Reconstruction under Varying Pilot Densities",
+      "paper_id": "gc26-2026008417",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-15-0efa284fc1e32bb1f4e778f8.md"
+    },
     {
       "date": "2026-12-14",
       "url": "/papers/translations/2026-12-14-f869a23fc194a36398ceb175/",

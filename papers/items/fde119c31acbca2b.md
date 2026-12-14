@@ -9,7 +9,7 @@ toc: true
 {% raw %}
 [← 返回论文库](/papers/?paper=fde119c31acbca2b)
 
-[本篇日报说明](/papers/items/fde119c31acbca2b/#paper-report) · [全文翻译（待补齐）](/papers/items/fde119c31acbca2b/#paper-translation)
+[本篇日报说明](/papers/items/fde119c31acbca2b/#paper-report) · [阅读全文翻译](/papers/translations/2026-12-15-6e274b885cde01ad23e6cd7f/)
 
 **推荐日期：** 2026-12-15 · **发表状态：** 已接受待刊
 
