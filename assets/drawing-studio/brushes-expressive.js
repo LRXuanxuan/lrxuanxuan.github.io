@@ -207,7 +207,9 @@
         }
         // Only this stroke's transparent work canvas is touched. No readback
         // or whole-layer allocation is needed for the continuous max mask.
-        ctx.putImageData(scratch, tile.x, tile.y, 0, 0, tile.width, tile.height);
+        // Only the last row/column can be partial. Canvas clips those tiles at
+        // its own edges, avoiding a second source-rectangle crop.
+        ctx.putImageData(scratch, tile.x, tile.y);
       });
       dirty.clear();
     }

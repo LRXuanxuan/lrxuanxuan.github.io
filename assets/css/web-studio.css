@@ -40,6 +40,7 @@
     0 10px 22px -7px var(--ws-sheet-shadow);
 }
 .drawing-area .canvas-toolbar {
+  container-type: inline-size;
   background: var(--ws-bg);
   color: var(--ws-muted);
   border-color: var(--ws-rule);
@@ -60,6 +61,9 @@
 }
 .status-bar #saveStatus { padding-inline-start: .7rem; border-inline-start: 1px solid var(--ws-rule); }
 .canvas-viewport .canvas-hint {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
   right: auto;
   left: 50%;
   transform: translateX(-50%);
@@ -71,6 +75,28 @@
   background: var(--ws-bg);
   color: var(--ws-muted);
   line-height: 1.45;
+}
+.canvas-hint #inputHint { display: none; }
+.canvas-hint span { margin: 0; }
+.canvas-hint #enableDrawing {
+  pointer-events: auto;
+  padding: 0 .35rem;
+  min-height: 24px;
+  color: var(--ws-accent);
+  background: var(--ws-tint);
+  border: 0;
+  border-radius: .8rem;
+  font-weight: 600;
+  font-size: 11px;
+}
+.canvas-hint #enableDrawing:hover { text-decoration: underline; }
+@media (pointer: coarse) {
+  .canvas-hint #inputHint { display: inline; }
+  .canvas-hint span:last-child { display: none; }
+  .canvas-hint #enableDrawing { min-height: 36px; padding-inline: .8rem; }
+}
+@media (pointer: fine) and (max-width: 900px) {
+  .canvas-viewport .canvas-hint:has(#enableDrawing[hidden]) { display: none; }
 }
 
 .reference-panel { border-inline-end-color: var(--ws-rule); }
@@ -158,4 +184,40 @@
   .drawing-area .canvas-toolbar { padding-inline: 3px; gap: 2px; }
   .canvas-toolbar > div:first-child { gap: 2px; }
   .canvas-toolbar #fitCanvas { margin-inline: 0; }
+}
+
+/* Size the compact strip to the drawing area after both side panels are laid out. */
+.canvas-toolbar #foldedTools {
+  gap: 3px;
+  padding-inline: 3px;
+  border-inline: 1px solid var(--ws-rule);
+}
+#foldedTools button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+#foldedTools [data-tool][aria-pressed="true"] {
+  color: var(--ws-accent);
+  background: var(--ws-tint);
+}
+#foldedTools .history-actions { margin: 0; gap: 1px; }
+#foldedTools .history-actions button { padding-inline: 3px; }
+@container (max-width: 675px) {
+  #foldedTools [data-tool] { display: none; }
+  .canvas-toolbar #documentSize { display: none; }
+}
+@container (max-width: 440px) {
+  .canvas-toolbar:has(#foldedTools:not([hidden])) #wastebasket { display: none; }
+  .canvas-toolbar #foldedTools { padding: 0; border: 0; }
+  .canvas-toolbar #fitCanvas { margin-inline: 0; }
+  .canvas-toolbar #toggleTopbar .topbar-action { display: none; }
+}
+@container (max-width: 365px) {
+  .canvas-toolbar:has(#foldedTools:not([hidden])) #zoomLabel { display: none; }
+}
+@media (max-width: 420px) {
+  .drawing-area .canvas-toolbar:has(#foldedTools:not([hidden])) { padding-inline: 3px; gap: 2px; }
+  .canvas-toolbar:has(#foldedTools:not([hidden])) > div:first-child { gap: 2px; }
 }

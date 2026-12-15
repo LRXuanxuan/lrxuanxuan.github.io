@@ -3,6 +3,8 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const compactReference = window.matchMedia('(max-width: 1024px), (max-width: 1440px) and (pointer: coarse)');
+  const touchScreen = window.matchMedia('(pointer: coarse)');
+  const webStudio = document.documentElement.hasAttribute('data-web-studio');
   const all = selector => Array.from(document.querySelectorAll(selector));
   const Core = window.DrawingCore, Marks = window.DrawingMarks, Strokes = window.DrawingStrokeRecords;
   const MAX_PIXELS = 12000000, LAYER_PIXELS = 36000000, MAX_LAYERS = 16;
@@ -35,7 +37,7 @@
   let art, ref, activePointer = null, refPointer = null, spacePan = false, busy = 0;
   let view = { zoom: 1, x: 0, y: 0 }, refView = { zoom: 1, x: 0, y: 0 };
   const fitMargin = 56;
-  let wholePageView = true, zoomBeforeFold = null, handledViewportSize = null;
+  let wholePageView = true, zoomBeforeFold = null, viewportSize = null;
   let tool = 'brush', brush = 'gpen', ink = '#263544', size = 8, opacity = 1, stabilizer = 20;
   let textureScale = 1, textureDensity = 1, watercolorWater = .5;
   let watercolorEdge = .3, watercolorBloom = .2, watercolorVariation = .25;
@@ -403,7 +405,8 @@
       } else if (includeStroke && activePointer && ['stroke', 'shape', 'text'].includes(activePointer.kind) && activePointer.layerId === layer.id) {
         if (activePointer.stroke) activePointer.stroke.flush();
         clear(liveCanvas); const live = context(liveCanvas); live.drawImage(layer.canvas, 0, 0);
-        const patch = activePointer.sampledLayer ? activePointer.stroke.bounds : { x: 0, y: 0, width: art.width, height: art.height };
+        // Match the region used by commitPreview, especially for small strokes on large sheets.
+        const patch = clippedBounds(activePointer.stroke ? activePointer.stroke.bounds : activePointer.bounds);
         if (patch) applyStrokePatch(live, activePointer, patch);
         source = liveCanvas;
       }
@@ -424,6 +427,8 @@
   }
   function render() {
     if (!art) return;
+    // A synchronous render (for example on pen-up) supersedes any queued preview.
+    if (frame) { cancelAnimationFrame(frame); frame = 0; }
     if (activePointer?.kind === 'shape-edit' && activePointer.pendingEdit) {
       const pending = activePointer.pendingEdit; activePointer.pendingEdit = null;
       previewShapeEdit(activePointer, pending.point, pending.shift, false, true);
@@ -434,12 +439,14 @@
   function updateView() {
     surface.style.transform = 'translate(' + view.x + 'px,' + view.y + 'px) scale(' + view.zoom + ')';
     surface.classList.toggle('pixel-view', brush === 'pixel' || view.zoom >= 3);
-    $('zoomLabel').textContent = Math.round(view.zoom * 100) + '%';
+    const label = $('zoomLabel'), percent = Math.round(view.zoom * 100) + '%';
+    if (label.textContent !== percent) label.textContent = percent;
     updateShapeSelection();
   }
   function fit() {
     if (!art) return;
     const r = viewport.getBoundingClientRect(), w = r.width || 640, h = r.height || 480;
+    viewportSize = r;
     wholePageView = true;
     zoomBeforeFold = null;
     view.zoom = clamp(Math.min((w - fitMargin) / art.width, (h - fitMargin) / art.height), 0.03, 8);
@@ -449,6 +456,15 @@
     if (!art || busy || activePointer) return;
     const button = $('toggleTopbar'), before = viewport.getBoundingClientRect();
     const fold = !$('studioHeader').hidden;
+    // Keep the original controls, their listeners and their disabled/pressed state.
+    const quick = $('foldedTools'), tools = $('tools');
+    if (fold) {
+      quick.append(tools.querySelector('[data-tool="brush"]'), tools.querySelector('[data-tool="eraser"]'), $('historyActions'));
+    } else {
+      tools.prepend(...quick.querySelectorAll('[data-tool]'));
+      $('studioRibbon').append($('historyActions'));
+    }
+    quick.hidden = !fold;
     $('studioHeader').hidden = $('studioRibbon').hidden = fold;
     const action = fold ? '展开' : '收起';
     button.querySelector('.topbar-action').textContent = action;
@@ -457,8 +473,7 @@
     button.setAttribute('aria-expanded', String(!fold));
 
     const after = viewport.getBoundingClientRect();
-    // This synchronous update owns this particular resize; other layout changes still use fit().
-    handledViewportSize = after;
+    viewportSize = after;
     if (!fold && wholePageView) { fit(); return; }
 
     let next = zoomBeforeFold ?? view.zoom;
@@ -477,12 +492,15 @@
     updateView();
   }
   function resizeArtworkView() {
-    if (handledViewportSize) {
-      const previous = handledViewportSize, current = viewport.getBoundingClientRect();
-      handledViewportSize = null;
-      if (previous.width === current.width && previous.height === current.height) return;
-    }
-    if (!activePointer) fit();
+    const previous = viewportSize, current = viewport.getBoundingClientRect();
+    if (!current.width || !current.height || activePointer) return;
+    if (!previous || (wholePageView && zoomBeforeFold === null)) { fit(); return; }
+    if (previous.width === current.width && previous.height === current.height) return;
+    // Panel and window resizes should keep the same artwork point under the center.
+    viewportSize = current;
+    view.x += (current.width - previous.width) / 2;
+    view.y += (current.height - previous.height) / 2;
+    updateView();
   }
   function zoomTo(next, anchorX, anchorY) {
     wholePageView = false;
@@ -491,11 +509,12 @@
     const x = anchorX == null ? r.width / 2 : anchorX, y = anchorY == null ? r.height / 2 : anchorY;
     view.x = x - (x - view.x) * next / view.zoom; view.y = y - (y - view.y) * next / view.zoom; view.zoom = next; updateView();
   }
-  function documentPoint(e) {
-    const r = viewport.getBoundingClientRect(); return { x: (e.clientX - r.left - view.x) / view.zoom, y: (e.clientY - r.top - view.y) / view.zoom };
+  function documentPoint(e, rect = viewport.getBoundingClientRect()) {
+    return { x: (e.clientX - rect.left - view.x) / view.zoom, y: (e.clientY - rect.top - view.y) / view.zoom };
   }
-  function strokePoint(e, layer) {
-    const p = documentPoint(e); return { x: (p.x - layer.x) / layer.scale, y: (p.y - layer.y) / layer.scale, pressure: number(e.pressure, 0.5), pointerType: e.pointerType || 'mouse', time: e.timeStamp, tiltX: number(e.tiltX, 0), tiltY: number(e.tiltY, 0), twist: number(e.twist, 0) };
+  function strokePoint(e, layer, rect) {
+    const p = documentPoint(e, rect);
+    return { x: (p.x - layer.x) / layer.scale, y: (p.y - layer.y) / layer.scale, pressure: number(e.pressure, 0.5), pointerType: e.pointerType || 'mouse', time: e.timeStamp, tiltX: number(e.tiltX, 0), tiltY: number(e.tiltY, 0), twist: number(e.twist, 0) };
   }
   function mouseBrushPans(e) {
     // Only mouse input with the actual brush selected is re-routed. Keep Alt-picking
@@ -503,25 +522,39 @@
     return penOnlyBrush && tool === 'brush' && (e.pointerType || 'mouse') === 'mouse'
       && !e.altKey && e.button !== 5 && !(e.buttons & 32);
   }
+  function updateInputHint() {
+    if (!webStudio) return;
+    const touch = touchScreen.matches, button = $('enableDrawing');
+    button.hidden = tool !== 'brush' || (touch ? touchDraw : !penOnlyBrush);
+    button.textContent = touch ? '开启手指绘画' : '启用鼠标绘画';
+    $('inputHint').textContent = touch ? '双指缩放或平移' : '';
+  }
   function updatePressure(e) {
     lastPointerType = e.pointerType || 'mouse'; lastPressure = clamp(number(e.pressure, 0), 0, 1);
-    $('pressureStatus').textContent = lastPointerType === 'pen' ? '数位笔 · 压力 ' + Math.round(lastPressure * 100) + '%' : lastPointerType === 'touch' ? '触摸 · ' + (touchDraw ? '绘画' : '平移') : penOnlyBrush && tool === 'brush' ? '鼠标 · 画笔改为平移' : '鼠标 · 固定笔宽';
+    const indicator = $('pressureStatus');
+    let text = '鼠标 · 固定笔宽';
+    if (lastPointerType === 'pen') text = '数位笔 · 压力 ' + Math.round(lastPressure * 100) + '%';
+    else if (lastPointerType === 'touch') text = '触摸 · ' + (touchDraw ? '绘画' : '平移');
+    else if (penOnlyBrush && tool === 'brush') text = '鼠标 · 画笔改为平移';
+    if (indicator.textContent !== text) indicator.textContent = text;
   }
   function canDraw() {
     const layer = activeLayer(); if (layer.locked) { notify('当前图层已锁定，请先解锁或换一层。'); return false; }
     if (!layer.visible) { notify('当前图层已隐藏，请先显示或换一层。'); return false; } return true;
   }
-  function cursor(e) {
+  function cursor(e, rect) {
     updatePressure(e);
-    const r = viewport.getBoundingClientRect(), c = $('brushCursor'), mode = spacePan ? 'hand' : e.altKey ? 'picker' : mouseBrushPans(e) ? 'hand' : tool;
-    viewport.dataset.cursor = mode;
+    const c = $('brushCursor'), mode = spacePan ? 'hand' : e.altKey ? 'picker' : mouseBrushPans(e) ? 'hand' : tool;
+    if (viewport.dataset.cursor !== mode) viewport.dataset.cursor = mode;
     if (mode === 'shape' && shapeMode === 'select') {
-      const selection = selectedShape(), layer = activeLayer(), point = strokePoint(e, layer);
+      const selection = selectedShape(), layer = activeLayer(), point = strokePoint(e, layer, rect);
       const handle = selection && shapeHandle(selection.op.shape, point, layer, e.pointerType === 'touch');
       viewport.dataset.cursor = handle ? 'shape-' + handle : selection && pointInShapeBox(selection.op.shape, point, layer) ? 'shape-move' : 'shape-select';
     }
-    c.hidden = !['brush', 'eraser'].includes(mode) || e.pointerType === 'touch';
-    c.style.left = (e.clientX - r.left) + 'px'; c.style.top = (e.clientY - r.top) + 'px';
+    const hide = !['brush', 'eraser'].includes(mode) || e.pointerType === 'touch';
+    if (c.hidden !== hide) c.hidden = hide;
+    if (hide) return;
+    c.style.left = (e.clientX - rect.left) + 'px'; c.style.top = (e.clientY - rect.top) + 'px';
     const d = Math.max(3, size * view.zoom); c.style.width = d + 'px'; c.style.height = d + 'px'; c.classList.toggle('square', (brush === 'pixel' || brush === 'plainSquare') && mode === 'brush');
   }
   function pickFrom(c, x, y) {
@@ -978,15 +1011,65 @@
     addHistory({ kind: 'tiles', layerId: layer.id, patches: before.map((p, i) => ({ before: p, after: after[i] })), recordsBefore, recordsAfter: recordSnapshot(), label: '整笔擦除' });
     status('已整笔擦除 ' + pointer.removed.size + ' 笔 · 可撤销');
   }
+  function startPan(e) {
+    activePointer = { id: e.pointerId, kind: 'pan', clientX: e.clientX, clientY: e.clientY, x: view.x, y: view.y };
+    if (e.pointerType === 'touch') activePointer.touch = e;
+  }
+  function touchPair(first, second) {
+    const rect = viewport.getBoundingClientRect();
+    return {
+      x: (first.clientX + second.clientX) / 2 - rect.left,
+      y: (first.clientY + second.clientY) / 2 - rect.top,
+      distance: Math.max(1, Math.hypot(first.clientX - second.clientX, first.clientY - second.clientY))
+    };
+  }
+  function beginPinch(first, second) {
+    const center = touchPair(first, second);
+    activePointer = {
+      kind: 'pinch', first, second, zoom: view.zoom, distance: center.distance,
+      anchorX: (center.x - view.x) / view.zoom, anchorY: (center.y - view.y) / view.zoom
+    };
+    $('brushCursor').hidden = true;
+    status('双指缩放与平移');
+  }
+  function movePinch(gesture, e) {
+    if (e.pointerId === gesture.first.pointerId) gesture.first = e;
+    else if (e.pointerId === gesture.second.pointerId) gesture.second = e;
+    else return;
+    const center = touchPair(gesture.first, gesture.second);
+    wholePageView = false;
+    zoomBeforeFold = null;
+    view.zoom = clamp(gesture.zoom * center.distance / gesture.distance, 0.03, 24);
+    view.x = center.x - gesture.anchorX * view.zoom;
+    view.y = center.y - gesture.anchorY * view.zoom;
+    updateView();
+  }
   function pointerDown(e) {
-    if (busy || activePointer || document.querySelector('dialog[open]') || (e.button !== 0 && e.button !== 1 && e.button !== 5)) return;
+    if (busy || e.target === $('enableDrawing') || dialogOpen() || ![0, 1, 5].includes(e.button)) return;
+    if (activePointer) {
+      if (!activePointer.touch || e.pointerType !== 'touch' || activePointer.id === e.pointerId) return;
+      e.preventDefault();
+      beginPinch(activePointer.touch, e);
+      try { viewport.setPointerCapture(e.pointerId); } catch (_) {}
+      return;
+    }
     e.preventDefault(); viewport.focus({ preventScroll: true }); updatePressure(e);
+    // Wait for a tap or a deliberate drag before starting a touch edit. A second
+    // finger can then take over without leaving ink or filling the layer.
+    if (e.pointerType === 'touch' && touchDraw && tool !== 'hand') {
+      activePointer = { kind: 'touch-start', id: e.pointerId, touch: e };
+    } else beginTool(e);
+    if (activePointer) {
+      try { viewport.setPointerCapture(e.pointerId); } catch (_) {}
+    }
+  }
+  function beginTool(e) {
     const point = documentPoint(e), inside = point.x >= 0 && point.y >= 0 && point.x < art.width && point.y < art.height;
     const mode = e.button === 1 || spacePan || (e.pointerType === 'touch' && !touchDraw) || mouseBrushPans(e) ? 'hand' : e.altKey ? 'picker' : (e.button === 5 || (e.buttons & 32)) ? 'eraser' : tool;
     if (mode === 'hand') {
       if (e.pointerType === 'touch' && !touchDraw && tool !== 'hand') status('手指平移 · 在面板顶部开启“手指绘画”可落笔');
       else if (mouseBrushPans(e)) status('鼠标平移 · 画笔仅限数位笔；橡皮和其他工具仍可用鼠标');
-      activePointer = { id: e.pointerId, kind: 'pan', clientX: e.clientX, clientY: e.clientY, x: view.x, y: view.y };
+      startPan(e);
     }
     else if (!inside && !(mode === 'shape' && shapeMode === 'select')) return;
     else if (mode === 'picker') { render(); pickFrom(display, point.x, point.y); return; }
@@ -1029,12 +1112,23 @@
         viewport.classList.add('drawing'); requestRender();
       }
     }
-    try { viewport.setPointerCapture(e.pointerId); } catch (_) {}
   }
   function pointerMove(e) {
-    cursor(e); if (!activePointer || e.pointerId !== activePointer.id) return;
+    if (activePointer?.kind === 'pinch') { e.preventDefault(); movePinch(activePointer, e); return; }
+    if (activePointer && e.pointerId !== activePointer.id) return;
+    const rect = viewport.getBoundingClientRect();
+    cursor(e, rect);
+    if (!activePointer) return;
     e.preventDefault();
+    if (activePointer.kind === 'touch-start') {
+      const start = activePointer.touch;
+      if (Math.hypot(e.clientX - start.clientX, e.clientY - start.clientY) < 4) return;
+      activePointer = null;
+      beginTool(start);
+      if (!activePointer) return;
+    }
     if (activePointer.kind === 'pan') {
+      if (activePointer.touch) activePointer.touch = e;
       wholePageView = false;
       view.x = activePointer.x + e.clientX - activePointer.clientX;
       view.y = activePointer.y + e.clientY - activePointer.clientY;
@@ -1047,16 +1141,42 @@
     if (activePointer.kind === 'shape' || activePointer.kind === 'text') { previewMark(activePointer, strokePoint(e, layer), e.shiftKey); return; }
     const events = e.getCoalescedEvents ? e.getCoalescedEvents() : null;
     for (const item of events && events.length ? events : [e]) {
-      const p = strokePoint(item, layer);
+      const p = strokePoint(item, layer, rect);
       if (activePointer.kind === 'lasso') addLassoPoint(activePointer, p);
       else if (activePointer.kind === 'stroke-erase') eraseWholeAt(activePointer, p);
       else { activePointer.stroke.move(p); activePointer.last = p; }
     }
     requestRender();
   }
+  function releasePointer(id) {
+    try { if (viewport.hasPointerCapture(id)) viewport.releasePointerCapture(id); } catch (_) {}
+    if (!activePointer && refreshBrushAfterStroke) {
+      refreshBrushAfterStroke = false;
+      refreshActiveBrushProfile();
+    }
+  }
   function finishPointer(e) {
+    if (activePointer?.kind === 'pinch') {
+      const { first, second } = activePointer;
+      if (e && e.pointerId !== first.pointerId && e.pointerId !== second.pointerId) return;
+      activePointer = null;
+      if (e?.type === 'pointerup') startPan(e.pointerId === first.pointerId ? second : first);
+      else { releasePointer(first.pointerId); releasePointer(second.pointerId); }
+      return;
+    }
     if (!activePointer || (e && e.pointerId != null && e.pointerId !== activePointer.id)) return;
+    if (activePointer.kind === 'touch-start') {
+      const start = activePointer.touch;
+      activePointer = null;
+      if (e?.type === 'pointerup') beginTool(start);
+      if (!activePointer) { releasePointer(start.pointerId); return; }
+    }
     const pointer = activePointer, layer = art.layers.find(l => l.id === pointer.layerId);
+    if (pointer.kind === 'pan') {
+      activePointer = null;
+      releasePointer(pointer.id);
+      return;
+    }
     if (pointer.kind === 'shape-edit' && layer) {
       pointer.pendingEdit = null;
       if (e && e.type === 'pointerup') {
@@ -1088,8 +1208,7 @@
       activePointer = null; addHistory({ kind: 'state', before: pointer.before, after: snapshot(), label: '移动图层' });
     }
     activePointer = null; viewport.classList.remove('drawing'); clear(strokeCanvas);
-    if (refreshBrushAfterStroke) { refreshBrushAfterStroke = false; refreshActiveBrushProfile(); }
-    try { if (viewport.hasPointerCapture(pointer.id)) viewport.releasePointerCapture(pointer.id); } catch (_) {}
+    releasePointer(pointer.id);
     render();
   }
   function fillAt(point, erase) {
@@ -1276,6 +1395,7 @@
       applyBrushProfile(brushProfile(value === 'eraser' ? eraserPreset : Core.brushPresets.find(p => p.id === brush)));
     }
     tool = value;
+    updateInputHint();
     all('[data-tool]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.tool === tool)));
     $('shapeSettings').hidden = tool !== 'shape'; $('textSettings').hidden = tool !== 'text'; $('materialSection').hidden = !['fill', 'shape', 'text'].includes(tool);
     $('fillSettings').hidden = tool !== 'fill' && tool !== 'cutout'; $('fillSampleLabel').hidden = tool === 'cutout';
@@ -1961,10 +2081,15 @@
       const preset = tool === 'eraser' ? eraserPreset : Core.brushPresets.find(p => p.id === brush);
       applyBrushProfile({ ...preset, pressureEnabled: preset.pressureEnabled !== false }); storeBrushProfile(); status('已恢复这支笔的推荐参数');
     });
-    on('touchDraw', 'change', () => { touchDraw = $('touchDraw').checked; });
+    on('touchDraw', 'change', () => {
+      touchDraw = $('touchDraw').checked;
+      updateInputHint();
+      status(touchDraw ? '单指绘画 · 双指缩放或平移' : '单指平移 · 双指缩放');
+    });
     on('penOnlyBrush', 'change', () => {
       finishPointer();
       penOnlyBrush = $('penOnlyBrush').checked;
+      updateInputHint();
       try { localStorage.setItem(penOnlyBrushKey, penOnlyBrush ? 'on' : 'off'); } catch (_) {}
       $('brushCursor').hidden = true;
       status(penOnlyBrush ? '画笔仅限数位笔 · 鼠标左键平移；其他工具不受影响' : '鼠标画笔已启用 · 鼠标和数位笔都能画');
@@ -2063,9 +2188,15 @@
         if (resized) fit();
       }, '更改画布尺寸');
     });
-    if (document.documentElement.hasAttribute('data-web-studio')) {
+    if (webStudio) {
       on('toggleTopbar', 'click', toggleTopbar);
       $('toggleTopbar').hidden = false;
+      on('enableDrawing', 'click', () => {
+        $(touchScreen.matches ? 'touchDraw' : 'penOnlyBrush').click();
+        viewport.focus({ preventScroll: true });
+      });
+      touchScreen.addEventListener?.('change', updateInputHint);
+      updateInputHint();
     }
     on('zoomIn', 'click', () => zoomTo(view.zoom * 1.25)); on('zoomOut', 'click', () => zoomTo(view.zoom / 1.25)); on('zoomLabel', 'click', () => zoomTo(1)); on('fitCanvas', 'click', fit);
     viewport.addEventListener('pointerdown', e => { try { pointerDown(e); } catch (error) { activePointer = null; notify(error); } });
@@ -2179,6 +2310,7 @@
           const next = (event.key === null ? localStorage.getItem(penOnlyBrushKey) : event.newValue) !== 'off';
           if (penOnlyBrush !== next) finishPointer();
           penOnlyBrush = next; $('penOnlyBrush').checked = next;
+          updateInputHint();
         } catch (_) {}
       }
       if (event.key === 'theme' || event.key === null) { try { const t = localStorage.getItem('theme'); document.documentElement.dataset.theme = t === 'light' || t === 'dark' ? t : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; } catch (_) {} }
@@ -2252,7 +2384,7 @@
         if (current.project) {
           await loadProject(current.project);
           $('saveStatus').textContent = '已保存到本机'; status('接着画 · ' + art.title);
-        }
+        } else status('准备好了');
       } catch (error) { notifySaveError(error); }
     }, '正在读取当前作品…');
     // Exposed for local contract tests and inspection; no external services use it.

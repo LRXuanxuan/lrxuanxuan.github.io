@@ -725,6 +725,40 @@ async function main() {
     assert.notEqual(hash(pixels(active().canvas)), before);
   });
 
+  await test('Pinching preserves artwork and the remaining finger pans without drawing', async () => {
+    await fresh();
+    const touch = (type, id, x) => pointer(type, 0, 0, {
+      pointerType: 'touch', pointerId: id, clientX: VIEWPORT.left + x, clientY: VIEWPORT.top + 300
+    });
+    const original = hash(pixels(active().canvas));
+    for (const draw of [false, true]) {
+      check('touchDraw', draw);
+      click('fitCanvas');
+      const start = state();
+      touch('pointerdown', 1, 350);
+      touch('pointerdown', 2, 450);
+      touch('pointermove', 1, 300);
+      touch('pointermove', 2, 500);
+      const zoomed = state().view;
+      assert.ok(Math.abs(zoomed.zoom - start.view.zoom * 2) < 1e-9);
+      assert.ok(Math.abs(zoomed.x - (400 - (400 - start.view.x) * 2)) < 1e-9);
+      touch('pointerup', 1, 300);
+      touch('pointermove', 2, 520);
+      touch('pointerup', 2, 520);
+      assert.equal(state().view.x, zoomed.x + 20);
+      assert.equal(state().drawing, false);
+      assert.equal(state().history, start.history);
+      assert.equal(hash(pixels(active().canvas)), original);
+    }
+    touch('pointerdown', 1, 400);
+    touch('pointercancel', 1, 400);
+    assert.equal(hash(pixels(active().canvas)), original);
+    touch('pointerdown', 1, 400);
+    touch('pointerup', 1, 400);
+    assert.notEqual(hash(pixels(active().canvas)), original, 'A deliberate single tap still paints');
+    check('touchDraw', false);
+  });
+
   await test('Pen pressure reaches the brush and cancelled/foreign pointers cannot leave it stuck', async () => {
     await fresh(); select('brushKind', 'gpen'); edit('brushSize', 24); edit('stabilizer', 0);
     pointer('pointerdown', 15, 35, { pointerType: 'pen', pointerId: 7, pressure: 0.1 });
@@ -950,7 +984,7 @@ async function main() {
   await test('Preset matching methods and six unlabeled quick colors work across palette brands', async () => {
     await fresh();
     assert.equal(doc.getElementById('swatchSearch'), null, 'The withdrawn swatch search is not left in the UI');
-    const colorPresets = new Set(['sketch12-set', 'sketch36-set', 'sketchcomic24-set', 'sketch-chart', 'supervision-artists50', 'supervision-gray60', 'supervision-cinema60', 'holbein-yufuko12', 'holbein-nanakami12', 'holbein-lemon12', 'pilot-iroshizuku30', 'risograph-master01', 'risograph-master02', 'risograph-master03', 'risograph-north-american', 'risograph-european', 'risograph-japanese']);
+    const colorPresets = new Set(['sketch12-set', 'sketch36-set', 'sketchcomic24-set', 'sketch-chart', 'supervision-artists50', 'supervision-gray60', 'supervision-cinema60', 'holbein-yufuko12', 'holbein-nanakami12', 'holbein-lemon12', 'pilot-iroshizuku30', 'risograph-master01', 'risograph-master02', 'risograph-master03', 'risograph-north-american', 'risograph-european', 'risograph-japanese', 'pantone-color-of-the-year']);
     doc.querySelector('[data-palette-layout="compact"]').click();
     for (const preset of win.DrawingPalettes) {
       select('palettePreset', preset.id); await settle();

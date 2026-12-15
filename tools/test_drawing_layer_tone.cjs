@@ -273,9 +273,14 @@ async function main() {
       reads.length = 0; measuring = true; f.render(); measuring = false;
       assert.equal(reads.length, 0, 'Neutral layers do not retain a CPU filtering workload');
       assert.equal(hash(pixels(await png())), hash(pixels(original)));
-    } finally { measuring = false; fallback.window.close(); }
+    } finally {
+      measuring = false;
+      await fallback.window.DrawingStudio.prepareToClose();
+      fallback.window.close();
+    }
   });
 
+  await app.prepareToClose();
   assert.deepEqual(errors, [], 'No page/resource errors during layer tone regressions');
   console.log('\n' + passed + ' layer-tone/palette regressions passed (DOM/native Canvas; not browser or device validation).');
 }

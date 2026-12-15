@@ -50,7 +50,7 @@ async function main() {
       materialForeground: '#ff0000', materialBackground: '#0000ff', materialTransparent: false,
       materialAngle: 73, brushOpacity: 100, fillScope: 'match', fillSample: 'current',
       fillExpand: 0, contiguous: true, tolerance: 0 })) edit(id, value);
-    tool('shape');
+    tool('shape'); el('shapeInsertNew').click();
   }
   function radialLabels() {
     assert.equal(el('materialKind').value, 'radial');
@@ -95,7 +95,7 @@ async function main() {
     for (const point of [center, middle, side, corner]) assert.equal(point[3], 255);
     assert.deepEqual(pixel(canvas, 91, 48), pixel(canvas, 64, 75), 'Equal distances use equal colors in both axes');
     assert.equal(pixel(canvas, 11, 48)[3], 0); assert.equal(pixel(canvas, 117, 48)[3], 0);
-    app.undo(); edit('materialTransparent', true); gesture([[12, 12], [116, 84]]);
+    app.undo(); el('shapeInsertNew').click(); edit('materialTransparent', true); gesture([[12, 12], [116, 84]]);
     canvas = active().canvas;
     const faded = [[64, 48], [40, 48], [16, 48], [13, 13]].map(([x, y]) => pixel(canvas, x, y));
     assert.ok(faded[0][3] > 245 && faded[3][3] < 20);
