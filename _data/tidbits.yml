@@ -1,3 +1,26 @@
+- slug: "clarke-dunsany-mesklin-61-cygni"
+  added_at: "2026-12-15T12:08:44+08:00"
+  title: "克拉克、邓萨尼与《重力使命》：天鹅座 61 的第三个天体"
+  english: "Clarke, Dunsany, and the Third Body of 61 Cygni"
+  teaser: "一个尚未证实的天体，既进了克拉克写给邓萨尼的信，也成了梅斯克林的原型。"
+  tags:
+    - "科幻文学"
+    - "克拉克"
+    - "天文学史"
+  body: |
+    1944 年 9 月 21 日，阿瑟·C·克拉克写信给奇幻作家邓萨尼勋爵，聊起天鹅座 61（61 Cygni）这对双星里一个可能存在的第三天体。整整一个月后，邓萨尼回了信。史密森尼国家航空航天博物馆保存了两封信的原件，网页上可以看到扫描件。
+
+    这个猜想来自天文学家卡伊·斯特兰德 1943 年发表的轨道研究。他根据双星相对运动的细微偏差，推测其中一颗星附近可能还有一个看不见的伴星。哈尔·克莱门特在 1953 年的创作谈《Whirligig World》里明确说，这篇报告给了《重力使命》最初的点子。当时的测量还分不出那个天体到底绕哪颗星转；克莱门特选了较亮的那颗，把梅斯克林（Mesklin）放进了它的轨道。
+
+    两封信和小说共享的是同一个天文猜想。天文学家还没定下轨道，小说家已经给它选好了太阳。
+  sources:
+    - label: "史密森尼国家航空航天博物馆：克拉克与邓萨尼 1944 年的往返信件扫描"
+      url: "https://www.smithsonianmag.com/blogs/air-space-museum/2020/11/10/famous-correspondents-arthur-c-clarke/#:~:text=September%2021%2C%201944"
+    - label: "卡伊·斯特兰德：1943 年关于天鹅座 61 轨道的原始论文（NASA ADS）"
+      url: "https://adsabs.harvard.edu/pdf/1943PASP...55...29S"
+    - label: "哈尔·克莱门特：《Whirligig World》（1953），作者创作谈转录"
+      url: "https://github.com/WhirligigGirl/Whirligig-World/wiki/Whirligig-World:-An-Essay-by-Hal-Clement-from-1953"
+
 - slug: "the-strokes-modern-age-conan-debut"
   added_at: "2026-12-03T18:34:26+08:00"
   title: "《The Modern Age》：The Strokes 第一次上美国电视唱的歌"
