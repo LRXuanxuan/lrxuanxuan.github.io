@@ -38,7 +38,7 @@ toc: false
       <li><a href="/papers/translations/2026-12-17-7b75db2afb649b3bf74392c2/">TokenCom-UEP：面向鲁棒图像传输的语义重要性匹配不等差错保护</a> <small>IEEE LWC · 5 页 · TokenCom-UEP: Semantic Importance-Matched Unequal Error Protection for</small></li>
       <li><a href="/papers/translations/2026-12-17-a91ca578e4a4c049078581fd/">词元域多址：利用语义正交性缓解碰撞</a> <small>arXiv · 6 页 · Token-Domain Multiple Access: Exploiting Semantic Orthogonality for Co</small></li>
     </ul>
-    <p style="margin:8px 0 0;font-size:13px;opacity:.85;"><a href="/papers/tokencom/">查看 Token Communication 专题全部 26 篇（另 4 篇待译）</a> · 原文版权归原作者/出版方所有，译稿仅供个人学习，权利人可要求移除。</p>
+    <p style="margin:8px 0 0;font-size:13px;opacity:.85;"><a href="/papers/tokencom/">查看 Token Communication 专题全部 30 篇</a> · 原文版权归原作者/出版方所有，译稿仅供个人学习，权利人可要求移除。</p>
   </section>
 
 

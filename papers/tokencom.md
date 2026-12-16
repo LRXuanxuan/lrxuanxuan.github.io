@@ -8,10 +8,10 @@ toc: false
 {% raw %}
 # Token Communication 专题（2026-12-17 批次）
 
-本页汇总 2026-12-17 批次的 **Token Communication** 专题全文中文译文，共 **26 篇 / 254 页**（用户指定参考文献专题，2026-12-16 提前派发翻译）。
+本页汇总 2026-12-17 批次的 **Token Communication** 专题全文中文译文，共 **30 篇 / 291 页**（用户指定参考文献专题，2026-12-16 提前派发翻译，已全部完成上线）。
 
 > 原文版权归原作者/出版方所有（IEEE、USENIX、arXiv 等）；译稿按用户 2026-11-15 常设授权（全部推送）公开发布，仅供个人学习，权利人如有异议可要求移除。
-> 另有 4 篇在译/待译（arXiv 2502.12096 三个版本与 2610.11434），完成后补充到本页。
+> 含 arXiv 2502.12096 的三个版本（v1 / v2 / v5，分别独立翻译）与 2610.11434（13 页）。
 
 ## 置顶推荐（6 篇）
 
@@ -28,7 +28,7 @@ toc: false
 - [词元域多址：利用语义正交性缓解碰撞](/papers/translations/2026-12-17-a91ca578e4a4c049078581fd/) · arXiv · 6 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-a91ca578e4a4c049078581fd.md)  
   <small>Token-Domain Multiple Access: Exploiting Semantic Orthogonality for Collision Mitigation</small>
 
-## 其余译文（20 篇，按来源分组）
+## 其余译文（24 篇，按来源分组）
 
 ### 期刊与会议论文（IEEE 等）（11 篇）
 
@@ -60,18 +60,26 @@ toc: false
 - [从比特到词元：知识驱动的多模态数据生成式通信](/papers/translations/2026-12-17-4d11d60abb7726fd88a96abd/) · USENIX NSDI 2026 · 18 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-4d11d60abb7726fd88a96abd.md)  
   <small>From Bits to Tokens: Knowledge-Driven Generative Communication of Multimodal Data</small>
 
-### arXiv 预印本（6 篇）
+### arXiv 预印本（10 篇）
 
 - [TokenCom：面向多模态多任务 token 通信的视觉语言模型](/papers/translations/2026-12-17-f49e3dc724156b05e2215aa9/) · 13 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-f49e3dc724156b05e2215aa9.md)  
   <small>TokenCom: Vision-Language Model for Multimodal and Multitask Token Communications</small>
+- [词元通信：用于跨模态上下文感知语义通信的统一框架（v1 版）](/papers/translations/2026-12-17-e6ac11c31148b527a9b74d47/) · 8 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-e6ac11c31148b527a9b74d47.md)  
+  <small>Token Communications: A Unified Framework for Cross-modal Context-aware Semantic Communications (v1)</small>
+- [词元通信：用于跨模态上下文感知语义通信的大模型驱动框架（v2 版）](/papers/translations/2026-12-17-e63531e1fdfc13c8f9228c4b/) · 8 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-e63531e1fdfc13c8f9228c4b.md)  
+  <small>Token Communications: A Large Model-Driven Framework for Cross-modal Context-aware Semantic Communications (v2)</small>
 - [采用参数化记忆网络的可演进词元通信](/papers/translations/2026-12-17-e3c4d48544fc66491afb4402/) · 6 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-e3c4d48544fc66491afb4402.md)  
   <small>Evolving Token Communication with Parametric Memory Network</small>
 - [面向 AI 原生 6G 网络的可解释任务导向 token 通信](/papers/translations/2026-12-17-cfd1713af156f6c2fbd3b3f9/) · 7 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-cfd1713af156f6c2fbd3b3f9.md)  
   <small>Explainable Task-Oriented Token Communication for AI-Native 6G Networks</small>
 - [VGTT：面向 6G 沉浸式通信的前馈视觉几何 token 传输](/papers/translations/2026-12-17-ccdd5b1ba93767c0e46d07f7/) · 16 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-ccdd5b1ba93767c0e46d07f7.md)  
   <small>VGTT: Feed-Forward Visual Geometry Token Transmission for 6G Immersive Communication</small>
+- [面向协作通感一体化的 Token 通信具身多智能体框架](/papers/translations/2026-12-17-885f6f5cf5cb02bf677f550a/) · 13 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-885f6f5cf5cb02bf677f550a.md)  
+  <small>An Embodied Multiagent Framework Based on Token Communications for Cooperative ISAC</small>
 - [词元通信（TokCom）：统一的 AI 原生通信框架](/papers/translations/2026-12-17-875889d525c49991a7c0e9a9/) · 7 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-875889d525c49991a7c0e9a9.md)  
   <small>Token Communications (TokCom): A Unified AI-Native Communication Framework</small>
+- [词元通信：用于跨模态上下文感知语义通信的大模型驱动框架（v5 版）](/papers/translations/2026-12-17-7a906483714f56ee6c60c675/) · 8 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-7a906483714f56ee6c60c675.md)  
+  <small>Token Communications: A Large Model-Driven Framework for Cross-modal Context-aware Semantic Communications (v5)</small>
 - [面向多模态大语言模型的 token 通信](/papers/translations/2026-12-17-2b22fe057c97759e2d87f151/) · 13 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-2b22fe057c97759e2d87f151.md)  
   <small>Token Communication for Multimodal Large Language Model</small>
 
