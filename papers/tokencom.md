@@ -13,14 +13,29 @@ toc: false
 > 原文版权归原作者/出版方所有（IEEE、USENIX、arXiv 等）；译稿按用户 2026-11-15 常设授权（全部推送）公开发布，仅供个人学习，权利人如有异议可要求移除。
 > 另有 4 篇在译/待译（arXiv 2502.12096 三个版本与 2610.11434），完成后补充到本页。
 
-## 期刊与会议论文（IEEE 等）（13 篇）
+## 置顶推荐（6 篇）
+
+- [无线 TokenCom：面向多用户无线词元通信的强化学习词元化器协商](/papers/translations/2026-12-17-e170c2b803d0612d26e04d58/) · arXiv · 6 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-e170c2b803d0612d26e04d58.md)  
+  <small>Wireless TokenCom: RL-Based Tokenizer Agreement for Multi-User Wireless Token Communications</small>
+- [语义感知的层次化词元通信：聚类、比特映射与功率分配](/papers/translations/2026-12-17-21787fb4234390c86584bd38/) · arXiv · 6 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-21787fb4234390c86584bd38.md)  
+  <small>Semantics-Aware Hierarchical Token Communication: Clustering, Bit Mapping, and Power Allocation</small>
+- [以词元思考，以比特通信：一种实用的词元通信接口](/papers/translations/2026-12-17-85653adcf83e8cf3d7957694/) · arXiv · 7 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-85653adcf83e8cf3d7957694.md)  
+  <small>Thinking in Tokens, Talking in Bits: A Practical Interface for Token Communication</small>
+- [面向词元通信的联合语义信道编码与调制](/papers/translations/2026-12-17-d2e6318182a06f268ea9fef0/) · IEEE TWC · 15 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-d2e6318182a06f268ea9fef0.md)  
+  <small>Joint Semantic-Channel Coding and Modulation for Token Communications</small>
+- [TokenCom-UEP：面向鲁棒图像传输的语义重要性匹配不等差错保护](/papers/translations/2026-12-17-7b75db2afb649b3bf74392c2/) · IEEE LWC · 5 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-7b75db2afb649b3bf74392c2.md)  
+  <small>TokenCom-UEP: Semantic Importance-Matched Unequal Error Protection for Resilient Image Transmission</small>
+- [词元域多址：利用语义正交性缓解碰撞](/papers/translations/2026-12-17-a91ca578e4a4c049078581fd/) · arXiv · 6 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-a91ca578e4a4c049078581fd.md)  
+  <small>Token-Domain Multiple Access: Exploiting Semantic Orthogonality for Collision Mitigation</small>
+
+## 其余译文（20 篇，按来源分组）
+
+### 期刊与会议论文（IEEE 等）（11 篇）
 
 - [Token 通信辅助的协作具身人工智能：概念、框架与机遇](/papers/translations/2026-12-17-ed03881b68be8d21fd40a072/) · IEEE MWC · 9 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-ed03881b68be8d21fd40a072.md)  
   <small>Token Communication-Assisted Collaborative Embodied Artificial Intelligence: Concepts, Framework, and Opportunities</small>
 - [结合模型切分与 token 选择的面向任务边缘视频推理数字 token 通信](/papers/translations/2026-12-17-eceb101367e73ed5f54496ac/) · IEEE ICCC · 6 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-eceb101367e73ed5f54496ac.md)  
   <small>Task-Oriented Digital Token Communication for Edge Video Inference with Model Splitting and Token Selection</small>
-- [面向词元通信的联合语义信道编码与调制](/papers/translations/2026-12-17-d2e6318182a06f268ea9fef0/) · IEEE TWC · 15 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-d2e6318182a06f268ea9fef0.md)  
-  <small>Joint Semantic-Channel Coding and Modulation for Token Communications</small>
 - [面向无线图像传输的文本引导 token 通信](/papers/translations/2026-12-17-c9f46fde4d31f8bf404720a9/) · IEEE ICCC · 6 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-c9f46fde4d31f8bf404720a9.md)  
   <small>Text-Guided Token Communication for Wireless Image Transmission</small>
 - [机器人网络中基于扩散的 Token 通信的多智能体强化学习](/papers/translations/2026-12-17-c0b1d0d1b7f1892b5d8ee73f/) · IEEE TCCN · 14 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-c0b1d0d1b7f1892b5d8ee73f.md)  
@@ -29,8 +44,6 @@ toc: false
   <small>Semantic Packet Aggregation for Token Communication via Genetic Beam Search</small>
 - [Agentic TokenCom：面向多模态 token 通信的智能体链框架](/papers/translations/2026-12-17-9bbd6234e9316a90a65b592f/) · IEEE TCCN · 14 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-9bbd6234e9316a90a65b592f.md)  
   <small>Agentic TokenCom: A Chain-of-Agents Framework for Multimodal Token Communications</small>
-- [TokenCom-UEP：面向鲁棒图像传输的语义重要性匹配不等差错保护](/papers/translations/2026-12-17-7b75db2afb649b3bf74392c2/) · IEEE LWC · 5 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-7b75db2afb649b3bf74392c2.md)  
-  <small>TokenCom-UEP: Semantic Importance-Matched Unequal Error Protection for Resilient Image Transmission</small>
 - [面向 Transformer 边缘推理的自适应语义 token 通信](/papers/translations/2026-12-17-4f9f6afd570619c0e097402e/) · IEEE TMLCN · 16 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-4f9f6afd570619c0e097402e.md)  
   <small>Adaptive Semantic Token Communication for Transformer-Based Edge Inference</small>
 - [TokenComSR：任务敏感性引导的无线图像超分辨率 token 通信](/papers/translations/2026-12-17-475966b6cd9e38653ff3a46d/) · IEEE TVT · 6 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-475966b6cd9e38653ff3a46d.md)  
@@ -42,35 +55,27 @@ toc: false
 - [通过共形风险控制重传实现鲁棒词元通信](/papers/translations/2026-12-17-046232419bde8e6aeeec1245/) · IEEE TMC · 17 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-046232419bde8e6aeeec1245.md)  
   <small>Robust Token Communications via Conformal Risk-Controlled Retransmission</small>
 
-## USENIX NSDI 2026（1 篇）
+### USENIX NSDI 2026（1 篇）
 
 - [从比特到词元：知识驱动的多模态数据生成式通信](/papers/translations/2026-12-17-4d11d60abb7726fd88a96abd/) · USENIX NSDI 2026 · 18 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-4d11d60abb7726fd88a96abd.md)  
   <small>From Bits to Tokens: Knowledge-Driven Generative Communication of Multimodal Data</small>
 
-## arXiv 预印本（10 篇）
+### arXiv 预印本（6 篇）
 
 - [TokenCom：面向多模态多任务 token 通信的视觉语言模型](/papers/translations/2026-12-17-f49e3dc724156b05e2215aa9/) · 13 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-f49e3dc724156b05e2215aa9.md)  
   <small>TokenCom: Vision-Language Model for Multimodal and Multitask Token Communications</small>
 - [采用参数化记忆网络的可演进词元通信](/papers/translations/2026-12-17-e3c4d48544fc66491afb4402/) · 6 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-e3c4d48544fc66491afb4402.md)  
   <small>Evolving Token Communication with Parametric Memory Network</small>
-- [无线 TokenCom：面向多用户无线词元通信的强化学习词元化器协商](/papers/translations/2026-12-17-e170c2b803d0612d26e04d58/) · 6 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-e170c2b803d0612d26e04d58.md)  
-  <small>Wireless TokenCom: RL-Based Tokenizer Agreement for Multi-User Wireless Token Communications</small>
 - [面向 AI 原生 6G 网络的可解释任务导向 token 通信](/papers/translations/2026-12-17-cfd1713af156f6c2fbd3b3f9/) · 7 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-cfd1713af156f6c2fbd3b3f9.md)  
   <small>Explainable Task-Oriented Token Communication for AI-Native 6G Networks</small>
 - [VGTT：面向 6G 沉浸式通信的前馈视觉几何 token 传输](/papers/translations/2026-12-17-ccdd5b1ba93767c0e46d07f7/) · 16 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-ccdd5b1ba93767c0e46d07f7.md)  
   <small>VGTT: Feed-Forward Visual Geometry Token Transmission for 6G Immersive Communication</small>
-- [词元域多址：利用语义正交性缓解碰撞](/papers/translations/2026-12-17-a91ca578e4a4c049078581fd/) · 6 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-a91ca578e4a4c049078581fd.md)  
-  <small>Token-Domain Multiple Access: Exploiting Semantic Orthogonality for Collision Mitigation</small>
 - [词元通信（TokCom）：统一的 AI 原生通信框架](/papers/translations/2026-12-17-875889d525c49991a7c0e9a9/) · 7 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-875889d525c49991a7c0e9a9.md)  
   <small>Token Communications (TokCom): A Unified AI-Native Communication Framework</small>
-- [以词元思考，以比特通信：一种实用的词元通信接口](/papers/translations/2026-12-17-85653adcf83e8cf3d7957694/) · 7 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-85653adcf83e8cf3d7957694.md)  
-  <small>Thinking in Tokens, Talking in Bits: A Practical Interface for Token Communication</small>
 - [面向多模态大语言模型的 token 通信](/papers/translations/2026-12-17-2b22fe057c97759e2d87f151/) · 13 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-2b22fe057c97759e2d87f151.md)  
   <small>Token Communication for Multimodal Large Language Model</small>
-- [语义感知的层次化词元通信：聚类、比特映射与功率分配](/papers/translations/2026-12-17-21787fb4234390c86584bd38/) · 6 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-21787fb4234390c86584bd38.md)  
-  <small>Semantics-Aware Hierarchical Token Communication: Clustering, Bit Mapping, and Power Allocation</small>
 
-## 其他来源（2 篇）
+### 其他来源（2 篇）
 
 - [通过共形风险控制提高词元通信系统的鲁棒性](/papers/translations/2026-12-17-7505bb6939fbf71cbd56e0a4/) · 8 页 · [下载 Markdown](/assets/papers/translations/2026-12-17-7505bb6939fbf71cbd56e0a4.md)  
   <small>Robustifying Token Communication Systems through Conformal Risk Control</small>
