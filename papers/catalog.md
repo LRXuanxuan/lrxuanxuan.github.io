@@ -9,6 +9,8 @@ toc: true
 {% raw %}
 [← 搜索与筛选](/papers/)
 
+> **置顶：** [Token Communication 精选译文（6 篇）](/papers/tokencom/) — [无线 TokenCom：面向多用户无线词元通信的强化学习词元化器协商](/papers/translations/2026-12-17-e170c2b803d0612d26e04d58/)、[语义感知的层次化词元通信：聚类、比特映射与功率分配](/papers/translations/2026-12-17-21787fb4234390c86584bd38/)、[以词元思考，以比特通信：一种实用的词元通信接口](/papers/translations/2026-12-17-85653adcf83e8cf3d7957694/)、[面向词元通信的联合语义信道编码与调制](/papers/translations/2026-12-17-d2e6318182a06f268ea9fef0/)、[TokenCom-UEP：面向鲁棒图像传输的语义重要性匹配不等差错保护](/papers/translations/2026-12-17-7b75db2afb649b3bf74392c2/)、[词元域多址：利用语义正交性缓解碰撞](/papers/translations/2026-12-17-a91ca578e4a4c049078581fd/)
+
 > **专题：** [Token Communication 专题（2026-12-17 批次，26 篇全文中文译文）](/papers/tokencom/)
 
 ## 中英文译文

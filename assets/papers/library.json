@@ -55967,6 +55967,72 @@
   "translations": [
     {
       "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-e170c2b803d0612d26e04d58/",
+      "slug": "2026-12-17-e170c2b803d0612d26e04d58",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Wireless TokenCom: RL-Based Tokenizer Agreement for Multi-User Wireless Token Communications",
+      "paper_id": "2602.12338",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-e170c2b803d0612d26e04d58.md"
+    },
+    {
+      "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-21787fb4234390c86584bd38/",
+      "slug": "2026-12-17-21787fb4234390c86584bd38",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Semantics-Aware Hierarchical Token Communication: Clustering, Bit Mapping, and Power Allocation",
+      "paper_id": "2604.27641",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-21787fb4234390c86584bd38.md"
+    },
+    {
+      "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-85653adcf83e8cf3d7957694/",
+      "slug": "2026-12-17-85653adcf83e8cf3d7957694",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Thinking in Tokens, Talking in Bits: A Practical Interface for Token Communication",
+      "paper_id": "2609.15256",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-85653adcf83e8cf3d7957694.md"
+    },
+    {
+      "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-d2e6318182a06f268ea9fef0/",
+      "slug": "2026-12-17-d2e6318182a06f268ea9fef0",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Joint Semantic-Channel Coding and Modulation for Token Communications",
+      "paper_id": "10.1109/twc.2025.3636174",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-d2e6318182a06f268ea9fef0.md"
+    },
+    {
+      "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-7b75db2afb649b3bf74392c2/",
+      "slug": "2026-12-17-7b75db2afb649b3bf74392c2",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "TokenCom-UEP: Semantic Importance-Matched Unequal Error Protection for Resilient Image Transmission",
+      "paper_id": "10.1109/lwc.2026.3683938",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-7b75db2afb649b3bf74392c2.md"
+    },
+    {
+      "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-a91ca578e4a4c049078581fd/",
+      "slug": "2026-12-17-a91ca578e4a4c049078581fd",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Token-Domain Multiple Access: Exploiting Semantic Orthogonality for Collision Mitigation",
+      "paper_id": "2502.06118",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-a91ca578e4a4c049078581fd.md"
+    },
+    {
+      "date": "2026-12-17",
       "url": "/papers/translations/2026-12-17-f49e3dc724156b05e2215aa9/",
       "slug": "2026-12-17-f49e3dc724156b05e2215aa9",
       "source_file": "paper.md",
@@ -56008,28 +56074,6 @@
       "paper_id": "2605.01869",
       "license_url": "",
       "download": "/assets/papers/translations/2026-12-17-e3c4d48544fc66491afb4402.md"
-    },
-    {
-      "date": "2026-12-17",
-      "url": "/papers/translations/2026-12-17-e170c2b803d0612d26e04d58/",
-      "slug": "2026-12-17-e170c2b803d0612d26e04d58",
-      "source_file": "paper.md",
-      "scope": "全文中文译文",
-      "title": "Wireless TokenCom: RL-Based Tokenizer Agreement for Multi-User Wireless Token Communications",
-      "paper_id": "2602.12338",
-      "license_url": "",
-      "download": "/assets/papers/translations/2026-12-17-e170c2b803d0612d26e04d58.md"
-    },
-    {
-      "date": "2026-12-17",
-      "url": "/papers/translations/2026-12-17-d2e6318182a06f268ea9fef0/",
-      "slug": "2026-12-17-d2e6318182a06f268ea9fef0",
-      "source_file": "paper.md",
-      "scope": "全文中文译文",
-      "title": "Joint Semantic-Channel Coding and Modulation for Token Communications",
-      "paper_id": "10.1109/twc.2025.3636174",
-      "license_url": "",
-      "download": "/assets/papers/translations/2026-12-17-d2e6318182a06f268ea9fef0.md"
     },
     {
       "date": "2026-12-17",
@@ -56077,17 +56121,6 @@
     },
     {
       "date": "2026-12-17",
-      "url": "/papers/translations/2026-12-17-a91ca578e4a4c049078581fd/",
-      "slug": "2026-12-17-a91ca578e4a4c049078581fd",
-      "source_file": "paper.md",
-      "scope": "全文中文译文",
-      "title": "Token-Domain Multiple Access: Exploiting Semantic Orthogonality for Collision Mitigation",
-      "paper_id": "2502.06118",
-      "license_url": "",
-      "download": "/assets/papers/translations/2026-12-17-a91ca578e4a4c049078581fd.md"
-    },
-    {
-      "date": "2026-12-17",
       "url": "/papers/translations/2026-12-17-a251b084fcb5807030fdc5ee/",
       "slug": "2026-12-17-a251b084fcb5807030fdc5ee",
       "source_file": "paper.md",
@@ -56118,28 +56151,6 @@
       "paper_id": "2607.17628",
       "license_url": "",
       "download": "/assets/papers/translations/2026-12-17-875889d525c49991a7c0e9a9.md"
-    },
-    {
-      "date": "2026-12-17",
-      "url": "/papers/translations/2026-12-17-85653adcf83e8cf3d7957694/",
-      "slug": "2026-12-17-85653adcf83e8cf3d7957694",
-      "source_file": "paper.md",
-      "scope": "全文中文译文",
-      "title": "Thinking in Tokens, Talking in Bits: A Practical Interface for Token Communication",
-      "paper_id": "2609.15256",
-      "license_url": "",
-      "download": "/assets/papers/translations/2026-12-17-85653adcf83e8cf3d7957694.md"
-    },
-    {
-      "date": "2026-12-17",
-      "url": "/papers/translations/2026-12-17-7b75db2afb649b3bf74392c2/",
-      "slug": "2026-12-17-7b75db2afb649b3bf74392c2",
-      "source_file": "paper.md",
-      "scope": "全文中文译文",
-      "title": "TokenCom-UEP: Semantic Importance-Matched Unequal Error Protection for Resilient Image Transmission",
-      "paper_id": "10.1109/lwc.2026.3683938",
-      "license_url": "",
-      "download": "/assets/papers/translations/2026-12-17-7b75db2afb649b3bf74392c2.md"
     },
     {
       "date": "2026-12-17",
@@ -56217,17 +56228,6 @@
       "paper_id": "2608.07279",
       "license_url": "",
       "download": "/assets/papers/translations/2026-12-17-2b22fe057c97759e2d87f151.md"
-    },
-    {
-      "date": "2026-12-17",
-      "url": "/papers/translations/2026-12-17-21787fb4234390c86584bd38/",
-      "slug": "2026-12-17-21787fb4234390c86584bd38",
-      "source_file": "paper.md",
-      "scope": "全文中文译文",
-      "title": "Semantics-Aware Hierarchical Token Communication: Clustering, Bit Mapping, and Power Allocation",
-      "paper_id": "2604.27641",
-      "license_url": "",
-      "download": "/assets/papers/translations/2026-12-17-21787fb4234390c86584bd38.md"
     },
     {
       "date": "2026-12-17",
