@@ -188,7 +188,13 @@
       "report_entry_url": "/papers/reports/2026-12-17/#paper-39e3b1f43533cc2b",
       "paper_url": "/papers/items/39e3b1f43533cc2b/",
       "paper_report_url": "/papers/items/39e3b1f43533cc2b/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-17-35f6ea8782d23b0dd6a4372c/#paper-39e3b1f43533cc2b",
+          "scope": "全文中文译文",
+          "title": "Echo-Aided Predictive CSI Acquisition with Causal Mobility Priors for Energy-Efficient ISAC-Enabled Mobile IoT"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-08-communications-sensing-and-computing-sustainable-iot-connectivity-architecture#:~:text=Echo-Aided%20Predictive%20CSI%20Acquisition%20with%20Causal%20Mobility%20Priors%20for%20Energy-Efficient%20ISAC-Enabled%20Mobile%20IoT",
         "https://globecom2026.ieee-globecom.org/events/ws-08-communications-sensing-and-computing-sustainable-iot-connectivity-architecture",
@@ -200,10 +206,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/39e3b1f43533cc2b/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-17-35f6ea8782d23b0dd6a4372c/#paper-39e3b1f43533cc2b",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "e8060d93d6b15344",
@@ -240,7 +246,13 @@
       "report_entry_url": "/papers/reports/2026-12-17/#paper-e8060d93d6b15344",
       "paper_url": "/papers/items/e8060d93d6b15344/",
       "paper_report_url": "/papers/items/e8060d93d6b15344/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-17-ce379e4ed0fabc9ea7da26bf/#paper-e8060d93d6b15344",
+          "scope": "全文中文译文",
+          "title": "An Adaptive Multi-Scale Coordinate Attention Adapter for Channel Prediction in 6G-Enabled Mobile Robotic Systems"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-30-6g-enabled-connected-embedded-intelligence-robotic-systems-6g-robot-0#:~:text=An%20Adaptive%20Multi-Scale%20Coordinate%20Attention%20Adapter%20for%20Channel%20Prediction%20in%206G-Enabled%20Mobile%20Robotic%20Systems",
         "https://globecom2026.ieee-globecom.org/events/ws-30-6g-enabled-connected-embedded-intelligence-robotic-systems-6g-robot-0",
@@ -252,10 +264,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/e8060d93d6b15344/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-17-ce379e4ed0fabc9ea7da26bf/#paper-e8060d93d6b15344",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "3106dc35ea129fdd",
@@ -292,7 +304,13 @@
       "report_entry_url": "/papers/reports/2026-12-17/#paper-3106dc35ea129fdd",
       "paper_url": "/papers/items/3106dc35ea129fdd/",
       "paper_report_url": "/papers/items/3106dc35ea129fdd/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-17-b8dd839a2125ee4b063aa95e/#paper-3106dc35ea129fdd",
+          "scope": "全文中文译文",
+          "title": "A Lightweight Autoregressive Transformer for 5G New Radio Channel Estimation in Real-Time"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/wc-p1-channel-estimation-detection-and-learning-wireless-systems-interactive#:~:text=A%20Lightweight%20Autoregressive%20Transformer%20for%205G%20New%20Radio%20Channel%20Estimation%20in%20Real-Time",
         "https://globecom2026.ieee-globecom.org/events/wc-p1-channel-estimation-detection-and-learning-wireless-systems-interactive",
@@ -304,10 +322,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/3106dc35ea129fdd/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-17-b8dd839a2125ee4b063aa95e/#paper-3106dc35ea129fdd",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "8b541d9674aa760c",
@@ -345,7 +363,13 @@
       "report_entry_url": "/papers/reports/2026-12-17/#paper-8b541d9674aa760c",
       "paper_url": "/papers/items/8b541d9674aa760c/",
       "paper_report_url": "/papers/items/8b541d9674aa760c/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-17-c2303028468570b3e1ae99f3/#paper-8b541d9674aa760c",
+          "scope": "全文中文译文",
+          "title": "STFA-ResNet: Joint Spatiotemporal–Frequency Channel Estimation for High-Mobility MIMO-OFDM Systems"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/spc-p1-topics-spc-interactive#:~:text=STFA-ResNet%3A%20Joint%20Spatiotemporal%E2%80%93Frequency%20Channel%20Estimation%20for%20High-Mobility%20MIMO-OFDM%20Systems",
         "https://globecom2026.ieee-globecom.org/events/spc-p1-topics-spc-interactive",
@@ -359,10 +383,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/8b541d9674aa760c/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-17-c2303028468570b3e1ae99f3/#paper-8b541d9674aa760c",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "1c311e8d49be2cfb",
@@ -399,7 +423,13 @@
       "report_entry_url": "/papers/reports/2026-12-17/#paper-1c311e8d49be2cfb",
       "paper_url": "/papers/items/1c311e8d49be2cfb/",
       "paper_report_url": "/papers/items/1c311e8d49be2cfb/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-17-dad590e7ec0b893b275ccac1/#paper-1c311e8d49be2cfb",
+          "scope": "全文中文译文",
+          "title": "Heteroscedastic Data-Aided Off-Grid Sparse Bayesian Learning Channel Estimation for Terahertz OFDM Systems"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/spc-p1-topics-spc-interactive#:~:text=Heteroscedastic%20Data-Aided%20Off-Grid%20Sparse%20Bayesian%20Learning%20Channel%20Estimation%20for%20Terahertz%20OFDM%20Systems",
         "https://globecom2026.ieee-globecom.org/events/spc-p1-topics-spc-interactive",
@@ -411,10 +441,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/1c311e8d49be2cfb/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-17-dad590e7ec0b893b275ccac1/#paper-1c311e8d49be2cfb",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "6e511ce68b1887ba",
@@ -451,7 +481,13 @@
       "report_entry_url": "/papers/reports/2026-12-17/#paper-6e511ce68b1887ba",
       "paper_url": "/papers/items/6e511ce68b1887ba/",
       "paper_report_url": "/papers/items/6e511ce68b1887ba/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-17-50e471484efba570df2b6fd0/#paper-6e511ce68b1887ba",
+          "scope": "全文中文译文",
+          "title": "A General Channel Estimation Method for Spatial Non-Stationary Mixed Near- and Far-Field XL-MIMO Channels"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo#:~:text=A%20General%20Channel%20Estimation%20Method%20for%20Spatial%20Non-Stationary%20Mixed%20Near-%20and%20Far-Field%20XL-MIMO%20Channels",
         "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo",
@@ -463,10 +499,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/6e511ce68b1887ba/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-17-50e471484efba570df2b6fd0/#paper-6e511ce68b1887ba",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "7234d1c62469bc91",
@@ -503,7 +539,13 @@
       "report_entry_url": "/papers/reports/2026-12-17/#paper-7234d1c62469bc91",
       "paper_url": "/papers/items/7234d1c62469bc91/",
       "paper_report_url": "/papers/items/7234d1c62469bc91/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-17-dba1bf84727589a004f8ae31/#paper-7234d1c62469bc91",
+          "scope": "全文中文译文",
+          "title": "Beyond Spherical Wavefront: Near-Field Channel Estimation under Wavefront Anisotropy"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2605.22117",
         "https://globecom2026.ieee-globecom.org/events/wc-p1-channel-estimation-detection-and-learning-wireless-systems-interactive",
@@ -517,10 +559,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/7234d1c62469bc91/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-17-dba1bf84727589a004f8ae31/#paper-7234d1c62469bc91",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "85841e3cd8f673be",
@@ -557,7 +599,13 @@
       "report_entry_url": "/papers/reports/2026-12-17/#paper-85841e3cd8f673be",
       "paper_url": "/papers/items/85841e3cd8f673be/",
       "paper_report_url": "/papers/items/85841e3cd8f673be/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-17-6d0a77e6cf6c7796bc3ddb21/#paper-85841e3cd8f673be",
+          "scope": "全文中文译文",
+          "title": "Amplitude Smoothness-Aware Wavenumber-Domain Channel Estimation for Holographic MIMO"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-01-7th-workshop-emerging-topics-6g-communications-0#:~:text=Amplitude%20Smoothness-Aware%20Wavenumber-Domain%20Channel%20Estimation%20for%20Holographic%20MIMO",
         "https://globecom2026.ieee-globecom.org/events/ws-01-7th-workshop-emerging-topics-6g-communications-0",
@@ -569,10 +617,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/85841e3cd8f673be/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-17-6d0a77e6cf6c7796bc3ddb21/#paper-85841e3cd8f673be",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "eddc43fe8bd3c460",
@@ -609,7 +657,13 @@
       "report_entry_url": "/papers/reports/2026-12-17/#paper-eddc43fe8bd3c460",
       "paper_url": "/papers/items/eddc43fe8bd3c460/",
       "paper_report_url": "/papers/items/eddc43fe8bd3c460/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-17-c3a1ec02e7a2c4f27f828023/#paper-eddc43fe8bd3c460",
+          "scope": "全文中文译文",
+          "title": "SAFAN: A Spatial-Attentive Channel Extrapolation Network for 2D Fluid Antenna System"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/wc-11-movable-antenna-systems#:~:text=SAFAN%3A%20A%20Spatial-Attentive%20Channel%20Extrapolation%20Network%20for%202D%20Fluid%20Antenna%20System",
         "https://globecom2026.ieee-globecom.org/events/wc-11-movable-antenna-systems",
@@ -621,10 +675,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/eddc43fe8bd3c460/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-17-c3a1ec02e7a2c4f27f828023/#paper-eddc43fe8bd3c460",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "0c5380891b73af91",
@@ -661,7 +715,13 @@
       "report_entry_url": "/papers/reports/2026-12-17/#paper-0c5380891b73af91",
       "paper_url": "/papers/items/0c5380891b73af91/",
       "paper_report_url": "/papers/items/0c5380891b73af91/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-17-465034bb39cab1904fb9e1d9/#paper-0c5380891b73af91",
+          "scope": "全文中文译文",
+          "title": "Reliability-Gated Diffusion Reconstruction for Sparse Channel Acquisition in Aging Fluid Antenna Systems"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-11-8th-workshop-fluid-antenna-system-fas-6g-0#:~:text=Reliability-Gated%20Diffusion%20Reconstruction%20for%20Sparse%20Channel%20Acquisition%20in%20Aging%20Fluid%20Antenna%20Systems",
         "https://globecom2026.ieee-globecom.org/events/ws-11-8th-workshop-fluid-antenna-system-fas-6g-0",
@@ -673,10 +733,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/0c5380891b73af91/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-17-465034bb39cab1904fb9e1d9/#paper-0c5380891b73af91",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "bf2380a08d29cb76",
@@ -56570,6 +56630,116 @@
     },
     {
       "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-dba1bf84727589a004f8ae31/",
+      "slug": "2026-12-17-dba1bf84727589a004f8ae31",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Beyond Spherical Wavefront: Near-Field Channel Estimation under Wavefront Anisotropy",
+      "paper_id": "gc26-2026006550",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-dba1bf84727589a004f8ae31.md"
+    },
+    {
+      "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-dad590e7ec0b893b275ccac1/",
+      "slug": "2026-12-17-dad590e7ec0b893b275ccac1",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Heteroscedastic Data-Aided Off-Grid Sparse Bayesian Learning Channel Estimation for Terahertz OFDM Systems",
+      "paper_id": "gc26-2026007159",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-dad590e7ec0b893b275ccac1.md"
+    },
+    {
+      "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-ce379e4ed0fabc9ea7da26bf/",
+      "slug": "2026-12-17-ce379e4ed0fabc9ea7da26bf",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "An Adaptive Multi-Scale Coordinate Attention Adapter for Channel Prediction in 6G-Enabled Mobile Robotic Systems",
+      "paper_id": "gc26-2026009108",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-ce379e4ed0fabc9ea7da26bf.md"
+    },
+    {
+      "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-c3a1ec02e7a2c4f27f828023/",
+      "slug": "2026-12-17-c3a1ec02e7a2c4f27f828023",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "SAFAN: A Spatial-Attentive Channel Extrapolation Network for 2D Fluid Antenna System",
+      "paper_id": "gc26-2026006796",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-c3a1ec02e7a2c4f27f828023.md"
+    },
+    {
+      "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-c2303028468570b3e1ae99f3/",
+      "slug": "2026-12-17-c2303028468570b3e1ae99f3",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "STFA-ResNet: Joint Spatiotemporal–Frequency Channel Estimation for High-Mobility MIMO-OFDM Systems",
+      "paper_id": "gc26-2026006622",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-c2303028468570b3e1ae99f3.md"
+    },
+    {
+      "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-b8dd839a2125ee4b063aa95e/",
+      "slug": "2026-12-17-b8dd839a2125ee4b063aa95e",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "A Lightweight Autoregressive Transformer for 5G New Radio Channel Estimation in Real-Time",
+      "paper_id": "gc26-2026007717",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-b8dd839a2125ee4b063aa95e.md"
+    },
+    {
+      "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-6d0a77e6cf6c7796bc3ddb21/",
+      "slug": "2026-12-17-6d0a77e6cf6c7796bc3ddb21",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Amplitude Smoothness-Aware Wavenumber-Domain Channel Estimation for Holographic MIMO",
+      "paper_id": "gc26-2026009174",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-6d0a77e6cf6c7796bc3ddb21.md"
+    },
+    {
+      "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-50e471484efba570df2b6fd0/",
+      "slug": "2026-12-17-50e471484efba570df2b6fd0",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "A General Channel Estimation Method for Spatial Non-Stationary Mixed Near- and Far-Field XL-MIMO Channels",
+      "paper_id": "gc26-2026007589",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-50e471484efba570df2b6fd0.md"
+    },
+    {
+      "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-465034bb39cab1904fb9e1d9/",
+      "slug": "2026-12-17-465034bb39cab1904fb9e1d9",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Reliability-Gated Diffusion Reconstruction for Sparse Channel Acquisition in Aging Fluid Antenna Systems",
+      "paper_id": "gc26-2026009578",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-465034bb39cab1904fb9e1d9.md"
+    },
+    {
+      "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-35f6ea8782d23b0dd6a4372c/",
+      "slug": "2026-12-17-35f6ea8782d23b0dd6a4372c",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Echo-Aided Predictive CSI Acquisition with Causal Mobility Priors for Energy-Efficient ISAC-Enabled Mobile IoT",
+      "paper_id": "gc26-2026009688",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-35f6ea8782d23b0dd6a4372c.md"
+    },
+    {
+      "date": "2026-12-17",
       "url": "/papers/translations/2026-12-17-f49e3dc724156b05e2215aa9/",
       "slug": "2026-12-17-f49e3dc724156b05e2215aa9",
       "source_file": "paper.md",
@@ -56600,6 +56770,28 @@
       "paper_id": "10.1109/iccc70295.2026.11680178",
       "license_url": "",
       "download": "/assets/papers/translations/2026-12-17-eceb101367e73ed5f54496ac.md"
+    },
+    {
+      "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-e6ac11c31148b527a9b74d47/",
+      "slug": "2026-12-17-e6ac11c31148b527a9b74d47",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Token Communications: A Unified Framework for Cross-modal Context-aware Semantic Communications (v1)",
+      "paper_id": "2502.12096",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-e6ac11c31148b527a9b74d47.md"
+    },
+    {
+      "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-e63531e1fdfc13c8f9228c4b/",
+      "slug": "2026-12-17-e63531e1fdfc13c8f9228c4b",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Token Communications: A Large Model-Driven Framework for Cross-modal Context-aware Semantic Communications (v2)",
+      "paper_id": "2502.12096",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-e63531e1fdfc13c8f9228c4b.md"
     },
     {
       "date": "2026-12-17",
@@ -56680,6 +56872,17 @@
     },
     {
       "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-885f6f5cf5cb02bf677f550a/",
+      "slug": "2026-12-17-885f6f5cf5cb02bf677f550a",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "An Embodied Multiagent Framework Based on Token Communications for Cooperative ISAC",
+      "paper_id": "2610.11434",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-885f6f5cf5cb02bf677f550a.md"
+    },
+    {
+      "date": "2026-12-17",
       "url": "/papers/translations/2026-12-17-875889d525c49991a7c0e9a9/",
       "slug": "2026-12-17-875889d525c49991a7c0e9a9",
       "source_file": "paper.md",
@@ -56688,6 +56891,17 @@
       "paper_id": "2607.17628",
       "license_url": "",
       "download": "/assets/papers/translations/2026-12-17-875889d525c49991a7c0e9a9.md"
+    },
+    {
+      "date": "2026-12-17",
+      "url": "/papers/translations/2026-12-17-7a906483714f56ee6c60c675/",
+      "slug": "2026-12-17-7a906483714f56ee6c60c675",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Token Communications: A Large Model-Driven Framework for Cross-modal Context-aware Semantic Communications (v5)",
+      "paper_id": "2502.12096",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-17-7a906483714f56ee6c60c675.md"
     },
     {
       "date": "2026-12-17",

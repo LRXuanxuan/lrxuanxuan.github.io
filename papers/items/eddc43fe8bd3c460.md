@@ -9,7 +9,7 @@ toc: true
 {% raw %}
 [← 返回论文库](/papers/?paper=eddc43fe8bd3c460)
 
-[本篇日报说明](/papers/items/eddc43fe8bd3c460/#paper-report) · [全文翻译（待补齐）](/papers/items/eddc43fe8bd3c460/#paper-translation)
+[本篇日报说明](/papers/items/eddc43fe8bd3c460/#paper-report) · [阅读全文翻译](/papers/translations/2026-12-17-c3a1ec02e7a2c4f27f828023/)
 
 **推荐日期：** 2026-12-17 · **发表状态：** 已接受待刊
 
