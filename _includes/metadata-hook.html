@@ -17,9 +17,7 @@ if ('serviceWorker' in navigator) {
 </script>
 
 {%- comment -%}
-Load the tiny personal reading notebook only on literature translation pages.
-New /translations/<work>/ pages are covered automatically. Other literary posts
-may opt in with front matter: reading_notes: true.
+Load the shared notebook on reading pages, including new chapters and paper translations.
 {%- endcomment -%}
 {% assign rn_route = page.permalink | default: page.url %}
 {% assign rn_categories = page.categories | join: ' ' %}
@@ -36,9 +34,9 @@ may opt in with front matter: reading_notes: true.
       <link rel="stylesheet" href="{{ '/assets/css/corner-reading.css' | relative_url }}">
     {% endif %}
 {% endcase %}
-{% if rn_route contains '/translations/' or rn_route contains '/posts/wells-' or rn_route contains '/posts/clarke-lewis-' or rn_categories contains '个人译作' or rn_categories contains '文学译本' or page.reading_notes %}
-<link rel="stylesheet" href="{{ '/assets/css/reading-notes.css' | relative_url }}">
-<script src="{{ '/assets/js/reading-notes.js' | relative_url }}" defer></script>
+{% if corner_section == 'translations' or corner_section == 'posts' or corner_section == 'tidbits' or rn_route contains '/papers/translations/' or rn_route contains '/papers/items/' or rn_route contains '/papers/reports/' or rn_route == '/papers/tokencom/' or page.reading_notes %}
+<link rel="stylesheet" href="{{ '/assets/css/reading-notes.css' | relative_url }}?v=20261218">
+<script src="{{ '/assets/js/reading-notes.js' | relative_url }}?v=20261218" defer></script>
 {% endif %}
 
 {%- comment -%}

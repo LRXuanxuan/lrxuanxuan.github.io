@@ -4,15 +4,18 @@
   var path = location.pathname;
   if (!path.endsWith("/")) path += "/";
   function workOf(p) {
+    if (p.includes("/../") || p.includes("/./")) return null;
     var m = p.match(/^\/translations\/([a-z0-9-]+)\/(?:[a-z0-9-]+\/)?$/);
     if (m) return "/translations/" + m[1] + "/";
-    return /^\/posts\/[a-z0-9-]+\/$/.test(p) ? p : null;
+    if (p === "/tidbits/" || p === "/papers/tokencom/") return p;
+    return /^\/(?:posts|papers\/(?:translations|items|reports))\/[\w.%-]+\/$/i.test(p) ? p : null;
   }
   var book = workOf(path);
   if (!book) return;
-  var index = path === book && path.startsWith("/translations/");
   var reader = document.getElementById("stapledon-reader");
-  var host = document.querySelector("#post-content") || document.querySelector("article .content");
+  var index = !reader && path === book && path.startsWith("/translations/");
+  var tidbits = path === "/tidbits/";
+  var host = document.querySelector("#post-content") || document.querySelector("article .content") || document.querySelector("#main-wrapper .content");
   var textRoot = reader || (!index ? host : null);
   if (!host && !reader) return;
   var holder = reader || host;
@@ -20,10 +23,32 @@
   var MAX_DELETED = 10000, REMOTE_FILE = "reading-notes.json", MAX_REMOTE_BYTES = 1024 * 1024;
   var nativeHighlight = !!(window.CSS && CSS.highlights && typeof window.Highlight === "function");
   var notebook, list, summary, empty, pop, active = null;
+  // sRGB from drawing-studio/palettes-pantone.js. Keep saved colors independent of swatch order.
+  var colors = ["#9ee2e8","#f6df51","#f8cbc8","#91aad3","#db5071","#88b14b"];
+  var styles = {wave:"波浪线",line:"横线",fill:"高亮"};
+  var prefKey = "lrx-reading-pen-v1", pen = {};
+  try { pen = JSON.parse(localStorage.getItem(prefKey)) || {}; } catch (_) {}
+  function ink(n) { return colors.includes(n.color) ? n.color : colors[0]; }
+  function mode(n) { return Object.keys(styles).includes(n.mark) ? n.mark : "wave"; }
+  function markName(n) {
+    if (!colors.includes(n.color)) return "rn-saved-waves"; // Original unstyled notes
+    return "rn-"+mode(n)+"-"+colors.indexOf(n.color);
+  }
+  // Generate both renderers from the same closed palette. Never insert imported CSS.
+  var sheet = make("style");
+  colors.forEach(function(color) {
+    Object.keys(styles).forEach(function(mark) {
+      var name=markName({mark:mark,color:color});
+      var css=mark==="fill" ? "background-color:"+color+"70" :
+        "text-decoration:underline "+(mark==="wave"?"wavy":"solid")+" "+color+" 2px;text-underline-offset:.2em";
+      sheet.textContent+="."+name+"{"+css+"}::highlight("+name+"){"+css+"}\n";
+    });
+  });
+  document.head.append(sheet);
   function valid(n) {
     return n && typeof n.id === "string" && /^[a-zA-Z0-9_-]{3,90}$/.test(n.id) &&
       typeof n.page === "string" && n.page.length < 180 &&
-      n.book === workOf(n.page) && (n.lang === "zh" || n.lang === "en") &&
+      !!n.book && n.book === workOf(n.page) && (n.lang === "zh" || n.lang === "en") &&
       typeof n.quote === "string" && n.quote.length > 0 && n.quote.length <= MAX_QUOTE + 100 &&
       typeof n.title === "string" && n.title.length <= 200 &&
       typeof n.comment === "string" && n.comment.length <= MAX_COMMENT &&
@@ -73,13 +98,17 @@
     var b = make("button","rn-btn",txt);
     b.type = "button"; b.addEventListener("click",fn); return b;
   }
-  function contentBlocks(lang) {
+  function contentBlocks(lang,entry) {
     if (!textRoot) return [];
     var scope = reader ? reader.querySelector('[data-story-lang="' + lang + '"]') : textRoot;
+    if (tidbits) {
+      var item = typeof entry==="string" && document.getElementById(entry);
+      scope = item && item.matches(".rc-tidbit-entry") && item.querySelector(".rc-tidbit-body");
+    }
     if (!scope) return [];
-    return Array.from(scope.querySelectorAll("p,h2,h3,h4,li,blockquote")).filter(function (el) {
-      return !(el.matches("li,blockquote") && el.querySelector("p,li")) &&
-        !el.closest(".rn-notebook,.rn-float,nav,aside,.footnotes,.stapledon-chapter-nav");
+    return Array.from(scope.querySelectorAll(reader ? "p,h2,h3,h4,li,blockquote" : "p,h2,h3,h4,li,blockquote,td,th")).filter(function (el) {
+      return !(el.matches("li,blockquote,td,th") && el.querySelector("p,li")) &&
+        !el.closest(".rn-notebook,.rn-float,.pm-detail,nav,aside,.footnotes,.stapledon-chapter-nav");
     });
   }
   function createRange(el,start,end) {
@@ -111,19 +140,21 @@
     }
     return at<0 ? null : createRange(el,at,at+part.text.length);
   }
-  function ranges(n) {
+  function ranges(n,blocks) {
     if (n.page !== path || !textRoot) return [];
-    var els=contentBlocks(n.lang);
+    var els=blocks || contentBlocks(n.lang,n.entry);
     return n.parts.map(function (p) { return locate(p,els); }).filter(Boolean);
   }
   function resetMarks() {
     if (!textRoot) return;
-    textRoot.querySelectorAll("span.rn-wave").forEach(function (el) {
-      el.replaceWith(document.createTextNode(el.textContent));
+    var parents=new Set();
+    textRoot.querySelectorAll("span.rn-mark").forEach(function (el) {
+      parents.add(el.parentNode);
+      el.replaceWith(...el.childNodes);
     });
-    contentBlocks("zh").concat(contentBlocks("en")).forEach(function (e) { e.normalize(); });
+    parents.forEach(function (el) { el.normalize(); });
   }
-  function wrap(r) {
+  function wrap(r,name) {
     var common=r.commonAncestorContainer, base=common.nodeType===1?common:common.parentNode;
     var w=document.createTreeWalker(base,NodeFilter.SHOW_TEXT), matches=[], n;
     while ((n=w.nextNode())) {
@@ -135,19 +166,31 @@
       var n=m.n;
       if (m.b<n.length) n.splitText(m.b);
       if (m.a) n=n.splitText(m.a);
-      var s=make("span","rn-wave"); n.replaceWith(s); s.appendChild(n);
+      var s=make("span","rn-mark "+name); n.replaceWith(s); s.appendChild(n);
     });
   }
+  var painted = new Set();
   function repaint() {
     if (!textRoot) return;
     if (!nativeHighlight) resetMarks();
-    var all=notes.filter(function(n){return n.page===path;}).flatMap(ranges);
+    var blocks=new Map(), groups=new Map(), fallback=[];
+    notes.forEach(function(n) {
+      if (n.page!==path) return;
+      var key=tidbits?n.entry:n.lang, name=markName(n);
+      if (!blocks.has(key)) blocks.set(key,contentBlocks(n.lang,n.entry));
+      ranges(n,blocks.get(key)).forEach(function(r){
+        if (!nativeHighlight) {fallback.push({range:r,name:name});return;}
+        if (!groups.has(name)) groups.set(name,new Highlight());
+        groups.get(name).add(r);
+      });
+    });
     if (nativeHighlight) {
-      CSS.highlights.delete("rn-saved-waves");
-      if (all.length) CSS.highlights.set("rn-saved-waves",new Highlight(...all));
+      painted.forEach(function(name){CSS.highlights.delete(name);});
+      painted.clear();
+      groups.forEach(function(group,name){CSS.highlights.set(name,group);painted.add(name);});
     } else {
-      all.sort(function(a,b){return b.compareBoundaryPoints(Range.START_TO_START,a);});
-      all.forEach(wrap);
+      fallback.sort(function(a,b){return b.range.compareBoundaryPoints(Range.START_TO_START,a.range);});
+      fallback.forEach(function(m){wrap(m.range,m.name);});
     }
   }
   function selected() {
@@ -164,7 +207,14 @@
       if (!left || left!==right || left.hidden) return null;
       lang=left.dataset.storyLang==="en"?"en":"zh";
     }
-    var parts=[],chunks=[],total=0,els=contentBlocks(lang);
+    var entry;
+    if (tidbits) {
+      var root=r.commonAncestorContainer;
+      var item=(root.nodeType===1?root:root.parentElement).closest(".rc-tidbit-entry");
+      if (!item) return null;
+      entry=item.id;
+    }
+    var parts=[],chunks=[],total=0,els=contentBlocks(lang,entry);
     els.forEach(function(el,i){
       if (!r.intersectsNode(el)) return;
       try {
@@ -185,37 +235,67 @@
       } catch (_) {}
     });
     if (!parts.length || parts.length>60 || total>MAX_QUOTE || !total) return null;
-    return {lang:lang,parts:parts,quote:chunks.join("\n")};
+    return {lang:lang,entry:entry,parts:parts,quote:chunks.join("\n")};
   }
   function hidePop(){if(pop)pop.classList.remove("rn-show");active=null;}
-  function add(withComment) {
-    var s=active;
+  function applyMark(s,choice,withComment) {
     hidePop();
-    if(!s) return;
-    if (notes.length>=MAX_NOTES) { alert("笔记条数已达到上限，请导出备份并整理。"); return; }
-    var comment="";
+    if (!s) return;
+    var prior=s.id ? notes.find(function(n){return n.id===s.id;}) : null;
+    if (s.id && !prior) return;
+    if (!prior && notes.length>=MAX_NOTES) {alert("笔记条数已达到上限，请导出备份并整理。");return;}
+    var comment=prior?prior.comment:"";
     if (withComment) {
-      var input=prompt("写下你的笔记（可以记录单词、翻译、感想；取消则不保存）：","");
+      var input=prompt("写下你的笔记（取消则不保存）",comment);
       if (input===null) return;
       comment=input.slice(0,MAX_COMMENT);
     }
-    if (notes.some(function(n){return n.page===path && n.lang===s.lang && JSON.stringify(n.parts)===JSON.stringify(s.parts);})) {
-      alert("这段文字已经标记过啦。可以在摘录列表中修改笔记。"); return;
-    }
     var title=(document.querySelector("h1")||{}).textContent||document.title||"网页";
-    var n={id:"rn-"+Date.now().toString(36)+"-"+Math.random().toString(36).slice(2,9),
-      book:book,page:path,title:title.trim().slice(0,200),lang:s.lang,
-      quote:s.quote,parts:s.parts,comment:comment,created:Date.now(),updated:Date.now()};
-    notes.push(n);
-    if(!save()) {notes.pop();return;}
+    if (tidbits && !prior && s.entry) {
+      var item=document.getElementById(s.entry);
+      if (item) title=item.querySelector(".rc-tidbit-summary-title").textContent;
+    }
+    var n=prior ? Object.assign({},prior) : {
+      id:"rn-"+Date.now().toString(36)+"-"+Math.random().toString(36).slice(2,9),
+      book:book,page:path,title:title.trim().slice(0,200),lang:s.lang,entry:s.entry,
+      quote:s.quote,parts:s.parts,created:Date.now()
+    };
+    n.color=ink(choice);n.mark=mode(choice);n.comment=comment;n.updated=Date.now();
+    var at=prior?notes.indexOf(prior):notes.length;
+    notes[at]=n;
+    if(!save()){if(prior)notes[at]=prior;else notes.pop();return;}
+    pen={color:n.color,mark:n.mark};
+    try {localStorage.setItem(prefKey,JSON.stringify(pen));}catch(_){}
     try {window.getSelection().removeAllRanges();}catch(_){}
     repaint();showList();
   }
+  function pickerFor(s,withNote) {
+    var panel=make("div","rn-picker"), row=make("div","rn-colors"), actions=make("div","rn-modes");
+    var choice={color:ink(s.id?s:pen),mark:mode(s.id?s:pen)};
+    function refresh(){
+      panel.style.setProperty("--rn-ink",choice.color);
+      Array.from(row.children).forEach(function(b,i){b.setAttribute("aria-pressed",String(colors[i]===choice.color));});
+    }
+    colors.forEach(function(color,i){
+      var b=btn("",function(){choice.color=color;refresh();});
+      b.className="rn-swatch";b.style.setProperty("--rn-swatch",color);
+      b.setAttribute("aria-label","颜色 "+(i+1)+" "+color);
+      row.append(b);
+    });
+    Object.keys(styles).forEach(function(mark){
+      var b=btn(styles[mark],function(){choice.mark=mark;applyMark(s,choice,false);});
+      b.dataset.mark=mark;
+      actions.append(b);
+    });
+    if(withNote) actions.append(btn(s.id?"改笔记":"写笔记",function(){applyMark(s,choice,true);}));
+    panel.append(row,actions);refresh();
+    return panel;
+  }
   function popup() {
     pop=make("div","rn-float");
-    pop.setAttribute("role","toolbar");pop.setAttribute("aria-label","选中文字后的摘录操作");
-    pop.append(btn("〰 划波浪线",function(){add(false);}));
-    pop.append(btn("✎ 写笔记",function(){add(true);}));
+    pop.setAttribute("role","group");pop.setAttribute("aria-label","选色后点击样式即可保存");
+    var picker=make("div");
+    pop.append(picker);
     // 读者主动触发：将短摘录复制成提问，不调用在线 API，也不上传 EPUB。
     if (book === "/translations/a-boy-and-his-dog/") {
       pop.append(btn("💬 问 GPT",function(){
@@ -238,21 +318,30 @@
       if (document.activeElement && pop.contains(document.activeElement)) return;
       var s=selected();
       if (!s) {hidePop();return;}
-      active=s;
+      active=notes.find(function(n){
+        return n.page===path && n.lang===s.lang && n.entry===s.entry &&
+          JSON.stringify(n.parts)===JSON.stringify(s.parts);
+      }) || s;
+      var next=pickerFor(active,true);
+      picker.replaceWith(next);picker=next;
       var r=window.getSelection().getRangeAt(0), box=r.getBoundingClientRect();
-      var x=Math.max(8,Math.min(window.innerWidth-245,box.left)), y=box.top-46;
-      if(y<8)y=Math.min(window.innerHeight-52,box.bottom+8);
-      pop.style.left=Math.round(x)+"px";pop.style.top=Math.round(y)+"px";
+      pop.style.left="0";pop.style.top="0";
       pop.classList.add("rn-show");
+      var w=pop.offsetWidth,h=pop.offsetHeight;
+      var x=Math.max(8,Math.min(innerWidth-w-8,box.left+(box.width-w)/2));
+      var y=box.top-h-8;
+      if(y<8)y=Math.min(innerHeight-h-8,box.bottom+8);
+      pop.style.left=Math.round(x)+"px";pop.style.top=Math.max(8,Math.round(y))+"px";
     }
+    window.addEventListener("resize",hidePop);
     document.addEventListener("mouseup",function(e){if(!pop.contains(e.target)) show();});
-    document.addEventListener("keyup",function(e){if(e.key==="Shift"||e.key==="ArrowLeft"||e.key==="ArrowRight")show();});
+    document.addEventListener("keyup",function(e){if(e.key==="Shift"||e.key.startsWith("Arrow"))show();});
     document.addEventListener("touchend",function(e){if(!pop.contains(e.target))setTimeout(show,120);},{passive:true});
     document.addEventListener("scroll",hidePop,true);
     document.addEventListener("keydown",function(e){if(e.key==="Escape")hidePop();});
   }
   function titleOf(n){
-    if(n.page===book)return "全书目录";
+    if(n.page===book && book.startsWith("/translations/") && !reader)return "全书目录";
     return n.title.replace(/^\s*/,"").replace(/\s*[-|]\s*.*$/,"").slice(0,90);
   }
   function jump(n) {
@@ -260,6 +349,12 @@
     if(reader){
       var b=document.querySelector('[data-stapledon-lang="'+n.lang+'"]');
       if(b && b.getAttribute("aria-pressed")!=="true")b.click();
+    }
+    if(tidbits && n.entry && document.getElementById(n.entry) &&
+        location.hash!=="#"+encodeURIComponent(n.entry)){
+      location.hash=encodeURIComponent(n.entry);
+      window.addEventListener("hashchange",function(){requestAnimationFrame(function(){jump(n);});},{once:true});
+      return;
     }
     var rs=ranges(n);
     if(!rs.length) {alert("原文可能已有调整，暂时无法自动定位；摘录文字仍保留在笔记里。");return;}
@@ -277,10 +372,10 @@
       .sort(function(a,b){return (b.created||0)-(a.created||0);});
     summary.textContent="〰 "+(index?"本书摘录":"本页摘录")+"（"+subset.length+"）";
     list.replaceChildren();
-    if(!subset.length){list.append(make("p","rn-empty",index?"还没有摘录。进入任一章节，选择喜欢的句子就能收藏在这里。":"还没有摘录。用鼠标或触屏选中文字，即可划线或写笔记。"));return;}
+    if(!subset.length){list.append(make("p","rn-empty",index?"还没有摘录。进入任一章节，选择喜欢的句子就能收藏在这里。":"还没有摘录。用鼠标或触屏选中文字，即可划线、高亮或写笔记。"));return;}
     subset.forEach(function(n){
       var li=make("li","rn-entry");
-      var quote=make("button","rn-jump",n.quote);quote.type="button";quote.title="定位到原文";
+      var quote=make("button","rn-jump");quote.append(make("span",markName(n),n.quote));quote.type="button";quote.title="定位到原文";
       quote.addEventListener("click",function(){jump(n);});li.append(quote);
       var date=Number.isFinite(n.created)?new Date(n.created).toLocaleDateString("zh-CN"):"";
       li.append(make("div","rn-meta",titleOf(n)+" · "+(n.lang==="en"?"English":"中文")+(date?" · "+date:"")));
@@ -290,6 +385,12 @@
         var next=prompt("笔记：",n.comment);
         if(next!==null && noteSet(n,next))showList();
       }));
+      var edit=btn("改样式",function(){
+        var panel=li.querySelector(".rn-picker");
+        if(panel)panel.remove();else li.append(pickerFor(n,false));
+        edit.setAttribute("aria-expanded",String(!panel));
+      });
+      edit.setAttribute("aria-expanded","false");actions.append(edit);
       actions.append(btn("复制",function(){
         var value=n.quote+(n.comment?"\n\n"+n.comment:"");
         if(navigator.clipboard && navigator.clipboard.writeText)
@@ -468,9 +569,7 @@
     summary=make("summary");notebook.append(summary);
     notebook.append(make("p","rn-hint",index?
       "本书各章节的摘录汇总于此。点击摘录可回到原文；默认保存在当前浏览器；可手动同步至私人仓库。":
-      (reader && reader.querySelectorAll("[data-story-lang]").length === 1 ?
-      "选中正文即可「划波浪线」或「写笔记」。点击摘录可回到原句；默认仅存本机，可手动私库同步。":
-      "选中正文即可「划波浪线」或「写笔记」。中英文分别记载，点击摘录可回到原句；默认仅存本机，可手动私库同步。")));
+      "选中正文，先选颜色，再点波浪线、横线或高亮。点击摘录可回到原句。默认仅存本机，可手动同步到私库。"));
     var actions=make("div","rn-actions");
     actions.append(btn("↓ 导出 JSON 备份",exportNotes));
     var picker=make("input");picker.type="file";picker.accept=".json,application/json";picker.hidden=true;
@@ -498,6 +597,7 @@
   buildUI();
   window.addEventListener("storage",function(event){
     if(event.key!==KEY)return;
+    hidePop();
     var changed=load();notes=changed.notes;deleted=changed.deleted;
     repaint();showList();
   });
