@@ -191,7 +191,13 @@
       "report_entry_url": "/papers/reports/2026-12-19/#paper-472fa37f71cb5ed6",
       "paper_url": "/papers/items/472fa37f71cb5ed6/",
       "paper_report_url": "/papers/items/472fa37f71cb5ed6/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-19-ce41cc4ddae06d82791b55bd/#paper-472fa37f71cb5ed6",
+          "scope": "全文中文译文",
+          "title": "Corrected Forecast Combinations"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2601.09999",
         "https://arxiv.org/abs/2601.09999",
@@ -206,10 +212,10 @@
       ],
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/472fa37f71cb5ed6/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-19-ce41cc4ddae06d82791b55bd/#paper-472fa37f71cb5ed6",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "d800434ce443303c",
@@ -246,7 +252,13 @@
       "report_entry_url": "/papers/reports/2026-12-19/#paper-d800434ce443303c",
       "paper_url": "/papers/items/d800434ce443303c/",
       "paper_report_url": "/papers/items/d800434ce443303c/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-19-adf11ec1df2b7c1a6b7b92b4/#paper-d800434ce443303c",
+          "scope": "全文中文译文",
+          "title": "Environment-Aware Predictive Sampling for Base Station Selection in Non-Stationary A2G Channels"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/craen-p-topics-craen-interactive#:~:text=Environment-Aware%20Predictive%20Sampling%20for%20Base%20Station%20Selection%20in%20Non-Stationary%20A2G%20Channels",
         "https://globecom2026.ieee-globecom.org/events/craen-p-topics-craen-interactive",
@@ -258,10 +270,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/d800434ce443303c/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-19-adf11ec1df2b7c1a6b7b92b4/#paper-d800434ce443303c",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "7f330cc19573d76c",
@@ -298,7 +310,13 @@
       "report_entry_url": "/papers/reports/2026-12-19/#paper-7f330cc19573d76c",
       "paper_url": "/papers/items/7f330cc19573d76c/",
       "paper_report_url": "/papers/items/7f330cc19573d76c/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-19-0ede8eaf7e45f15b34b295c4/#paper-7f330cc19573d76c",
+          "scope": "全文中文译文",
+          "title": "Joint Delay and CFO Estimation for TDD Reciprocity Calibration: Theory and OpenAirInterface Implementation"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems#:~:text=Joint%20Delay%20and%20CFO%20Estimation%20for%20TDD%20Reciprocity%20Calibration%3A%20Theory%20and%20OpenAirInterface%20Implementation",
         "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems",
@@ -310,10 +328,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/7f330cc19573d76c/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-19-0ede8eaf7e45f15b34b295c4/#paper-7f330cc19573d76c",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "6ec725c4cc599834",
@@ -351,7 +369,13 @@
       "report_entry_url": "/papers/reports/2026-12-19/#paper-6ec725c4cc599834",
       "paper_url": "/papers/items/6ec725c4cc599834/",
       "paper_report_url": "/papers/items/6ec725c4cc599834/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-19-1a46d1ecd5373c63b29d2d30/#paper-6ec725c4cc599834",
+          "scope": "全文中文译文",
+          "title": "Toward Generalized LEO Channel Prediction: A Rapid Adaptation Time-Frequency Mamba Framework"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2611.04224",
         "https://globecom2026.ieee-globecom.org/events/ssc-p3-topics-ssc-interactive",
@@ -367,10 +391,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/6ec725c4cc599834/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-19-1a46d1ecd5373c63b29d2d30/#paper-6ec725c4cc599834",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "a1359d09904e18aa",
@@ -407,7 +431,13 @@
       "report_entry_url": "/papers/reports/2026-12-19/#paper-a1359d09904e18aa",
       "paper_url": "/papers/items/a1359d09904e18aa/",
       "paper_report_url": "/papers/items/a1359d09904e18aa/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-19-5f531e6f201c288b23125ee4/#paper-a1359d09904e18aa",
+          "scope": "全文中文译文",
+          "title": "Aging-Aware Confidence-Guided Port Reconstruction for Slow Fluid Antenna Multiple Access"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-11-8th-workshop-fluid-antenna-system-fas-6g-0#:~:text=Aging-Aware%20Confidence-Guided%20Port%20Reconstruction%20for%20Slow%20Fluid%20Antenna%20Multiple%20Access",
         "https://globecom2026.ieee-globecom.org/events/ws-11-8th-workshop-fluid-antenna-system-fas-6g-0",
@@ -419,10 +449,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/a1359d09904e18aa/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-19-5f531e6f201c288b23125ee4/#paper-a1359d09904e18aa",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "79958923d6ad02df",
@@ -459,7 +489,13 @@
       "report_entry_url": "/papers/reports/2026-12-19/#paper-79958923d6ad02df",
       "paper_url": "/papers/items/79958923d6ad02df/",
       "paper_report_url": "/papers/items/79958923d6ad02df/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-19-5b990836e67c97fabb611e63/#paper-79958923d6ad02df",
+          "scope": "全文中文译文",
+          "title": "Closed-Loop Joint Path Update and Data Detection for ISAC under Structured Sensing Uncertainty"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Closed-Loop%20Joint%20Path%20Update%20and%20Data%20Detection%20for%20ISAC%20under%20Structured%20Sensing%20Uncertainty",
         "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive",
@@ -471,10 +507,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/79958923d6ad02df/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-19-5b990836e67c97fabb611e63/#paper-79958923d6ad02df",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "175dd1b879d5b8d3",
@@ -511,7 +547,13 @@
       "report_entry_url": "/papers/reports/2026-12-19/#paper-175dd1b879d5b8d3",
       "paper_url": "/papers/items/175dd1b879d5b8d3/",
       "paper_report_url": "/papers/items/175dd1b879d5b8d3/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-19-ff5a10e9da9dd5579216b792/#paper-175dd1b879d5b8d3",
+          "scope": "全文中文译文",
+          "title": "LOCUS-DT: Localization via Observation-Conditioned Uncertainty Scoring with Digital Twins"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2608.00406",
         "https://globecom2026.ieee-globecom.org/events/sac-isac-p2-topics-isac-interactive",
@@ -524,10 +566,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/175dd1b879d5b8d3/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-19-ff5a10e9da9dd5579216b792/#paper-175dd1b879d5b8d3",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "053187d55400c9d8",
@@ -564,7 +606,13 @@
       "report_entry_url": "/papers/reports/2026-12-19/#paper-053187d55400c9d8",
       "paper_url": "/papers/items/053187d55400c9d8/",
       "paper_report_url": "/papers/items/053187d55400c9d8/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-19-e1f1d2088d172a3b9e6a45c0/#paper-053187d55400c9d8",
+          "scope": "全文中文译文",
+          "title": "Combining ISAC Estimates with Uncertainty"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/sac-isac-p2-topics-isac-interactive#:~:text=Combining%20ISAC%20Estimates%20with%20Uncertainty",
         "https://globecom2026.ieee-globecom.org/events/sac-isac-p2-topics-isac-interactive",
@@ -576,10 +624,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/053187d55400c9d8/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-19-e1f1d2088d172a3b9e6a45c0/#paper-053187d55400c9d8",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "ab47b06ce16d3306",
@@ -617,7 +665,13 @@
       "report_entry_url": "/papers/reports/2026-12-19/#paper-ab47b06ce16d3306",
       "paper_url": "/papers/items/ab47b06ce16d3306/",
       "paper_report_url": "/papers/items/ab47b06ce16d3306/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-19-2dc8ef7114f2ecad3a947514/#paper-ab47b06ce16d3306",
+          "scope": "全文中文译文",
+          "title": "Aligning Validation with Deployment in Spatial Prediction: Target-Weighted Cross-Validation"
+        }
+      ],
       "links": [
         "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-2667/",
         "https://arxiv.org/pdf/2603.29981",
@@ -633,10 +687,10 @@
       ],
       "hosted_pdfs": [],
       "status": "在投",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/ab47b06ce16d3306/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-19-2dc8ef7114f2ecad3a947514/#paper-ab47b06ce16d3306",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "fd652dff491f6f85",
@@ -673,7 +727,13 @@
       "report_entry_url": "/papers/reports/2026-12-19/#paper-fd652dff491f6f85",
       "paper_url": "/papers/items/fd652dff491f6f85/",
       "paper_report_url": "/papers/items/fd652dff491f6f85/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-19-fcd33422895274e3bb67e58e/#paper-fd652dff491f6f85",
+          "scope": "全文中文译文",
+          "title": "A theoretical comparison of weight constraints in forecast combination and model averaging"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2510.26456",
         "https://arxiv.org/abs/2510.26456",
@@ -685,10 +745,10 @@
       ],
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
-      "translation_status": "running",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/fd652dff491f6f85/#paper-translation",
-      "full_translation_label": "全文翻译（进行中）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-19-fcd33422895274e3bb67e58e/#paper-fd652dff491f6f85",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "35fa64372d0abc9b",
@@ -57701,6 +57761,116 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-19",
+      "url": "/papers/translations/2026-12-19-ff5a10e9da9dd5579216b792/",
+      "slug": "2026-12-19-ff5a10e9da9dd5579216b792",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "LOCUS-DT: Localization via Observation-Conditioned Uncertainty Scoring with Digital Twins",
+      "paper_id": "gc26-2026007274",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-19-ff5a10e9da9dd5579216b792.md"
+    },
+    {
+      "date": "2026-12-19",
+      "url": "/papers/translations/2026-12-19-fcd33422895274e3bb67e58e/",
+      "slug": "2026-12-19-fcd33422895274e3bb67e58e",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "A theoretical comparison of weight constraints in forecast combination and model averaging",
+      "paper_id": "arxiv-2510.26456",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-19-fcd33422895274e3bb67e58e.md"
+    },
+    {
+      "date": "2026-12-19",
+      "url": "/papers/translations/2026-12-19-e1f1d2088d172a3b9e6a45c0/",
+      "slug": "2026-12-19-e1f1d2088d172a3b9e6a45c0",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Combining ISAC Estimates with Uncertainty",
+      "paper_id": "gc26-2026007164",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-19-e1f1d2088d172a3b9e6a45c0.md"
+    },
+    {
+      "date": "2026-12-19",
+      "url": "/papers/translations/2026-12-19-ce41cc4ddae06d82791b55bd/",
+      "slug": "2026-12-19-ce41cc4ddae06d82791b55bd",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Corrected Forecast Combinations",
+      "paper_id": "arxiv-2601.09999",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-19-ce41cc4ddae06d82791b55bd.md"
+    },
+    {
+      "date": "2026-12-19",
+      "url": "/papers/translations/2026-12-19-adf11ec1df2b7c1a6b7b92b4/",
+      "slug": "2026-12-19-adf11ec1df2b7c1a6b7b92b4",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Environment-Aware Predictive Sampling for Base Station Selection in Non-Stationary A2G Channels",
+      "paper_id": "gc26-2026007184",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-19-adf11ec1df2b7c1a6b7b92b4.md"
+    },
+    {
+      "date": "2026-12-19",
+      "url": "/papers/translations/2026-12-19-5f531e6f201c288b23125ee4/",
+      "slug": "2026-12-19-5f531e6f201c288b23125ee4",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Aging-Aware Confidence-Guided Port Reconstruction for Slow Fluid Antenna Multiple Access",
+      "paper_id": "gc26-2026009159",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-19-5f531e6f201c288b23125ee4.md"
+    },
+    {
+      "date": "2026-12-19",
+      "url": "/papers/translations/2026-12-19-5b990836e67c97fabb611e63/",
+      "slug": "2026-12-19-5b990836e67c97fabb611e63",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Closed-Loop Joint Path Update and Data Detection for ISAC under Structured Sensing Uncertainty",
+      "paper_id": "gc26-2026007181",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-19-5b990836e67c97fabb611e63.md"
+    },
+    {
+      "date": "2026-12-19",
+      "url": "/papers/translations/2026-12-19-2dc8ef7114f2ecad3a947514/",
+      "slug": "2026-12-19-2dc8ef7114f2ecad3a947514",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Aligning Validation with Deployment in Spatial Prediction: Target-Weighted Cross-Validation",
+      "paper_id": "arxiv-2603.29981",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-19-2dc8ef7114f2ecad3a947514.md"
+    },
+    {
+      "date": "2026-12-19",
+      "url": "/papers/translations/2026-12-19-1a46d1ecd5373c63b29d2d30/",
+      "slug": "2026-12-19-1a46d1ecd5373c63b29d2d30",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Toward Generalized LEO Channel Prediction: A Rapid Adaptation Time-Frequency Mamba Framework",
+      "paper_id": "gc26-2026006842",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-19-1a46d1ecd5373c63b29d2d30.md"
+    },
+    {
+      "date": "2026-12-19",
+      "url": "/papers/translations/2026-12-19-0ede8eaf7e45f15b34b295c4/",
+      "slug": "2026-12-19-0ede8eaf7e45f15b34b295c4",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Joint Delay and CFO Estimation for TDD Reciprocity Calibration: Theory and OpenAirInterface Implementation",
+      "paper_id": "gc26-2026008481",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-19-0ede8eaf7e45f15b34b295c4.md"
+    },
     {
       "date": "2026-12-18",
       "url": "/papers/translations/2026-12-18-ee14c1420550a43d0e0b60b4/",
