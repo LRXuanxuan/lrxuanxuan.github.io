@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "每日论文推荐.xlsx",
-  "source_sha256": "520c32db1fb94556ae2eb643dd0b87ec2902a9ab52e72e476e12d3058b6cc571",
+  "source_sha256": "a78d139a0c6b5c0e89b42efb4c540266ad9b3fe837568d7d56535246c9bc221f",
   "translation_progress": {
     "target": 315,
     "completed": 281,
@@ -23,7 +23,7 @@
   "sheets": [
     {
       "name": "每日论文推荐",
-      "count": 820,
+      "count": 830,
       "headers": [
         "日期",
         "标题",
@@ -45,8 +45,9 @@
       ]
     }
   ],
-  "total": 996,
+  "total": 1006,
   "dates": [
+    "2026-12-18",
     "2026-12-17",
     "2026-12-16",
     "2026-12-15",
@@ -151,8 +152,528 @@
     "2026-07-12",
     "2026-07-11"
   ],
-  "latest_date": "2026-12-17",
+  "latest_date": "2026-12-18",
   "papers": [
+    {
+      "id": "35fa64372d0abc9b",
+      "date": "2026-12-18",
+      "title": "OccBeam: Predictive V2V Beam Tracking Based on 3D Occupancy World Model",
+      "sheet": "每日论文推荐",
+      "row": 831,
+      "fields": {
+        "日期": "2026-12-18",
+        "标题": "OccBeam: Predictive V2V Beam Tracking Based on 3D Occupancy World Model",
+        "内容": "Zhaoliang Liu, Yawen Chen, Yifan Zhu, Zhaoming Lu, Wei Zheng。OccBeam 使用历史三维占用信息和车辆轨迹，联合预测语义占用与位置，再以相对几何选择波束。DeepSense 6G 场景 39 中用 3 帧预测未来 10 帧，按时间切分互不重叠的 13 帧样本。 表 III 中第 1 至第 10 步的占用 mIoU 从 51.4% 降至 33.8%，位置误差从 0.24 m 增至 1.58 m。作者报告第 10 步 Top-5 准确率仍高于 73%。",
+        "契合方向": "感知先验能在多长时间内保住候选波束？",
+        "推荐理由": "可作额外感知对照。对齐传感器时间戳和末导频，限定相同候选数与扫束成本，分别评估候选召回率、最终波束增益和净速率。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026-12-09。已接受待刊。会议论文集 2026007271.pdf，会议议程确认录用，未核实 Xplore 正式出版。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/mlcn-6-smart-beamforming#:~:text=OccBeam%3A%20Predictive%20V2V%20Beam%20Tracking%20Based%20on%203D%20Occupancy%20World%20Model\n会议议程定位。原文见会议论文集 2026007271.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/mlcn-6-smart-beamforming",
+        "筛选备注": "依赖 LiDAR 与 GPS，目标为 256 个候选波束中的索引。Top-5 命中不保证复相位准确，也没有扣除二次扫束开销。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22OccBeam%3A+Predictive+V2V+Beam+Tracking+Based+on+3D+Occupancy+World+Model%22+in%3Areadme&type=repositories",
+        "反馈匹配": "感知先验能在多长时间内保住候选波束？",
+        "反馈权重说明": "可作额外感知对照。对齐传感器时间戳和末导频，限定相同候选数与扫束成本，分别评估候选召回率、最终波束增益和净速率。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/mlcn-6-smart-beamforming#:~:text=OccBeam%3A%20Predictive%20V2V%20Beam%20Tracking%20Based%20on%203D%20Occupancy%20World%20Model",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/mlcn-6-smart-beamforming",
+        "代码/数据状态": "https://github.com/search?q=%22OccBeam%3A+Predictive+V2V+Beam+Tracking+Based+on+3D+Occupancy+World+Model%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-18/",
+      "report_section": "## 10. OccBeam: Predictive V2V Beam Tracking Based on 3D Occupancy World Model\n\nZhaoliang Liu, Yawen Chen, Yifan Zhu, Zhaoming Lu, Wei Zheng · IEEE GLOBECOM 2026 主会 · 2026-12-09 · 感知先验能在多长时间内保住候选波束？\n\nOccBeam 使用历史三维占用信息和车辆轨迹，联合预测语义占用与位置，再以相对几何选择波束。DeepSense 6G 场景 39 中用 3 帧预测未来 10 帧，按时间切分互不重叠的 13 帧样本。\n\n表 III 中第 1 至第 10 步的占用 mIoU 从 51.4% 降至 33.8%，位置误差从 0.24 m 增至 1.58 m。作者报告第 10 步 Top-5 准确率仍高于 73%。\n\n**适用条件。** 依赖 LiDAR 与 GPS，目标为 256 个候选波束中的索引。Top-5 命中不保证复相位准确，也没有扣除二次扫束开销。\n\n**迁移对照。** 可作额外感知对照。对齐传感器时间戳和末导频，限定相同候选数与扫束成本，分别评估候选召回率、最终波束增益和净速率。\n\n**发表核验。** 已接受待刊。会议论文集 2026007271.pdf。[主办方议程](https://globecom2026.ieee-globecom.org/events/mlcn-6-smart-beamforming#:~:text=OccBeam%3A%20Predictive%20V2V%20Beam%20Tracking%20Based%20on%203D%20Occupancy%20World%20Model)。\n\n**代码。** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22OccBeam%3A+Predictive+V2V+Beam+Tracking+Based+on+3D+Occupancy+World+Model%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-18/#paper-35fa64372d0abc9b",
+      "paper_url": "/papers/items/35fa64372d0abc9b/",
+      "paper_report_url": "/papers/items/35fa64372d0abc9b/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/mlcn-6-smart-beamforming#:~:text=OccBeam%3A%20Predictive%20V2V%20Beam%20Tracking%20Based%20on%203D%20Occupancy%20World%20Model",
+        "https://globecom2026.ieee-globecom.org/events/mlcn-6-smart-beamforming",
+        "https://github.com/search?q=%22OccBeam%3A+Predictive+V2V+Beam+Tracking+Based+on+3D+Occupancy+World+Model%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/mlcn-6-smart-beamforming#:~:text=OccBeam%3A%20Predictive%20V2V%20Beam%20Tracking%20Based%20on%203D%20Occupancy%20World%20Model"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/35fa64372d0abc9b/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "52c03d1a34ec3d7e",
+      "date": "2026-12-18",
+      "title": "Robust and Lightweight Beam Tracking for Cell-Free Massive MIMO Systems",
+      "sheet": "每日论文推荐",
+      "row": 830,
+      "fields": {
+        "日期": "2026-12-18",
+        "标题": "Robust and Lightweight Beam Tracking for Cell-Free Massive MIMO Systems",
+        "内容": "Chen Yang, Hou-Yu Zhai, Jing-Sheng Tan, Yu-Song Luo, Shaoshi Yang。由多接入点的方位角和俯仰角测量更新 EKF，紧凑 LSTM 从近期新息序列生成标量，调节过程噪声协方差以跟踪终端机动。 图 5 的仿真显示，服务接入点测量丢失使归一化波束赋形增益下降。图 6 给出一次机动时自适应因子变化与角度跟踪响应。",
+        "契合方向": "观测突然变差时何时应放宽运动先验？",
+        "推荐理由": "机制参考。分别构造轨迹突变和导频丢失，比较新息触发回退的误触发率、恢复时长与未测方向 NMSE，检查是否把观测缺失误当作地图失配。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026-12-09。已接受待刊。会议论文集 2026008270.pdf，会议议程确认录用，未核实 Xplore 正式出版。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive#:~:text=Robust%20and%20Lightweight%20Beam%20Tracking%20for%20Cell-Free%20Massive%20MIMO%20Systems\n会议议程定位。原文见会议论文集 2026008270.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive",
+        "筛选备注": "角度跟踪依赖当前测量。过程噪声与测量噪声可同时造成新息增大，单个机动示例无法判定误差来源。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Robust+and+Lightweight+Beam+Tracking+for+Cell-Free+Massive+MIMO+Systems%22+in%3Areadme&type=repositories",
+        "反馈匹配": "观测突然变差时何时应放宽运动先验？",
+        "反馈权重说明": "机制参考。分别构造轨迹突变和导频丢失，比较新息触发回退的误触发率、恢复时长与未测方向 NMSE，检查是否把观测缺失误当作地图失配。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive#:~:text=Robust%20and%20Lightweight%20Beam%20Tracking%20for%20Cell-Free%20Massive%20MIMO%20Systems",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive",
+        "代码/数据状态": "https://github.com/search?q=%22Robust+and+Lightweight+Beam+Tracking+for+Cell-Free+Massive+MIMO+Systems%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-18/",
+      "report_section": "## 9. Robust and Lightweight Beam Tracking for Cell-Free Massive MIMO Systems\n\nChen Yang, Hou-Yu Zhai, Jing-Sheng Tan, Yu-Song Luo, Shaoshi Yang · IEEE GLOBECOM 2026 主会 · 2026-12-09 · 观测突然变差时何时应放宽运动先验？\n\n由多接入点的方位角和俯仰角测量更新 EKF，紧凑 LSTM 从近期新息序列生成标量，调节过程噪声协方差以跟踪终端机动。\n\n图 5 的仿真显示，服务接入点测量丢失使归一化波束赋形增益下降。图 6 给出一次机动时自适应因子变化与角度跟踪响应。\n\n**适用条件。** 角度跟踪依赖当前测量。过程噪声与测量噪声可同时造成新息增大，单个机动示例无法判定误差来源。\n\n**迁移对照。** 机制参考。分别构造轨迹突变和导频丢失，比较新息触发回退的误触发率、恢复时长与未测方向 NMSE，检查是否把观测缺失误当作地图失配。\n\n**发表核验。** 已接受待刊。会议论文集 2026008270.pdf。[主办方议程](https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive#:~:text=Robust%20and%20Lightweight%20Beam%20Tracking%20for%20Cell-Free%20Massive%20MIMO%20Systems)。\n\n**代码。** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Robust+and+Lightweight+Beam+Tracking+for+Cell-Free+Massive+MIMO+Systems%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-18/#paper-52c03d1a34ec3d7e",
+      "paper_url": "/papers/items/52c03d1a34ec3d7e/",
+      "paper_report_url": "/papers/items/52c03d1a34ec3d7e/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive#:~:text=Robust%20and%20Lightweight%20Beam%20Tracking%20for%20Cell-Free%20Massive%20MIMO%20Systems",
+        "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive",
+        "https://github.com/search?q=%22Robust+and+Lightweight+Beam+Tracking+for+Cell-Free+Massive+MIMO+Systems%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive#:~:text=Robust%20and%20Lightweight%20Beam%20Tracking%20for%20Cell-Free%20Massive%20MIMO%20Systems"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/52c03d1a34ec3d7e/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "2ca022e1c42a7e07",
+      "date": "2026-12-18",
+      "title": "A Large-Small Model Collaboration Framework for Temporally Predicting Fine-Grained Radio Maps",
+      "sheet": "每日论文推荐",
+      "row": 829,
+      "fields": {
+        "日期": "2026-12-18",
+        "标题": "A Large-Small Model Collaboration Framework for Temporally Predicting Fine-Grained Radio Maps",
+        "内容": "Shuai Shao, Qingyu Liu, Shuhang Zhang, Hongliang Zhang, Ping Zhou。传感器分簇后由边缘小型 UNet 补全局部 RSS，云端结合全局重建、Transformer 和物理增强，用前三期地图预测第 4 期。 表 V 在 30 个采样点、采样率 0.046% 下，去掉小模型和保留大小模型协作的 MSE 分别为 0.004684 和 0.000767，SSIM 分别为 0.9025 和 0.9588。",
+        "契合方向": "稀疏历史地图的误差有多少发生在预测前？",
+        "推荐理由": "需改造。冻结未来预测器，仅更换由同一批稀疏样本构造的历史功率图，同时报告当期重建误差与下一期预测误差，区分建图与外推的贡献。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026-12-10。已接受待刊。会议论文集 2026006780.pdf，会议议程确认录用，未核实 Xplore 正式出版。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive#:~:text=A%20Large-Small%20Model%20Collaboration%20Framework%20for%20Temporally%20Predicting%20Fine-Grained%20Radio%20Maps\n会议议程定位。原文见会议论文集 2026006780.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive",
+        "筛选备注": "仿真目标是接收信号强度。表 III 部分基线获得真实历史图，比较时要单列输入条件。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22A+Large-Small+Model+Collaboration+Framework+for+Temporally+Predicting+Fine-Grained+Radio+Maps%22+in%3Areadme&type=repositories",
+        "反馈匹配": "稀疏历史地图的误差有多少发生在预测前？",
+        "反馈权重说明": "需改造。冻结未来预测器，仅更换由同一批稀疏样本构造的历史功率图，同时报告当期重建误差与下一期预测误差，区分建图与外推的贡献。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive#:~:text=A%20Large-Small%20Model%20Collaboration%20Framework%20for%20Temporally%20Predicting%20Fine-Grained%20Radio%20Maps",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive",
+        "代码/数据状态": "https://github.com/search?q=%22A+Large-Small+Model+Collaboration+Framework+for+Temporally+Predicting+Fine-Grained+Radio+Maps%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-18/",
+      "report_section": "## 8. A Large-Small Model Collaboration Framework for Temporally Predicting Fine-Grained Radio Maps\n\nShuai Shao, Qingyu Liu, Shuhang Zhang, Hongliang Zhang, Ping Zhou · IEEE GLOBECOM 2026 主会 · 2026-12-10 · 稀疏历史地图的误差有多少发生在预测前？\n\n传感器分簇后由边缘小型 UNet 补全局部 RSS，云端结合全局重建、Transformer 和物理增强，用前三期地图预测第 4 期。\n\n表 V 在 30 个采样点、采样率 0.046% 下，去掉小模型和保留大小模型协作的 MSE 分别为 0.004684 和 0.000767，SSIM 分别为 0.9025 和 0.9588。\n\n**适用条件。** 仿真目标是接收信号强度。表 III 部分基线获得真实历史图，比较时要单列输入条件。\n\n**迁移对照。** 需改造。冻结未来预测器，仅更换由同一批稀疏样本构造的历史功率图，同时报告当期重建误差与下一期预测误差，区分建图与外推的贡献。\n\n**发表核验。** 已接受待刊。会议论文集 2026006780.pdf。[主办方议程](https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive#:~:text=A%20Large-Small%20Model%20Collaboration%20Framework%20for%20Temporally%20Predicting%20Fine-Grained%20Radio%20Maps)。\n\n**代码。** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22A+Large-Small+Model+Collaboration+Framework+for+Temporally+Predicting+Fine-Grained+Radio+Maps%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-18/#paper-2ca022e1c42a7e07",
+      "paper_url": "/papers/items/2ca022e1c42a7e07/",
+      "paper_report_url": "/papers/items/2ca022e1c42a7e07/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive#:~:text=A%20Large-Small%20Model%20Collaboration%20Framework%20for%20Temporally%20Predicting%20Fine-Grained%20Radio%20Maps",
+        "https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive",
+        "https://github.com/search?q=%22A+Large-Small+Model+Collaboration+Framework+for+Temporally+Predicting+Fine-Grained+Radio+Maps%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive#:~:text=A%20Large-Small%20Model%20Collaboration%20Framework%20for%20Temporally%20Predicting%20Fine-Grained%20Radio%20Maps"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/2ca022e1c42a7e07/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "0c884cc94940ae2a",
+      "date": "2026-12-18",
+      "title": "Deep Learning-Based Generative CSI Feedback: Predict, Encode, and Feedback",
+      "sheet": "每日论文推荐",
+      "row": 828,
+      "fields": {
+        "日期": "2026-12-18",
+        "标题": "Deep Learning-Based Generative CSI Feedback: Predict, Encode, and Feedback",
+        "内容": "Liujia Yao, Changsheng You, Chao Zhou, Yi Gong, Chengwen Xing。PEF 逐帧量化下行 CSI，因果 Transformer 用历史令牌预测当前令牌分布。两端生成相同 Huffman 码本，用户仍发送当前帧码字，基站据此重建信道。 表 III 随机游走下 PEF 与基线 1 的 NMSE 均为 −13.29 dB，平均反馈量分别为 26.15 与 57.74 bit/帧。直线运动时 PEF 用 18.06 bit/帧。",
+        "契合方向": "突然转向后，预测失败的代价由谁承担？",
+        "推荐理由": "反馈基线。将转向前后相同轨迹分为无反馈和限比特反馈两套实验。报告额外比特、到达时延与净速率，判别收益来自预测还是当帧纠错。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026-12-09。已接受待刊。会议论文集 2026006641.pdf，会议议程确认录用，未核实 Xplore 正式出版。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/mwn-8-channel-estimation-and-wireless-sensing#:~:text=Deep%20Learning-Based%20Generative%20CSI%20Feedback%3A%20Predict%2C%20Encode%2C%20and%20Feedback\n会议议程定位。原文见会议论文集 2026006641.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/mwn-8-channel-estimation-and-wireless-sensing",
+        "筛选备注": "接收端需要当前反馈和同步的历史状态。此处预测对象是符号概率，不能将重建精度计入无反馈未来 CSI 预测。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Deep+Learning-Based+Generative+CSI+Feedback%3A+Predict%2C+Encode%2C+and+Feedback%22+in%3Areadme&type=repositories",
+        "反馈匹配": "突然转向后，预测失败的代价由谁承担？",
+        "反馈权重说明": "反馈基线。将转向前后相同轨迹分为无反馈和限比特反馈两套实验。报告额外比特、到达时延与净速率，判别收益来自预测还是当帧纠错。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/mwn-8-channel-estimation-and-wireless-sensing#:~:text=Deep%20Learning-Based%20Generative%20CSI%20Feedback%3A%20Predict%2C%20Encode%2C%20and%20Feedback",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/mwn-8-channel-estimation-and-wireless-sensing",
+        "代码/数据状态": "https://github.com/search?q=%22Deep+Learning-Based+Generative+CSI+Feedback%3A+Predict%2C+Encode%2C+and+Feedback%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-18/",
+      "report_section": "## 7. Deep Learning-Based Generative CSI Feedback: Predict, Encode, and Feedback\n\nLiujia Yao, Changsheng You, Chao Zhou, Yi Gong, Chengwen Xing · IEEE GLOBECOM 2026 主会 · 2026-12-09 · 突然转向后，预测失败的代价由谁承担？\n\nPEF 逐帧量化下行 CSI，因果 Transformer 用历史令牌预测当前令牌分布。两端生成相同 Huffman 码本，用户仍发送当前帧码字，基站据此重建信道。\n\n表 III 随机游走下 PEF 与基线 1 的 NMSE 均为 −13.29 dB，平均反馈量分别为 26.15 与 57.74 bit/帧。直线运动时 PEF 用 18.06 bit/帧。\n\n**适用条件。** 接收端需要当前反馈和同步的历史状态。此处预测对象是符号概率，不能将重建精度计入无反馈未来 CSI 预测。\n\n**迁移对照。** 反馈基线。将转向前后相同轨迹分为无反馈和限比特反馈两套实验。报告额外比特、到达时延与净速率，判别收益来自预测还是当帧纠错。\n\n**发表核验。** 已接受待刊。会议论文集 2026006641.pdf。[主办方议程](https://globecom2026.ieee-globecom.org/events/mwn-8-channel-estimation-and-wireless-sensing#:~:text=Deep%20Learning-Based%20Generative%20CSI%20Feedback%3A%20Predict%2C%20Encode%2C%20and%20Feedback)。\n\n**代码。** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Deep+Learning-Based+Generative+CSI+Feedback%3A+Predict%2C+Encode%2C+and+Feedback%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-18/#paper-0c884cc94940ae2a",
+      "paper_url": "/papers/items/0c884cc94940ae2a/",
+      "paper_report_url": "/papers/items/0c884cc94940ae2a/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/mwn-8-channel-estimation-and-wireless-sensing#:~:text=Deep%20Learning-Based%20Generative%20CSI%20Feedback%3A%20Predict%2C%20Encode%2C%20and%20Feedback",
+        "https://globecom2026.ieee-globecom.org/events/mwn-8-channel-estimation-and-wireless-sensing",
+        "https://github.com/search?q=%22Deep+Learning-Based+Generative+CSI+Feedback%3A+Predict%2C+Encode%2C+and+Feedback%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/mwn-8-channel-estimation-and-wireless-sensing#:~:text=Deep%20Learning-Based%20Generative%20CSI%20Feedback%3A%20Predict%2C%20Encode%2C%20and%20Feedback"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/0c884cc94940ae2a/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "fb760be9ddbe5172",
+      "date": "2026-12-18",
+      "title": "Channel Prediction Method Based on SAJPE-Former",
+      "sheet": "每日论文推荐",
+      "row": 827,
+      "fields": {
+        "日期": "2026-12-18",
+        "标题": "Channel Prediction Method Based on SAJPE-Former",
+        "内容": "Baoxin Su, Shufeng Li, Yongyan Li。SAJPE-Former 在角域压缩毫米波信道，用联合位置编码与 CSI 驱动的稀疏注意力处理 30 帧含噪历史 CSI，解码器并行输出未来 5 帧。 表 I 给出每帧 0.625 ms。图 4 在 0 dB 输入下报告第 5 帧 NMSE 约 −2 dB。图 5 在 70 km/h 时显示其和标准 Transformer 的和速率接近。",
+        "契合方向": "多步预测的误差排序能否延续到预编码速率？",
+        "推荐理由": "可作多步基线。固定历史估计器、相位参考和 ZF 功率归一化，同步报告每步 NMSE 与和速率。另测注意力开销是否真正降低端到端时延。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 Workshop，2026-12-11。已接受待刊。会议论文集 2026009376.pdf，会议议程确认录用，未核实 Xplore 正式出版。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-20-workshop-energy-self-sustainable-internet-everything-6g-0#:~:text=Channel%20Prediction%20Method%20Based%20on%20SAJPE-Former\n会议议程定位。原文见会议论文集 2026009376.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-20-workshop-energy-self-sustainable-internet-everything-6g-0",
+        "筛选备注": "若以最后历史帧为参考，第 5 帧相隔 3.125 ms。原文没有充分给出末导频在帧内的偏移及跨帧相位参考，不能直接当作实际导频时距。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Channel+Prediction+Method+Based+on+SAJPE-Former%22+in%3Areadme&type=repositories",
+        "反馈匹配": "多步预测的误差排序能否延续到预编码速率？",
+        "反馈权重说明": "可作多步基线。固定历史估计器、相位参考和 ZF 功率归一化，同步报告每步 NMSE 与和速率。另测注意力开销是否真正降低端到端时延。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-20-workshop-energy-self-sustainable-internet-everything-6g-0#:~:text=Channel%20Prediction%20Method%20Based%20on%20SAJPE-Former",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-20-workshop-energy-self-sustainable-internet-everything-6g-0",
+        "代码/数据状态": "https://github.com/search?q=%22Channel+Prediction+Method+Based+on+SAJPE-Former%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-18/",
+      "report_section": "## 6. Channel Prediction Method Based on SAJPE-Former\n\nBaoxin Su, Shufeng Li, Yongyan Li · IEEE GLOBECOM 2026 Workshop · 2026-12-11 · 多步预测的误差排序能否延续到预编码速率？\n\nSAJPE-Former 在角域压缩毫米波信道，用联合位置编码与 CSI 驱动的稀疏注意力处理 30 帧含噪历史 CSI，解码器并行输出未来 5 帧。\n\n表 I 给出每帧 0.625 ms。图 4 在 0 dB 输入下报告第 5 帧 NMSE 约 −2 dB。图 5 在 70 km/h 时显示其和标准 Transformer 的和速率接近。\n\n**适用条件。** 若以最后历史帧为参考，第 5 帧相隔 3.125 ms。原文没有充分给出末导频在帧内的偏移及跨帧相位参考，不能直接当作实际导频时距。\n\n**迁移对照。** 可作多步基线。固定历史估计器、相位参考和 ZF 功率归一化，同步报告每步 NMSE 与和速率。另测注意力开销是否真正降低端到端时延。\n\n**发表核验。** 已接受待刊。会议论文集 2026009376.pdf。[主办方议程](https://globecom2026.ieee-globecom.org/events/ws-20-workshop-energy-self-sustainable-internet-everything-6g-0#:~:text=Channel%20Prediction%20Method%20Based%20on%20SAJPE-Former)。\n\n**代码。** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Channel+Prediction+Method+Based+on+SAJPE-Former%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-18/#paper-fb760be9ddbe5172",
+      "paper_url": "/papers/items/fb760be9ddbe5172/",
+      "paper_report_url": "/papers/items/fb760be9ddbe5172/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/ws-20-workshop-energy-self-sustainable-internet-everything-6g-0#:~:text=Channel%20Prediction%20Method%20Based%20on%20SAJPE-Former",
+        "https://globecom2026.ieee-globecom.org/events/ws-20-workshop-energy-self-sustainable-internet-everything-6g-0",
+        "https://github.com/search?q=%22Channel+Prediction+Method+Based+on+SAJPE-Former%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/ws-20-workshop-energy-self-sustainable-internet-everything-6g-0#:~:text=Channel%20Prediction%20Method%20Based%20on%20SAJPE-Former"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/fb760be9ddbe5172/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "f2ca7699e41bb288",
+      "date": "2026-12-18",
+      "title": "Scalable Wireless Foundation Models via Mixture of Experts for Channel Prediction",
+      "sheet": "每日论文推荐",
+      "row": 826,
+      "fields": {
+        "日期": "2026-12-18",
+        "标题": "Scalable Wireless Foundation Models via Mixture of Experts for Channel Prediction",
+        "内容": "Zijun Gao, Wenqiang Yi, Fatma Benkhelifa, Arumugam Nallanathan。MoDE 冻结 WiFo-Base，训练领域和通用 DoRA 专家，以动态路由和训练时随机停用通用专家控制依赖。用均匀导频位置上的历史信道张量前半段预测后半段，快拍间隔 0.5 ms。 未见场景 M5 上，表 II 的 MoDE 平均 NMSE 为 0.305。图 3 不停用通用专家时为 0.318，作者报告停用概率 0.3 最佳。图 2 另考察逐步误差越过阈值的时间。",
+        "契合方向": "专用预测器遇到未见环境时如何回退？",
+        "推荐理由": "需改造。以最后一个可用导频为零点，按 0.5 ms 递增配对测试，区分训练时停用与推理时回退。未见场地只用于评分，不用其最优概率选择模型。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 Workshop，2026-12-07。已接受待刊。会议论文集 2026008877.pdf，会议议程确认录用，未核实 Xplore 正式出版。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-07-ai-flow-towards-ubiquitous-intelligence-era-large-foundation-models#:~:text=Scalable%20Wireless%20Foundation%20Models%20via%20Mixture%20of%20Experts%20for%20Channel%20Prediction\n会议议程定位。原文见会议论文集 2026008877.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-07-ai-flow-towards-ubiquitous-intelligence-era-large-foundation-models",
+        "筛选备注": "历史信道采样与原始含噪导频存在处理差异。未核实跨帧相位校准，平均误差不能代替特定时距结果。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Scalable+Wireless+Foundation+Models+via+Mixture+of+Experts+for+Channel+Prediction%22+in%3Areadme&type=repositories",
+        "反馈匹配": "专用预测器遇到未见环境时如何回退？",
+        "反馈权重说明": "需改造。以最后一个可用导频为零点，按 0.5 ms 递增配对测试，区分训练时停用与推理时回退。未见场地只用于评分，不用其最优概率选择模型。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-07-ai-flow-towards-ubiquitous-intelligence-era-large-foundation-models#:~:text=Scalable%20Wireless%20Foundation%20Models%20via%20Mixture%20of%20Experts%20for%20Channel%20Prediction",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-07-ai-flow-towards-ubiquitous-intelligence-era-large-foundation-models",
+        "代码/数据状态": "https://github.com/search?q=%22Scalable+Wireless+Foundation+Models+via+Mixture+of+Experts+for+Channel+Prediction%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-18/",
+      "report_section": "## 5. Scalable Wireless Foundation Models via Mixture of Experts for Channel Prediction\n\nZijun Gao, Wenqiang Yi, Fatma Benkhelifa, Arumugam Nallanathan · IEEE GLOBECOM 2026 Workshop · 2026-12-07 · 专用预测器遇到未见环境时如何回退？\n\nMoDE 冻结 WiFo-Base，训练领域和通用 DoRA 专家，以动态路由和训练时随机停用通用专家控制依赖。用均匀导频位置上的历史信道张量前半段预测后半段，快拍间隔 0.5 ms。\n\n未见场景 M5 上，表 II 的 MoDE 平均 NMSE 为 0.305。图 3 不停用通用专家时为 0.318，作者报告停用概率 0.3 最佳。图 2 另考察逐步误差越过阈值的时间。\n\n**适用条件。** 历史信道采样与原始含噪导频存在处理差异。未核实跨帧相位校准，平均误差不能代替特定时距结果。\n\n**迁移对照。** 需改造。以最后一个可用导频为零点，按 0.5 ms 递增配对测试，区分训练时停用与推理时回退。未见场地只用于评分，不用其最优概率选择模型。\n\n**发表核验。** 已接受待刊。会议论文集 2026008877.pdf。[主办方议程](https://globecom2026.ieee-globecom.org/events/ws-07-ai-flow-towards-ubiquitous-intelligence-era-large-foundation-models#:~:text=Scalable%20Wireless%20Foundation%20Models%20via%20Mixture%20of%20Experts%20for%20Channel%20Prediction)。\n\n**代码。** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Scalable+Wireless+Foundation+Models+via+Mixture+of+Experts+for+Channel+Prediction%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-18/#paper-f2ca7699e41bb288",
+      "paper_url": "/papers/items/f2ca7699e41bb288/",
+      "paper_report_url": "/papers/items/f2ca7699e41bb288/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/ws-07-ai-flow-towards-ubiquitous-intelligence-era-large-foundation-models#:~:text=Scalable%20Wireless%20Foundation%20Models%20via%20Mixture%20of%20Experts%20for%20Channel%20Prediction",
+        "https://globecom2026.ieee-globecom.org/events/ws-07-ai-flow-towards-ubiquitous-intelligence-era-large-foundation-models",
+        "https://github.com/search?q=%22Scalable+Wireless+Foundation+Models+via+Mixture+of+Experts+for+Channel+Prediction%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/ws-07-ai-flow-towards-ubiquitous-intelligence-era-large-foundation-models#:~:text=Scalable%20Wireless%20Foundation%20Models%20via%20Mixture%20of%20Experts%20for%20Channel%20Prediction"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/f2ca7699e41bb288/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "b763a9b657d3f794",
+      "date": "2026-12-18",
+      "title": "MPC-Based Channel Charting for 3DGS Channel Prediction",
+      "sheet": "每日论文推荐",
+      "row": 825,
+      "fields": {
+        "日期": "2026-12-18",
+        "标题": "MPC-Based Channel Charting for 3DGS Channel Prediction",
+        "内容": "Tianyun Feng, Zhuangfei Gui, Wenfei Yang, Jingyuan Zhang。从信道提取多径参数，构造多径差异度并训练孪生网络生成低维坐标，再以 3D Gaussian Splatting 预测未知位置的功率角谱。 城市网格射线追踪的表 II 中，多径方法的可信度 TW、连续性 CT、Kruskal 应力 KS 为 0.997、0.996、0.092，CSI 加 dG-MPC 为 0.995、0.992、0.102。图 4 用 SSIM 评价功率角谱。",
+        "契合方向": "选地图邻居时应保留哪些信道特征？",
+        "推荐理由": "需改造。固定邻居数与估计器，只替换历史库中的邻域距离。查询端仅用可测导频或位置，再比较新邻域对未测复系数的预测误差。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 Workshop，2026-12-07。已接受待刊。会议论文集 2026009064.pdf，会议议程确认录用，未核实 Xplore 正式出版。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-15-5th-workshop-propagation-channel-models-and-evaluation-methodologies-6g-0#:~:text=MPC-Based%20Channel%20Charting%20for%203DGS%20Channel%20Prediction\n会议议程定位。原文见会议论文集 2026009064.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-15-5th-workshop-propagation-channel-models-and-evaluation-methodologies-6g-0",
+        "筛选备注": "空间插值的功率角谱不含瞬时复相位。若查询坐标依赖目标完整 CSI，会给稀疏导频任务引入额外信息。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22MPC-Based+Channel+Charting+for+3DGS+Channel+Prediction%22+in%3Areadme&type=repositories",
+        "反馈匹配": "选地图邻居时应保留哪些信道特征？",
+        "反馈权重说明": "需改造。固定邻居数与估计器，只替换历史库中的邻域距离。查询端仅用可测导频或位置，再比较新邻域对未测复系数的预测误差。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-15-5th-workshop-propagation-channel-models-and-evaluation-methodologies-6g-0#:~:text=MPC-Based%20Channel%20Charting%20for%203DGS%20Channel%20Prediction",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-15-5th-workshop-propagation-channel-models-and-evaluation-methodologies-6g-0",
+        "代码/数据状态": "https://github.com/search?q=%22MPC-Based+Channel+Charting+for+3DGS+Channel+Prediction%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-18/",
+      "report_section": "## 4. MPC-Based Channel Charting for 3DGS Channel Prediction\n\nTianyun Feng, Zhuangfei Gui, Wenfei Yang, Jingyuan Zhang · IEEE GLOBECOM 2026 Workshop · 2026-12-07 · 选地图邻居时应保留哪些信道特征？\n\n从信道提取多径参数，构造多径差异度并训练孪生网络生成低维坐标，再以 3D Gaussian Splatting 预测未知位置的功率角谱。\n\n城市网格射线追踪的表 II 中，多径方法的可信度 TW、连续性 CT、Kruskal 应力 KS 为 0.997、0.996、0.092，CSI 加 dG-MPC 为 0.995、0.992、0.102。图 4 用 SSIM 评价功率角谱。\n\n**适用条件。** 空间插值的功率角谱不含瞬时复相位。若查询坐标依赖目标完整 CSI，会给稀疏导频任务引入额外信息。\n\n**迁移对照。** 需改造。固定邻居数与估计器，只替换历史库中的邻域距离。查询端仅用可测导频或位置，再比较新邻域对未测复系数的预测误差。\n\n**发表核验。** 已接受待刊。会议论文集 2026009064.pdf。[主办方议程](https://globecom2026.ieee-globecom.org/events/ws-15-5th-workshop-propagation-channel-models-and-evaluation-methodologies-6g-0#:~:text=MPC-Based%20Channel%20Charting%20for%203DGS%20Channel%20Prediction)。\n\n**代码。** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22MPC-Based+Channel+Charting+for+3DGS+Channel+Prediction%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-18/#paper-b763a9b657d3f794",
+      "paper_url": "/papers/items/b763a9b657d3f794/",
+      "paper_report_url": "/papers/items/b763a9b657d3f794/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/ws-15-5th-workshop-propagation-channel-models-and-evaluation-methodologies-6g-0#:~:text=MPC-Based%20Channel%20Charting%20for%203DGS%20Channel%20Prediction",
+        "https://globecom2026.ieee-globecom.org/events/ws-15-5th-workshop-propagation-channel-models-and-evaluation-methodologies-6g-0",
+        "https://github.com/search?q=%22MPC-Based+Channel+Charting+for+3DGS+Channel+Prediction%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/ws-15-5th-workshop-propagation-channel-models-and-evaluation-methodologies-6g-0#:~:text=MPC-Based%20Channel%20Charting%20for%203DGS%20Channel%20Prediction"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/b763a9b657d3f794/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "12930de227106de7",
+      "date": "2026-12-18",
+      "title": "Manifold-Retraction-Aided Off-Grid Sparse Bayesian Learning for Fractional-Doppler AFDM Channel Estimation",
+      "sheet": "每日论文推荐",
+      "row": 824,
+      "fields": {
+        "日期": "2026-12-18",
+        "标题": "Manifold-Retraction-Aided Off-Grid Sparse Bayesian Learning for Fractional-Doppler AFDM Channel Estimation",
+        "内容": "Zhaopeng Du, Lin Mei, Kah Chan Teh, Ye Wang, Qinyu Zhang。从 AFDM 嵌入式导频附近提取观测。MR-OffGrid-SBL 用归一化相关建立切空间偏移与物理分数多普勒偏移的对应，再用回缩后的参数重建响应。 图 3–6 对比 NMSE、每帧时间和 BER。网格间隔为 0.8 时，所提方案在所列固定网格 SBL 方法中 NMSE 最低，允许移动网格的 GE-SBL 误差仍更低。",
+        "契合方向": "字典失配能否仅在重建时修正？",
+        "推荐理由": "理论参考。固定路径支撑、稀疏系数与导频，比较一阶近似和连续角度响应重建，观察未测误差能否在不刷新地图的情况下下降。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026-12-08。已接受待刊。会议论文集 2026007029.pdf，会议议程确认录用，未核实 Xplore 正式出版。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/spc-2-afdm-and-delay-doppler-communication#:~:text=Manifold-Retraction-Aided%20Off-Grid%20Sparse%20Bayesian%20Learning%20for%20Fractional-Doppler%20AFDM%20Channel%20Estimation\n会议议程定位。原文见会议论文集 2026007029.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/spc-2-afdm-and-delay-doppler-communication",
+        "筛选备注": "推导利用 AFDM 响应结构。分数多普勒与阵列角度的字典导数不同，迁移时要重新检查映射是否单值。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Manifold-Retraction-Aided+Off-Grid+Sparse+Bayesian+Learning+for+Fractional-Doppler+AFDM+Channel+Estimation%22+in%3Areadme&type=repositories",
+        "反馈匹配": "字典失配能否仅在重建时修正？",
+        "反馈权重说明": "理论参考。固定路径支撑、稀疏系数与导频，比较一阶近似和连续角度响应重建，观察未测误差能否在不刷新地图的情况下下降。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/spc-2-afdm-and-delay-doppler-communication#:~:text=Manifold-Retraction-Aided%20Off-Grid%20Sparse%20Bayesian%20Learning%20for%20Fractional-Doppler%20AFDM%20Channel%20Estimation",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/spc-2-afdm-and-delay-doppler-communication",
+        "代码/数据状态": "https://github.com/search?q=%22Manifold-Retraction-Aided+Off-Grid+Sparse+Bayesian+Learning+for+Fractional-Doppler+AFDM+Channel+Estimation%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-18/",
+      "report_section": "## 3. Manifold-Retraction-Aided Off-Grid Sparse Bayesian Learning for Fractional-Doppler AFDM Channel Estimation\n\nZhaopeng Du, Lin Mei, Kah Chan Teh, Ye Wang, Qinyu Zhang · IEEE GLOBECOM 2026 主会 · 2026-12-08 · 字典失配能否仅在重建时修正？\n\n从 AFDM 嵌入式导频附近提取观测。MR-OffGrid-SBL 用归一化相关建立切空间偏移与物理分数多普勒偏移的对应，再用回缩后的参数重建响应。\n\n图 3–6 对比 NMSE、每帧时间和 BER。网格间隔为 0.8 时，所提方案在所列固定网格 SBL 方法中 NMSE 最低，允许移动网格的 GE-SBL 误差仍更低。\n\n**适用条件。** 推导利用 AFDM 响应结构。分数多普勒与阵列角度的字典导数不同，迁移时要重新检查映射是否单值。\n\n**迁移对照。** 理论参考。固定路径支撑、稀疏系数与导频，比较一阶近似和连续角度响应重建，观察未测误差能否在不刷新地图的情况下下降。\n\n**发表核验。** 已接受待刊。会议论文集 2026007029.pdf。[主办方议程](https://globecom2026.ieee-globecom.org/events/spc-2-afdm-and-delay-doppler-communication#:~:text=Manifold-Retraction-Aided%20Off-Grid%20Sparse%20Bayesian%20Learning%20for%20Fractional-Doppler%20AFDM%20Channel%20Estimation)。\n\n**代码。** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Manifold-Retraction-Aided+Off-Grid+Sparse+Bayesian+Learning+for+Fractional-Doppler+AFDM+Channel+Estimation%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-18/#paper-12930de227106de7",
+      "paper_url": "/papers/items/12930de227106de7/",
+      "paper_report_url": "/papers/items/12930de227106de7/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/spc-2-afdm-and-delay-doppler-communication#:~:text=Manifold-Retraction-Aided%20Off-Grid%20Sparse%20Bayesian%20Learning%20for%20Fractional-Doppler%20AFDM%20Channel%20Estimation",
+        "https://globecom2026.ieee-globecom.org/events/spc-2-afdm-and-delay-doppler-communication",
+        "https://github.com/search?q=%22Manifold-Retraction-Aided+Off-Grid+Sparse+Bayesian+Learning+for+Fractional-Doppler+AFDM+Channel+Estimation%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/spc-2-afdm-and-delay-doppler-communication#:~:text=Manifold-Retraction-Aided%20Off-Grid%20Sparse%20Bayesian%20Learning%20for%20Fractional-Doppler%20AFDM%20Channel%20Estimation"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/12930de227106de7/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "5b5aa1b342c7326f",
+      "date": "2026-12-18",
+      "title": "One Model for All SNRs: Universal Neural Channel Estimation in 5G RAN",
+      "sheet": "每日论文推荐",
+      "row": 823,
+      "fields": {
+        "日期": "2026-12-18",
+        "标题": "One Model for All SNRs: Universal Neural Channel Estimation in 5G RAN",
+        "内容": "Charles Cao, Ahmad Maroof Karimi, Jong Youl Choi。用 5G NR 上行梳状 DMRS 插值重建频域信道。双分支卷积处理交替子载波，FiLM 根据 SNR 调制特征，共用一套权重。 图 9 及结论报告，在 CDL-B 的 −10 至 20 dB 范围，统一模型与各档专用模型相差不超过 0.5 dB。SNR 条件偏差 ±3 dB 时 NMSE 损失至多 0.3 dB。更高 SNR 下专用模型仍有优势。",
+        "契合方向": "观测噪声估错多少会改变模型选择？",
+        "推荐理由": "可作条件误差基线。固定真实噪声样本，只扰动传给接收机的噪声方差，对局部 LMMSE 和条件网络同时扫描，避免把噪声定标误差误判为地图过期。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026-12-10。已接受待刊。会议论文集 2026007579.pdf，会议议程确认录用，未核实 Xplore 正式出版。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive#:~:text=One%20Model%20for%20All%20SNRs%3A%20Universal%20Neural%20Channel%20Estimation%20in%205G%20RAN\n会议议程定位。原文见会议论文集 2026007579.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive",
+        "筛选备注": "使用 Sionna 仿真和单用户 PUSCH，BLER 为半解析估算。引擎计时没有覆盖整个接收链。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22One+Model+for+All+SNRs%3A+Universal+Neural+Channel+Estimation+in+5G+RAN%22+in%3Areadme&type=repositories",
+        "反馈匹配": "观测噪声估错多少会改变模型选择？",
+        "反馈权重说明": "可作条件误差基线。固定真实噪声样本，只扰动传给接收机的噪声方差，对局部 LMMSE 和条件网络同时扫描，避免把噪声定标误差误判为地图过期。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive#:~:text=One%20Model%20for%20All%20SNRs%3A%20Universal%20Neural%20Channel%20Estimation%20in%205G%20RAN",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive",
+        "代码/数据状态": "https://github.com/search?q=%22One+Model+for+All+SNRs%3A+Universal+Neural+Channel+Estimation+in+5G+RAN%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-18/",
+      "report_section": "## 2. One Model for All SNRs: Universal Neural Channel Estimation in 5G RAN\n\nCharles Cao, Ahmad Maroof Karimi, Jong Youl Choi · IEEE GLOBECOM 2026 主会 · 2026-12-10 · 观测噪声估错多少会改变模型选择？\n\n用 5G NR 上行梳状 DMRS 插值重建频域信道。双分支卷积处理交替子载波，FiLM 根据 SNR 调制特征，共用一套权重。\n\n图 9 及结论报告，在 CDL-B 的 −10 至 20 dB 范围，统一模型与各档专用模型相差不超过 0.5 dB。SNR 条件偏差 ±3 dB 时 NMSE 损失至多 0.3 dB。更高 SNR 下专用模型仍有优势。\n\n**适用条件。** 使用 Sionna 仿真和单用户 PUSCH，BLER 为半解析估算。引擎计时没有覆盖整个接收链。\n\n**迁移对照。** 可作条件误差基线。固定真实噪声样本，只扰动传给接收机的噪声方差，对局部 LMMSE 和条件网络同时扫描，避免把噪声定标误差误判为地图过期。\n\n**发表核验。** 已接受待刊。会议论文集 2026007579.pdf。[主办方议程](https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive#:~:text=One%20Model%20for%20All%20SNRs%3A%20Universal%20Neural%20Channel%20Estimation%20in%205G%20RAN)。\n\n**代码。** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22One+Model+for+All+SNRs%3A+Universal+Neural+Channel+Estimation+in+5G+RAN%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-18/#paper-5b5aa1b342c7326f",
+      "paper_url": "/papers/items/5b5aa1b342c7326f/",
+      "paper_report_url": "/papers/items/5b5aa1b342c7326f/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive#:~:text=One%20Model%20for%20All%20SNRs%3A%20Universal%20Neural%20Channel%20Estimation%20in%205G%20RAN",
+        "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive",
+        "https://github.com/search?q=%22One+Model+for+All+SNRs%3A+Universal+Neural+Channel+Estimation+in+5G+RAN%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive#:~:text=One%20Model%20for%20All%20SNRs%3A%20Universal%20Neural%20Channel%20Estimation%20in%205G%20RAN"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/5b5aa1b342c7326f/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "a6639102b2eb2f37",
+      "date": "2026-12-18",
+      "title": "FLARE: Fixed-Local Adaptive Reconstruction Estimator for Interference-Limited Beamspace MIMO Channel Estimation",
+      "sheet": "每日论文推荐",
+      "row": 822,
+      "fields": {
+        "日期": "2026-12-18",
+        "标题": "FLARE: Fixed-Local Adaptive Reconstruction Estimator for Interference-Limited Beamspace MIMO Channel Estimation",
+        "内容": "Xinyi Jiang, Yiran Chen, Tingyong Wu, Jienan Chen。FLARE 把相邻子载波上的单流波束域 LS 估计排成二维块，先做固定局部分析，再用自注意力聚合非局部信息，重建受干扰的信道。 表 II 的重训消融中，0 dB 时完整 FLARE 与去掉非局部模块的 NMSE 分别为 −5.3451 和 −4.4943 dB，20 dB 时为 −14.3477 和 −15.3840 dB。去掉固定局部分析在三档均退化。",
+        "契合方向": "同帧估计中，跨区域信息何时有用？",
+        "推荐理由": "需改造。区别于调节整张旧图权重，先固定已测分量，再把未测方向使用的跨束系数按距离截断。检验信噪比是否改变远距离系数的边际价值。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026-12-08。已接受待刊。会议论文集 2026007453.pdf，会议议程确认录用，未核实 Xplore 正式出版。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems#:~:text=FLARE%3A%20Fixed-Local%20Adaptive%20Reconstruction%20Estimator%20for%20Interference-Limited%20Beamspace%20MIMO%20Channel%20Estimation\n会议议程定位。原文见会议论文集 2026007453.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems",
+        "筛选备注": "固定块大小、单流和 DFT 选束限制了外推。这里的非局部指块内信息交互，文中没有证明地图中的远邻有害。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22FLARE%3A+Fixed-Local+Adaptive+Reconstruction+Estimator+for+Interference-Limited+Beamspace+MIMO+Channel+Estimation%22+in%3Areadme&type=repositories",
+        "反馈匹配": "同帧估计中，跨区域信息何时有用？",
+        "反馈权重说明": "需改造。区别于调节整张旧图权重，先固定已测分量，再把未测方向使用的跨束系数按距离截断。检验信噪比是否改变远距离系数的边际价值。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems#:~:text=FLARE%3A%20Fixed-Local%20Adaptive%20Reconstruction%20Estimator%20for%20Interference-Limited%20Beamspace%20MIMO%20Channel%20Estimation",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems",
+        "代码/数据状态": "https://github.com/search?q=%22FLARE%3A+Fixed-Local+Adaptive+Reconstruction+Estimator+for+Interference-Limited+Beamspace+MIMO+Channel+Estimation%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-18/",
+      "report_section": "## 1. FLARE: Fixed-Local Adaptive Reconstruction Estimator for Interference-Limited Beamspace MIMO Channel Estimation\n\nXinyi Jiang, Yiran Chen, Tingyong Wu, Jienan Chen · IEEE GLOBECOM 2026 主会 · 2026-12-08 · 同帧估计中，跨区域信息何时有用？\n\nFLARE 把相邻子载波上的单流波束域 LS 估计排成二维块，先做固定局部分析，再用自注意力聚合非局部信息，重建受干扰的信道。\n\n表 II 的重训消融中，0 dB 时完整 FLARE 与去掉非局部模块的 NMSE 分别为 −5.3451 和 −4.4943 dB，20 dB 时为 −14.3477 和 −15.3840 dB。去掉固定局部分析在三档均退化。\n\n**适用条件。** 固定块大小、单流和 DFT 选束限制了外推。这里的非局部指块内信息交互，文中没有证明地图中的远邻有害。\n\n**迁移对照。** 需改造。区别于调节整张旧图权重，先固定已测分量，再把未测方向使用的跨束系数按距离截断。检验信噪比是否改变远距离系数的边际价值。\n\n**发表核验。** 已接受待刊。会议论文集 2026007453.pdf。[主办方议程](https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems#:~:text=FLARE%3A%20Fixed-Local%20Adaptive%20Reconstruction%20Estimator%20for%20Interference-Limited%20Beamspace%20MIMO%20Channel%20Estimation)。\n\n**代码。** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22FLARE%3A+Fixed-Local+Adaptive+Reconstruction+Estimator+for+Interference-Limited+Beamspace+MIMO+Channel+Estimation%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-18/#paper-a6639102b2eb2f37",
+      "paper_url": "/papers/items/a6639102b2eb2f37/",
+      "paper_report_url": "/papers/items/a6639102b2eb2f37/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems#:~:text=FLARE%3A%20Fixed-Local%20Adaptive%20Reconstruction%20Estimator%20for%20Interference-Limited%20Beamspace%20MIMO%20Channel%20Estimation",
+        "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems",
+        "https://github.com/search?q=%22FLARE%3A+Fixed-Local+Adaptive+Reconstruction+Estimator+for+Interference-Limited+Beamspace+MIMO+Channel+Estimation%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems#:~:text=FLARE%3A%20Fixed-Local%20Adaptive%20Reconstruction%20Estimator%20for%20Interference-Limited%20Beamspace%20MIMO%20Channel%20Estimation"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "running",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/a6639102b2eb2f37/#paper-translation",
+      "full_translation_label": "全文翻译（进行中）"
+    },
     {
       "id": "39e3b1f43533cc2b",
       "date": "2026-12-17",
@@ -55469,6 +55990,17 @@
   ],
   "reports": [
     {
+      "date": "2026-12-18",
+      "url": "/papers/reports/2026-12-18/",
+      "source_file": "2026-12-18_每日前沿论文推荐.md",
+      "slug": "2026-12-18",
+      "covered_dates": [
+        "2026-12-18"
+      ],
+      "title": "2026 年 12 月 18 日每日前沿论文推荐",
+      "download": "/assets/papers/reports/2026-12-18.md"
+    },
+    {
       "date": "2026-12-17",
       "url": "/papers/reports/2026-12-17/",
       "source_file": "2026-12-17_每日前沿论文推荐.md",
@@ -67937,9 +68469,9 @@
   "pdf_mode": "links_only",
   "workbook_table": {
     "url": "/papers/table/",
-    "source_sha256": "520c32db1fb94556ae2eb643dd0b87ec2902a9ab52e72e476e12d3058b6cc571",
+    "source_sha256": "a78d139a0c6b5c0e89b42efb4c540266ad9b3fe837568d7d56535246c9bc221f",
     "sheet": "每日论文推荐",
-    "row_count": 820,
+    "row_count": 830,
     "headers": [
       "日期",
       "标题",
