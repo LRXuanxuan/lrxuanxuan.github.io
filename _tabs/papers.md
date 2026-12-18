@@ -31,11 +31,11 @@ toc: false
     <p style="margin:0 0 6px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.75;">置顶 · Token Communication 精选</p>
     <h3 style="margin:0 0 8px;font-size:18px;">Token Communication 精选译文（6 篇）</h3>
     <ul style="margin:0;padding-left:18px;line-height:1.75;">
-      <li><a href="/papers/translations/2026-12-17-e170c2b803d0612d26e04d58/">无线 TokenCom：面向多用户无线词元通信的强化学习词元化器协商</a> <small>arXiv · 6 页 · Wireless TokenCom: RL-Based Tokenizer Agreement for Multi-User Wireles</small></li>
+      <li><a href="/papers/translations/2026-12-17-7b75db2afb649b3bf74392c2/">TokenCom-UEP：面向鲁棒图像传输的语义重要性匹配不等差错保护</a> <small>IEEE LWC · 5 页 · TokenCom-UEP: Semantic Importance-Matched Unequal Error Protection for</small></li>
       <li><a href="/papers/translations/2026-12-17-21787fb4234390c86584bd38/">语义感知的层次化词元通信：聚类、比特映射与功率分配</a> <small>arXiv · 6 页 · Semantics-Aware Hierarchical Token Communication: Clustering, Bit Mapp</small></li>
       <li><a href="/papers/translations/2026-12-17-85653adcf83e8cf3d7957694/">以词元思考，以比特通信：一种实用的词元通信接口</a> <small>arXiv · 7 页 · Thinking in Tokens, Talking in Bits: A Practical Interface for Token C</small></li>
       <li><a href="/papers/translations/2026-12-17-d2e6318182a06f268ea9fef0/">面向词元通信的联合语义信道编码与调制</a> <small>IEEE TWC · 15 页 · Joint Semantic-Channel Coding and Modulation for Token Communications</small></li>
-      <li><a href="/papers/translations/2026-12-17-7b75db2afb649b3bf74392c2/">TokenCom-UEP：面向鲁棒图像传输的语义重要性匹配不等差错保护</a> <small>IEEE LWC · 5 页 · TokenCom-UEP: Semantic Importance-Matched Unequal Error Protection for</small></li>
+      <li><a href="/papers/translations/2026-12-17-e170c2b803d0612d26e04d58/">无线 TokenCom：面向多用户无线词元通信的强化学习词元化器协商</a> <small>arXiv · 6 页 · Wireless TokenCom: RL-Based Tokenizer Agreement for Multi-User Wireles</small></li>
       <li><a href="/papers/translations/2026-12-17-a91ca578e4a4c049078581fd/">词元域多址：利用语义正交性缓解碰撞</a> <small>arXiv · 6 页 · Token-Domain Multiple Access: Exploiting Semantic Orthogonality for Co</small></li>
     </ul>
     <p style="margin:8px 0 0;font-size:13px;opacity:.85;"><a href="/papers/tokencom/">查看 Token Communication 专题全部 30 篇</a> · 原文版权归原作者/出版方所有，译稿仅供个人学习，权利人可要求移除。</p>
