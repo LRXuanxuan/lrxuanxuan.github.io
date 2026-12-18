@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "每日论文推荐.xlsx",
-  "source_sha256": "a78d139a0c6b5c0e89b42efb4c540266ad9b3fe837568d7d56535246c9bc221f",
+  "source_sha256": "9a4129dc8f9b997198323cd18ade080c164574c69434682df63663da278fa96b",
   "translation_progress": {
     "target": 315,
     "completed": 281,
@@ -23,7 +23,7 @@
   "sheets": [
     {
       "name": "每日论文推荐",
-      "count": 830,
+      "count": 840,
       "headers": [
         "日期",
         "标题",
@@ -45,8 +45,9 @@
       ]
     }
   ],
-  "total": 1006,
+  "total": 1016,
   "dates": [
+    "2026-12-19",
     "2026-12-18",
     "2026-12-17",
     "2026-12-16",
@@ -152,8 +153,543 @@
     "2026-07-12",
     "2026-07-11"
   ],
-  "latest_date": "2026-12-18",
+  "latest_date": "2026-12-19",
   "papers": [
+    {
+      "id": "472fa37f71cb5ed6",
+      "date": "2026-12-19",
+      "title": "Corrected Forecast Combinations",
+      "sheet": "每日论文推荐",
+      "row": 841,
+      "fields": {
+        "日期": "2026-12-19",
+        "标题": "Corrected Forecast Combinations",
+        "内容": "Chu-An Liu, Andrey L. Vasnev。组合误差有时间相关性时，是否值得再估一组权重？作者从多路预测和历史实现值构造误差修正，将条件风险分解与广义最小二乘结合，并在美国专业预测者调查数据上验证。 第 4 节总结，多数变量和子样本中，约 0.5 的固定修正因子有收益，极端结构变化期例外。作者仓库区分上期误差、再滞后一期的已知误差与当期估计代理。",
+        "契合方向": "因果残差修正",
+        "推荐理由": "可复现统计例子。与重新训练预测器相比，冻结模型，只给未来预测加上最后已到达导频的复新息经训练期定标后的修正。固定相位参考与预测时距，按步比较 NMSE 和 BER。",
+        "顶刊顶会/机构依据": "arXiv，2026-09-25。预印本/状态未确认。arXiv 2601.09999v2。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2601.09999",
+        "检索来源": "https://arxiv.org/abs/2601.09999",
+        "筛选备注": "主表所用 previous_error 在调查时点尚不可得。实时比较应读 lagged_error 和 nowcast_proxy。宏观数据的系数不宜移植到复信道。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/a-vasnev/GLS",
+        "代码/数据状态": "完整开源实现。https://github.com/a-vasnev/GLS",
+        "反馈匹配": "因果残差修正",
+        "反馈权重说明": "可复现统计例子。与重新训练预测器相比，冻结模型，只给未来预测加上最后已到达导频的复新息经训练期定标后的修正。固定相位参考与预测时距，按步比较 NMSE 和 BER。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2601.09999",
+        "检索来源": "https://arxiv.org/abs/2601.09999",
+        "代码链接": "https://github.com/a-vasnev/GLS",
+        "代码/数据状态": "https://github.com/a-vasnev/GLS"
+      },
+      "report_url": "/papers/reports/2026-12-19/",
+      "report_section": "## 10. Corrected Forecast Combinations\n\nChu-An Liu, Andrey L. Vasnev，arXiv，2026-09-25，因果残差修正\n\n组合误差有时间相关性时，是否值得再估一组权重？作者从多路预测和历史实现值构造误差修正，将条件风险分解与广义最小二乘结合，并在美国专业预测者调查数据上验证。\n\n第 4 节总结，多数变量和子样本中，约 0.5 的固定修正因子有收益，极端结构变化期例外。作者仓库区分上期误差、再滞后一期的已知误差与当期估计代理。\n\n**适用条件** 主表所用 previous_error 在调查时点尚不可得。实时比较应读 lagged_error 和 nowcast_proxy。宏观数据的系数不宜移植到复信道。\n\n**迁移对照** 可复现统计例子。与重新训练预测器相比，冻结模型，只给未来预测加上最后已到达导频的复新息经训练期定标后的修正。固定相位参考与预测时距，按步比较 NMSE 和 BER。\n\n**发表核验** 预印本/状态未确认。arXiv 2601.09999v2。[arXiv 记录](https://arxiv.org/abs/2601.09999)。[公开 PDF](https://arxiv.org/pdf/2601.09999)。\n\n**代码** 完整开源实现。含 MATLAB 仿真、SPF 工作簿及复现入口。仓库未标明开源许可证，完整性标签只说明可见源码范围，不代表允许再分发。[作者仓库](https://github.com/a-vasnev/GLS)。[精确题名检索](https://github.com/search?q=%22Corrected+Forecast+Combinations%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-19/#paper-472fa37f71cb5ed6",
+      "paper_url": "/papers/items/472fa37f71cb5ed6/",
+      "paper_report_url": "/papers/items/472fa37f71cb5ed6/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2601.09999",
+        "https://arxiv.org/abs/2601.09999",
+        "https://github.com/a-vasnev/GLS",
+        "https://github.com/search?q=%22Corrected+Forecast+Combinations%22+in%3Areadme&type=repositories"
+      ],
+      "github": [
+        "https://github.com/a-vasnev/GLS"
+      ],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2601.09999"
+      ],
+      "hosted_pdfs": [],
+      "status": "预印本/状态未确认",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/472fa37f71cb5ed6/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "d800434ce443303c",
+      "date": "2026-12-19",
+      "title": "Environment-Aware Predictive Sampling for Base Station Selection in Non-Stationary A2G Channels",
+      "sheet": "每日论文推荐",
+      "row": 840,
+      "fields": {
+        "日期": "2026-12-19",
+        "标题": "Environment-Aware Predictive Sampling for Base Station Selection in Non-Stationary A2G Channels",
+        "内容": "Jiebin Xie, Rui Zhang, Suzhi Bi, Zhi Quan。切换基站时如何区分慢变地图偏差和快衰落？EA-PS 以位置查大尺度图，对阴影残差做高斯过程更新，用卡尔曼滤波跟踪 AR(1) 小尺度状态。选择后取得奖励与所选链路的大尺度估计。 图 2 的 5000 时隙仿真中，累计奖励较 AG 约高 23%，较仅用地图约高 24%。表 I 给出 9 个基站的选择频率。",
+        "契合方向": "地图残差与在线选站",
+        "推荐理由": "需改造。区别于直接换整张图，固定相同历史观测与选站日志，只更新慢变残差。先按覆盖度报告留出链路误差，再单列闭环选站遗憾。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026-12-08。已接受待刊。会议论文集 2026007184.pdf。议程确认录用，尚未核实 Xplore 出版。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/craen-p-topics-craen-interactive#:~:text=Environment-Aware%20Predictive%20Sampling%20for%20Base%20Station%20Selection%20in%20Non-Stationary%20A2G%20Channels\n主办方议程。原文见会议论文集 2026007184.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/craen-p-topics-craen-interactive",
+        "筛选备注": "使用额外大尺度估计，未单独扰动 AR(1) 参数。累计奖励同时受探索与估计影响，无法归因给地图刷新一项。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Environment-Aware+Predictive+Sampling+for+Base+Station+Selection+in+Non-Stationary+A2G+Channels%22+in%3Areadme&type=repositories",
+        "反馈匹配": "地图残差与在线选站",
+        "反馈权重说明": "需改造。区别于直接换整张图，固定相同历史观测与选站日志，只更新慢变残差。先按覆盖度报告留出链路误差，再单列闭环选站遗憾。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/craen-p-topics-craen-interactive#:~:text=Environment-Aware%20Predictive%20Sampling%20for%20Base%20Station%20Selection%20in%20Non-Stationary%20A2G%20Channels",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/craen-p-topics-craen-interactive",
+        "代码/数据状态": "https://github.com/search?q=%22Environment-Aware+Predictive+Sampling+for+Base+Station+Selection+in+Non-Stationary+A2G+Channels%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-19/",
+      "report_section": "## 9. Environment-Aware Predictive Sampling for Base Station Selection in Non-Stationary A2G Channels\n\nJiebin Xie, Rui Zhang, Suzhi Bi, Zhi Quan，IEEE GLOBECOM 2026 主会，2026-12-08，地图残差与在线选站\n\n切换基站时如何区分慢变地图偏差和快衰落？EA-PS 以位置查大尺度图，对阴影残差做高斯过程更新，用卡尔曼滤波跟踪 AR(1) 小尺度状态。选择后取得奖励与所选链路的大尺度估计。\n\n图 2 的 5000 时隙仿真中，累计奖励较 AG 约高 23%，较仅用地图约高 24%。表 I 给出 9 个基站的选择频率。\n\n**适用条件** 使用额外大尺度估计，未单独扰动 AR(1) 参数。累计奖励同时受探索与估计影响，无法归因给地图刷新一项。\n\n**迁移对照** 需改造。区别于直接换整张图，固定相同历史观测与选站日志，只更新慢变残差。先按覆盖度报告留出链路误差，再单列闭环选站遗憾。\n\n**发表核验** 已接受待刊。会议论文集 2026007184.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/craen-p-topics-craen-interactive#:~:text=Environment-Aware%20Predictive%20Sampling%20for%20Base%20Station%20Selection%20in%20Non-Stationary%20A2G%20Channels)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Environment-Aware+Predictive+Sampling+for+Base+Station+Selection+in+Non-Stationary+A2G+Channels%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-19/#paper-d800434ce443303c",
+      "paper_url": "/papers/items/d800434ce443303c/",
+      "paper_report_url": "/papers/items/d800434ce443303c/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/craen-p-topics-craen-interactive#:~:text=Environment-Aware%20Predictive%20Sampling%20for%20Base%20Station%20Selection%20in%20Non-Stationary%20A2G%20Channels",
+        "https://globecom2026.ieee-globecom.org/events/craen-p-topics-craen-interactive",
+        "https://github.com/search?q=%22Environment-Aware+Predictive+Sampling+for+Base+Station+Selection+in+Non-Stationary+A2G+Channels%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/craen-p-topics-craen-interactive#:~:text=Environment-Aware%20Predictive%20Sampling%20for%20Base%20Station%20Selection%20in%20Non-Stationary%20A2G%20Channels"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/d800434ce443303c/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "7f330cc19573d76c",
+      "date": "2026-12-19",
+      "title": "Joint Delay and CFO Estimation for TDD Reciprocity Calibration: Theory and OpenAirInterface Implementation",
+      "sheet": "每日论文推荐",
+      "row": 839,
+      "fields": {
+        "日期": "2026-12-19",
+        "标题": "Joint Delay and CFO Estimation for TDD Reciprocity Calibration: Theory and OpenAirInterface Implementation",
+        "内容": "Fariba Armandoust, Jochen Fink, Utku Uçak, Matthias Mehlhose, Daniel Schäufele, Renato L. G. Cavalcante, Sławomir Stańczak。相位漂移是传播变化还是收发硬件不同步？作者结合上行估计和终端反馈的下行 CSI-RS 估计，联合估计时延、载波频偏和校准参数，并在 OpenAirInterface 平台验证。 第 6 页双射频单元实测中，校准后的接收 SNR 中位数比未校准高约 3 dB。两路功率近似相等时，这与相干合并增益相符。",
+        "契合方向": "分布式互易校准",
+        "推荐理由": "物理基线。与只做幅度归一相比，在历史段估计公共相位漂移并冻结外推，保持未来标签原始相位。单独报告有无反馈，禁止用未来真值回旋。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026-12-08。已接受待刊。会议论文集 2026008481.pdf。议程确认录用，尚未核实 Xplore 出版。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems#:~:text=Joint%20Delay%20and%20CFO%20Estimation%20for%20TDD%20Reciprocity%20Calibration%3A%20Theory%20and%20OpenAirInterface%20Implementation\n主办方议程。原文见会议论文集 2026008481.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems",
+        "筛选备注": "需要下行测量反馈及配套硬件。该增益属于相干传输，不能折算为预测 NMSE 改善。公开平台本身不能证明该算法代码已发布。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Joint+Delay+and+CFO+Estimation+for+TDD+Reciprocity+Calibration%3A+Theory+and+OpenAirInterface+Implementation%22+in%3Areadme&type=repositories",
+        "反馈匹配": "分布式互易校准",
+        "反馈权重说明": "物理基线。与只做幅度归一相比，在历史段估计公共相位漂移并冻结外推，保持未来标签原始相位。单独报告有无反馈，禁止用未来真值回旋。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems#:~:text=Joint%20Delay%20and%20CFO%20Estimation%20for%20TDD%20Reciprocity%20Calibration%3A%20Theory%20and%20OpenAirInterface%20Implementation",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems",
+        "代码/数据状态": "https://github.com/search?q=%22Joint+Delay+and+CFO+Estimation+for+TDD+Reciprocity+Calibration%3A+Theory+and+OpenAirInterface+Implementation%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-19/",
+      "report_section": "## 8. Joint Delay and CFO Estimation for TDD Reciprocity Calibration: Theory and OpenAirInterface Implementation\n\nFariba Armandoust, Jochen Fink, Utku Uçak, Matthias Mehlhose, Daniel Schäufele, Renato L. G. Cavalcante, Sławomir Stańczak，IEEE GLOBECOM 2026 主会，2026-12-08，分布式互易校准\n\n相位漂移是传播变化还是收发硬件不同步？作者结合上行估计和终端反馈的下行 CSI-RS 估计，联合估计时延、载波频偏和校准参数，并在 OpenAirInterface 平台验证。\n\n第 6 页双射频单元实测中，校准后的接收 SNR 中位数比未校准高约 3 dB。两路功率近似相等时，这与相干合并增益相符。\n\n**适用条件** 需要下行测量反馈及配套硬件。该增益属于相干传输，不能折算为预测 NMSE 改善。公开平台本身不能证明该算法代码已发布。\n\n**迁移对照** 物理基线。与只做幅度归一相比，在历史段估计公共相位漂移并冻结外推，保持未来标签原始相位。单独报告有无反馈，禁止用未来真值回旋。\n\n**发表核验** 已接受待刊。会议论文集 2026008481.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems#:~:text=Joint%20Delay%20and%20CFO%20Estimation%20for%20TDD%20Reciprocity%20Calibration%3A%20Theory%20and%20OpenAirInterface%20Implementation)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Joint+Delay+and+CFO+Estimation+for+TDD+Reciprocity+Calibration%3A+Theory+and+OpenAirInterface+Implementation%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-19/#paper-7f330cc19573d76c",
+      "paper_url": "/papers/items/7f330cc19573d76c/",
+      "paper_report_url": "/papers/items/7f330cc19573d76c/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems#:~:text=Joint%20Delay%20and%20CFO%20Estimation%20for%20TDD%20Reciprocity%20Calibration%3A%20Theory%20and%20OpenAirInterface%20Implementation",
+        "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems",
+        "https://github.com/search?q=%22Joint+Delay+and+CFO+Estimation+for+TDD+Reciprocity+Calibration%3A+Theory+and+OpenAirInterface+Implementation%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems#:~:text=Joint%20Delay%20and%20CFO%20Estimation%20for%20TDD%20Reciprocity%20Calibration%3A%20Theory%20and%20OpenAirInterface%20Implementation"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/7f330cc19573d76c/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "6ec725c4cc599834",
+      "date": "2026-12-19",
+      "title": "Toward Generalized LEO Channel Prediction: A Rapid Adaptation Time-Frequency Mamba Framework",
+      "sheet": "每日论文推荐",
+      "row": 838,
+      "fields": {
+        "日期": "2026-12-19",
+        "标题": "Toward Generalized LEO Channel Prediction: A Rapid Adaptation Time-Frequency Mamba Framework",
+        "内容": "Yunxin Geng, Yun Zhao, Weiwei Jiang, Shengfeng Wang, Haotian Liu, Zhiqing Wei。环境切换后少量带标签样本能否缩短适配？Evo-TFMamba 用 16 个含噪历史 CSI 时隙和距离、多普勒、雨衰及方向特征调节时频双路融合，预测未来 4 个复 CSI 时隙，再作元学习适配。 表 I 时隙间隔 0.5 ms，按连续采样从最后历史时隙算为 0.5–2 ms。图 6a 在 20 个支持样本、5 步适配时报告接近全量重训的结果。",
+        "契合方向": "低轨卫星复信道预测",
+        "推荐理由": "需改造。与同步估计分开，在相同含噪历史导频上固定估计器和相位参考，逐项加入可得环境量。按末导频时距报告 NMSE 与预编码速率，分列带标签适配。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026-12-10。已接受待刊。会议论文集 2026006842.pdf。议程确认录用，尚未核实 Xplore 出版。议程采用 An Rapid Adaption，标题依会议 PDF 与作者版。arXiv 2611.04224。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2611.04224",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ssc-p3-topics-ssc-interactive",
+        "筛选备注": "历史输入已是 CSI，未核实最后实际导频时刻或跨帧相位基准。目标域带标签适配不能算零样本。作者仓库 run_exp4_maml.py 第 155–177 行中全量重训与评估共用 target_dataset，不能据此确认独立测试增益。未核实图 6 使用的脚本版本。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/Xiao-Di/LEO-CSI-Prediction",
+        "代码/数据状态": "作者预告/部分代码。https://github.com/Xiao-Di/LEO-CSI-Prediction",
+        "反馈匹配": "低轨卫星复信道预测",
+        "反馈权重说明": "需改造。与同步估计分开，在相同含噪历史导频上固定估计器和相位参考，逐项加入可得环境量。按末导频时距报告 NMSE 与预编码速率，分列带标签适配。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2611.04224",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ssc-p3-topics-ssc-interactive",
+        "代码链接": "https://github.com/Xiao-Di/LEO-CSI-Prediction",
+        "代码/数据状态": "https://github.com/Xiao-Di/LEO-CSI-Prediction"
+      },
+      "report_url": "/papers/reports/2026-12-19/",
+      "report_section": "## 7. Toward Generalized LEO Channel Prediction: A Rapid Adaptation Time-Frequency Mamba Framework\n\nYunxin Geng, Yun Zhao, Weiwei Jiang, Shengfeng Wang, Haotian Liu, Zhiqing Wei，IEEE GLOBECOM 2026 主会，2026-12-10，低轨卫星复信道预测\n\n环境切换后少量带标签样本能否缩短适配？Evo-TFMamba 用 16 个含噪历史 CSI 时隙和距离、多普勒、雨衰及方向特征调节时频双路融合，预测未来 4 个复 CSI 时隙，再作元学习适配。\n\n表 I 时隙间隔 0.5 ms，按连续采样从最后历史时隙算为 0.5–2 ms。图 6a 在 20 个支持样本、5 步适配时报告接近全量重训的结果。\n\n**适用条件** 历史输入已是 CSI，未核实最后实际导频时刻或跨帧相位基准。目标域带标签适配不能算零样本。作者仓库 run_exp4_maml.py 第 155–177 行中全量重训与评估共用 target_dataset，不能据此确认独立测试增益。未核实图 6 使用的脚本版本。\n\n**迁移对照** 需改造。与同步估计分开，在相同含噪历史导频上固定估计器和相位参考，逐项加入可得环境量。按末导频时距报告 NMSE 与预编码速率，分列带标签适配。\n\n**发表核验** 已接受待刊。会议论文集 2026006842.pdf。议程确认录用，尚未核实 Xplore 出版。议程采用 An Rapid Adaption，标题依会议 PDF 与作者版。arXiv 2611.04224。[会议议程](https://globecom2026.ieee-globecom.org/events/ssc-p3-topics-ssc-interactive#:~:text=Toward%20Generalized%20LEO%20Channel%20Prediction%3A%20An%20Rapid%20Adaption%20Time-Frequency%20Mamba%20Framework)。[公开 PDF](https://arxiv.org/pdf/2611.04224)。\n\n**代码** 作者预告/部分代码。有数据生成、模型与适配脚本，独立评估流程待核对。[作者仓库](https://github.com/Xiao-Di/LEO-CSI-Prediction)。[精确题名检索](https://github.com/search?q=%22Toward+Generalized+LEO+Channel+Prediction%3A+A+Rapid+Adaptation+Time-Frequency+Mamba+Framework%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-19/#paper-6ec725c4cc599834",
+      "paper_url": "/papers/items/6ec725c4cc599834/",
+      "paper_report_url": "/papers/items/6ec725c4cc599834/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2611.04224",
+        "https://globecom2026.ieee-globecom.org/events/ssc-p3-topics-ssc-interactive",
+        "https://github.com/Xiao-Di/LEO-CSI-Prediction",
+        "https://globecom2026.ieee-globecom.org/events/ssc-p3-topics-ssc-interactive#:~:text=Toward%20Generalized%20LEO%20Channel%20Prediction%3A%20An%20Rapid%20Adaption%20Time-Frequency%20Mamba%20Framework",
+        "https://github.com/search?q=%22Toward+Generalized+LEO+Channel+Prediction%3A+A+Rapid+Adaptation+Time-Frequency+Mamba+Framework%22+in%3Areadme&type=repositories"
+      ],
+      "github": [
+        "https://github.com/Xiao-Di/LEO-CSI-Prediction"
+      ],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2611.04224"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/6ec725c4cc599834/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "a1359d09904e18aa",
+      "date": "2026-12-19",
+      "title": "Aging-Aware Confidence-Guided Port Reconstruction for Slow Fluid Antenna Multiple Access",
+      "sheet": "每日论文推荐",
+      "row": 837,
+      "fields": {
+        "日期": "2026-12-19",
+        "标题": "Aging-Aware Confidence-Guided Port Reconstruction for Slow Fluid Antenna Multiple Access",
+        "内容": "Zhiang Li, Xiaokai Song, Jie Tang, Yike Zheng, Wanmei Feng, Cui Yang。早测到的端口在切换完成时还可靠吗？ACPR 用分端口观测年龄、稀疏测量和历史效用先验重建决策时刻的效用与不确定度，再按均值减不确定度选择端口。 图 2–3 在相同信道、扫描顺序和预算下比较切换间隔与速度。两种 ACPR 变体都接近理想选择。图 5 中移除历史先验使中断概率上升。",
+        "契合方向": "顺序探测与端口选择",
+        "推荐理由": "可作时序基线。将同步掩码换成逐端口时间戳，以最后一次探测到实际激活的间隔定义时距，固定探测顺序后只去掉年龄输入。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 Workshop，2026-12-07。已接受待刊。会议论文集 2026009159.pdf。议程确认录用，尚未核实 Xplore 出版。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-11-8th-workshop-fluid-antenna-system-fas-6g-0#:~:text=Aging-Aware%20Confidence-Guided%20Port%20Reconstruction%20for%20Slow%20Fluid%20Antenna%20Multiple%20Access\n主办方议程。原文见会议论文集 2026009159.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-11-8th-workshop-fluid-antenna-system-fas-6g-0",
+        "筛选备注": "式 (12) 通过受控相关性合成历史先验。目标是端口效用，不能据此推断未来复信道相位可恢复。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Aging-Aware+Confidence-Guided+Port+Reconstruction+for+Slow+Fluid+Antenna+Multiple+Access%22+in%3Areadme&type=repositories",
+        "反馈匹配": "顺序探测与端口选择",
+        "反馈权重说明": "可作时序基线。将同步掩码换成逐端口时间戳，以最后一次探测到实际激活的间隔定义时距，固定探测顺序后只去掉年龄输入。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-11-8th-workshop-fluid-antenna-system-fas-6g-0#:~:text=Aging-Aware%20Confidence-Guided%20Port%20Reconstruction%20for%20Slow%20Fluid%20Antenna%20Multiple%20Access",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-11-8th-workshop-fluid-antenna-system-fas-6g-0",
+        "代码/数据状态": "https://github.com/search?q=%22Aging-Aware+Confidence-Guided+Port+Reconstruction+for+Slow+Fluid+Antenna+Multiple+Access%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-19/",
+      "report_section": "## 6. Aging-Aware Confidence-Guided Port Reconstruction for Slow Fluid Antenna Multiple Access\n\nZhiang Li, Xiaokai Song, Jie Tang, Yike Zheng, Wanmei Feng, Cui Yang，IEEE GLOBECOM 2026 Workshop，2026-12-07，顺序探测与端口选择\n\n早测到的端口在切换完成时还可靠吗？ACPR 用分端口观测年龄、稀疏测量和历史效用先验重建决策时刻的效用与不确定度，再按均值减不确定度选择端口。\n\n图 2–3 在相同信道、扫描顺序和预算下比较切换间隔与速度。两种 ACPR 变体都接近理想选择。图 5 中移除历史先验使中断概率上升。\n\n**适用条件** 式 (12) 通过受控相关性合成历史先验。目标是端口效用，不能据此推断未来复信道相位可恢复。\n\n**迁移对照** 可作时序基线。将同步掩码换成逐端口时间戳，以最后一次探测到实际激活的间隔定义时距，固定探测顺序后只去掉年龄输入。\n\n**发表核验** 已接受待刊。会议论文集 2026009159.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/ws-11-8th-workshop-fluid-antenna-system-fas-6g-0#:~:text=Aging-Aware%20Confidence-Guided%20Port%20Reconstruction%20for%20Slow%20Fluid%20Antenna%20Multiple%20Access)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Aging-Aware+Confidence-Guided+Port+Reconstruction+for+Slow+Fluid+Antenna+Multiple+Access%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-19/#paper-a1359d09904e18aa",
+      "paper_url": "/papers/items/a1359d09904e18aa/",
+      "paper_report_url": "/papers/items/a1359d09904e18aa/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/ws-11-8th-workshop-fluid-antenna-system-fas-6g-0#:~:text=Aging-Aware%20Confidence-Guided%20Port%20Reconstruction%20for%20Slow%20Fluid%20Antenna%20Multiple%20Access",
+        "https://globecom2026.ieee-globecom.org/events/ws-11-8th-workshop-fluid-antenna-system-fas-6g-0",
+        "https://github.com/search?q=%22Aging-Aware+Confidence-Guided+Port+Reconstruction+for+Slow+Fluid+Antenna+Multiple+Access%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/ws-11-8th-workshop-fluid-antenna-system-fas-6g-0#:~:text=Aging-Aware%20Confidence-Guided%20Port%20Reconstruction%20for%20Slow%20Fluid%20Antenna%20Multiple%20Access"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/a1359d09904e18aa/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "79958923d6ad02df",
+      "date": "2026-12-19",
+      "title": "Closed-Loop Joint Path Update and Data Detection for ISAC under Structured Sensing Uncertainty",
+      "sheet": "每日论文推荐",
+      "row": 836,
+      "fields": {
+        "日期": "2026-12-19",
+        "标题": "Closed-Loop Joint Path Update and Data Detection for ISAC under Structured Sensing Uncertainty",
+        "内容": "Yifan Ma, Min Jia, Shiyao Meng。感知先验有偏时，通信观测能否反过来修正路径？上行 OTFS 接收机用共享隐状态表示路径组，以结构化采样近似算子矩，交替更新路径与数据符号，并反馈松弛符号估计。 图 3–5 在 32×16 帧、7 条路径分 3 组的仿真中，先验协方差倍率从 0.25 到 4 时其 NMSE 退化小于 JPA-CE-SD。在 6–16 dB 扫描中 BER 低于所比较的实际接收机。",
+        "契合方向": "相关路径不确定性与联合检测",
+        "推荐理由": "需改造。不同于只替换先验均值，可在同一感知和数据输入下只删去路径组间接产生的相关项，同时观察有效信道 NMSE 与 BER。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026-12-08。已接受待刊。会议论文集 2026007181.pdf。议程确认录用，尚未核实 Xplore 出版。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Closed-Loop%20Joint%20Path%20Update%20and%20Data%20Detection%20for%20ISAC%20under%20Structured%20Sensing%20Uncertainty\n主办方议程。原文见会议论文集 2026007181.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive",
+        "筛选备注": "利用了数据符号反馈与感知先验，不能和只看历史导频的预测器直接排名。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Closed-Loop+Joint+Path+Update+and+Data+Detection+for+ISAC+under+Structured+Sensing+Uncertainty%22+in%3Areadme&type=repositories",
+        "反馈匹配": "相关路径不确定性与联合检测",
+        "反馈权重说明": "需改造。不同于只替换先验均值，可在同一感知和数据输入下只删去路径组间接产生的相关项，同时观察有效信道 NMSE 与 BER。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Closed-Loop%20Joint%20Path%20Update%20and%20Data%20Detection%20for%20ISAC%20under%20Structured%20Sensing%20Uncertainty",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive",
+        "代码/数据状态": "https://github.com/search?q=%22Closed-Loop+Joint+Path+Update+and+Data+Detection+for+ISAC+under+Structured+Sensing+Uncertainty%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-19/",
+      "report_section": "## 5. Closed-Loop Joint Path Update and Data Detection for ISAC under Structured Sensing Uncertainty\n\nYifan Ma, Min Jia, Shiyao Meng，IEEE GLOBECOM 2026 主会，2026-12-08，相关路径不确定性与联合检测\n\n感知先验有偏时，通信观测能否反过来修正路径？上行 OTFS 接收机用共享隐状态表示路径组，以结构化采样近似算子矩，交替更新路径与数据符号，并反馈松弛符号估计。\n\n图 3–5 在 32×16 帧、7 条路径分 3 组的仿真中，先验协方差倍率从 0.25 到 4 时其 NMSE 退化小于 JPA-CE-SD。在 6–16 dB 扫描中 BER 低于所比较的实际接收机。\n\n**适用条件** 利用了数据符号反馈与感知先验，不能和只看历史导频的预测器直接排名。\n\n**迁移对照** 需改造。不同于只替换先验均值，可在同一感知和数据输入下只删去路径组间接产生的相关项，同时观察有效信道 NMSE 与 BER。\n\n**发表核验** 已接受待刊。会议论文集 2026007181.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Closed-Loop%20Joint%20Path%20Update%20and%20Data%20Detection%20for%20ISAC%20under%20Structured%20Sensing%20Uncertainty)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Closed-Loop+Joint+Path+Update+and+Data+Detection+for+ISAC+under+Structured+Sensing+Uncertainty%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-19/#paper-79958923d6ad02df",
+      "paper_url": "/papers/items/79958923d6ad02df/",
+      "paper_report_url": "/papers/items/79958923d6ad02df/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Closed-Loop%20Joint%20Path%20Update%20and%20Data%20Detection%20for%20ISAC%20under%20Structured%20Sensing%20Uncertainty",
+        "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive",
+        "https://github.com/search?q=%22Closed-Loop+Joint+Path+Update+and+Data+Detection+for+ISAC+under+Structured+Sensing+Uncertainty%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Closed-Loop%20Joint%20Path%20Update%20and%20Data%20Detection%20for%20ISAC%20under%20Structured%20Sensing%20Uncertainty"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/79958923d6ad02df/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "175dd1b879d5b8d3",
+      "date": "2026-12-19",
+      "title": "LOCUS-DT: Localization via Observation-Conditioned Uncertainty Scoring with Digital Twins",
+      "sheet": "每日论文推荐",
+      "row": 835,
+      "fields": {
+        "日期": "2026-12-19",
+        "标题": "LOCUS-DT: Localization via Observation-Conditioned Uncertainty Scoring with Digital Twins",
+        "内容": "Haozhe Lei, Roberto Bomfin, Marwa Chafii, Sundeep Rangan。反射产生多个可行位置时应保留多少假设？LOCUS-DT 比较单次观测与候选位置的射线追踪多径描述。窄带无同步实验每侧保留 6 条路径，以到达角和信噪比评分，舍弃时延。 表 I 在 696 个网格候选和 1000 个随机候选上分别报告调整后损失 −2.7224 和 −3.3798，均低于所列高斯与混合高斯基线。",
+        "契合方向": "数字孪生与多峰位置评分",
+        "推荐理由": "需改造。与只取几何最近点相比，固定候选库，分别保留单峰和多峰，再通过同一估计器恢复未测波束，检查定位分数是否与恢复误差一致。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026-12-09。已接受待刊。会议论文集 2026007274.pdf。议程确认录用，尚未核实 Xplore 出版。arXiv 2608.00406。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2608.00406",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/sac-isac-p2-topics-isac-interactive",
+        "筛选备注": "目标是仿真环境中的发射机位置分布。损失不是信道 NMSE，未证明在实测房间及更严重几何失配下有效。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22LOCUS-DT%3A+Localization+via+Observation-Conditioned+Uncertainty+Scoring+with+Digital+Twins%22+in%3Areadme&type=repositories",
+        "反馈匹配": "数字孪生与多峰位置评分",
+        "反馈权重说明": "需改造。与只取几何最近点相比，固定候选库，分别保留单峰和多峰，再通过同一估计器恢复未测波束，检查定位分数是否与恢复误差一致。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2608.00406",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/sac-isac-p2-topics-isac-interactive",
+        "代码/数据状态": "https://github.com/search?q=%22LOCUS-DT%3A+Localization+via+Observation-Conditioned+Uncertainty+Scoring+with+Digital+Twins%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-19/",
+      "report_section": "## 4. LOCUS-DT: Localization via Observation-Conditioned Uncertainty Scoring with Digital Twins\n\nHaozhe Lei, Roberto Bomfin, Marwa Chafii, Sundeep Rangan，IEEE GLOBECOM 2026 主会，2026-12-09，数字孪生与多峰位置评分\n\n反射产生多个可行位置时应保留多少假设？LOCUS-DT 比较单次观测与候选位置的射线追踪多径描述。窄带无同步实验每侧保留 6 条路径，以到达角和信噪比评分，舍弃时延。\n\n表 I 在 696 个网格候选和 1000 个随机候选上分别报告调整后损失 −2.7224 和 −3.3798，均低于所列高斯与混合高斯基线。\n\n**适用条件** 目标是仿真环境中的发射机位置分布。损失不是信道 NMSE，未证明在实测房间及更严重几何失配下有效。\n\n**迁移对照** 需改造。与只取几何最近点相比，固定候选库，分别保留单峰和多峰，再通过同一估计器恢复未测波束，检查定位分数是否与恢复误差一致。\n\n**发表核验** 已接受待刊。会议论文集 2026007274.pdf。议程确认录用，尚未核实 Xplore 出版。arXiv 2608.00406。[会议议程](https://globecom2026.ieee-globecom.org/events/sac-isac-p2-topics-isac-interactive#:~:text=LOCUS-DT%3A%20Localization%20via%20Observation-Conditioned%20Uncertainty%20Scoring%20with%20Digital%20Twins)。[公开 PDF](https://arxiv.org/pdf/2608.00406)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22LOCUS-DT%3A+Localization+via+Observation-Conditioned+Uncertainty+Scoring+with+Digital+Twins%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-19/#paper-175dd1b879d5b8d3",
+      "paper_url": "/papers/items/175dd1b879d5b8d3/",
+      "paper_report_url": "/papers/items/175dd1b879d5b8d3/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2608.00406",
+        "https://globecom2026.ieee-globecom.org/events/sac-isac-p2-topics-isac-interactive",
+        "https://github.com/search?q=%22LOCUS-DT%3A+Localization+via+Observation-Conditioned+Uncertainty+Scoring+with+Digital+Twins%22+in%3Areadme&type=repositories",
+        "https://globecom2026.ieee-globecom.org/events/sac-isac-p2-topics-isac-interactive#:~:text=LOCUS-DT%3A%20Localization%20via%20Observation-Conditioned%20Uncertainty%20Scoring%20with%20Digital%20Twins"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2608.00406"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/175dd1b879d5b8d3/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "053187d55400c9d8",
+      "date": "2026-12-19",
+      "title": "Combining ISAC Estimates with Uncertainty",
+      "sheet": "每日论文推荐",
+      "row": 834,
+      "fields": {
+        "日期": "2026-12-19",
+        "标题": "Combining ISAC Estimates with Uncertainty",
+        "内容": "Chenlin Hu, Peter J. Smith, Yau Hee Kho, Jiguang He。方差来自参考场景时，逆方差融合还可靠吗？通信侧以码本扫波得到角度，感知侧对回波用 MUSIC 测角。作者推导 BEST、EQUAL、OPTIMAL 各自占优的区域。 图 2–5 显示参考方差与实际方差的偏离能改变最优策略。图 7 进一步把选错规则的影响换算为波束增益损失。",
+        "契合方向": "方差失配与角度融合",
+        "推荐理由": "解析基线。与仅按单路留出损失排序相比，先在两个候选上测误差相关性，再对照等权、单选和逆方差加权的未测误差。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026-12-09。已接受待刊。会议论文集 2026007164.pdf。议程确认录用，尚未核实 Xplore 出版。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/sac-isac-p2-topics-isac-interactive#:~:text=Combining%20ISAC%20Estimates%20with%20Uncertainty\n主办方议程。原文见会议论文集 2026007164.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/sac-isac-p2-topics-isac-interactive",
+        "筛选备注": "推导假定两路估计独立。共用一组导频的位置候选通常有相关误差，直接套用分界线会漏掉交叉项。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Combining+ISAC+Estimates+with+Uncertainty%22+in%3Areadme&type=repositories",
+        "反馈匹配": "方差失配与角度融合",
+        "反馈权重说明": "解析基线。与仅按单路留出损失排序相比，先在两个候选上测误差相关性，再对照等权、单选和逆方差加权的未测误差。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/sac-isac-p2-topics-isac-interactive#:~:text=Combining%20ISAC%20Estimates%20with%20Uncertainty",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/sac-isac-p2-topics-isac-interactive",
+        "代码/数据状态": "https://github.com/search?q=%22Combining+ISAC+Estimates+with+Uncertainty%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-19/",
+      "report_section": "## 3. Combining ISAC Estimates with Uncertainty\n\nChenlin Hu, Peter J. Smith, Yau Hee Kho, Jiguang He，IEEE GLOBECOM 2026 主会，2026-12-09，方差失配与角度融合\n\n方差来自参考场景时，逆方差融合还可靠吗？通信侧以码本扫波得到角度，感知侧对回波用 MUSIC 测角。作者推导 BEST、EQUAL、OPTIMAL 各自占优的区域。\n\n图 2–5 显示参考方差与实际方差的偏离能改变最优策略。图 7 进一步把选错规则的影响换算为波束增益损失。\n\n**适用条件** 推导假定两路估计独立。共用一组导频的位置候选通常有相关误差，直接套用分界线会漏掉交叉项。\n\n**迁移对照** 解析基线。与仅按单路留出损失排序相比，先在两个候选上测误差相关性，再对照等权、单选和逆方差加权的未测误差。\n\n**发表核验** 已接受待刊。会议论文集 2026007164.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/sac-isac-p2-topics-isac-interactive#:~:text=Combining%20ISAC%20Estimates%20with%20Uncertainty)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Combining+ISAC+Estimates+with+Uncertainty%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-19/#paper-053187d55400c9d8",
+      "paper_url": "/papers/items/053187d55400c9d8/",
+      "paper_report_url": "/papers/items/053187d55400c9d8/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/sac-isac-p2-topics-isac-interactive#:~:text=Combining%20ISAC%20Estimates%20with%20Uncertainty",
+        "https://globecom2026.ieee-globecom.org/events/sac-isac-p2-topics-isac-interactive",
+        "https://github.com/search?q=%22Combining+ISAC+Estimates+with+Uncertainty%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/sac-isac-p2-topics-isac-interactive#:~:text=Combining%20ISAC%20Estimates%20with%20Uncertainty"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/053187d55400c9d8/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "ab47b06ce16d3306",
+      "date": "2026-12-19",
+      "title": "Aligning Validation with Deployment in Spatial Prediction: Target-Weighted Cross-Validation",
+      "sheet": "每日论文推荐",
+      "row": 833,
+      "fields": {
+        "日期": "2026-12-19",
+        "标题": "Aligning Validation with Deployment in Spatial Prediction: Target-Weighted Cross-Validation",
+        "内容": "Alexander Brenning, Thomas Suesse。测点集中在困难区域时，留出误差代表哪一片区域？TWCV 用协变量和预测距离描述任务，通过校准权重使验证任务的描述量分布接近目标区域，并与重要性加权和空间重采样比较。 第 5 节的德国 NO₂ 制图案例中，常规验证高估全域误差。第 12 页报告带缓冲区的 TWCV 有效样本量只有 63，少数站点主导不确定度估计。",
+        "契合方向": "空间验证与部署风险",
+        "推荐理由": "可复现原例后改造。区别于只调留出折数，先比较留出波束与实际未测波束到最近可用导频的距离分布，再决定哪些误差可以外推。只用部署时已知描述量。",
+        "顶刊顶会/机构依据": "arXiv，2026-05-21。在投。arXiv 2603.29981v3。https://egusphere.copernicus.org/preprints/2026/egusphere-2026-2667/",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2603.29981",
+        "检索来源": "https://arxiv.org/abs/2603.29981",
+        "筛选备注": "目标任务缺少对应验证样本时，校准无法凭空补足覆盖。这里的 63 衡量验证样本权重，不能解释为独立候选个数。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/alexanderbrenning/TWCVpaper",
+        "代码/数据状态": "完整开源实现。https://github.com/alexanderbrenning/TWCVpaper",
+        "反馈匹配": "空间验证与部署风险",
+        "反馈权重说明": "可复现原例后改造。区别于只调留出折数，先比较留出波束与实际未测波束到最近可用导频的距离分布，再决定哪些误差可以外推。只用部署时已知描述量。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2603.29981",
+        "检索来源": "https://arxiv.org/abs/2603.29981",
+        "代码链接": "https://github.com/alexanderbrenning/TWCVpaper",
+        "代码/数据状态": "https://github.com/alexanderbrenning/TWCVpaper"
+      },
+      "report_url": "/papers/reports/2026-12-19/",
+      "report_section": "## 2. Aligning Validation with Deployment in Spatial Prediction: Target-Weighted Cross-Validation\n\nAlexander Brenning, Thomas Suesse，arXiv，2026-05-21，空间验证与部署风险\n\n测点集中在困难区域时，留出误差代表哪一片区域？TWCV 用协变量和预测距离描述任务，通过校准权重使验证任务的描述量分布接近目标区域，并与重要性加权和空间重采样比较。\n\n第 5 节的德国 NO₂ 制图案例中，常规验证高估全域误差。第 12 页报告带缓冲区的 TWCV 有效样本量只有 63，少数站点主导不确定度估计。\n\n**适用条件** 目标任务缺少对应验证样本时，校准无法凭空补足覆盖。这里的 63 衡量验证样本权重，不能解释为独立候选个数。\n\n**迁移对照** 可复现原例后改造。区别于只调留出折数，先比较留出波束与实际未测波束到最近可用导频的距离分布，再决定哪些误差可以外推。只用部署时已知描述量。\n\n**发表核验** 在投。arXiv 2603.29981v3。[arXiv 记录](https://arxiv.org/abs/2603.29981)。[公开 PDF](https://arxiv.org/pdf/2603.29981)。[GMD 公开评审记录](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-2667/)。\n\n**代码** 完整开源实现。含 GPL-3.0 授权的 R 实现、仿真和 NO₂ 输入。[作者仓库](https://github.com/alexanderbrenning/TWCVpaper)。[精确题名检索](https://github.com/search?q=%22Aligning+Validation+with+Deployment+in+Spatial+Prediction%3A+Target-Weighted+Cross-Validation%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-19/#paper-ab47b06ce16d3306",
+      "paper_url": "/papers/items/ab47b06ce16d3306/",
+      "paper_report_url": "/papers/items/ab47b06ce16d3306/#paper-report",
+      "translations": [],
+      "links": [
+        "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-2667/",
+        "https://arxiv.org/pdf/2603.29981",
+        "https://arxiv.org/abs/2603.29981",
+        "https://github.com/alexanderbrenning/TWCVpaper",
+        "https://github.com/search?q=%22Aligning+Validation+with+Deployment+in+Spatial+Prediction%3A+Target-Weighted+Cross-Validation%22+in%3Areadme&type=repositories"
+      ],
+      "github": [
+        "https://github.com/alexanderbrenning/TWCVpaper"
+      ],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2603.29981"
+      ],
+      "hosted_pdfs": [],
+      "status": "在投",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/ab47b06ce16d3306/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "fd652dff491f6f85",
+      "date": "2026-12-19",
+      "title": "A theoretical comparison of weight constraints in forecast combination and model averaging",
+      "sheet": "每日论文推荐",
+      "row": 832,
+      "fields": {
+        "日期": "2026-12-19",
+        "标题": "A theoretical comparison of weight constraints in forecast combination and model averaging",
+        "内容": "Jiahui Zou, Andrey Vasnev, Wendun Wang, Xinyu Zhang。组合器在训练集上拟合得越好，测试误差就越小吗？作者从历史预测矩阵和实值目标出发，在同一准则下改变可行域，比较无约束、和为一、区间约束及单纯形等方案。 第 6 节表 4 中，较宽松约束在多数设置下有较小测试均方预测误差。但在 Case 3–4 的 Set 3–4，单纯形约束优于无约束及只限制和为一。表 5 还显示非负约束可能产生大量零权重。",
+        "契合方向": "预测组合与权重约束",
+        "推荐理由": "理论参考。延续跨束补全问题，固定同一组位置候选与排序，单独改变权重向等权收缩的幅度。用未测误差和候选间误差内积检查平均收益。",
+        "顶刊顶会/机构依据": "arXiv，2025-10-30。预印本/状态未确认。arXiv 2510.26456v1。",
+        "发表年份": "2025",
+        "论文下载链接": "https://arxiv.org/pdf/2510.26456",
+        "检索来源": "https://arxiv.org/abs/2510.26456",
+        "筛选备注": "实值回归中的约束比较不能推出复信道的最优权重。非负且归一也可能只留下一个候选。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22A+theoretical+comparison+of+weight+constraints+in+forecast+combination+and+model+averaging%22+in%3Areadme&type=repositories",
+        "反馈匹配": "预测组合与权重约束",
+        "反馈权重说明": "理论参考。延续跨束补全问题，固定同一组位置候选与排序，单独改变权重向等权收缩的幅度。用未测误差和候选间误差内积检查平均收益。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2510.26456",
+        "检索来源": "https://arxiv.org/abs/2510.26456",
+        "代码/数据状态": "https://github.com/search?q=%22A+theoretical+comparison+of+weight+constraints+in+forecast+combination+and+model+averaging%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-19/",
+      "report_section": "## 1. A theoretical comparison of weight constraints in forecast combination and model averaging\n\nJiahui Zou, Andrey Vasnev, Wendun Wang, Xinyu Zhang，arXiv，2025-10-30，预测组合与权重约束\n\n组合器在训练集上拟合得越好，测试误差就越小吗？作者从历史预测矩阵和实值目标出发，在同一准则下改变可行域，比较无约束、和为一、区间约束及单纯形等方案。\n\n第 6 节表 4 中，较宽松约束在多数设置下有较小测试均方预测误差。但在 Case 3–4 的 Set 3–4，单纯形约束优于无约束及只限制和为一。表 5 还显示非负约束可能产生大量零权重。\n\n**适用条件** 实值回归中的约束比较不能推出复信道的最优权重。非负且归一也可能只留下一个候选。\n\n**迁移对照** 理论参考。延续跨束补全问题，固定同一组位置候选与排序，单独改变权重向等权收缩的幅度。用未测误差和候选间误差内积检查平均收益。\n\n**发表核验** 预印本/状态未确认。arXiv 2510.26456v1。[arXiv 记录](https://arxiv.org/abs/2510.26456)。[公开 PDF](https://arxiv.org/pdf/2510.26456)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22A+theoretical+comparison+of+weight+constraints+in+forecast+combination+and+model+averaging%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-19/#paper-fd652dff491f6f85",
+      "paper_url": "/papers/items/fd652dff491f6f85/",
+      "paper_report_url": "/papers/items/fd652dff491f6f85/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2510.26456",
+        "https://arxiv.org/abs/2510.26456",
+        "https://github.com/search?q=%22A+theoretical+comparison+of+weight+constraints+in+forecast+combination+and+model+averaging%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2510.26456"
+      ],
+      "hosted_pdfs": [],
+      "status": "预印本/状态未确认",
+      "translation_status": "running",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/fd652dff491f6f85/#paper-translation",
+      "full_translation_label": "全文翻译（进行中）"
+    },
     {
       "id": "35fa64372d0abc9b",
       "date": "2026-12-18",
@@ -55990,6 +56526,17 @@
   ],
   "reports": [
     {
+      "date": "2026-12-19",
+      "url": "/papers/reports/2026-12-19/",
+      "source_file": "2026-12-19_每日前沿论文推荐.md",
+      "slug": "2026-12-19",
+      "covered_dates": [
+        "2026-12-19"
+      ],
+      "title": "2026 年 12 月 19 日每日前沿论文推荐",
+      "download": "/assets/papers/reports/2026-12-19.md"
+    },
+    {
       "date": "2026-12-18",
       "url": "/papers/reports/2026-12-18/",
       "source_file": "2026-12-18_每日前沿论文推荐.md",
@@ -68469,9 +69016,9 @@
   "pdf_mode": "links_only",
   "workbook_table": {
     "url": "/papers/table/",
-    "source_sha256": "a78d139a0c6b5c0e89b42efb4c540266ad9b3fe837568d7d56535246c9bc221f",
+    "source_sha256": "9a4129dc8f9b997198323cd18ade080c164574c69434682df63663da278fa96b",
     "sheet": "每日论文推荐",
-    "row_count": 830,
+    "row_count": 840,
     "headers": [
       "日期",
       "标题",
