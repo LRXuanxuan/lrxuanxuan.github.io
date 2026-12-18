@@ -725,7 +725,13 @@
       "report_entry_url": "/papers/reports/2026-12-18/#paper-35fa64372d0abc9b",
       "paper_url": "/papers/items/35fa64372d0abc9b/",
       "paper_report_url": "/papers/items/35fa64372d0abc9b/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-18-678a792cfe642d8acd426f70/#paper-35fa64372d0abc9b",
+          "scope": "全文中文译文",
+          "title": "OccBeam: Predictive V2V Beam Tracking Based on 3D Occupancy World Model"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/mlcn-6-smart-beamforming#:~:text=OccBeam%3A%20Predictive%20V2V%20Beam%20Tracking%20Based%20on%203D%20Occupancy%20World%20Model",
         "https://globecom2026.ieee-globecom.org/events/mlcn-6-smart-beamforming",
@@ -737,10 +743,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/35fa64372d0abc9b/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-18-678a792cfe642d8acd426f70/#paper-35fa64372d0abc9b",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "52c03d1a34ec3d7e",
@@ -777,7 +783,13 @@
       "report_entry_url": "/papers/reports/2026-12-18/#paper-52c03d1a34ec3d7e",
       "paper_url": "/papers/items/52c03d1a34ec3d7e/",
       "paper_report_url": "/papers/items/52c03d1a34ec3d7e/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-18-50a77f0b9059e285f4a3f81d/#paper-52c03d1a34ec3d7e",
+          "scope": "全文中文译文",
+          "title": "Robust and Lightweight Beam Tracking for Cell-Free Massive MIMO Systems"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive#:~:text=Robust%20and%20Lightweight%20Beam%20Tracking%20for%20Cell-Free%20Massive%20MIMO%20Systems",
         "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive",
@@ -789,10 +801,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/52c03d1a34ec3d7e/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-18-50a77f0b9059e285f4a3f81d/#paper-52c03d1a34ec3d7e",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "2ca022e1c42a7e07",
@@ -829,7 +841,13 @@
       "report_entry_url": "/papers/reports/2026-12-18/#paper-2ca022e1c42a7e07",
       "paper_url": "/papers/items/2ca022e1c42a7e07/",
       "paper_report_url": "/papers/items/2ca022e1c42a7e07/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-18-27470f79aefbf9e52eb31ea0/#paper-2ca022e1c42a7e07",
+          "scope": "全文中文译文",
+          "title": "A Large-Small Model Collaboration Framework for Temporally Predicting Fine-Grained Radio Maps"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive#:~:text=A%20Large-Small%20Model%20Collaboration%20Framework%20for%20Temporally%20Predicting%20Fine-Grained%20Radio%20Maps",
         "https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive",
@@ -841,10 +859,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/2ca022e1c42a7e07/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-18-27470f79aefbf9e52eb31ea0/#paper-2ca022e1c42a7e07",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "0c884cc94940ae2a",
@@ -881,7 +899,13 @@
       "report_entry_url": "/papers/reports/2026-12-18/#paper-0c884cc94940ae2a",
       "paper_url": "/papers/items/0c884cc94940ae2a/",
       "paper_report_url": "/papers/items/0c884cc94940ae2a/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-18-26aaf197d7739ebf503fac55/#paper-0c884cc94940ae2a",
+          "scope": "全文中文译文",
+          "title": "Deep Learning-Based Generative CSI Feedback: Predict, Encode, and Feedback"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/mwn-8-channel-estimation-and-wireless-sensing#:~:text=Deep%20Learning-Based%20Generative%20CSI%20Feedback%3A%20Predict%2C%20Encode%2C%20and%20Feedback",
         "https://globecom2026.ieee-globecom.org/events/mwn-8-channel-estimation-and-wireless-sensing",
@@ -893,10 +917,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/0c884cc94940ae2a/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-18-26aaf197d7739ebf503fac55/#paper-0c884cc94940ae2a",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "fb760be9ddbe5172",
@@ -933,7 +957,13 @@
       "report_entry_url": "/papers/reports/2026-12-18/#paper-fb760be9ddbe5172",
       "paper_url": "/papers/items/fb760be9ddbe5172/",
       "paper_report_url": "/papers/items/fb760be9ddbe5172/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-18-ee14c1420550a43d0e0b60b4/#paper-fb760be9ddbe5172",
+          "scope": "全文中文译文",
+          "title": "Channel Prediction Method Based on SAJPE-Former"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-20-workshop-energy-self-sustainable-internet-everything-6g-0#:~:text=Channel%20Prediction%20Method%20Based%20on%20SAJPE-Former",
         "https://globecom2026.ieee-globecom.org/events/ws-20-workshop-energy-self-sustainable-internet-everything-6g-0",
@@ -945,10 +975,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/fb760be9ddbe5172/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-18-ee14c1420550a43d0e0b60b4/#paper-fb760be9ddbe5172",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "f2ca7699e41bb288",
@@ -985,7 +1015,13 @@
       "report_entry_url": "/papers/reports/2026-12-18/#paper-f2ca7699e41bb288",
       "paper_url": "/papers/items/f2ca7699e41bb288/",
       "paper_report_url": "/papers/items/f2ca7699e41bb288/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-18-07b237d47806d947901a63f7/#paper-f2ca7699e41bb288",
+          "scope": "全文中文译文",
+          "title": "Scalable Wireless Foundation Models via Mixture of Experts for Channel Prediction"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-07-ai-flow-towards-ubiquitous-intelligence-era-large-foundation-models#:~:text=Scalable%20Wireless%20Foundation%20Models%20via%20Mixture%20of%20Experts%20for%20Channel%20Prediction",
         "https://globecom2026.ieee-globecom.org/events/ws-07-ai-flow-towards-ubiquitous-intelligence-era-large-foundation-models",
@@ -997,10 +1033,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/f2ca7699e41bb288/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-18-07b237d47806d947901a63f7/#paper-f2ca7699e41bb288",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "b763a9b657d3f794",
@@ -1037,7 +1073,13 @@
       "report_entry_url": "/papers/reports/2026-12-18/#paper-b763a9b657d3f794",
       "paper_url": "/papers/items/b763a9b657d3f794/",
       "paper_report_url": "/papers/items/b763a9b657d3f794/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-18-d540cbd8d90b3c7b1222692e/#paper-b763a9b657d3f794",
+          "scope": "全文中文译文",
+          "title": "MPC-Based Channel Charting for 3DGS Channel Prediction"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-15-5th-workshop-propagation-channel-models-and-evaluation-methodologies-6g-0#:~:text=MPC-Based%20Channel%20Charting%20for%203DGS%20Channel%20Prediction",
         "https://globecom2026.ieee-globecom.org/events/ws-15-5th-workshop-propagation-channel-models-and-evaluation-methodologies-6g-0",
@@ -1049,10 +1091,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/b763a9b657d3f794/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-18-d540cbd8d90b3c7b1222692e/#paper-b763a9b657d3f794",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "12930de227106de7",
@@ -1089,7 +1131,13 @@
       "report_entry_url": "/papers/reports/2026-12-18/#paper-12930de227106de7",
       "paper_url": "/papers/items/12930de227106de7/",
       "paper_report_url": "/papers/items/12930de227106de7/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-18-7e2f03775a84c1a93be53741/#paper-12930de227106de7",
+          "scope": "全文中文译文",
+          "title": "Manifold-Retraction-Aided Off-Grid Sparse Bayesian Learning for Fractional-Doppler AFDM Channel Estimation"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/spc-2-afdm-and-delay-doppler-communication#:~:text=Manifold-Retraction-Aided%20Off-Grid%20Sparse%20Bayesian%20Learning%20for%20Fractional-Doppler%20AFDM%20Channel%20Estimation",
         "https://globecom2026.ieee-globecom.org/events/spc-2-afdm-and-delay-doppler-communication",
@@ -1101,10 +1149,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/12930de227106de7/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-18-7e2f03775a84c1a93be53741/#paper-12930de227106de7",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "5b5aa1b342c7326f",
@@ -1141,7 +1189,13 @@
       "report_entry_url": "/papers/reports/2026-12-18/#paper-5b5aa1b342c7326f",
       "paper_url": "/papers/items/5b5aa1b342c7326f/",
       "paper_report_url": "/papers/items/5b5aa1b342c7326f/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-18-9a51e6daf4d80360a9e6921a/#paper-5b5aa1b342c7326f",
+          "scope": "全文中文译文",
+          "title": "One Model for All SNRs: Universal Neural Channel Estimation in 5G RAN"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive#:~:text=One%20Model%20for%20All%20SNRs%3A%20Universal%20Neural%20Channel%20Estimation%20in%205G%20RAN",
         "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive",
@@ -1153,10 +1207,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/5b5aa1b342c7326f/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-18-9a51e6daf4d80360a9e6921a/#paper-5b5aa1b342c7326f",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "a6639102b2eb2f37",
@@ -1193,7 +1247,13 @@
       "report_entry_url": "/papers/reports/2026-12-18/#paper-a6639102b2eb2f37",
       "paper_url": "/papers/items/a6639102b2eb2f37/",
       "paper_report_url": "/papers/items/a6639102b2eb2f37/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-18-ae0d40f03fc4e5045dec13ea/#paper-a6639102b2eb2f37",
+          "scope": "全文中文译文",
+          "title": "FLARE: Fixed-Local Adaptive Reconstruction Estimator for Interference-Limited Beamspace MIMO Channel Estimation"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems#:~:text=FLARE%3A%20Fixed-Local%20Adaptive%20Reconstruction%20Estimator%20for%20Interference-Limited%20Beamspace%20MIMO%20Channel%20Estimation",
         "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems",
@@ -1205,10 +1265,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "running",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/a6639102b2eb2f37/#paper-translation",
-      "full_translation_label": "全文翻译（进行中）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-18-ae0d40f03fc4e5045dec13ea/#paper-a6639102b2eb2f37",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "39e3b1f43533cc2b",
@@ -57641,6 +57701,116 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-18",
+      "url": "/papers/translations/2026-12-18-ee14c1420550a43d0e0b60b4/",
+      "slug": "2026-12-18-ee14c1420550a43d0e0b60b4",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Channel Prediction Method Based on SAJPE-Former",
+      "paper_id": "gc26-2026009376",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-18-ee14c1420550a43d0e0b60b4.md"
+    },
+    {
+      "date": "2026-12-18",
+      "url": "/papers/translations/2026-12-18-d540cbd8d90b3c7b1222692e/",
+      "slug": "2026-12-18-d540cbd8d90b3c7b1222692e",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "MPC-Based Channel Charting for 3DGS Channel Prediction",
+      "paper_id": "gc26-2026009064",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-18-d540cbd8d90b3c7b1222692e.md"
+    },
+    {
+      "date": "2026-12-18",
+      "url": "/papers/translations/2026-12-18-ae0d40f03fc4e5045dec13ea/",
+      "slug": "2026-12-18-ae0d40f03fc4e5045dec13ea",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "FLARE: Fixed-Local Adaptive Reconstruction Estimator for Interference-Limited Beamspace MIMO Channel Estimation",
+      "paper_id": "gc26-2026007453",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-18-ae0d40f03fc4e5045dec13ea.md"
+    },
+    {
+      "date": "2026-12-18",
+      "url": "/papers/translations/2026-12-18-9a51e6daf4d80360a9e6921a/",
+      "slug": "2026-12-18-9a51e6daf4d80360a9e6921a",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "One Model for All SNRs: Universal Neural Channel Estimation in 5G RAN",
+      "paper_id": "gc26-2026007579",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-18-9a51e6daf4d80360a9e6921a.md"
+    },
+    {
+      "date": "2026-12-18",
+      "url": "/papers/translations/2026-12-18-7e2f03775a84c1a93be53741/",
+      "slug": "2026-12-18-7e2f03775a84c1a93be53741",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Manifold-Retraction-Aided Off-Grid Sparse Bayesian Learning for Fractional-Doppler AFDM Channel Estimation",
+      "paper_id": "gc26-2026007029",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-18-7e2f03775a84c1a93be53741.md"
+    },
+    {
+      "date": "2026-12-18",
+      "url": "/papers/translations/2026-12-18-678a792cfe642d8acd426f70/",
+      "slug": "2026-12-18-678a792cfe642d8acd426f70",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "OccBeam: Predictive V2V Beam Tracking Based on 3D Occupancy World Model",
+      "paper_id": "gc26-2026007271",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-18-678a792cfe642d8acd426f70.md"
+    },
+    {
+      "date": "2026-12-18",
+      "url": "/papers/translations/2026-12-18-50a77f0b9059e285f4a3f81d/",
+      "slug": "2026-12-18-50a77f0b9059e285f4a3f81d",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Robust and Lightweight Beam Tracking for Cell-Free Massive MIMO Systems",
+      "paper_id": "gc26-2026008270",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-18-50a77f0b9059e285f4a3f81d.md"
+    },
+    {
+      "date": "2026-12-18",
+      "url": "/papers/translations/2026-12-18-27470f79aefbf9e52eb31ea0/",
+      "slug": "2026-12-18-27470f79aefbf9e52eb31ea0",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "A Large-Small Model Collaboration Framework for Temporally Predicting Fine-Grained Radio Maps",
+      "paper_id": "gc26-2026006780",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-18-27470f79aefbf9e52eb31ea0.md"
+    },
+    {
+      "date": "2026-12-18",
+      "url": "/papers/translations/2026-12-18-26aaf197d7739ebf503fac55/",
+      "slug": "2026-12-18-26aaf197d7739ebf503fac55",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Deep Learning-Based Generative CSI Feedback: Predict, Encode, and Feedback",
+      "paper_id": "gc26-2026006641",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-18-26aaf197d7739ebf503fac55.md"
+    },
+    {
+      "date": "2026-12-18",
+      "url": "/papers/translations/2026-12-18-07b237d47806d947901a63f7/",
+      "slug": "2026-12-18-07b237d47806d947901a63f7",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Scalable Wireless Foundation Models via Mixture of Experts for Channel Prediction",
+      "paper_id": "gc26-2026008877",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-18-07b237d47806d947901a63f7.md"
+    },
     {
       "date": "2026-12-17",
       "url": "/papers/translations/2026-12-17-e170c2b803d0612d26e04d58/",
