@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "每日论文推荐.xlsx",
-  "source_sha256": "9a4129dc8f9b997198323cd18ade080c164574c69434682df63663da278fa96b",
+  "source_sha256": "e1423128d7fe342dec96d60c6549e124e038459719c19dcaee7c801939c529a9",
   "translation_progress": {
     "target": 315,
     "completed": 281,
@@ -23,7 +23,7 @@
   "sheets": [
     {
       "name": "每日论文推荐",
-      "count": 840,
+      "count": 850,
       "headers": [
         "日期",
         "标题",
@@ -45,8 +45,9 @@
       ]
     }
   ],
-  "total": 1016,
+  "total": 1026,
   "dates": [
+    "2026-12-20",
     "2026-12-19",
     "2026-12-18",
     "2026-12-17",
@@ -153,8 +154,537 @@
     "2026-07-12",
     "2026-07-11"
   ],
-  "latest_date": "2026-12-19",
+  "latest_date": "2026-12-20",
   "papers": [
+    {
+      "id": "445498988bd60c4a",
+      "date": "2026-12-20",
+      "title": "Diffusion-Enhanced Joint Channel Estimation and Data Detection for Asynchronous Cell-Free Massive MIMO Systems",
+      "sheet": "每日论文推荐",
+      "row": 851,
+      "fields": {
+        "日期": "2026-12-20",
+        "标题": "Diffusion-Enhanced Joint Channel Estimation and Data Detection for Asynchronous Cell-Free Massive MIMO Systems",
+        "内容": "Gangle Sun, Xiayang Chen, Yuqi Chen, Xinrui Li, Ruoguang Li, Wenjin Wang, Guangjie Han, Shi Jin。显式稀疏约束之外，学习先验能补多少？DUDE-JCD 用导频匹配滤波初始化信道、LMMSE 初始化数据，以接收残差梯度、时延角域稀疏近端更新和星座投影交替估计信道与符号，逐层融合共享得分网络。 第 IV 节采用 12 层展开。2,311 个噪声级只用于离线训练。图 3、4 在相同延迟、导频和数据资源下，完整方法的 NMSE 与 SER 最低，去掉扩散项的版本仍优于其他基线。",
+        "契合方向": "异步联合估计与扩散先验",
+        "推荐理由": "优先复现同一展开结构关闭得分项的消融。再独立设置仅导频任务，固定层数、测试帧与噪声，对比已测和未测误差、得分调用数及实测时延。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 Workshop，2026 年。会议日期 2026-12-07。已接受待刊。会议论文集 2026008903.pdf。议程确认录用，尚未核实 Xplore 出版。arXiv 2612.02994。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2612.02994",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-35-edge-intelligence-meets-ai-native-ran-theory-algorithm-and-implementation-0",
+        "筛选备注": "接收机迭代利用当前未知数据的软估计，属于联合检测。与只使用稀疏导频的估计器比较时要匹配可用信息和在线计算量。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Diffusion-Enhanced+Joint+Channel+Estimation+and+Data+Detection+for+Asynchronous+Cell-Free+Massive+MIMO+Systems%22+in%3Areadme&type=repositories",
+        "反馈匹配": "异步联合估计与扩散先验",
+        "反馈权重说明": "优先复现同一展开结构关闭得分项的消融。再独立设置仅导频任务，固定层数、测试帧与噪声，对比已测和未测误差、得分调用数及实测时延。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2612.02994",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-35-edge-intelligence-meets-ai-native-ran-theory-algorithm-and-implementation-0",
+        "代码/数据状态": "https://github.com/search?q=%22Diffusion-Enhanced+Joint+Channel+Estimation+and+Data+Detection+for+Asynchronous+Cell-Free+Massive+MIMO+Systems%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-20/",
+      "report_section": "## 10. Diffusion-Enhanced Joint Channel Estimation and Data Detection for Asynchronous Cell-Free Massive MIMO Systems\n\nGangle Sun, Xiayang Chen, Yuqi Chen, Xinrui Li, Ruoguang Li, Wenjin Wang, Guangjie Han, Shi Jin。IEEE GLOBECOM 2026 Workshop，2026 年。会议日期 2026-12-07。异步联合估计与扩散先验\n\n显式稀疏约束之外，学习先验能补多少？DUDE-JCD 用导频匹配滤波初始化信道、LMMSE 初始化数据，以接收残差梯度、时延角域稀疏近端更新和星座投影交替估计信道与符号，逐层融合共享得分网络。\n\n第 IV 节采用 12 层展开。2,311 个噪声级只用于离线训练。图 3、4 在相同延迟、导频和数据资源下，完整方法的 NMSE 与 SER 最低，去掉扩散项的版本仍优于其他基线。\n\n**适用条件** 接收机迭代利用当前未知数据的软估计，属于联合检测。与只使用稀疏导频的估计器比较时要匹配可用信息和在线计算量。\n\n**迁移对照** 优先复现同一展开结构关闭得分项的消融。再独立设置仅导频任务，固定层数、测试帧与噪声，对比已测和未测误差、得分调用数及实测时延。\n\n**发表核验** 已接受待刊。会议论文集 2026008903.pdf。议程确认录用，尚未核实 Xplore 出版。arXiv 2612.02994。[会议议程](https://globecom2026.ieee-globecom.org/events/ws-35-edge-intelligence-meets-ai-native-ran-theory-algorithm-and-implementation-0#:~:text=Diffusion-Enhanced%20Joint%20Channel%20Estimation%20and%20Data%20Detection%20for%20Asynchronous%20Cell-Free%20Massive%20MIMO%20Systems)。[公开 PDF](https://arxiv.org/pdf/2612.02994)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Diffusion-Enhanced+Joint+Channel+Estimation+and+Data+Detection+for+Asynchronous+Cell-Free+Massive+MIMO+Systems%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-20/#paper-445498988bd60c4a",
+      "paper_url": "/papers/items/445498988bd60c4a/",
+      "paper_report_url": "/papers/items/445498988bd60c4a/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2612.02994",
+        "https://globecom2026.ieee-globecom.org/events/ws-35-edge-intelligence-meets-ai-native-ran-theory-algorithm-and-implementation-0",
+        "https://github.com/search?q=%22Diffusion-Enhanced+Joint+Channel+Estimation+and+Data+Detection+for+Asynchronous+Cell-Free+Massive+MIMO+Systems%22+in%3Areadme&type=repositories",
+        "https://globecom2026.ieee-globecom.org/events/ws-35-edge-intelligence-meets-ai-native-ran-theory-algorithm-and-implementation-0#:~:text=Diffusion-Enhanced%20Joint%20Channel%20Estimation%20and%20Data%20Detection%20for%20Asynchronous%20Cell-Free%20Massive%20MIMO%20Systems"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2612.02994"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/445498988bd60c4a/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "93d3b3980e8144e3",
+      "date": "2026-12-20",
+      "title": "Joint Residual CFO and Delay-Doppler Estimation for AFDM-Based Bistatic ISAC",
+      "sheet": "每日论文推荐",
+      "row": 850,
+      "fields": {
+        "日期": "2026-12-20",
+        "标题": "Joint Residual CFO and Delay-Doppler Estimation for AFDM-Based Bistatic ISAC",
+        "内容": "Tengyun Li, Shaoyi Xu, Junhui Zhao。公共频偏和路径运动都产生相位斜率，怎样分开？作者用双基地 AFDM 导频及静止直达径锚定残余频偏，调整啁啾参数与保护区，再用反射径交替细化频偏、时延和多普勒。 图 3–6 中，多径迭代比一次直达径校准进一步改善物理多普勒估计。忽略频偏时有效信道 NMSE 最差，已知时延支撑的细网格 ML 仍有优势。",
+        "契合方向": "公共频偏与路径多普勒分离",
+        "推荐理由": "可作时序诊断。固定波形和相同历史窗口，比较仅直达径与多径细化。遮挡时另外报告可用率，检验错误的公共去旋转会否抹去真实运动。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 Workshop，2026 年。会议日期 2026-12-07。已接受待刊。会议论文集 2026009234.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond#:~:text=Joint%20Residual%20CFO%20and%20Delay-Doppler%20Estimation%20for%20AFDM-Based%20Bistatic%20ISAC\n主办方议程。原文见会议论文集 2026009234.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond",
+        "筛选备注": "需要稳定直达参考。已知时延的 ML 使用额外信息，波形和保护设计也随方案改变。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Joint+Residual+CFO+and+Delay-Doppler+Estimation+for+AFDM-Based+Bistatic+ISAC%22+in%3Areadme&type=repositories",
+        "反馈匹配": "公共频偏与路径多普勒分离",
+        "反馈权重说明": "可作时序诊断。固定波形和相同历史窗口，比较仅直达径与多径细化。遮挡时另外报告可用率，检验错误的公共去旋转会否抹去真实运动。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond#:~:text=Joint%20Residual%20CFO%20and%20Delay-Doppler%20Estimation%20for%20AFDM-Based%20Bistatic%20ISAC",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond",
+        "代码/数据状态": "https://github.com/search?q=%22Joint+Residual+CFO+and+Delay-Doppler+Estimation+for+AFDM-Based+Bistatic+ISAC%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-20/",
+      "report_section": "## 9. Joint Residual CFO and Delay-Doppler Estimation for AFDM-Based Bistatic ISAC\n\nTengyun Li, Shaoyi Xu, Junhui Zhao。IEEE GLOBECOM 2026 Workshop，2026 年。会议日期 2026-12-07。公共频偏与路径多普勒分离\n\n公共频偏和路径运动都产生相位斜率，怎样分开？作者用双基地 AFDM 导频及静止直达径锚定残余频偏，调整啁啾参数与保护区，再用反射径交替细化频偏、时延和多普勒。\n\n图 3–6 中，多径迭代比一次直达径校准进一步改善物理多普勒估计。忽略频偏时有效信道 NMSE 最差，已知时延支撑的细网格 ML 仍有优势。\n\n**适用条件** 需要稳定直达参考。已知时延的 ML 使用额外信息，波形和保护设计也随方案改变。\n\n**迁移对照** 可作时序诊断。固定波形和相同历史窗口，比较仅直达径与多径细化。遮挡时另外报告可用率，检验错误的公共去旋转会否抹去真实运动。\n\n**发表核验** 已接受待刊。会议论文集 2026009234.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond#:~:text=Joint%20Residual%20CFO%20and%20Delay-Doppler%20Estimation%20for%20AFDM-Based%20Bistatic%20ISAC)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Joint+Residual+CFO+and+Delay-Doppler+Estimation+for+AFDM-Based+Bistatic+ISAC%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-20/#paper-93d3b3980e8144e3",
+      "paper_url": "/papers/items/93d3b3980e8144e3/",
+      "paper_report_url": "/papers/items/93d3b3980e8144e3/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond#:~:text=Joint%20Residual%20CFO%20and%20Delay-Doppler%20Estimation%20for%20AFDM-Based%20Bistatic%20ISAC",
+        "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond",
+        "https://github.com/search?q=%22Joint+Residual+CFO+and+Delay-Doppler+Estimation+for+AFDM-Based+Bistatic+ISAC%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond#:~:text=Joint%20Residual%20CFO%20and%20Delay-Doppler%20Estimation%20for%20AFDM-Based%20Bistatic%20ISAC"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/93d3b3980e8144e3/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "4c09596a7ae578c5",
+      "date": "2026-12-20",
+      "title": "Ambiguity-Resolved Micro-Doppler Construction for Asynchronous Bistatic Sensing",
+      "sheet": "每日论文推荐",
+      "row": 849,
+      "fields": {
+        "日期": "2026-12-20",
+        "标题": "Ambiguity-Resolved Micro-Doppler Construction for Asynchronous Bistatic Sensing",
+        "内容": "Yiyi Xu, Zhongqin Wang, Kai Wu, J. Andrew Zhang。如何消除异步相位而保留运动方向？作者对多天线 CSI 做差分跨天线共轭乘积，在时延、到达角和多普勒域滤除残余二阶交叉项，聚合成微多普勒表征。 图 4 在 Widar3.0 的六类手势上比较跨域识别。留用户测试中本文方法平均准确率为 90.11%，CSI 比值特征为 58.21%。",
+        "契合方向": "异步 CSI 的相位不变量",
+        "推荐理由": "需改造成双分支对照。仅用不变量选历史邻居，保留原始复导频给估计器定相。与直接按复 CSI 选邻居比较检索稳定性和未测 NMSE。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026 年。会议日期 2026-12-08。已接受待刊。会议论文集 2026007438.pdf。议程确认录用，尚未核实 Xplore 出版。arXiv 2607.20108。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2607.20108",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive",
+        "筛选备注": "共轭乘积消去公共相位，不能从该特征单独恢复绝对复相位。识别准确率也无法替代信道 NMSE。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Ambiguity-Resolved+Micro-Doppler+Construction+for+Asynchronous+Bistatic+Sensing%22+in%3Areadme&type=repositories",
+        "反馈匹配": "异步 CSI 的相位不变量",
+        "反馈权重说明": "需改造成双分支对照。仅用不变量选历史邻居，保留原始复导频给估计器定相。与直接按复 CSI 选邻居比较检索稳定性和未测 NMSE。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2607.20108",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive",
+        "代码/数据状态": "https://github.com/search?q=%22Ambiguity-Resolved+Micro-Doppler+Construction+for+Asynchronous+Bistatic+Sensing%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-20/",
+      "report_section": "## 8. Ambiguity-Resolved Micro-Doppler Construction for Asynchronous Bistatic Sensing\n\nYiyi Xu, Zhongqin Wang, Kai Wu, J. Andrew Zhang。IEEE GLOBECOM 2026 主会，2026 年。会议日期 2026-12-08。异步 CSI 的相位不变量\n\n如何消除异步相位而保留运动方向？作者对多天线 CSI 做差分跨天线共轭乘积，在时延、到达角和多普勒域滤除残余二阶交叉项，聚合成微多普勒表征。\n\n图 4 在 Widar3.0 的六类手势上比较跨域识别。留用户测试中本文方法平均准确率为 90.11%，CSI 比值特征为 58.21%。\n\n**适用条件** 共轭乘积消去公共相位，不能从该特征单独恢复绝对复相位。识别准确率也无法替代信道 NMSE。\n\n**迁移对照** 需改造成双分支对照。仅用不变量选历史邻居，保留原始复导频给估计器定相。与直接按复 CSI 选邻居比较检索稳定性和未测 NMSE。\n\n**发表核验** 已接受待刊。会议论文集 2026007438.pdf。议程确认录用，尚未核实 Xplore 出版。arXiv 2607.20108。[会议议程](https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Ambiguity-Resolved%20Micro-Doppler%20Construction%20for%20Asynchronous%20Bistatic%20Sensing)。[公开 PDF](https://arxiv.org/pdf/2607.20108)。\n\n**代码** 未发现公开代码。[共同作者仓库](https://github.com/Zhongqin-Wang/Towards-SISO-Bistatic-Sensing-for-ISAC)列出本篇，主实现为 WiDFS 3.0，未确认本篇的差分 CACC 实现。[精确题名检索](https://github.com/search?q=%22Ambiguity-Resolved+Micro-Doppler+Construction+for+Asynchronous+Bistatic+Sensing%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-20/#paper-4c09596a7ae578c5",
+      "paper_url": "/papers/items/4c09596a7ae578c5/",
+      "paper_report_url": "/papers/items/4c09596a7ae578c5/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2607.20108",
+        "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive",
+        "https://github.com/search?q=%22Ambiguity-Resolved+Micro-Doppler+Construction+for+Asynchronous+Bistatic+Sensing%22+in%3Areadme&type=repositories",
+        "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Ambiguity-Resolved%20Micro-Doppler%20Construction%20for%20Asynchronous%20Bistatic%20Sensing",
+        "https://github.com/Zhongqin-Wang/Towards-SISO-Bistatic-Sensing-for-ISAC)列出本篇"
+      ],
+      "github": [
+        "https://github.com/Zhongqin-Wang/Towards-SISO-Bistatic-Sensing-for-ISAC)列出本篇"
+      ],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2607.20108"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/4c09596a7ae578c5/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "c1aefca8a7303562",
+      "date": "2026-12-20",
+      "title": "Near-Field Parameter Estimation Bounds for Mid-Band XL-MIMO with Hardware Impairments",
+      "sheet": "每日论文推荐",
+      "row": 848,
+      "fields": {
+        "日期": "2026-12-20",
+        "标题": "Near-Field Parameter Estimation Bounds for Mid-Band XL-MIMO with Hardware Impairments",
+        "内容": "Jiachen Tian, Yu Han, Zhengtao Jin, Mengyuan Li, Shi Jin。高信噪比下，阵列几何误差和相位噪声哪项限制更大？作者从近场 OFDM 主视距径的阵列观测估计几何参数，对射频链差异、阵元位置误差、相噪和非线性推导失配 Cramér–Rao 界。 图 2、3 中共享本振的失配界低于独立本振。在文中 20 dB 单因素扫描范围内，阵元位置误差对界的影响突出，共享本振下改变 CPE 方差的影响较小。",
+        "契合方向": "近场硬件失配下界",
+        "推荐理由": "理论参考。以同一历史阵列响应为基准，分开注入阵元坐标误差和链间相位偏移。对比参数偏差与未测波束误差，判断高 SNR 平台是否随几何失配移动。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026 年。会议日期 2026-12-09。已接受待刊。会议论文集 2026008594.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems#:~:text=Near-Field%20Parameter%20Estimation%20Bounds%20for%20Mid-Band%20XL-MIMO%20with%20Hardware%20Impairments\n主办方议程。原文见会议论文集 2026008594.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems",
+        "筛选备注": "分析面向主视距径的参数估计界。它没有给出多径信道的实际恢复误差，也无法由此确定实测设备的故障来源。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Near-Field+Parameter+Estimation+Bounds+for+Mid-Band+XL-MIMO+with+Hardware+Impairments%22+in%3Areadme&type=repositories",
+        "反馈匹配": "近场硬件失配下界",
+        "反馈权重说明": "理论参考。以同一历史阵列响应为基准，分开注入阵元坐标误差和链间相位偏移。对比参数偏差与未测波束误差，判断高 SNR 平台是否随几何失配移动。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems#:~:text=Near-Field%20Parameter%20Estimation%20Bounds%20for%20Mid-Band%20XL-MIMO%20with%20Hardware%20Impairments",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems",
+        "代码/数据状态": "https://github.com/search?q=%22Near-Field+Parameter+Estimation+Bounds+for+Mid-Band+XL-MIMO+with+Hardware+Impairments%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-20/",
+      "report_section": "## 7. Near-Field Parameter Estimation Bounds for Mid-Band XL-MIMO with Hardware Impairments\n\nJiachen Tian, Yu Han, Zhengtao Jin, Mengyuan Li, Shi Jin。IEEE GLOBECOM 2026 主会，2026 年。会议日期 2026-12-09。近场硬件失配下界\n\n高信噪比下，阵列几何误差和相位噪声哪项限制更大？作者从近场 OFDM 主视距径的阵列观测估计几何参数，对射频链差异、阵元位置误差、相噪和非线性推导失配 Cramér–Rao 界。\n\n图 2、3 中共享本振的失配界低于独立本振。在文中 20 dB 单因素扫描范围内，阵元位置误差对界的影响突出，共享本振下改变 CPE 方差的影响较小。\n\n**适用条件** 分析面向主视距径的参数估计界。它没有给出多径信道的实际恢复误差，也无法由此确定实测设备的故障来源。\n\n**迁移对照** 理论参考。以同一历史阵列响应为基准，分开注入阵元坐标误差和链间相位偏移。对比参数偏差与未测波束误差，判断高 SNR 平台是否随几何失配移动。\n\n**发表核验** 已接受待刊。会议论文集 2026008594.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems#:~:text=Near-Field%20Parameter%20Estimation%20Bounds%20for%20Mid-Band%20XL-MIMO%20with%20Hardware%20Impairments)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Near-Field+Parameter+Estimation+Bounds+for+Mid-Band+XL-MIMO+with+Hardware+Impairments%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-20/#paper-c1aefca8a7303562",
+      "paper_url": "/papers/items/c1aefca8a7303562/",
+      "paper_report_url": "/papers/items/c1aefca8a7303562/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems#:~:text=Near-Field%20Parameter%20Estimation%20Bounds%20for%20Mid-Band%20XL-MIMO%20with%20Hardware%20Impairments",
+        "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems",
+        "https://github.com/search?q=%22Near-Field+Parameter+Estimation+Bounds+for+Mid-Band+XL-MIMO+with+Hardware+Impairments%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems#:~:text=Near-Field%20Parameter%20Estimation%20Bounds%20for%20Mid-Band%20XL-MIMO%20with%20Hardware%20Impairments"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/c1aefca8a7303562/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "f0220d78853cb532",
+      "date": "2026-12-20",
+      "title": "Delay-Doppler Domain Channel Estimations for OTFS Systems with Time-Domain Pilots",
+      "sheet": "每日论文推荐",
+      "row": 847,
+      "fields": {
+        "日期": "2026-12-20",
+        "标题": "Delay-Doppler Domain Channel Estimations for OTFS Systems with Time-Domain Pilots",
+        "内容": "Amaya Westman-Forbes, Jeremiah Rhys Wimer, Yanjun Pan, Jingxian Wu。估计快速时变信道要付出多少保护开销？作者在 OTFS 中插入带一维保护的时域导频，从时变系数的样本协方差用 MUSIC 估多普勒等传播参数，再重建信道。 图 5 中 Eb/N₀ 分别为 12、16、20 dB 时，吞吐量最大点对应 128、64、32 个导频。增加导频改善估计，也会挤占有效数据能量和资源。",
+        "契合方向": "时域导频与时延多普勒估计",
+        "推荐理由": "用作参数化基线。固定一维保护和总能量，把导频限制到时间截点以前，用相同观测对比 MUSIC 外推与保持末值，按真实时距同时画 NMSE 和有效吞吐量。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026 年。会议日期 2026-12-08。已接受待刊。会议论文集 2026008319.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication#:~:text=Delay-Doppler%20Domain%20Channel%20Estimations%20for%20OTFS%20Systems%20with%20Time-Domain%20Pilots\n主办方议程。原文见会议论文集 2026008319.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication",
+        "筛选备注": "最优数目依赖帧结构和传播参数。文中用帧内导频恢复时变信道，未给出末导频之后的纯预测曲线。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Delay-Doppler+Domain+Channel+Estimations+for+OTFS+Systems+with+Time-Domain+Pilots%22+in%3Areadme&type=repositories",
+        "反馈匹配": "时域导频与时延多普勒估计",
+        "反馈权重说明": "用作参数化基线。固定一维保护和总能量，把导频限制到时间截点以前，用相同观测对比 MUSIC 外推与保持末值，按真实时距同时画 NMSE 和有效吞吐量。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication#:~:text=Delay-Doppler%20Domain%20Channel%20Estimations%20for%20OTFS%20Systems%20with%20Time-Domain%20Pilots",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication",
+        "代码/数据状态": "https://github.com/search?q=%22Delay-Doppler+Domain+Channel+Estimations+for+OTFS+Systems+with+Time-Domain+Pilots%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-20/",
+      "report_section": "## 6. Delay-Doppler Domain Channel Estimations for OTFS Systems with Time-Domain Pilots\n\nAmaya Westman-Forbes, Jeremiah Rhys Wimer, Yanjun Pan, Jingxian Wu。IEEE GLOBECOM 2026 主会，2026 年。会议日期 2026-12-08。时域导频与时延多普勒估计\n\n估计快速时变信道要付出多少保护开销？作者在 OTFS 中插入带一维保护的时域导频，从时变系数的样本协方差用 MUSIC 估多普勒等传播参数，再重建信道。\n\n图 5 中 Eb/N₀ 分别为 12、16、20 dB 时，吞吐量最大点对应 128、64、32 个导频。增加导频改善估计，也会挤占有效数据能量和资源。\n\n**适用条件** 最优数目依赖帧结构和传播参数。文中用帧内导频恢复时变信道，未给出末导频之后的纯预测曲线。\n\n**迁移对照** 用作参数化基线。固定一维保护和总能量，把导频限制到时间截点以前，用相同观测对比 MUSIC 外推与保持末值，按真实时距同时画 NMSE 和有效吞吐量。\n\n**发表核验** 已接受待刊。会议论文集 2026008319.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication#:~:text=Delay-Doppler%20Domain%20Channel%20Estimations%20for%20OTFS%20Systems%20with%20Time-Domain%20Pilots)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Delay-Doppler+Domain+Channel+Estimations+for+OTFS+Systems+with+Time-Domain+Pilots%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-20/#paper-f0220d78853cb532",
+      "paper_url": "/papers/items/f0220d78853cb532/",
+      "paper_report_url": "/papers/items/f0220d78853cb532/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication#:~:text=Delay-Doppler%20Domain%20Channel%20Estimations%20for%20OTFS%20Systems%20with%20Time-Domain%20Pilots",
+        "https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication",
+        "https://github.com/search?q=%22Delay-Doppler+Domain+Channel+Estimations+for+OTFS+Systems+with+Time-Domain+Pilots%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication#:~:text=Delay-Doppler%20Domain%20Channel%20Estimations%20for%20OTFS%20Systems%20with%20Time-Domain%20Pilots"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/f0220d78853cb532/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "002b5539dc839f2a",
+      "date": "2026-12-20",
+      "title": "Continuous Intra-Symbol Phase Noise Tracking for THz OFDM via Polynomial Reconstruction",
+      "sheet": "每日论文推荐",
+      "row": 846,
+      "fields": {
+        "日期": "2026-12-20",
+        "标题": "Continuous Intra-Symbol Phase Noise Tracking for THz OFDM via Polynomial Reconstruction",
+        "内容": "Sawatsakorn Chaiyasoonthorn, Ura Klongklaew, Phichai Youplao。每个 OFDM 符号只估一个相位是否足够？CPTR 用导频相位拟合低阶多项式，在采样点重建连续相位轨迹。固定阶数下，计算量随导频数和采样点数线性增长。 图 2 及第 V 节给出相同导频开销下的对比。16 dB 时 CPTR 的 BER 为 4.7×10⁻³，CPE 为 2.36×10⁻²。20 dB 以上仍出现约 2.3×10⁻⁴ 的误码平台。",
+        "契合方向": "符号内相位噪声补偿",
+        "推荐理由": "作为相位跟踪基线，先在同一已知导频信道下复核零阶与三阶，再单独换成含噪 LS。可判断相位拟合是否吸收了信道估计误差。",
+        "顶刊顶会/机构依据": "IEEE Signal Processing Letters 33, 2889–2893，2026 年。所读版本 2026-07-24。正式发表。arXiv 2607.22111v1。DOI 10.1109/LSP.2026.3711541。作者列出的期刊卷页见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2607.22111",
+        "检索来源": "https://arxiv.org/abs/2607.22111",
+        "筛选备注": "导频位置的信道系数假设已知。文中的界针对多项式代理模型，高阶拟合还受矩阵病态影响。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Continuous+Intra-Symbol+Phase+Noise+Tracking+for+THz+OFDM+via+Polynomial+Reconstruction%22+in%3Areadme&type=repositories",
+        "反馈匹配": "符号内相位噪声补偿",
+        "反馈权重说明": "作为相位跟踪基线，先在同一已知导频信道下复核零阶与三阶，再单独换成含噪 LS。可判断相位拟合是否吸收了信道估计误差。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2607.22111",
+        "检索来源": "https://arxiv.org/abs/2607.22111",
+        "代码/数据状态": "https://github.com/search?q=%22Continuous+Intra-Symbol+Phase+Noise+Tracking+for+THz+OFDM+via+Polynomial+Reconstruction%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-20/",
+      "report_section": "## 5. Continuous Intra-Symbol Phase Noise Tracking for THz OFDM via Polynomial Reconstruction\n\nSawatsakorn Chaiyasoonthorn, Ura Klongklaew, Phichai Youplao。IEEE Signal Processing Letters 33, 2889–2893，2026 年。所读版本 2026-07-24。符号内相位噪声补偿\n\n每个 OFDM 符号只估一个相位是否足够？CPTR 用导频相位拟合低阶多项式，在采样点重建连续相位轨迹。固定阶数下，计算量随导频数和采样点数线性增长。\n\n图 2 及第 V 节给出相同导频开销下的对比。16 dB 时 CPTR 的 BER 为 4.7×10⁻³，CPE 为 2.36×10⁻²。20 dB 以上仍出现约 2.3×10⁻⁴ 的误码平台。\n\n**适用条件** 导频位置的信道系数假设已知。文中的界针对多项式代理模型，高阶拟合还受矩阵病态影响。\n\n**迁移对照** 作为相位跟踪基线，先在同一已知导频信道下复核零阶与三阶，再单独换成含噪 LS。可判断相位拟合是否吸收了信道估计误差。\n\n**发表核验** 正式发表。arXiv 2607.22111v1。DOI 10.1109/LSP.2026.3711541。[作者列出的期刊卷页](https://arxiv.org/abs/2607.22111)。[公开 PDF](https://arxiv.org/pdf/2607.22111)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Continuous+Intra-Symbol+Phase+Noise+Tracking+for+THz+OFDM+via+Polynomial+Reconstruction%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-20/#paper-002b5539dc839f2a",
+      "paper_url": "/papers/items/002b5539dc839f2a/",
+      "paper_report_url": "/papers/items/002b5539dc839f2a/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2607.22111",
+        "https://arxiv.org/abs/2607.22111",
+        "https://github.com/search?q=%22Continuous+Intra-Symbol+Phase+Noise+Tracking+for+THz+OFDM+via+Polynomial+Reconstruction%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2607.22111"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/002b5539dc839f2a/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "13b0b5f31d9139fb",
+      "date": "2026-12-20",
+      "title": "Distributed MIMO With Over-the-Air Phase Calibration Integrated Into the TDD Flow",
+      "sheet": "每日论文推荐",
+      "row": 845,
+      "fields": {
+        "日期": "2026-12-20",
+        "标题": "Distributed MIMO With Over-the-Air Phase Calibration Integrated Into the TDD Flow",
+        "内容": "Khac-Hoang Ngo, Erik G. Larsson。校准多频繁才值得占用数据时间？作者错开接入点的 TDD 上下行切换时刻，利用短窗口双向测量相对相位，经 Kalman 滤波跟踪，再分析共轭和迫零波束成形的下行频谱效率。 图 5 扫描两次校准间未中断的时隙数，平均每用户频谱效率先升后降。低校准功率下，滤波相对直接估计的收益更明显。",
+        "契合方向": "空口相位校准与净速率",
+        "推荐理由": "可复现其开销核算方式。与固定帧数刷新相比，按相位预测方差触发校准并匹配平均测量资源，同时报告校准后净速率和相位误差。地图刷新需另计建图成本。",
+        "顶刊顶会/机构依据": "IEEE TWC 25, 17463–17478，2026 年。所读版本 2026-05-11。正式发表。arXiv 2509.03722v2。DOI 10.1109/TWC.2026.3693080。作者所在大学卷页见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2509.03722",
+        "检索来源": "https://staff.gitlab-pages.liu.se/publications/en/khang43/",
+        "筛选备注": "需要接入点间可测链路，且切换会中断部分服务。图中的最优间隔取决于本振质量、测量功率和网络配置。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Distributed+MIMO+With+Over-the-Air+Phase+Calibration+Integrated+Into+the+TDD+Flow%22+in%3Areadme&type=repositories",
+        "反馈匹配": "空口相位校准与净速率",
+        "反馈权重说明": "可复现其开销核算方式。与固定帧数刷新相比，按相位预测方差触发校准并匹配平均测量资源，同时报告校准后净速率和相位误差。地图刷新需另计建图成本。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2509.03722",
+        "检索来源": "https://staff.gitlab-pages.liu.se/publications/en/khang43/",
+        "代码/数据状态": "https://github.com/search?q=%22Distributed+MIMO+With+Over-the-Air+Phase+Calibration+Integrated+Into+the+TDD+Flow%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-20/",
+      "report_section": "## 4. Distributed MIMO With Over-the-Air Phase Calibration Integrated Into the TDD Flow\n\nKhac-Hoang Ngo, Erik G. Larsson。IEEE TWC 25, 17463–17478，2026 年。所读版本 2026-05-11。空口相位校准与净速率\n\n校准多频繁才值得占用数据时间？作者错开接入点的 TDD 上下行切换时刻，利用短窗口双向测量相对相位，经 Kalman 滤波跟踪，再分析共轭和迫零波束成形的下行频谱效率。\n\n图 5 扫描两次校准间未中断的时隙数，平均每用户频谱效率先升后降。低校准功率下，滤波相对直接估计的收益更明显。\n\n**适用条件** 需要接入点间可测链路，且切换会中断部分服务。图中的最优间隔取决于本振质量、测量功率和网络配置。\n\n**迁移对照** 可复现其开销核算方式。与固定帧数刷新相比，按相位预测方差触发校准并匹配平均测量资源，同时报告校准后净速率和相位误差。地图刷新需另计建图成本。\n\n**发表核验** 正式发表。arXiv 2509.03722v2。DOI 10.1109/TWC.2026.3693080。[作者所在大学卷页](https://staff.gitlab-pages.liu.se/publications/en/khang43/)。[公开 PDF](https://arxiv.org/pdf/2509.03722)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Distributed+MIMO+With+Over-the-Air+Phase+Calibration+Integrated+Into+the+TDD+Flow%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-20/#paper-13b0b5f31d9139fb",
+      "paper_url": "/papers/items/13b0b5f31d9139fb/",
+      "paper_report_url": "/papers/items/13b0b5f31d9139fb/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2509.03722",
+        "https://staff.gitlab-pages.liu.se/publications/en/khang43/",
+        "https://github.com/search?q=%22Distributed+MIMO+With+Over-the-Air+Phase+Calibration+Integrated+Into+the+TDD+Flow%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2509.03722"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/13b0b5f31d9139fb/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "42983064a8b5e88b",
+      "date": "2026-12-20",
+      "title": "Experimental Performance of Bidirectional Phase Coherent Transmission and Sensing for mmWave Cell-free Massive MIMO Systems with Reciprocity Calibration",
+      "sheet": "每日论文推荐",
+      "row": 844,
+      "fields": {
+        "日期": "2026-12-20",
+        "标题": "Experimental Performance of Bidirectional Phase Coherent Transmission and Sensing for mmWave Cell-free Massive MIMO Systems with Reciprocity Calibration",
+        "内容": "Qingji Jiang, Jing Jin, Qixing Wang, Yuanyuan Tang, Yang Cao, Bin Kuang, Jing Dong, Siying Lv, Dongming Wang, Yongming Huang, Jiangzhou Wang, Xiaohu You。分布式收发点能否用单向 CSI 延长双向校准间隔？作者先用双向观测和两步 ML-TLS 估计互易系数，再从单向 CSI 跟踪相位。动态场景还引入感知辅助，原型采用商用有源天线单元。 图 13 以最后一个端口为归一化参考，图 14 跟踪定时与频偏。原型图 16 中，单流上行由一个终端两端口变为两个终端四端口协作，SNR 提高 4.6 dB。",
+        "契合方向": "实测互易校准与相位跟踪",
+        "推荐理由": "借鉴实测诊断流程。固定端口与导频，用同一历史序列比较保持上一校准值与单向相位跟踪，按参考端口深衰落与否分组看跨帧复误差。",
+        "顶刊顶会/机构依据": "IEEE JSAC 44, 3591–3607，2026 年。所读版本 2026-01-21。正式发表。arXiv 2601.14648v1。DOI 10.1109/JSAC.2026.3664828。期刊 DOI见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2601.14648",
+        "检索来源": "https://doi.org/10.1109/JSAC.2026.3664828",
+        "筛选备注": "端口数和参与终端同时变化，4.6 dB 不能单独归给校准。感知辅助还需要额外观测。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Experimental+Performance+of+Bidirectional+Phase+Coherent+Transmission+and+Sensing+for+mmWave+Cell-free+Massive+MIMO+Systems+with+Reciprocity+Calibration%22+in%3Areadme&type=repositories",
+        "反馈匹配": "实测互易校准与相位跟踪",
+        "反馈权重说明": "借鉴实测诊断流程。固定端口与导频，用同一历史序列比较保持上一校准值与单向相位跟踪，按参考端口深衰落与否分组看跨帧复误差。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2601.14648",
+        "检索来源": "https://doi.org/10.1109/JSAC.2026.3664828",
+        "代码/数据状态": "https://github.com/search?q=%22Experimental+Performance+of+Bidirectional+Phase+Coherent+Transmission+and+Sensing+for+mmWave+Cell-free+Massive+MIMO+Systems+with+Reciprocity+Calibration%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-20/",
+      "report_section": "## 3. Experimental Performance of Bidirectional Phase Coherent Transmission and Sensing for mmWave Cell-free Massive MIMO Systems with Reciprocity Calibration\n\nQingji Jiang, Jing Jin, Qixing Wang, Yuanyuan Tang, Yang Cao, Bin Kuang, Jing Dong, Siying Lv, Dongming Wang, Yongming Huang, Jiangzhou Wang, Xiaohu You。IEEE JSAC 44, 3591–3607，2026 年。所读版本 2026-01-21。实测互易校准与相位跟踪\n\n分布式收发点能否用单向 CSI 延长双向校准间隔？作者先用双向观测和两步 ML-TLS 估计互易系数，再从单向 CSI 跟踪相位。动态场景还引入感知辅助，原型采用商用有源天线单元。\n\n图 13 以最后一个端口为归一化参考，图 14 跟踪定时与频偏。原型图 16 中，单流上行由一个终端两端口变为两个终端四端口协作，SNR 提高 4.6 dB。\n\n**适用条件** 端口数和参与终端同时变化，4.6 dB 不能单独归给校准。感知辅助还需要额外观测。\n\n**迁移对照** 借鉴实测诊断流程。固定端口与导频，用同一历史序列比较保持上一校准值与单向相位跟踪，按参考端口深衰落与否分组看跨帧复误差。\n\n**发表核验** 正式发表。arXiv 2601.14648v1。DOI 10.1109/JSAC.2026.3664828。[期刊 DOI](https://doi.org/10.1109/JSAC.2026.3664828)。[公开 PDF](https://arxiv.org/pdf/2601.14648)。[卷页索引](https://scixplorer.org/abs/2026IJSAC..44.3591J/abstract)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Experimental+Performance+of+Bidirectional+Phase+Coherent+Transmission+and+Sensing+for+mmWave+Cell-free+Massive+MIMO+Systems+with+Reciprocity+Calibration%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-20/#paper-42983064a8b5e88b",
+      "paper_url": "/papers/items/42983064a8b5e88b/",
+      "paper_report_url": "/papers/items/42983064a8b5e88b/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2601.14648",
+        "https://doi.org/10.1109/JSAC.2026.3664828",
+        "https://github.com/search?q=%22Experimental+Performance+of+Bidirectional+Phase+Coherent+Transmission+and+Sensing+for+mmWave+Cell-free+Massive+MIMO+Systems+with+Reciprocity+Calibration%22+in%3Areadme&type=repositories",
+        "https://scixplorer.org/abs/2026IJSAC..44.3591J/abstract"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2601.14648"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/42983064a8b5e88b/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "52a04b4bf96b2f72",
+      "date": "2026-12-20",
+      "title": "A JEPA-Based Field-Layer World Model for Bridging Channel Prediction and Estimation",
+      "sheet": "每日论文推荐",
+      "row": 843,
+      "fields": {
+        "日期": "2026-12-20",
+        "标题": "A JEPA-Based Field-Layer World Model for Bridging Channel Prediction and Estimation",
+        "内容": "Yuzhi Yang, Brahim Mefgouda, Hang Zou, Lina Bariah, Anis Bara, Yuhuan Lu, Hao Zhang, Mérouane Debbah。历史信息更适合预测复系数还是空间方向？FWM 将多频段、多分辨率 CSI 编码为共享状态，JEPA 预训练时完全遮蔽末时刻。下游把预测状态与当前可见频段的含噪稀疏导频融合，恢复本频段或缺测频段 CSI。 图 7 中同频段重建的 NMSE 与 16-QAM SER 均优于 SE 和 DT。图 8 的跨频段结果更有辨别力，系数 NMSE 优势有时很小或不稳定，主特征向量相似度和波束增益仍能体现差异。",
+        "契合方向": "潜在状态预测与当前导频融合",
+        "推荐理由": "作者代码可作改造起点。分别运行仅历史、仅当前导频和两者融合。仅历史组从最后可用导频起算时距，禁止目标帧相位对齐和已判决数据反馈，配对报告复 NMSE、方向相似度与 SER。",
+        "顶刊顶会/机构依据": "arXiv，作者仓库注明投 IEEE JSAC，2026 年。所读版本 2026-08-10。在投。arXiv 2608.10222v1。作者投稿说明见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2608.10222",
+        "检索来源": "https://github.com/yuzhiyang123/FWM_JSAC",
+        "筛选备注": "单一射线追踪场景按完整轨迹切分。每轨迹 16 个时刻，间隔 50 ms，位置加入标准差 5 cm 的扰动。训练观测由完整信道构造。下游可见当前导频，50 ms 是采样间隔，不能直接当作无导频预测时距。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/yuzhiyang123/FWM_JSAC",
+        "代码/数据状态": "完整开源实现。https://github.com/yuzhiyang123/FWM_JSAC",
+        "反馈匹配": "潜在状态预测与当前导频融合",
+        "反馈权重说明": "作者代码可作改造起点。分别运行仅历史、仅当前导频和两者融合。仅历史组从最后可用导频起算时距，禁止目标帧相位对齐和已判决数据反馈，配对报告复 NMSE、方向相似度与 SER。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2608.10222",
+        "检索来源": "https://github.com/yuzhiyang123/FWM_JSAC",
+        "代码链接": "https://github.com/yuzhiyang123/FWM_JSAC",
+        "代码/数据状态": "https://github.com/yuzhiyang123/FWM_JSAC"
+      },
+      "report_url": "/papers/reports/2026-12-20/",
+      "report_section": "## 2. A JEPA-Based Field-Layer World Model for Bridging Channel Prediction and Estimation\n\nYuzhi Yang, Brahim Mefgouda, Hang Zou, Lina Bariah, Anis Bara, Yuhuan Lu, Hao Zhang, Mérouane Debbah。arXiv，作者仓库注明投 IEEE JSAC，2026 年。所读版本 2026-08-10。潜在状态预测与当前导频融合\n\n历史信息更适合预测复系数还是空间方向？FWM 将多频段、多分辨率 CSI 编码为共享状态，JEPA 预训练时完全遮蔽末时刻。下游把预测状态与当前可见频段的含噪稀疏导频融合，恢复本频段或缺测频段 CSI。\n\n图 7 中同频段重建的 NMSE 与 16-QAM SER 均优于 SE 和 DT。图 8 的跨频段结果更有辨别力，系数 NMSE 优势有时很小或不稳定，主特征向量相似度和波束增益仍能体现差异。\n\n**适用条件** 单一射线追踪场景按完整轨迹切分。每轨迹 16 个时刻，间隔 50 ms，位置加入标准差 5 cm 的扰动。训练观测由完整信道构造。下游可见当前导频，50 ms 是采样间隔，不能直接当作无导频预测时距。\n\n**迁移对照** 作者代码可作改造起点。分别运行仅历史、仅当前导频和两者融合。仅历史组从最后可用导频起算时距，禁止目标帧相位对齐和已判决数据反馈，配对报告复 NMSE、方向相似度与 SER。\n\n**发表核验** 在投。arXiv 2608.10222v1。[作者投稿说明](https://github.com/yuzhiyang123/FWM_JSAC)。[公开 PDF](https://arxiv.org/pdf/2608.10222)。\n\n**代码** 完整开源实现。论文脚注链接的仓库使用早期题名，含场景生成、轨迹拆分、预训练、重建与波束测试入口。此处按源码覆盖范围归类，未见明确再分发许可证。[作者仓库](https://github.com/yuzhiyang123/FWM_JSAC)。[精确题名检索](https://github.com/search?q=%22A+JEPA-Based+Field-Layer+World+Model+for+Bridging+Channel+Prediction+and+Estimation%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-20/#paper-52a04b4bf96b2f72",
+      "paper_url": "/papers/items/52a04b4bf96b2f72/",
+      "paper_report_url": "/papers/items/52a04b4bf96b2f72/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2608.10222",
+        "https://github.com/yuzhiyang123/FWM_JSAC",
+        "https://github.com/search?q=%22A+JEPA-Based+Field-Layer+World+Model+for+Bridging+Channel+Prediction+and+Estimation%22+in%3Areadme&type=repositories"
+      ],
+      "github": [
+        "https://github.com/yuzhiyang123/FWM_JSAC"
+      ],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2608.10222"
+      ],
+      "hosted_pdfs": [],
+      "status": "在投",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/52a04b4bf96b2f72/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "0cc725dd24b32c92",
+      "date": "2026-12-20",
+      "title": "Uplink Cell-Free Massive MIMO OFDM with Phase Noise-Aware Channel Estimation: Separate and Shared Local Oscillators",
+      "sheet": "每日论文推荐",
+      "row": 842,
+      "fields": {
+        "日期": "2026-12-20",
+        "标题": "Uplink Cell-Free Massive MIMO OFDM with Phase Noise-Aware Channel Estimation: Separate and Shared Local Oscillators",
+        "内容": "Yibo Wu, Luca Sanguinetti, Musa Furkan Keskin, Ulf Gustavsson, Alexandre Graell i Amat, Henk Wymeersch。多个接入点共享本振时，导频残差能否跨站利用？作者从上行 OFDM 导频联合估计信道与公共相位误差（CPE）。独立本振采用分布式 LMMSE，共享本振则交替更新各站信道和集中式 CPE，建模载波间干扰。 第 VII 节及图 6 显示，跨符号分散导频优于把导频集中在同一符号。共享本振时，利用相关性的集中估计在高发射功率下频谱效率优势更明显。用户增多时导频污染会削弱增益。",
+        "契合方向": "共享本振与导频时序",
+        "推荐理由": "作为统计基线，固定导频数量与总能量，先比较已知分组和误设独立两种相位协方差。与只按传播距离选邻居的方案相比，可单独检验同步结构的价值。",
+        "顶刊顶会/机构依据": "IEEE TWC 25, 1656–1673，2026 年。所读版本 2025-06-25。正式发表。arXiv 2410.18722v2。DOI 10.1109/TWC.2025.3592289。机构库卷页见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2410.18722",
+        "检索来源": "https://research.chalmers.se/en/publication/547825",
+        "筛选备注": "结论依赖本振分组和导频图样。文中估计有效上行信道，单载波模型还会高估 OFDM 的频谱效率。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Uplink+Cell-Free+Massive+MIMO+OFDM+with+Phase+Noise-Aware+Channel+Estimation%3A+Separate+and+Shared+Local+Oscillators%22+in%3Areadme&type=repositories",
+        "反馈匹配": "共享本振与导频时序",
+        "反馈权重说明": "作为统计基线，固定导频数量与总能量，先比较已知分组和误设独立两种相位协方差。与只按传播距离选邻居的方案相比，可单独检验同步结构的价值。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2410.18722",
+        "检索来源": "https://research.chalmers.se/en/publication/547825",
+        "代码/数据状态": "https://github.com/search?q=%22Uplink+Cell-Free+Massive+MIMO+OFDM+with+Phase+Noise-Aware+Channel+Estimation%3A+Separate+and+Shared+Local+Oscillators%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-20/",
+      "report_section": "## 1. Uplink Cell-Free Massive MIMO OFDM with Phase Noise-Aware Channel Estimation: Separate and Shared Local Oscillators\n\nYibo Wu, Luca Sanguinetti, Musa Furkan Keskin, Ulf Gustavsson, Alexandre Graell i Amat, Henk Wymeersch。IEEE TWC 25, 1656–1673，2026 年。所读版本 2025-06-25。共享本振与导频时序\n\n多个接入点共享本振时，导频残差能否跨站利用？作者从上行 OFDM 导频联合估计信道与公共相位误差（CPE）。独立本振采用分布式 LMMSE，共享本振则交替更新各站信道和集中式 CPE，建模载波间干扰。\n\n第 VII 节及图 6 显示，跨符号分散导频优于把导频集中在同一符号。共享本振时，利用相关性的集中估计在高发射功率下频谱效率优势更明显。用户增多时导频污染会削弱增益。\n\n**适用条件** 结论依赖本振分组和导频图样。文中估计有效上行信道，单载波模型还会高估 OFDM 的频谱效率。\n\n**迁移对照** 作为统计基线，固定导频数量与总能量，先比较已知分组和误设独立两种相位协方差。与只按传播距离选邻居的方案相比，可单独检验同步结构的价值。\n\n**发表核验** 正式发表。arXiv 2410.18722v2。DOI 10.1109/TWC.2025.3592289。[机构库卷页](https://research.chalmers.se/en/publication/547825)。[公开 PDF](https://arxiv.org/pdf/2410.18722)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Uplink+Cell-Free+Massive+MIMO+OFDM+with+Phase+Noise-Aware+Channel+Estimation%3A+Separate+and+Shared+Local+Oscillators%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-20/#paper-0cc725dd24b32c92",
+      "paper_url": "/papers/items/0cc725dd24b32c92/",
+      "paper_report_url": "/papers/items/0cc725dd24b32c92/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2410.18722",
+        "https://research.chalmers.se/en/publication/547825",
+        "https://github.com/search?q=%22Uplink+Cell-Free+Massive+MIMO+OFDM+with+Phase+Noise-Aware+Channel+Estimation%3A+Separate+and+Shared+Local+Oscillators%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2410.18722"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "running",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/0cc725dd24b32c92/#paper-translation",
+      "full_translation_label": "全文翻译（进行中）"
+    },
     {
       "id": "472fa37f71cb5ed6",
       "date": "2026-12-19",
@@ -56646,6 +57176,17 @@
   ],
   "reports": [
     {
+      "date": "2026-12-20",
+      "url": "/papers/reports/2026-12-20/",
+      "source_file": "2026-12-20_每日前沿论文推荐.md",
+      "slug": "2026-12-20",
+      "covered_dates": [
+        "2026-12-20"
+      ],
+      "title": "2026 年 12 月 20 日每日前沿论文推荐",
+      "download": "/assets/papers/reports/2026-12-20.md"
+    },
+    {
       "date": "2026-12-19",
       "url": "/papers/reports/2026-12-19/",
       "source_file": "2026-12-19_每日前沿论文推荐.md",
@@ -69356,9 +69897,9 @@
   "pdf_mode": "links_only",
   "workbook_table": {
     "url": "/papers/table/",
-    "source_sha256": "9a4129dc8f9b997198323cd18ade080c164574c69434682df63663da278fa96b",
+    "source_sha256": "e1423128d7fe342dec96d60c6549e124e038459719c19dcaee7c801939c529a9",
     "sheet": "每日论文推荐",
-    "row_count": 840,
+    "row_count": 850,
     "headers": [
       "日期",
       "标题",
