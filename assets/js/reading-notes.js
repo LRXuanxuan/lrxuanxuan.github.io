@@ -238,6 +238,71 @@
     return {lang:lang,entry:entry,parts:parts,quote:chunks.join("\n")};
   }
   function hidePop(){if(pop)pop.classList.remove("rn-show");active=null;}
+  // Only keep inverse operations in this document. Never back up the undo stack.
+  var historySteps=[], undoButton, notice, noticeText, quickUndo, noticeTimer;
+  function updateUndo(message) {
+    if (!undoButton) return;
+    var last=historySteps[historySteps.length-1];
+    undoButton.disabled=!last;
+    undoButton.textContent=last?"↶ 撤销"+last.label:"↶ 撤销";
+    quickUndo.hidden=!last;
+    clearTimeout(noticeTimer);
+    notice.hidden=!message;
+    if (!message) return;
+    noticeText.textContent=message;
+    noticeTimer=setTimeout(function(){notice.hidden=true;},8000);
+  }
+  function clearHistory() {
+    historySteps.length=0;
+    hidePop();
+    updateUndo();
+  }
+  // Undo is a fresh edit or deletion for the existing timestamp-based private sync.
+  function changeNote(before,after,label) {
+    var id=(before||after).id, at=before?notes.indexOf(before):notes.length;
+    if (at<0) return false;
+    if (!before && notes.length>=MAX_NOTES) {alert("摘录已满，请先整理后再试。");return false;}
+    var tomb=deleted[id], stamp=Math.max(Date.now(),tomb?tomb+1:0,before?noteTime(before)+1:0);
+    if (after) {
+      after.updated=stamp;
+      notes[at]=after;
+      delete deleted[id];
+    } else {
+      notes.splice(at,1);
+      deleted[id]=stamp;
+    }
+    if (!save()) {
+      if (!before) notes.pop();
+      else if (after) notes[at]=before;
+      else notes.splice(at,0,before);
+      if (tomb) deleted[id]=tomb;else delete deleted[id];
+      return false;
+    }
+    if (label) {
+      historySteps.push({id:id,before:before,label:label});
+      if (historySteps.length>50) historySteps.shift();
+    }
+    hidePop();
+    repaint();showList();
+    return true;
+  }
+  function undo() {
+    var step=historySteps[historySteps.length-1];
+    if (!step) return;
+    var current=notes.find(function(n){return n.id===step.id;});
+    var prior=step.before?Object.assign({},step.before):null;
+    if (!current && !prior) return;
+    if (!changeNote(current,prior)) return;
+    historySteps.pop();
+    updateUndo("已撤销"+step.label);
+  }
+  function removeNote(n) {
+    if (!confirm(n.comment?"删除这条标注和附带的笔记？":"删除这条标注？")) return;
+    if (changeNote(n,null,"删除")) {
+      window.getSelection()?.removeAllRanges();
+      updateUndo("已删除标注");
+    }
+  }
   function applyMark(s,choice,withComment) {
     hidePop();
     if (!s) return;
@@ -260,14 +325,17 @@
       book:book,page:path,title:title.trim().slice(0,200),lang:s.lang,entry:s.entry,
       quote:s.quote,parts:s.parts,created:Date.now()
     };
-    n.color=ink(choice);n.mark=mode(choice);n.comment=comment;n.updated=Date.now();
-    var at=prior?notes.indexOf(prior):notes.length;
-    notes[at]=n;
-    if(!save()){if(prior)notes[at]=prior;else notes.pop();return;}
+    n.color=ink(choice);n.mark=mode(choice);n.comment=comment;
+    if (prior && prior.color===n.color && prior.mark===n.mark && prior.comment===comment) {
+      window.getSelection()?.removeAllRanges();
+      return;
+    }
+    var label=!prior?"新增标注":comment!==prior.comment?"笔记修改":"样式修改";
+    if (!changeNote(prior,n,label)) return;
+    updateUndo(!prior?"已标注":comment!==prior.comment?"已更新笔记":"已更新样式");
     pen={color:n.color,mark:n.mark};
     try {localStorage.setItem(prefKey,JSON.stringify(pen));}catch(_){}
     try {window.getSelection().removeAllRanges();}catch(_){}
-    repaint();showList();
   }
   function pickerFor(s,withNote) {
     var panel=make("div","rn-picker"), row=make("div","rn-colors"), actions=make("div","rn-modes");
@@ -288,7 +356,12 @@
       actions.append(b);
     });
     if(withNote) actions.append(btn(s.id?"改笔记":"写笔记",function(){applyMark(s,choice,true);}));
-    panel.append(row,actions);refresh();
+    panel.append(row,actions);
+    if (withNote && s.id) {
+      var remove=btn(s.comment?"删除标注和笔记":"移除标注",function(){removeNote(s);});
+      remove.className+=" rn-remove";panel.append(remove);
+    }
+    refresh();
     return panel;
   }
   function popup() {
@@ -338,7 +411,6 @@
     document.addEventListener("keyup",function(e){if(e.key==="Shift"||e.key.startsWith("Arrow"))show();});
     document.addEventListener("touchend",function(e){if(!pop.contains(e.target))setTimeout(show,120);},{passive:true});
     document.addEventListener("scroll",hidePop,true);
-    document.addEventListener("keydown",function(e){if(e.key==="Escape")hidePop();});
   }
   function titleOf(n){
     if(n.page===book && book.startsWith("/translations/") && !reader)return "全书目录";
@@ -361,11 +433,6 @@
     var t=rs[0].startContainer,el=t.nodeType===1?t:t.parentElement;
     if(el) el.scrollIntoView({behavior:"smooth",block:"center"});
   }
-  function noteSet(n,text) {
-    var old=n.comment, oldTime=n.updated;
-    n.comment=text.slice(0,MAX_COMMENT);n.updated=Date.now();
-    if(!save()){n.comment=old;n.updated=oldTime;return false;}return true;
-  }
   function showList() {
     if(!list)return;
     var subset=notes.filter(function(n){return n.book===book && (index||n.page===path);})
@@ -383,7 +450,9 @@
       var actions=make("div","rn-inline");
       actions.append(btn(n.comment?"修改笔记":"添加笔记",function(){
         var next=prompt("笔记：",n.comment);
-        if(next!==null && noteSet(n,next))showList();
+        if(next===null || next.slice(0,MAX_COMMENT)===n.comment)return;
+        var revised=Object.assign({},n,{comment:next.slice(0,MAX_COMMENT)});
+        if(changeNote(n,revised,"笔记修改"))updateUndo("已更新笔记");
       }));
       var edit=btn("改样式",function(){
         var panel=li.querySelector(".rn-picker");
@@ -397,13 +466,7 @@
           navigator.clipboard.writeText(value).catch(function(){prompt("复制以下内容：",value);});
         else prompt("复制以下内容：",value);
       }));
-      actions.append(btn("删除",function(){
-        if(!confirm("删除这条划线与笔记？"))return;
-        var old=notes.slice(), prior=deleted[n.id];
-        deleted[n.id]=Date.now();notes=notes.filter(function(e){return e.id!==n.id;});
-        if(!save()){notes=old;if(prior===undefined)delete deleted[n.id];else deleted[n.id]=prior;return;}
-        repaint();showList();
-      }));
+      actions.append(btn("删除",function(){removeNote(n);}));
       li.append(actions);list.append(li);
     });
   }
@@ -424,6 +487,7 @@
       added.forEach(function(n){if(deleted[n.id]){n.updated=Date.now();delete deleted[n.id];}});
       notes=notes.concat(added);
       if(!save()){notes=before;deleted=oldDeleted;return;}
+      if(added.length)clearHistory();
       repaint();showList();alert("导入完成：新增 "+added.length+" 条（重复笔记已跳过）。");
     }).catch(function(){alert("读取失败：请使用本站导出的 JSON 备份。");});
   }
@@ -462,7 +526,7 @@
     var previousNotes=notes, previousDeleted=deleted;
     notes=result.notes;deleted=result.deleted;
     if(!save()){notes=previousNotes;deleted=previousDeleted;return false;}
-    repaint();showList();return true;
+    clearHistory();repaint();showList();return true;
   }
   function utf8ToBase64(value) {
     var bytes=new TextEncoder().encode(value), str="";
@@ -571,6 +635,17 @@
       "本书各章节的摘录汇总于此。点击摘录可回到原文；默认保存在当前浏览器；可手动同步至私人仓库。":
       "选中正文，先选颜色，再点波浪线、横线或高亮。点击摘录可回到原句。默认仅存本机，可手动同步到私库。"));
     var actions=make("div","rn-actions");
+    undoButton=btn("↶ 撤销",undo);
+    undoButton.title="撤销本页最近一次标注操作（Ctrl / ⌘ + Z）";
+    undoButton.setAttribute("aria-keyshortcuts","Control+z Meta+z");
+    actions.append(undoButton);
+    notice=make("div","rn-notice");
+    noticeText=make("span");
+    noticeText.setAttribute("role","status");
+    quickUndo=btn("↶ 撤销",undo);
+    notice.append(noticeText,quickUndo);
+    document.body.appendChild(notice);
+    updateUndo();
     actions.append(btn("↓ 导出 JSON 备份",exportNotes));
     var picker=make("input");picker.type="file";picker.accept=".json,application/json";picker.hidden=true;
     picker.addEventListener("change",function(){if(picker.files&&picker.files[0])importNotes(picker.files[0]);picker.value="";});
@@ -595,10 +670,28 @@
     showList();
   }
   buildUI();
+  document.addEventListener("keydown",function(e){
+    if(e.key==="Escape"){hidePop();notice.hidden=true;return;}
+    if(!historySteps.length || e.defaultPrevented || e.isComposing || e.shiftKey || e.altKey ||
+       !(e.ctrlKey || e.metaKey) || e.key.toLowerCase()!=="z")return;
+    if(e.target.isContentEditable || e.target.closest?.("input,textarea,select,[role=textbox]"))return;
+    e.preventDefault();
+    if(!e.repeat)undo();
+  });
   window.addEventListener("storage",function(event){
-    if(event.key!==KEY)return;
+    if(event.key!==KEY && event.key!==null)return;
     hidePop();
-    var changed=load();notes=changed.notes;deleted=changed.deleted;
+    var changed=load();
+    // Drop stale inverses only for notes another tab changed.
+    if(historySteps.length){
+      var oldTimes=new Map(notes.map(function(n){return [n.id,noteTime(n)];}));
+      var newTimes=new Map(changed.notes.map(function(n){return [n.id,noteTime(n)];}));
+      historySteps=historySteps.filter(function(step){
+        return oldTimes.get(step.id)===newTimes.get(step.id) && deleted[step.id]===changed.deleted[step.id];
+      });
+      updateUndo();
+    }
+    notes=changed.notes;deleted=changed.deleted;
     repaint();showList();
   });
   if(textRoot) {repaint();popup();}
