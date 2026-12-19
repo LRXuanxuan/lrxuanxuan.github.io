@@ -1,8 +1,14 @@
-/* 阅读摘录 v2：本地优先，手动同步 GitHub 私有仓库。无第三方依赖、不自动上传。 */
+/* 阅读摘录 v2：本地优先；论文与个人译文页面可分别手动公开共享到 GitHub，豆知识等其他摘录仅手动同步私有仓库。无第三方依赖、不自动上传。 */
 (function () {
   "use strict";
   var path = location.pathname;
   if (!path.endsWith("/")) path += "/";
+  function isPaperPage(p) {
+    return typeof p === "string" && p.indexOf("/papers/") === 0;
+  }
+  function isTranslationPage(p) {
+    return typeof p === "string" && (p.indexOf("/translations/") === 0 || p.indexOf("/posts/") === 0);
+  }
   function workOf(p) {
     if (p.includes("/../") || p.includes("/./")) return null;
     var m = p.match(/^\/translations\/([a-z0-9-]+)\/(?:[a-z0-9-]+\/)?$/);
@@ -21,6 +27,40 @@
   var holder = reader || host;
   var KEY = "lrx-reading-notes-v1", MAX_NOTES = 2500, MAX_QUOTE = 2000, MAX_COMMENT = 4000;
   var MAX_DELETED = 10000, REMOTE_FILE = "reading-notes.json", MAX_REMOTE_BYTES = 1024 * 1024;
+  var PUBLIC_REPO = "LRXuanxuan/lrxuanxuan.github.io";
+  var PUBLIC_SCOPES = {
+    paper: {
+      kind: "paper-highlights",
+      file: "assets/data/paper-highlights-shared.json",
+      docPath: "docs/paper-highlights-github-sync.md",
+      isInScope: isPaperPage,
+      pageNoun: "论文页面",
+      noun: "论文划线",
+      title: "☁ 共享论文划线与批注（GitHub 公开）",
+      hint: "只同步 /papers/ 页面的划线与批注到博客的公开仓库；个人译文与豆知识的摘录不会上传。共享后任何访问者与 AI 都能读取。默认仅存本机，点击按钮才访问 GitHub。",
+      linkLabel: "查看已共享的论文划线",
+      message: "chore(papers): sync public paper highlights"
+    },
+    translation: {
+      kind: "translation-highlights",
+      file: "assets/data/translation-highlights-shared.json",
+      docPath: "docs/translation-highlights-github-sync.md",
+      isInScope: isTranslationPage,
+      pageNoun: "个人译文页面",
+      noun: "个人译文划线",
+      title: "☁ 共享个人译文划线与批注（GitHub 公开）",
+      hint: "只同步 /translations/ 与 /posts/ 个人译文页面的划线与批注到博客的公开仓库；论文与豆知识的摘录不会上传。共享后任何访问者与 AI 都能读取。默认仅存本机，点击按钮才访问 GitHub。",
+      linkLabel: "查看已共享的个人译文划线",
+      message: "chore(translations): sync public personal translation highlights"
+    }
+  };
+  Object.keys(PUBLIC_SCOPES).forEach(function (key) {
+    var scope = PUBLIC_SCOPES[key];
+    scope.api = "https://api.github.com/repos/" + PUBLIC_REPO + "/contents/" + scope.file;
+    scope.blob = "https://github.com/" + PUBLIC_REPO + "/blob/main/" + scope.file;
+    scope.raw = "https://raw.githubusercontent.com/" + PUBLIC_REPO + "/main/" + scope.file;
+    scope.doc = "https://github.com/" + PUBLIC_REPO + "/blob/main/" + scope.docPath;
+  });
   var nativeHighlight = !!(window.CSS && CSS.highlights && typeof window.Highlight === "function");
   var notebook, list, summary, empty, pop, active = null;
   // sRGB from drawing-studio/palettes-pantone.js. Keep saved colors independent of swatch order.
@@ -627,13 +667,188 @@
     }
     return pane;
   }
+
+  // 公开共享：论文页面与个人译文页面各用一份独立文件；只收集本范围笔记。
+  // 论文、个人译文、豆知识等不同范围互不混写；未授权页面永不进入公开文件。
+  function normalizePublic(doc, config) {
+    if (!doc || doc.version !== 1 || doc.kind !== config.kind ||
+        !Array.isArray(doc.notes) || doc.notes.length > MAX_NOTES ||
+        !doc.notes.every(function (n) { return valid(n) && config.isInScope(n.page); }))
+      throw Error("公开" + config.noun + "文件格式无效或数量超限，请先检查 GitHub 文件。");
+    return {notes:doc.notes, deleted:readDeleted(doc.deleted)};
+  }
+  function scopedPublicStore(current, remoteIds, config) {
+    var ids = new Set(remoteIds || []);
+    var scopedNotes = current.notes.filter(function (n) { return config.isInScope(n.page); });
+    scopedNotes.forEach(function (n) { ids.add(n.id); });
+    var scopedDeleted = Object.create(null);
+    Object.keys(current.deleted).forEach(function (id) {
+      if (ids.has(id)) scopedDeleted[id] = current.deleted[id];
+    });
+    return {notes:scopedNotes, deleted:scopedDeleted};
+  }
+  function mergePublicWithLocal(remote, config) {
+    var current = load();
+    var remoteIds = remote.notes.map(function (n) { return n.id; })
+      .concat(Object.keys(remote.deleted));
+    return {current:current, merged:mergeStores(scopedPublicStore(current, remoteIds, config), remote)};
+  }
+  function applyPublicResult(merged, config) {
+    var current = load();
+    var remoteIds = merged.notes.map(function (n) { return n.id; })
+      .concat(Object.keys(merged.deleted));
+    var next = mergeStores(scopedPublicStore(current, remoteIds, config), merged);
+    var otherNotes = current.notes.filter(function (n) { return !config.isInScope(n.page); });
+    var scopedIds = new Set(current.notes.filter(function (n) { return config.isInScope(n.page); })
+      .map(function (n) { return n.id; }));
+    var nextDeleted = Object.create(null);
+    Object.keys(current.deleted).forEach(function (id) { nextDeleted[id] = current.deleted[id]; });
+    Object.keys(next.deleted).forEach(function (id) {
+      // A public tombstone may only be adopted locally when it names a note in this
+      // same scope known on this device; it must never delete notes from another scope.
+      if (!scopedIds.has(id)) return;
+      if (!nextDeleted[id] || next.deleted[id] > nextDeleted[id]) nextDeleted[id] = next.deleted[id];
+    });
+    if (Object.keys(nextDeleted).length > MAX_DELETED) throw Error("删除记录超出上限，请先导出备份。");
+    var active = otherNotes.concat(next.notes).filter(function (n) {
+      if (!config.isInScope(n.page)) return true;
+      return !nextDeleted[n.id] || noteTime(n) > nextDeleted[n.id];
+    });
+    return applyStore({notes:active, deleted:nextDeleted});
+  }
+  function publicPayload(merged, config) {
+    var notes = merged.notes.filter(function (n) { return config.isInScope(n.page); });
+    var present = new Set(notes.map(function (n) { return n.id; }));
+    var deleted = Object.create(null);
+    Object.keys(merged.deleted).forEach(function (id) {
+      if (!present.has(id)) deleted[id] = merged.deleted[id];
+    });
+    return {version:1, kind:config.kind, updatedAt:new Date().toISOString(), notes:notes, deleted:deleted};
+  }
+  function publicSyncPanel(config) {
+    var pane = make("details","rn-sync rn-sync-public");
+    pane.append(make("summary",null,config.title));
+    pane.append(make("p","rn-hint",config.hint));
+    var fields = make("div","rn-sync-fields");
+    var tokenLabel = make("label",null,"临时 GitHub 令牌（仅上传时需要）");
+    var tokenInput = make("input","rn-sync-input");
+    tokenInput.type = "password";
+    tokenInput.placeholder = "Fine-grained token（仅本博客仓库 Contents 读写）";
+    tokenInput.autocomplete = "off"; tokenInput.spellcheck = false;
+    tokenLabel.append(tokenInput); fields.append(tokenLabel); pane.append(fields);
+    var help = make("p","rn-hint");
+    help.append("首次使用：在 GitHub ");
+    var newToken = make("a",null,"创建细粒度令牌");
+    newToken.href = "https://github.com/settings/personal-access-tokens/new";
+    newToken.target = "_blank"; newToken.rel = "noopener noreferrer"; help.append(newToken);
+    help.append("（Repository access 仅选 " + PUBLIC_REPO + "；Contents = Read and write；不要授权其他仓库）。拉取不需要令牌；令牌只在本次上传临时使用，不会保存在网站里。");
+    pane.append(help);
+    var links = make("p","rn-hint");
+    var blob = make("a",null,config.linkLabel);
+    blob.href = config.blob; blob.target = "_blank"; blob.rel = "noopener noreferrer";
+    var raw = make("a",null,"raw JSON（AI 可直接读取）");
+    raw.href = config.raw; raw.target = "_blank"; raw.rel = "noopener noreferrer";
+    var doc = make("a",null,"公开共享说明");
+    doc.href = config.doc; doc.target = "_blank"; doc.rel = "noopener noreferrer";
+    links.append(blob," · ",raw," · ",doc); pane.append(links);
+    var status = make("p","rn-sync-status","尚未共享。拉取不需要令牌；上传前会再次确认公开可见。");
+    status.setAttribute("role","status"); status.setAttribute("aria-live","polite");
+    function showStatus(message){ status.textContent = message; }
+    var actions = make("div","rn-actions");
+    var push = btn("↑ 公开共享到 GitHub", function(){ run("push"); });
+    var pull = btn("↓ 从 GitHub 合并到本机", function(){ run("pull"); });
+    actions.append(push,pull); pane.append(actions); pane.append(status);
+
+    async function api(url, options, token) {
+      var headers = {"Accept":"application/vnd.github+json"};
+      if (token) headers.Authorization = "Bearer " + token;
+      var opts = Object.assign({headers:headers, cache:"no-store"}, options || {});
+      if (options && options.headers) opts.headers = Object.assign({}, headers, options.headers);
+      var response = await fetch(url, opts);
+      if (!response.ok) {
+        var message = response.status === 401 ? "令牌无效或已失效" :
+          response.status === 403 ? (token ? "访问被拒绝：请检查令牌是否只授权本博客仓库 Contents 读写，或稍后重试" : "GitHub API 访问受限（可能是未登录限额），请稍后重试") :
+          response.status === 409 || response.status === 422 ? "公开文件刚好被其他更新修改，请重新点击共享" :
+          response.status === 404 ? "找不到公开文件或仓库不可访问" :
+          "GitHub API 返回 HTTP " + response.status;
+        var err = Error(message); err.status = response.status; throw err;
+      }
+      return response.json();
+    }
+    async function readRemote(token) {
+      try {
+        var item = await api(config.api + "?ref=main", null, token);
+        if (!item || item.size > MAX_REMOTE_BYTES || !item.sha ||
+            item.encoding !== "base64" || typeof item.content !== "string" || !item.content)
+          throw Error("公开" + config.noun + "文件过大或格式不正确，已停止同步。");
+        return {sha:item.sha, data:normalizePublic(JSON.parse(base64ToUtf8(item.content)), config)};
+      } catch (error) {
+        if (error.status === 404) return null;
+        throw error;
+      }
+    }
+    async function run(mode) {
+      var token = tokenInput.value.trim();
+      if (mode === "push" && !token) {
+        showStatus("请先填写仅授权本博客仓库 Contents 读写的 GitHub fine-grained token。");
+        return;
+      }
+      push.disabled = true; pull.disabled = true;
+      showStatus(mode === "push" ? "正在读取公开文件并核对" + config.noun + "…" : "正在读取公开的" + config.noun + "…");
+      try {
+        var remoteFile = await readRemote(mode === "push" ? token : "");
+        if (mode === "pull" && !remoteFile) {
+          showStatus("GitHub 上还没有公开的" + config.noun + "文件；可先在" + config.pageNoun + "点击「公开共享到 GitHub」。");
+          return;
+        }
+        var remote = remoteFile ? remoteFile.data : {notes:[], deleted:Object.create(null)};
+        var merged = mergePublicWithLocal(remote, config).merged;
+        if (mode === "pull") {
+          if (!applyPublicResult(merged, config)) throw Error("读取成功，但本机保存失败：请先导出备份。");
+          showStatus("读取完成：公开文件共 " + merged.notes.length + " 条" + config.noun + "，已按更新时间合并到本机；其他范围的摘录不受影响。");
+          return;
+        }
+        var doc = publicPayload(merged, config);
+        var noteCount = doc.notes.length, tombCount = Object.keys(doc.deleted).length;
+        if (!noteCount && !tombCount) {
+          showStatus("当前没有可公开共享的" + config.noun + "或批注；未写入 GitHub。");
+          return;
+        }
+        if (!confirm("将把 " + noteCount + " 条" + config.noun + "与批注公开写入 GitHub 博客仓库（任何访问者与 AI 都能读取）。" +
+            (tombCount ? "同时记录 " + tombCount + " 条删除。" : "") + "确定继续？")) {
+          showStatus("已取消公开共享，本机内容未改动。");
+          return;
+        }
+        var content = JSON.stringify(doc, null, 2) + "\n";
+        if (new TextEncoder().encode(content).length > MAX_REMOTE_BYTES)
+          throw Error("合并后的公开文件超过 1 MB，请先导出整理。");
+        var body = {message:config.message, content:utf8ToBase64(content), branch:"main"};
+        if (remoteFile) body.sha = remoteFile.sha;
+        await api(config.api, {method:"PUT", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body)}, token);
+        if (!applyPublicResult(merged, config)) throw Error("GitHub 写入完成，但本机保存失败：请先导出备份。");
+        showStatus("公开共享完成：已写入 " + noteCount + " 条" + config.noun + "。GitHub 文件已更新；Pages 部署完成后网页链接才会刷新，raw 链接可立即读取。");
+      } catch (error) {
+        showStatus((mode === "push" ? "公开共享失败：" : "读取失败：") +
+          (error && error.message ? error.message : "请检查网络与授权后重试"));
+      } finally {
+        if (mode === "push") tokenInput.value = "";
+        push.disabled = false; pull.disabled = false;
+      }
+    }
+    return pane;
+  }
   function buildUI() {
     notebook=make("details","rn-notebook");
     notebook.id="reading-notes";
     summary=make("summary");notebook.append(summary);
+    var publicConfig = isPaperPage(path) ? PUBLIC_SCOPES.paper :
+      (isTranslationPage(path) ? PUBLIC_SCOPES.translation : null);
     notebook.append(make("p","rn-hint",index?
-      "本书各章节的摘录汇总于此。点击摘录可回到原文；默认保存在当前浏览器；可手动同步至私人仓库。":
-      "选中正文，先选颜色，再点波浪线、横线或高亮。点击摘录可回到原句。默认仅存本机，可手动同步到私库。"));
+      "本书各章节的摘录汇总于此。点击摘录可回到原文；默认保存在当前浏览器；" +
+        (publicConfig ? "个人译文页面可公开共享到 GitHub 供 AI 读取，也可手动同步至私人仓库。" : "可手动同步至私人仓库。") :
+      (publicConfig?
+        "选中正文，先选颜色，再点波浪线、横线或高亮。点击摘录可回到原句。默认仅存本机；" + publicConfig.pageNoun + "可公开共享到 GitHub 供 AI 读取，也可手动同步到私库。":
+        "选中正文，先选颜色，再点波浪线、横线或高亮。点击摘录可回到原句。默认仅存本机，可手动同步到私库。")));
     var actions=make("div","rn-actions");
     undoButton=btn("↶ 撤销",undo);
     undoButton.title="撤销本页最近一次标注操作（Ctrl / ⌘ + Z）";
@@ -651,6 +866,7 @@
     picker.addEventListener("change",function(){if(picker.files&&picker.files[0])importNotes(picker.files[0]);picker.value="";});
     actions.append(btn("↑ 导入 JSON 备份",function(){picker.click();}));
     actions.append(picker);notebook.append(actions);
+    if(publicConfig)notebook.append(publicSyncPanel(publicConfig));
     notebook.append(syncPanel());
     list=make("ul","rn-list");notebook.append(list);
     if(index && host){

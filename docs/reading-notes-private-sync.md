@@ -2,6 +2,8 @@
 
 此功能服务于文学作品、文章、论文译文与详情、日报、TokenCom 专题和豆知识，遵守博客轻量化、个人数据不进入公共仓库的原则。
 
+> **2026-12-19 起**，`/papers/` 页面与个人译文/阅读页面（`/translations/`、`/posts/`）另有**公开**共享选项（只共享对应范围的划线与批注，供 AI 直接读取），详见 [paper-highlights-github-sync.md](paper-highlights-github-sync.md) 与 [translation-highlights-github-sync.md](translation-highlights-github-sync.md)。本文档的「☁ 私库同步（手动）」继续适用于**全部**摘录；`/tidbits/` 豆知识及其他未授权内容仍只能走私库同步，**严禁**进入公开仓库。各同步面板互不替代、互不混写。
+
 ## 首次启用（由博客所有者在浏览器操作）
 
 1. 在 https://github.com/new 创建仓库 `LRXuanxuan/reading-notes-private`，选择 **Private**、勾选 Add README。也可使用其他自己有权访问的**私有**仓库。
@@ -18,7 +20,7 @@
 
 - 核心脚本：`assets/js/reading-notes.js`；样式：`assets/css/reading-notes.css`；入口继续由 `_includes/metadata-hook.html` 自动挂载。
 - 本地仍使用原键 `localStorage['lrx-reading-notes-v1']`，不更改或清空历史摘录。内部格式升级到 `version: 2`，字段 `notes` 保留原文和批注，增加 `updated` 和 `deleted`（删除墓碑，时间戳，解决跨设备删除重现）。
-- 私库固定文件名 `reading-notes.json`；只上传 JSON 纯文本，绝不把该文件提交到**公开博客仓库**、GitHub Pages、Issue、Actions 日志或公共 Gist。
+- 私库固定文件名 `reading-notes.json`；只上传 JSON 纯文本，绝不把该文件提交到**公开博客仓库**、GitHub Pages、Issue、Actions 日志或公共 Gist。唯一例外是 2026-12-19 用户单独授权的两类内容：① `/papers/` 页面划线与批注，由 `assets/data/paper-highlights-shared.json` 公开共享（见 [paper-highlights-github-sync.md](paper-highlights-github-sync.md)）；② `/translations/` 与 `/posts/` 个人译文页面的划线与批注，由 `assets/data/translation-highlights-shared.json` 公开共享（见 [translation-highlights-github-sync.md](translation-highlights-github-sync.md)）。两者不得与本私库备份混用；`/tidbits/` 及其他文学摘录不在此例外内。
 - 为兼容 GitHub Contents API 的小文件 Base64 返回方式，私库同步快照限制为约 1 MiB；超过时提示用户先导出整理，不静默截断数据。手动 JSON 导入仍允许最大 3 MB。
 - **仅手动同步**：访问令牌在输入框中短暂使用，不写入浏览器 localStorage、sessionStorage、URL、仓库、日志；不自动同步，不加载第三方 SDK，也没有自己托管的后端。刷新网页后需要重新输入 token。
 - 每次同步前读取 GitHub API `GET /repos/{owner}/{repo}`，**必须核验 `private === true`**，否则停止执行（fail closed）。使用 GitHub Contents API 的 sha 乐观并发控制，遇到并发冲突返回提示，不覆盖远程新版本。
