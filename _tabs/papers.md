@@ -58,6 +58,7 @@ toc: false
     </div>
     <p id="pm-sync-status" class="pm-sync-status" role="status" aria-live="polite"></p>
     <p><a href="https://github.com/LRXuanxuan/lrxuanxuan.github.io/blob/main/assets/data/paper-marks-shared.json" target="_blank" rel="noopener noreferrer">查看已共享的标记</a> · <a href="https://github.com/LRXuanxuan/lrxuanxuan.github.io/blob/main/docs/paper-marks-github-sync.md" target="_blank" rel="noopener noreferrer">同步说明及授权方法</a></p>
+    <p>论文正文的划线与批注另有独立共享：打开任一论文译文或详情页，在「〰 摘录」面板中展开「☁ 共享论文划线与批注（GitHub 公开）」。也可直接查看 <a href="https://github.com/LRXuanxuan/lrxuanxuan.github.io/blob/main/assets/data/paper-highlights-shared.json" target="_blank" rel="noopener noreferrer">公开论文划线 JSON</a> · <a href="https://github.com/LRXuanxuan/lrxuanxuan.github.io/blob/main/docs/paper-highlights-github-sync.md" target="_blank" rel="noopener noreferrer">说明</a>。</p>
   </details>
 
   <p id="pl-count" aria-live="polite"></p><div id="pl-results"></div>

@@ -1,8 +1,11 @@
-/* 阅读摘录 v2：本地优先，手动同步 GitHub 私有仓库。无第三方依赖、不自动上传。 */
+/* 阅读摘录 v2：本地优先；论文页面可手动公开共享到 GitHub，其他摘录仅手动同步私有仓库。无第三方依赖、不自动上传。 */
 (function () {
   "use strict";
   var path = location.pathname;
   if (!path.endsWith("/")) path += "/";
+  function isPaperPage(p) {
+    return typeof p === "string" && p.indexOf("/papers/") === 0;
+  }
   function workOf(p) {
     if (p.includes("/../") || p.includes("/./")) return null;
     var m = p.match(/^\/translations\/([a-z0-9-]+)\/(?:[a-z0-9-]+\/)?$/);
@@ -21,6 +24,12 @@
   var holder = reader || host;
   var KEY = "lrx-reading-notes-v1", MAX_NOTES = 2500, MAX_QUOTE = 2000, MAX_COMMENT = 4000;
   var MAX_DELETED = 10000, REMOTE_FILE = "reading-notes.json", MAX_REMOTE_BYTES = 1024 * 1024;
+  var PAPER_PUBLIC_FILE = "assets/data/paper-highlights-shared.json";
+  var PAPER_PUBLIC_REPO = "LRXuanxuan/lrxuanxuan.github.io";
+  var PAPER_PUBLIC_API = "https://api.github.com/repos/" + PAPER_PUBLIC_REPO + "/contents/" + PAPER_PUBLIC_FILE;
+  var PAPER_PUBLIC_BLOB = "https://github.com/" + PAPER_PUBLIC_REPO + "/blob/main/" + PAPER_PUBLIC_FILE;
+  var PAPER_PUBLIC_RAW = "https://raw.githubusercontent.com/" + PAPER_PUBLIC_REPO + "/main/" + PAPER_PUBLIC_FILE;
+  var PAPER_PUBLIC_DOC = "https://github.com/" + PAPER_PUBLIC_REPO + "/blob/main/docs/paper-highlights-github-sync.md";
   var nativeHighlight = !!(window.CSS && CSS.highlights && typeof window.Highlight === "function");
   var notebook, list, summary, empty, pop, active = null;
   // sRGB from drawing-studio/palettes-pantone.js. Keep saved colors independent of swatch order.
@@ -563,19 +572,192 @@
     }
     return pane;
   }
+
+  // 论文页面专用：只把 /papers/ 页面的划线与批注公开共享到博客仓库，供 AI 直接读取。
+  // 文学译作、文章与豆知识摘录永不进入此公开文件；它们仍只走私库同步。
+  function normalizePublic(doc) {
+    if (!doc || doc.version !== 1 || doc.kind !== "paper-highlights" ||
+        !Array.isArray(doc.notes) || doc.notes.length > MAX_NOTES ||
+        !doc.notes.every(function (n) { return valid(n) && isPaperPage(n.page); }))
+      throw Error("公开论文划线文件格式无效或数量超限，请先检查 GitHub 文件。");
+    return {notes:doc.notes, deleted:readDeleted(doc.deleted)};
+  }
+  function paperScopedStore(current, remoteIds) {
+    var ids = new Set(remoteIds || []);
+    var paperNotes = current.notes.filter(function (n) { return isPaperPage(n.page); });
+    paperNotes.forEach(function (n) { ids.add(n.id); });
+    var paperDeleted = Object.create(null);
+    Object.keys(current.deleted).forEach(function (id) {
+      if (ids.has(id)) paperDeleted[id] = current.deleted[id];
+    });
+    return {notes:paperNotes, deleted:paperDeleted};
+  }
+  function mergePaperWithLocal(remote) {
+    var current = load();
+    var remoteIds = remote.notes.map(function (n) { return n.id; })
+      .concat(Object.keys(remote.deleted));
+    return {current:current, merged:mergeStores(paperScopedStore(current, remoteIds), remote)};
+  }
+  function applyPaperResult(merged) {
+    var current = load();
+    var remoteIds = merged.notes.map(function (n) { return n.id; })
+      .concat(Object.keys(merged.deleted));
+    var next = mergeStores(paperScopedStore(current, remoteIds), merged);
+    var otherNotes = current.notes.filter(function (n) { return !isPaperPage(n.page); });
+    var paperIds = new Set(current.notes.filter(function (n) { return isPaperPage(n.page); })
+      .map(function (n) { return n.id; }));
+    var nextDeleted = Object.create(null);
+    Object.keys(current.deleted).forEach(function (id) { nextDeleted[id] = current.deleted[id]; });
+    Object.keys(next.deleted).forEach(function (id) {
+      // A public tombstone may only be adopted locally when it names a paper note
+      // known on this device; it must never be able to delete literary notes.
+      if (!paperIds.has(id)) return;
+      if (!nextDeleted[id] || next.deleted[id] > nextDeleted[id]) nextDeleted[id] = next.deleted[id];
+    });
+    if (Object.keys(nextDeleted).length > MAX_DELETED) throw Error("删除记录超出上限，请先导出备份。");
+    var active = otherNotes.concat(next.notes).filter(function (n) {
+      if (!isPaperPage(n.page)) return true;
+      return !nextDeleted[n.id] || noteTime(n) > nextDeleted[n.id];
+    });
+    return applyStore({notes:active, deleted:nextDeleted});
+  }
+  function publicPayload(merged) {
+    var notes = merged.notes.filter(function (n) { return isPaperPage(n.page); });
+    var present = new Set(notes.map(function (n) { return n.id; }));
+    var deleted = Object.create(null);
+    Object.keys(merged.deleted).forEach(function (id) {
+      if (!present.has(id)) deleted[id] = merged.deleted[id];
+    });
+    return {version:1, kind:"paper-highlights", updatedAt:new Date().toISOString(), notes:notes, deleted:deleted};
+  }
+  function paperSyncPanel() {
+    var pane = make("details","rn-sync rn-sync-public");
+    pane.append(make("summary",null,"☁ 共享论文划线与批注（GitHub 公开）"));
+    pane.append(make("p","rn-hint","只同步 /papers/ 页面的划线与批注到博客的公开仓库；文学作品、文章与豆知识的摘录不会上传。共享后任何访问者与 AI 都能读取。默认仅存本机，点击按钮才访问 GitHub。"));
+    var fields = make("div","rn-sync-fields");
+    var tokenLabel = make("label",null,"临时 GitHub 令牌（仅上传时需要）");
+    var tokenInput = make("input","rn-sync-input");
+    tokenInput.type = "password";
+    tokenInput.placeholder = "Fine-grained token（仅本博客仓库 Contents 读写）";
+    tokenInput.autocomplete = "off"; tokenInput.spellcheck = false;
+    tokenLabel.append(tokenInput); fields.append(tokenLabel); pane.append(fields);
+    var help = make("p","rn-hint");
+    help.append("首次使用：在 GitHub ");
+    var newToken = make("a",null,"创建细粒度令牌");
+    newToken.href = "https://github.com/settings/personal-access-tokens/new";
+    newToken.target = "_blank"; newToken.rel = "noopener noreferrer"; help.append(newToken);
+    help.append("（Repository access 仅选 " + PAPER_PUBLIC_REPO + "；Contents = Read and write；不要授权其他仓库）。拉取不需要令牌；令牌只在本次上传临时使用，不会保存在网站里。");
+    pane.append(help);
+    var links = make("p","rn-hint");
+    var blob = make("a",null,"查看已共享的论文划线");
+    blob.href = PAPER_PUBLIC_BLOB; blob.target = "_blank"; blob.rel = "noopener noreferrer";
+    var raw = make("a",null,"raw JSON（AI 可直接读取）");
+    raw.href = PAPER_PUBLIC_RAW; raw.target = "_blank"; raw.rel = "noopener noreferrer";
+    var doc = make("a",null,"公开共享说明");
+    doc.href = PAPER_PUBLIC_DOC; doc.target = "_blank"; doc.rel = "noopener noreferrer";
+    links.append(blob," · ",raw," · ",doc); pane.append(links);
+    var status = make("p","rn-sync-status","尚未共享。拉取不需要令牌；上传前会再次确认公开可见。");
+    status.setAttribute("role","status"); status.setAttribute("aria-live","polite");
+    function showStatus(message){ status.textContent = message; }
+    var actions = make("div","rn-actions");
+    var push = btn("↑ 公开共享到 GitHub", function(){ run("push"); });
+    var pull = btn("↓ 从 GitHub 合并到本机", function(){ run("pull"); });
+    actions.append(push,pull); pane.append(actions); pane.append(status);
+
+    async function api(url, options, token) {
+      var headers = {"Accept":"application/vnd.github+json"};
+      if (token) headers.Authorization = "Bearer " + token;
+      var opts = Object.assign({headers:headers, cache:"no-store"}, options || {});
+      if (options && options.headers) opts.headers = Object.assign({}, headers, options.headers);
+      var response = await fetch(url, opts);
+      if (!response.ok) {
+        var message = response.status === 401 ? "令牌无效或已失效" :
+          response.status === 403 ? (token ? "访问被拒绝：请检查令牌是否只授权本博客仓库 Contents 读写，或稍后重试" : "GitHub API 访问受限（可能是未登录限额），请稍后重试") :
+          response.status === 409 || response.status === 422 ? "公开文件刚好被其他更新修改，请重新点击共享" :
+          response.status === 404 ? "找不到公开文件或仓库不可访问" :
+          "GitHub API 返回 HTTP " + response.status;
+        var err = Error(message); err.status = response.status; throw err;
+      }
+      return response.json();
+    }
+    async function readRemote(token) {
+      try {
+        var item = await api(PAPER_PUBLIC_API + "?ref=main", null, token);
+        if (!item || item.size > MAX_REMOTE_BYTES || !item.sha ||
+            item.encoding !== "base64" || typeof item.content !== "string" || !item.content)
+          throw Error("公开论文划线文件过大或格式不正确，已停止同步。");
+        return {sha:item.sha, data:normalizePublic(JSON.parse(base64ToUtf8(item.content)))};
+      } catch (error) {
+        if (error.status === 404) return null;
+        throw error;
+      }
+    }
+    async function run(mode) {
+      var token = tokenInput.value.trim();
+      if (mode === "push" && !token) {
+        showStatus("请先填写仅授权本博客仓库 Contents 读写的 GitHub fine-grained token。");
+        return;
+      }
+      push.disabled = true; pull.disabled = true;
+      showStatus(mode === "push" ? "正在读取公开文件并核对论文划线…" : "正在读取公开的论文划线…");
+      try {
+        var remoteFile = await readRemote(mode === "push" ? token : "");
+        if (mode === "pull" && !remoteFile) {
+          showStatus("GitHub 上还没有公开的论文划线文件；可先在论文页面点击「公开共享到 GitHub」。");
+          return;
+        }
+        var remote = remoteFile ? remoteFile.data : {notes:[], deleted:Object.create(null)};
+        var merged = mergePaperWithLocal(remote).merged;
+        if (mode === "pull") {
+          if (!applyPaperResult(merged)) throw Error("读取成功，但本机保存失败：请先导出备份。");
+          showStatus("读取完成：公开文件共 " + merged.notes.length + " 条论文划线，已按更新时间合并到本机；文学作品摘录不受影响。");
+          return;
+        }
+        var doc = publicPayload(merged);
+        var noteCount = doc.notes.length, tombCount = Object.keys(doc.deleted).length;
+        if (!noteCount && !tombCount) {
+          showStatus("当前没有可公开共享的论文划线或批注；未写入 GitHub。");
+          return;
+        }
+        if (!confirm("将把 " + noteCount + " 条论文划线与批注公开写入 GitHub 博客仓库（任何访问者与 AI 都能读取）。" +
+            (tombCount ? "同时记录 " + tombCount + " 条删除。" : "") + "确定继续？")) {
+          showStatus("已取消公开共享，本机内容未改动。");
+          return;
+        }
+        var content = JSON.stringify(doc, null, 2) + "\n";
+        if (new TextEncoder().encode(content).length > MAX_REMOTE_BYTES)
+          throw Error("合并后的公开文件超过 1 MB，请先导出整理。");
+        var body = {message:"chore(papers): sync public paper highlights", content:utf8ToBase64(content), branch:"main"};
+        if (remoteFile) body.sha = remoteFile.sha;
+        await api(PAPER_PUBLIC_API, {method:"PUT", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body)}, token);
+        if (!applyPaperResult(merged)) throw Error("GitHub 写入完成，但本机保存失败：请先导出备份。");
+        showStatus("公开共享完成：已写入 " + noteCount + " 条论文划线。GitHub 文件已更新；Pages 部署完成后网页链接才会刷新，raw 链接可立即读取。");
+      } catch (error) {
+        showStatus((mode === "push" ? "公开共享失败：" : "读取失败：") +
+          (error && error.message ? error.message : "请检查网络与授权后重试"));
+      } finally {
+        if (mode === "push") tokenInput.value = "";
+        push.disabled = false; pull.disabled = false;
+      }
+    }
+    return pane;
+  }
   function buildUI() {
     notebook=make("details","rn-notebook");
     notebook.id="reading-notes";
     summary=make("summary");notebook.append(summary);
     notebook.append(make("p","rn-hint",index?
       "本书各章节的摘录汇总于此。点击摘录可回到原文；默认保存在当前浏览器；可手动同步至私人仓库。":
-      "选中正文，先选颜色，再点波浪线、横线或高亮。点击摘录可回到原句。默认仅存本机，可手动同步到私库。"));
+      (isPaperPage(path)?
+        "选中正文，先选颜色，再点波浪线、横线或高亮。点击摘录可回到原句。默认仅存本机；论文页面可公开共享到 GitHub 供 AI 读取，也可手动同步到私库。":
+        "选中正文，先选颜色，再点波浪线、横线或高亮。点击摘录可回到原句。默认仅存本机，可手动同步到私库。")));
     var actions=make("div","rn-actions");
     actions.append(btn("↓ 导出 JSON 备份",exportNotes));
     var picker=make("input");picker.type="file";picker.accept=".json,application/json";picker.hidden=true;
     picker.addEventListener("change",function(){if(picker.files&&picker.files[0])importNotes(picker.files[0]);picker.value="";});
     actions.append(btn("↑ 导入 JSON 备份",function(){picker.click();}));
     actions.append(picker);notebook.append(actions);
+    if(isPaperPage(path))notebook.append(paperSyncPanel());
     notebook.append(syncPanel());
     list=make("ul","rn-list");notebook.append(list);
     if(index && host){
