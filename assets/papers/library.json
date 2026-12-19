@@ -191,7 +191,13 @@
       "report_entry_url": "/papers/reports/2026-12-20/#paper-445498988bd60c4a",
       "paper_url": "/papers/items/445498988bd60c4a/",
       "paper_report_url": "/papers/items/445498988bd60c4a/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-20-71e4bdad887b5f0997585f8e/#paper-445498988bd60c4a",
+          "scope": "全文中文译文",
+          "title": "Diffusion-Enhanced Joint Channel Estimation and Data Detection for Asynchronous Cell-Free Massive MIMO Systems"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2612.02994",
         "https://globecom2026.ieee-globecom.org/events/ws-35-edge-intelligence-meets-ai-native-ran-theory-algorithm-and-implementation-0",
@@ -204,10 +210,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/445498988bd60c4a/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-20-71e4bdad887b5f0997585f8e/#paper-445498988bd60c4a",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "93d3b3980e8144e3",
@@ -244,7 +250,13 @@
       "report_entry_url": "/papers/reports/2026-12-20/#paper-93d3b3980e8144e3",
       "paper_url": "/papers/items/93d3b3980e8144e3/",
       "paper_report_url": "/papers/items/93d3b3980e8144e3/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-20-f96664d13e2932b5fa85d5b1/#paper-93d3b3980e8144e3",
+          "scope": "全文中文译文",
+          "title": "Joint Residual CFO and Delay-Doppler Estimation for AFDM-Based Bistatic ISAC"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond#:~:text=Joint%20Residual%20CFO%20and%20Delay-Doppler%20Estimation%20for%20AFDM-Based%20Bistatic%20ISAC",
         "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond",
@@ -256,10 +268,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/93d3b3980e8144e3/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-20-f96664d13e2932b5fa85d5b1/#paper-93d3b3980e8144e3",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "4c09596a7ae578c5",
@@ -296,7 +308,13 @@
       "report_entry_url": "/papers/reports/2026-12-20/#paper-4c09596a7ae578c5",
       "paper_url": "/papers/items/4c09596a7ae578c5/",
       "paper_report_url": "/papers/items/4c09596a7ae578c5/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-20-6a92009350709febcd55f926/#paper-4c09596a7ae578c5",
+          "scope": "全文中文译文",
+          "title": "Ambiguity-Resolved Micro-Doppler Construction for Asynchronous Bistatic Sensing"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2607.20108",
         "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive",
@@ -310,10 +328,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/4c09596a7ae578c5/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-20-6a92009350709febcd55f926/#paper-4c09596a7ae578c5",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "c1aefca8a7303562",
@@ -350,7 +368,13 @@
       "report_entry_url": "/papers/reports/2026-12-20/#paper-c1aefca8a7303562",
       "paper_url": "/papers/items/c1aefca8a7303562/",
       "paper_report_url": "/papers/items/c1aefca8a7303562/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-20-116a45e187842458b5dcf59d/#paper-c1aefca8a7303562",
+          "scope": "全文中文译文",
+          "title": "Near-Field Parameter Estimation Bounds for Mid-Band XL-MIMO with Hardware Impairments"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems#:~:text=Near-Field%20Parameter%20Estimation%20Bounds%20for%20Mid-Band%20XL-MIMO%20with%20Hardware%20Impairments",
         "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems",
@@ -362,10 +386,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/c1aefca8a7303562/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-20-116a45e187842458b5dcf59d/#paper-c1aefca8a7303562",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "f0220d78853cb532",
@@ -402,7 +426,13 @@
       "report_entry_url": "/papers/reports/2026-12-20/#paper-f0220d78853cb532",
       "paper_url": "/papers/items/f0220d78853cb532/",
       "paper_report_url": "/papers/items/f0220d78853cb532/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-20-a38a49c06faf5ee56f1b5b76/#paper-f0220d78853cb532",
+          "scope": "全文中文译文",
+          "title": "Delay-Doppler Domain Channel Estimations for OTFS Systems with Time-Domain Pilots"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication#:~:text=Delay-Doppler%20Domain%20Channel%20Estimations%20for%20OTFS%20Systems%20with%20Time-Domain%20Pilots",
         "https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication",
@@ -414,10 +444,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/f0220d78853cb532/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-20-a38a49c06faf5ee56f1b5b76/#paper-f0220d78853cb532",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "002b5539dc839f2a",
@@ -454,7 +484,13 @@
       "report_entry_url": "/papers/reports/2026-12-20/#paper-002b5539dc839f2a",
       "paper_url": "/papers/items/002b5539dc839f2a/",
       "paper_report_url": "/papers/items/002b5539dc839f2a/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-20-d7ade44e7921ef7c90cc3ec7/#paper-002b5539dc839f2a",
+          "scope": "全文中文译文",
+          "title": "Continuous Intra-Symbol Phase Noise Tracking for THz OFDM via Polynomial Reconstruction"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2607.22111",
         "https://arxiv.org/abs/2607.22111",
@@ -466,10 +502,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/002b5539dc839f2a/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-20-d7ade44e7921ef7c90cc3ec7/#paper-002b5539dc839f2a",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "13b0b5f31d9139fb",
@@ -506,7 +542,13 @@
       "report_entry_url": "/papers/reports/2026-12-20/#paper-13b0b5f31d9139fb",
       "paper_url": "/papers/items/13b0b5f31d9139fb/",
       "paper_report_url": "/papers/items/13b0b5f31d9139fb/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-20-12bc330b66cc36120c52c417/#paper-13b0b5f31d9139fb",
+          "scope": "全文中文译文",
+          "title": "Distributed MIMO With Over-the-Air Phase Calibration Integrated Into the TDD Flow"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2509.03722",
         "https://staff.gitlab-pages.liu.se/publications/en/khang43/",
@@ -518,10 +560,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/13b0b5f31d9139fb/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-20-12bc330b66cc36120c52c417/#paper-13b0b5f31d9139fb",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "42983064a8b5e88b",
@@ -558,7 +600,13 @@
       "report_entry_url": "/papers/reports/2026-12-20/#paper-42983064a8b5e88b",
       "paper_url": "/papers/items/42983064a8b5e88b/",
       "paper_report_url": "/papers/items/42983064a8b5e88b/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-20-13ca8a2a8911327ab36a48a2/#paper-42983064a8b5e88b",
+          "scope": "全文中文译文",
+          "title": "Experimental Performance of Bidirectional Phase Coherent Transmission and Sensing for mmWave Cell-free Massive MIMO Systems with Reciprocity Calibration"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2601.14648",
         "https://doi.org/10.1109/JSAC.2026.3664828",
@@ -571,10 +619,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/42983064a8b5e88b/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-20-13ca8a2a8911327ab36a48a2/#paper-42983064a8b5e88b",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "52a04b4bf96b2f72",
@@ -612,7 +660,13 @@
       "report_entry_url": "/papers/reports/2026-12-20/#paper-52a04b4bf96b2f72",
       "paper_url": "/papers/items/52a04b4bf96b2f72/",
       "paper_report_url": "/papers/items/52a04b4bf96b2f72/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-20-58308153e515748fd082f3bf/#paper-52a04b4bf96b2f72",
+          "scope": "全文中文译文",
+          "title": "A JEPA-Based Field-Layer World Model for Bridging Channel Prediction and Estimation"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2608.10222",
         "https://github.com/yuzhiyang123/FWM_JSAC",
@@ -626,10 +680,10 @@
       ],
       "hosted_pdfs": [],
       "status": "在投",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/52a04b4bf96b2f72/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-20-58308153e515748fd082f3bf/#paper-52a04b4bf96b2f72",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "0cc725dd24b32c92",
@@ -666,7 +720,13 @@
       "report_entry_url": "/papers/reports/2026-12-20/#paper-0cc725dd24b32c92",
       "paper_url": "/papers/items/0cc725dd24b32c92/",
       "paper_report_url": "/papers/items/0cc725dd24b32c92/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-20-37476e03db09c60081f29ea1/#paper-0cc725dd24b32c92",
+          "scope": "全文中文译文",
+          "title": "Uplink Cell-Free Massive MIMO OFDM with Phase Noise-Aware Channel Estimation: Separate and Shared Local Oscillators"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2410.18722",
         "https://research.chalmers.se/en/publication/547825",
@@ -678,10 +738,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "running",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/0cc725dd24b32c92/#paper-translation",
-      "full_translation_label": "全文翻译（进行中）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-20-37476e03db09c60081f29ea1/#paper-0cc725dd24b32c92",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "472fa37f71cb5ed6",
@@ -58300,6 +58360,116 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-20",
+      "url": "/papers/translations/2026-12-20-f96664d13e2932b5fa85d5b1/",
+      "slug": "2026-12-20-f96664d13e2932b5fa85d5b1",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Joint Residual CFO and Delay-Doppler Estimation for AFDM-Based Bistatic ISAC",
+      "paper_id": "gc26-2026009234",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-20-f96664d13e2932b5fa85d5b1.md"
+    },
+    {
+      "date": "2026-12-20",
+      "url": "/papers/translations/2026-12-20-d7ade44e7921ef7c90cc3ec7/",
+      "slug": "2026-12-20-d7ade44e7921ef7c90cc3ec7",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Continuous Intra-Symbol Phase Noise Tracking for THz OFDM via Polynomial Reconstruction",
+      "paper_id": "arxiv-2607.22111",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-20-d7ade44e7921ef7c90cc3ec7.md"
+    },
+    {
+      "date": "2026-12-20",
+      "url": "/papers/translations/2026-12-20-a38a49c06faf5ee56f1b5b76/",
+      "slug": "2026-12-20-a38a49c06faf5ee56f1b5b76",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Delay-Doppler Domain Channel Estimations for OTFS Systems with Time-Domain Pilots",
+      "paper_id": "gc26-2026008319",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-20-a38a49c06faf5ee56f1b5b76.md"
+    },
+    {
+      "date": "2026-12-20",
+      "url": "/papers/translations/2026-12-20-71e4bdad887b5f0997585f8e/",
+      "slug": "2026-12-20-71e4bdad887b5f0997585f8e",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Diffusion-Enhanced Joint Channel Estimation and Data Detection for Asynchronous Cell-Free Massive MIMO Systems",
+      "paper_id": "gc26-2026008903",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-20-71e4bdad887b5f0997585f8e.md"
+    },
+    {
+      "date": "2026-12-20",
+      "url": "/papers/translations/2026-12-20-6a92009350709febcd55f926/",
+      "slug": "2026-12-20-6a92009350709febcd55f926",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Ambiguity-Resolved Micro-Doppler Construction for Asynchronous Bistatic Sensing",
+      "paper_id": "gc26-2026007438",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-20-6a92009350709febcd55f926.md"
+    },
+    {
+      "date": "2026-12-20",
+      "url": "/papers/translations/2026-12-20-58308153e515748fd082f3bf/",
+      "slug": "2026-12-20-58308153e515748fd082f3bf",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "A JEPA-Based Field-Layer World Model for Bridging Channel Prediction and Estimation",
+      "paper_id": "arxiv-2608.10222",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-20-58308153e515748fd082f3bf.md"
+    },
+    {
+      "date": "2026-12-20",
+      "url": "/papers/translations/2026-12-20-37476e03db09c60081f29ea1/",
+      "slug": "2026-12-20-37476e03db09c60081f29ea1",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Uplink Cell-Free Massive MIMO OFDM with Phase Noise-Aware Channel Estimation: Separate and Shared Local Oscillators",
+      "paper_id": "arxiv-2410.18722",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-20-37476e03db09c60081f29ea1.md"
+    },
+    {
+      "date": "2026-12-20",
+      "url": "/papers/translations/2026-12-20-13ca8a2a8911327ab36a48a2/",
+      "slug": "2026-12-20-13ca8a2a8911327ab36a48a2",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Experimental Performance of Bidirectional Phase Coherent Transmission and Sensing for mmWave Cell-free Massive MIMO Systems with Reciprocity Calibration",
+      "paper_id": "arxiv-2601.14648",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-20-13ca8a2a8911327ab36a48a2.md"
+    },
+    {
+      "date": "2026-12-20",
+      "url": "/papers/translations/2026-12-20-12bc330b66cc36120c52c417/",
+      "slug": "2026-12-20-12bc330b66cc36120c52c417",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Distributed MIMO With Over-the-Air Phase Calibration Integrated Into the TDD Flow",
+      "paper_id": "arxiv-2509.03722",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-20-12bc330b66cc36120c52c417.md"
+    },
+    {
+      "date": "2026-12-20",
+      "url": "/papers/translations/2026-12-20-116a45e187842458b5dcf59d/",
+      "slug": "2026-12-20-116a45e187842458b5dcf59d",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Near-Field Parameter Estimation Bounds for Mid-Band XL-MIMO with Hardware Impairments",
+      "paper_id": "gc26-2026008594",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-20-116a45e187842458b5dcf59d.md"
+    },
     {
       "date": "2026-12-19",
       "url": "/papers/translations/2026-12-19-ff5a10e9da9dd5579216b792/",
