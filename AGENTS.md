@@ -111,20 +111,28 @@
 
 ## 科研论文四项标记的公开共享（2026-10-15 新授权）
 
-- 用户明确接受公开已略读／已精读／已参考／收藏状态，方便 AI 读取和跨设备迁移。**此项同意仅适用于论文四项标记**（2026-12-19 另授权 `/papers/` 页面划线与批注公开，见下一节「论文划线与批注的公开共享」），并覆盖上述 2026-10-13 的“不得将个人标记数据提交公开仓库”旧约束；其他个人记录的保密约束不变。
+- 用户明确接受公开已略读／已精读／已参考／收藏状态，方便 AI 读取和跨设备迁移。**此项同意仅适用于论文四项标记**（2026-12-19 另授权 `/papers/` 页面与个人译文页面划线与批注公开，见后两节「论文划线与批注的公开共享」「个人译文划线与批注的公开共享」），并覆盖上述 2026-10-13 的“不得将个人标记数据提交公开仓库”旧约束；其他个人记录的保密约束不变。
 - 文件：`assets/data/paper-marks-shared.json`（可公开读取），保存 `{version:1,updatedAt,marks:{paperId:{mask,times}}}`；以 16 位论文 ID 对应 `assets/papers/library.json`。位值仍为 1/2/4/8；每一位都有更新时间，取消勾选必须保留时间戳，防止多设备复活旧值。
 - 同步必须为**手动选择**；在 `/papers/` 加入默认折叠的“☁ 与 GPT 共享阅读标记”面板。拉取无需令牌；上传需要仅该公开博客仓库 Contents 读写权限的临时 GitHub fine-grained PAT，令牌不存储、不写仓库、成功或失败后清空。原有本地勾选与筛选无需登录即可使用。
 - `assets/js/paper-marks-sync.js` 在首页及每篇论文详情页的 `paper-marks.js` 后加载，捕获本机变化、保留原 `rc-paper-marks-v1` 格式并通过 `rc-paper-marks-sync-v1` 保存逐位时间戳。远端按逐位时间合并，更新本地后刷新标记 UI；GitHub 写入必须使用现有文件的 SHA 防止无条件覆盖。
 - 每次询问阅读状态，AI 应从 GitHub 最新共享文件读取；它是**上一次用户主动同步的快照**，不等于当前浏览器所有未上传的状态。不要假称实时监控。
-- 操作说明和测试约束详见 `docs/paper-marks-github-sync.md`。后续重导论文和更新模板时不可删除同步脚本入口、共享文件或误把文学私人划线也上传公开仓库。
+- 操作说明和测试约束详见 `docs/paper-marks-github-sync.md`。后续重导论文和更新模板时不可删除同步脚本入口、共享文件或误把未授权页面（如豆知识）的私人划线上传公开仓库。
 
 ## 论文划线与批注的公开共享（2026-12-19 新授权）
 
-- 用户明确要求把博客论文高亮（划线/批注）同步到 GitHub，方便 AI 直接读取。此次授权**仅覆盖 `/papers/` 路径下的页面**：论文译文 `/papers/translations/<slug>/`、论文详情 `/papers/items/<id>/`、日报 `/papers/reports/<date>/`、TokenCom 专题 `/papers/tokencom/`。`/translations/` 文学译本、`/posts/`、`/tidbits/` 及其他页面的摘录仍属私人内容，**严禁**进入公开仓库，继续只走私库同步。
+- 用户明确要求把博客论文高亮（划线/批注）同步到 GitHub，方便 AI 直接读取。此次授权覆盖 `/papers/` 路径下的页面：论文译文 `/papers/translations/<slug>/`、论文详情 `/papers/items/<id>/`、日报 `/papers/reports/<date>/`、TokenCom 专题 `/papers/tokencom/`。个人译文/阅读页面（`/translations/`、`/posts/`）由下一节单独授权；`/tidbits/` 及其他未授权页面的摘录仍属私人内容，**严禁**进入公开仓库，继续只走私库同步。
 - 公开文件固定为 `assets/data/paper-highlights-shared.json`，格式 `{version:1,kind:"paper-highlights",updatedAt,notes:[...],deleted:{...}}`；只保存论文页面的划线与批注（页面、标题、引文、批注、颜色/样式、时间戳、定位信息），不含令牌、账号、访问记录或文学作品摘录。
 - 入口在论文页面「〰 摘录」面板的「☁ 共享论文划线与批注（GitHub 公开）」：默认折叠、仅手动触发；拉取无需令牌；上传需要用户临时填写仅授权本博客仓库 Contents 读写的 fine-grained PAT，上传前必须明确确认公开可见，令牌不写入任何存储、仓库或日志，尝试后清空。仓库、分支、文件路径全部硬编码，界面不提供自定义仓库输入。
 - 合并遵守时间戳与删除墓碑：同一 ID 以 `updated` 较新者为准，删除记录防止已删划线被远端复活；写入必须使用现有文件 SHA 防止无条件覆盖，409/422 必须让用户重试。公开文件是上次主动共享的快照，不是浏览器实时状态。
 - AI 读取方式、字段说明与验收清单详见 [docs/paper-highlights-github-sync.md](docs/paper-highlights-github-sync.md)。后续改动不得放宽页面范围（生成公开载荷前必须再次校验 `page` 以 `/papers/` 开头）、不得删除共享文件或面板入口、不得把文学摘录混入；修改合并/删除/并发逻辑时须覆盖跨设备删除、409 冲突、Unicode 中文、空文件与网络失败场景。
+
+## 个人译文划线与批注的公开共享（2026-12-19 新授权）
+
+- 用户随后要求「个人译文也加上类似的同步功能」，授权将个人译文/阅读页面的划线与批注公开。覆盖范围：`/translations/` 下的作品目录页、章节/分篇正文页、本机 EPUB 阅读页（如 `/translations/a-boy-and-his-dog/`），以及 `/posts/` 下的个人译作与英文文学文章页。`/papers/` 走独立论文公开文件；`/tidbits/` 及其他未授权页面不在公开范围，仍只走私库同步。
+- 公开文件固定为 `assets/data/translation-highlights-shared.json`，格式 `{version:1,kind:"translation-highlights",updatedAt,notes:[...],deleted:{...}}`；只保存个人译文页面的划线与批注（`book` 所属作品、`page` 页面、标题、引文、批注、颜色/样式、时间戳、定位信息），不含令牌、账号、访问记录、论文摘录或 EPUB/整篇正文。
+- 入口在个人译文页面「〰 摘录」面板的「☁ 共享个人译文划线与批注（GitHub 公开）」：默认折叠、仅手动触发；拉取无需令牌；上传需要用户临时填写仅授权本博客仓库 Contents 读写的 fine-grained PAT，上传前必须明确确认公开可见，令牌不写入任何存储、仓库或日志，尝试后清空。仓库、分支、文件路径全部硬编码，界面不提供自定义仓库输入。`/papers/` 页面不显示该面板。
+- 与论文公开共享共用同一套时间戳/墓碑/SHA/409/401 处理逻辑，但写入独立文件、只收集本范围笔记；两个公开文件的删除墓碑不得跨范围删除对方笔记，也不得删除私库或其他范围的本机摘录。公开文件是上次主动共享的快照，不是浏览器实时状态。
+- AI 读取方式、字段说明与验收清单详见 [docs/translation-highlights-github-sync.md](docs/translation-highlights-github-sync.md)。后续改动不得放宽页面范围（生成公开载荷前必须再次校验 `page` 以 `/translations/` 或 `/posts/` 开头）、不得删除共享文件或面板入口、不得把论文/豆知识摘录混入；修改合并/删除/并发逻辑时须覆盖跨范围隔离、跨设备删除、409 冲突、Unicode 中文、空文件与网络失败场景。
 
 ## 双语日签空行与歌词标点（2026-10-18）
 
@@ -155,7 +163,7 @@
 ## 文学摘录与 GitHub 私库同步（2026-10-13）
 
 - 本地阅读笔记仍由 `assets/js/reading-notes.js` 与 `assets/css/reading-notes.css` 负责，`_includes/metadata-hook.html` 对翻译作品与已启用文学笔记的页面自动载入；不得逐篇复制实现。
-- 新增「☁ 私库同步（手动）」：浏览器划线与批注默认仅在 `localStorage['lrx-reading-notes-v1']`。用户自建 Private 仓库，通过 GitHub fine-grained PAT 授予**仅该仓库**的 Contents 读写权限后，手动合并上传/拉取私人摘录；不自动上传，不存储 token。**禁止**把摘录备份、token、访问记录上传至本公开博客仓库或 GitHub Pages；唯一例外是 2026-12-19 用户单独授权的 `/papers/` 页面划线与批注（见「论文划线与批注的公开共享」一节），文学摘录不在此列。
+- 新增「☁ 私库同步（手动）」：浏览器划线与批注默认仅在 `localStorage['lrx-reading-notes-v1']`。用户自建 Private 仓库，通过 GitHub fine-grained PAT 授予**仅该仓库**的 Contents 读写权限后，手动合并上传/拉取私人摘录；不自动上传，不存储 token。**禁止**把摘录备份、token、访问记录上传至本公开博客仓库或 GitHub Pages；唯一例外是 2026-12-19 用户单独授权的 `/papers/` 页面划线与批注，以及 `/translations/`、`/posts/` 个人译文页面的划线与批注（分别见「论文划线与批注的公开共享」「个人译文划线与批注的公开共享」两节）；`/tidbits/` 及其他未授权摘录不在此列。
 - 同步前必须通过 GitHub API 核验目标仓库为 `private===true`，失效/无法核验时拒绝。同步文档保存为私库 `reading-notes.json`，使用文件 sha 防止并发覆盖、时间戳合并变更以及删除墓碑防止已删记录恢复。
 - 本地格式 v2 保持旧存储键，兼容 v1 导入备份和全部原有划线、跳转、修改、删除、作品汇总。令牌只在本次页面输入框短暂使用，刷新后消失，不写浏览器存储；断网、本机使用、导出导入应不依赖私库功能。
 - **操作说明与安全约束唯一详见** [docs/reading-notes-private-sync.md](docs/reading-notes-private-sync.md)。ChatGPT 要读取私库，需要用户为 GitHub 连接单独授权该私有仓库，不可假称连接已开通。不得绕过权限或放宽默认隐私策略。
@@ -164,7 +172,7 @@
 ## 《一个男孩和他的狗》本地英文阅读页（2026-10-15）
 
 - `/translations/a-boy-and-his-dog/` 用纯静态页面与 `assets/js/local-epub-reader.js` 读取用户本机 EPUB，不向网站/公共仓库上传原作全文。原作在版权保护期内；不得把上传的 EPUB 或提取的整篇正文直接提交到 GitHub Pages。
-- 页面始终沿用 `assets/js/reading-notes.js`：原有英文划线、注释、摘录汇总、JSON 导出/导入、手动 GitHub 私库同步均保留。EPUB 动态加载完成时必须派发 `reading-notes-content-ready` 以恢复已保存的波浪线与原句定位。
+- 页面始终沿用 `assets/js/reading-notes.js`：原有英文划线、注释、摘录汇总、JSON 导出/导入、手动 GitHub 私库同步均保留。2026-12-19 起该页划线/批注可按「个人译文划线与批注的公开共享」公开同步；公开内容仅限用户划选的短引文与批注，仍不得上传 EPUB 或整篇正文。EPUB 动态加载完成时必须派发 `reading-notes-content-ready` 以恢复已保存的波浪线与原句定位。
 - “问 GPT”仅在用户选择句子并主动点击后复制提问文本、打开 ChatGPT，不在后台读取或发送 EPUB，不储存 API 密钥。只采用原生浏览器 API 和简洁 CSS，禁止加载沉重的 EPUB/ZIP 依赖。
 
 ## 「奇怪的小玩意」纯文字塔罗（2026-10-15）

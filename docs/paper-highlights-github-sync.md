@@ -1,12 +1,12 @@
 # 论文划线与批注：GitHub 公开共享维护规范
 
-此功能服务于 `/papers/` 下的论文页面，让用户把划线和批注手动共享到公开博客仓库，供 AI 直接读取。文学作品、文章、豆知识等其他页面的摘录**不在**此范围，仍只能通过私库同步保存。
+此功能服务于 `/papers/` 下的论文页面，让用户把划线和批注手动共享到公开博客仓库，供 AI 直接读取。个人译文/阅读页面（`/translations/` 与 `/posts/`）由独立文件 [translation-highlights-github-sync.md](translation-highlights-github-sync.md) 处理；`/tidbits/` 豆知识及其他未授权页面的摘录**不在**公开范围，仍只能通过私库同步保存。
 
 ## 授权与隐私边界（2026-12-19）
 
 - 2026-12-19 用户明确要求「把博客论文高亮同步到 GitHub，方便 AI 读取」，授权将 **`/papers/` 路径下页面**的划线与批注公开。
 - 覆盖页面：论文译文 `/papers/translations/<slug>/`、论文详情 `/papers/items/<id>/`、日报 `/papers/reports/<date>/`、TokenCom 专题 `/papers/tokencom/`。
-- 不覆盖页面：`/translations/` 文学译本、`/posts/` 文章、`/tidbits/` 豆知识、`/papers/` 之外的其他页面。这些页面的摘录**严禁**写入公开文件。
+- 不覆盖页面：`/tidbits/` 豆知识及其他未授权页面；`/papers/` 之外的其他页面摘录**严禁**写入本文件。`/translations/` 与 `/posts/` 的个人译文/阅读页面由 2026-12-19 另授权的独立公开文件处理（见 [translation-highlights-github-sync.md](translation-highlights-github-sync.md)），不得写入本文件。
 - 公开文件是明文 JSON，任何访问者、搜索引擎和 GitHub 历史都能读取；请勿写入令牌、账号、访问记录或不愿公开的内容。用户每次上传前都会看到明确的公开确认提示。
 - 该授权独立于 2026-10-15 的论文四项标记公开授权；两者使用不同文件，不要混用。
 
@@ -78,7 +78,7 @@
 5. 用户可能同时在多处划线：按 `page` 分组；`comment` 非空时把「原文」与「我的批注」分开引用。
 6. **这是上一次用户主动同步的快照，不是浏览器实时状态。** 若 `updatedAt` 较旧或用户说刚划了线，提醒用户到对应论文页的「〰 摘录 → ☁ 共享论文划线与批注（GitHub 公开）」点击「↑ 公开共享到 GitHub」。
 7. `deleted` 墓碑表示已删除；`notes` 已过滤掉这些记录。不要用旧缓存把已删除条目恢复。
-8. 不要假称实时监控，也不要把公开文件内容扩展到文学摘录（那些不在本文件中）。
+8. 不要假称实时监控，也不要把本文件内容扩展到个人译文或豆知识摘录（个人译文有独立文件，豆知识不在公开范围）。
 
 ## 用户操作
 
@@ -90,7 +90,7 @@
    - Repository permissions：**Contents = Read and write**；Metadata 只读通常自动包含
    - 不要授权其他仓库，设置合理过期时间。
 4. 把令牌粘贴到临时输入框，点击「↑ 公开共享到 GitHub」；页面会先读取远端、按时间戳合并，再弹出确认框说明将公开多少条。确认后写入公开文件。令牌只在本次上传期间短暂使用，尝试结束后清空，不写入浏览器存储、仓库或日志。
-5. 点击「↓ 从 GitHub 合并到本机」**不需要令牌**；会把公开文件中的论文划线按 `updated` 合并进本机，不会动文学作品摘录，也不会删除本机独有的论文划线。
+5. 点击「↓ 从 GitHub 合并到本机」**不需要令牌**；会把公开文件中的论文划线按 `updated` 合并进本机，不会动个人译文或豆知识等其他范围的摘录，也不会删除本机独有的论文划线。
 6. 出现 409/422 冲突时表示远端刚被其他设备更新，重新点击共享即可；不会无条件覆盖远端 SHA。
 
 ## 合并与并发规则
@@ -98,14 +98,14 @@
 - 同一摘录 ID：`updated` 较新者胜出；时间相同时保留任一方（现有合并逻辑按先出现者）。
 - 删除墓碑与摘录冲突：以较新的时间戳为准；墓碑不会删除时间更晚的新编辑。
 - 每次写入必须带当前文件的 `sha`（新建文件除外）；409/422 必须提示用户重试，禁止静默覆盖。
-- 公开载荷只包含论文页面摘录；文学、文章、豆知识摘录在进入公开载荷前被再次过滤。
+- 公开载荷只包含论文页面摘录；个人译文、豆知识等其他范围的摘录在进入公开载荷前被再次过滤。
 - 公开文件不保存令牌、账号、IP 或访问日志；不自动同步，不引入后台服务或第三方依赖。
 
 ## 实现入口与维护约束
 
-- 逻辑与面板：`assets/js/reading-notes.js` 中的 `paperSyncPanel()` 及 `normalizePublic`、`paperScopedStore`、`mergePaperWithLocal`、`applyPaperResult`、`publicPayload`。
+- 逻辑与面板：`assets/js/reading-notes.js` 的通用 `publicSyncPanel(config)`、`normalizePublic`、`scopedPublicStore`、`mergePublicWithLocal`、`applyPublicResult`、`publicPayload`；`PUBLIC_SCOPES.paper` 定义本文件的论文范围。
 - 样式：`assets/css/reading-notes.css`（`.rn-sync-public`）；入口：`_includes/metadata-hook.html`（仅论文相关路由及阅读页自动加载）。
 - 公开文件固定为 `assets/data/paper-highlights-shared.json`；仓库、分支、路径全部硬编码，界面不提供自定义仓库输入。
 - 论文库首页 `/papers/` 的「与 GPT 共享阅读标记」面板保留四项标记同步，并链接到本说明和公开论文划线文件。
-- 后续改动必须保持：① 页面范围校验（`page` 以 `/papers/` 开头）；② 上传前公开确认；③ 临时令牌不落盘；④ 文学摘录不进入公开文件；⑤ 拉取不依赖令牌；⑥ 本地存储键与旧版阅读摘录兼容。
-- 与私库同步的关系：`docs/reading-notes-private-sync.md` 的「☁ 私库同步（手动）」继续保留，可同步**全部**摘录；文学作品只能走私库。两个同步面板互不替代，互不混写。
+- 后续改动必须保持：① 页面范围校验（`page` 以 `/papers/` 开头）；② 上传前公开确认；③ 临时令牌不落盘；④ 个人译文、豆知识等其他范围摘录不进入本文件；⑤ 拉取不依赖令牌；⑥ 本地存储键与旧版阅读摘录兼容；⑦ 不得让论文/个人译文两个公开文件的墓碑互相删除对方范围笔记。
+- 与私库同步、个人译文公开文件的关系：`docs/reading-notes-private-sync.md` 的「☁ 私库同步（手动）」继续保留，可同步**全部**摘录；`/tidbits/` 等未授权内容只能走私库；个人译文/阅读页面走 [translation-highlights-github-sync.md](translation-highlights-github-sync.md) 的独立公开文件。各同步面板互不替代，互不混写。
