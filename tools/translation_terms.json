@@ -6,6 +6,9 @@
    "eVTOL": "Electric vertical takeoff and landing"
   },
   "2026-07-11-63e83258": {
+   "CG": "Channel Gain",
+   "DCS": "Distributed Compressed Sensing",
+   "DFS": "Doppler Frequency Shift",
    "EM": "Electromagnetic",
    "ML": "Maximum Likelihood",
    "PDF": "Probability Density Function",
@@ -29,6 +32,7 @@
    "IDW": "Inverse Distance Weighting",
    "MDT": "Minimization of drive tests",
    "PA": "Power allocation",
+   "PCRB": "Posterior Cramér–Rao Bound",
    "PMF": "Probability mass function",
    "RCS": "Radar Cross Section",
    "TPM": "Transfer probability matrices",
@@ -46,7 +50,8 @@
    "NN": "Neural Network",
    "PL": "Path Loss",
    "RM": "Radio Map",
-   "SPM": "Sparse path-loss measurements"
+   "SPM": "Sparse path-loss measurements",
+   "TX–RX": "Transmitter–Receiver"
   },
   "2026-07-12-2601-10207-beamckmdiff-beam-aware-channel-knowledge-map-construction-via-diffusio": {
    "GBS": "Ground base station",
@@ -58,8 +63,10 @@
    "CM": "Consistency model",
    "DM": "Diffusion Model",
    "DT": "Digital Twin",
+   "LAM": "Large Artificial Intelligence Model",
    "ML": "Machine Learning",
    "RT": "Ray Tracing",
+   "STGAN": "Spatiotemporal Generative Adversarial Network",
    "UE": "User Equipment"
   },
   "2026-07-14-c53631b8": {
@@ -94,6 +101,7 @@
    "CBR": "Convolution-BatchNorm-ReLU",
    "CDDIM": "Conditional denoising diffusion implicit model",
    "CE": "Channel Estimation",
+   "CGAN": "Conditional Generative Adversarial Network",
    "DT": "Digital twin",
    "GT": "Ground Truth",
    "LN": "Layer Normalization",
@@ -120,6 +128,7 @@
    "OoD": "Out-of-Distribution",
    "RB": "Resource Block",
    "RE": "Resource Element",
+   "TDI": "Time-Domain Interpolation",
    "TDL-C": "Tapped Delay Line C",
    "TDL-D": "Tapped Delay Line D",
    "TDL-E": "Tapped Delay Line E"
@@ -140,6 +149,7 @@
    "STE": "Straight-through estimator"
   },
   "2026-07-29-2607-22204": {
+   "BME": "Biomedical Engineering Buildings",
    "EMB": "East Middle Buildings",
    "LA": "Los Angeles",
    "RT": "Ray Tracing"
@@ -187,12 +197,15 @@
   },
   "2026-09-16-2609-00937-exact-payload-decoupling-conditions-for-pilot-only-bem-channel-estimat": {
    "BEM": "Basis Expansion Model",
+   "CE-BEM": "Complex Exponential Basis Expansion Model",
    "CP": "Cyclic Prefix",
    "CPP": "Chirp Periodic Prefix",
    "DD": "Delay-Doppler",
    "DL": "Deep Learning",
+   "DPS-BEM": "Discrete Prolate Spheroidal Basis Expansion Model",
    "DPSS": "Discrete prolate spheroidal sequence",
    "GCE-BEM": "Generalized complex-exponential BEM",
+   "HSR": "High-Speed Railway",
    "ML": "Maximum Likelihood",
    "PDI": "Pilot-Data Interference",
    "TD-LMMSE": "Time-domain linear minimum mean-squared error",
@@ -230,6 +243,7 @@
   "2026-09-17-2609-08859-a-material-aware-channel-model-for-efficient-ckm-generation-via-enviro": {
    "EM": "Electromagnetic",
    "MASE": "Mean absolute square error",
+   "MoM": "Method of Moments",
    "PO": "Physical optics",
    "RCS": "Radar Cross Section",
    "RMS": "Root Mean Square"
@@ -253,6 +267,7 @@
    "MAE": "Mean Absolute Error",
    "MC": "Monte Carlo",
    "TV": "Total Variation",
+   "TVDIP": "Total Variation Deep Image Prior",
    "VE": "Variance Exploding"
   },
   "2026-09-17-2609-16588-environment-aware-diffusion-model-for-massive-mimo-ofdm-channel-estima": {
@@ -327,6 +342,7 @@
    "IDD": "Iterative detection and decoding",
    "MP": "Message passing",
    "NN": "Neural Network",
+   "O-RU": "Open Radio Unit",
    "OCC": "Orthogonal cover-code",
    "RE": "Resource element",
    "SDR": "Software-defined radio",
@@ -359,6 +375,7 @@
    "ET": "Extrapolation Technique",
    "NF–FF": "Near-field to far-field",
    "RMS": "Root Mean Square",
+   "SET": "Simplified Extrapolation Technique",
    "SWE": "Spherical wave expansion"
   },
   "2026-09-23-2609-24119-sensing-while-communicating-active-online-spectrum-cartography-via-air": {
@@ -432,6 +449,7 @@
    "ECH": "Electron-cyclotron-heating",
    "FM": "Flow Matching",
    "GP": "Gaussian Process",
+   "IC": "Initial Condition",
    "LHS": "Latin Hypercube Sampling",
    "MA": "Miscalibration Area",
    "POD": "Proper Orthogonal Decomposition",
@@ -439,12 +457,14 @@
    "VE": "Variance Exploding"
   },
   "2026-09-26-2507-06612-graph-learning-for-cooperative-cell-free-isac-systems-from-optimizatio": {
+   "3D-CNN": "Three-Dimensional Convolutional Neural Network",
    "AP": "Access Point",
    "CP": "Cyclic Prefix",
    "DoF": "Degrees of Freedom",
    "FDM": "Frequency-division multiplexing",
    "GAT": "Graph attention network",
    "RCS": "Radar Cross Section",
+   "TDM": "Time Division Multiplexing",
    "mirror-GAT": "Mirror-based graph attention network"
   },
   "2026-09-26-2511-15198-space-time-frequency-synthetic-integrated-sensing-and-communication-ne": {
@@ -500,10 +520,12 @@
    "CDL-C": "Clustered Delay Line C",
    "CQI": "Channel Quality Indicator",
    "DL": "Downlink",
+   "ILLA": "Inner Loop Link Adaptation",
    "LA": "Link Adaptation",
    "ML": "Machine Learning",
    "OAI": "OpenAirInterface",
    "OAL": "OpenAirLink",
+   "OLLA": "Outer Loop Link Adaptation",
    "RU": "Radio Unit",
    "TB": "Transport Block",
    "TDL-A": "Tapped Delay Line A",
@@ -518,12 +540,16 @@
   },
   "2026-09-26-2609-09777-multi-stream-spatiotemporal-channel-coding-for-mimo-systems-transmissi": {
    "BD": "Block diagonalization",
+   "BMCA": "Big-M Convex Approximation",
+   "CSI-R": "Channel State Information at the Receiver",
    "DPC": "Dirty paper coding",
    "DoF": "Degrees of Freedom",
    "LS-TCC": "Limited-stream temporal channel coding",
    "PACA": "Penalized alternating convex approximation",
    "SCA": "Successive Convex Approximation",
    "SIC": "Successive Interference Cancellation",
+   "STC": "Space-Time Coding",
+   "STCC": "Spatiotemporal Channel Coding",
    "TCC": "Temporal channel coding",
    "WF": "Water-filling"
   },
@@ -540,6 +566,7 @@
    "DL": "Downlink",
    "DoF": "Degree of freedom",
    "EM": "Expectation-Maximization",
+   "LC": "Low Complexity",
    "LOO": "Leave-one-out",
    "MM": "Minorization-maximization",
    "NOMP": "Newtonized OMP",
@@ -559,6 +586,7 @@
   },
   "2026-09-26-2609-16569-joint-freshness-and-age-dispersion-control-over-finite-state-markov-wi": {
    "AoI": "Age of information",
+   "CMDP": "Constrained Markov Decision Process",
    "FSMC": "Finite-state Markov chain",
    "LP": "Linear programming",
    "MC": "Monte Carlo",
@@ -569,7 +597,9 @@
    "AP": "Access Point",
    "CAPEX": "Capital expenditures",
    "DT": "Digital Twin",
+   "INP": "Integer Nonlinear Programming",
    "MOS": "Mean opinion score",
+   "OPEX": "Operating Expenditures",
    "PSO": "Particle swarm optimization",
    "RF-EMF": "Radio-frequency electromagnetic field",
    "RSS": "Received Signal Strength",
@@ -592,7 +622,9 @@
    "DRL": "Deep Reinforcement Learning",
    "GU": "Ground Users",
    "HoT": "Horizontal orientation Tracking",
+   "NMPC": "Nonlinear Model Predictive Control",
    "NoT": "No orientation Tracking",
+   "OCP": "Optimal Control Problem",
    "PURG": "Proxy Utility Reference Generator",
    "RRG": "Rate Reference Generator",
    "SCA": "Successive Convex Approximation",
@@ -643,6 +675,7 @@
    "WMMSE": "Weighted minimum mean square error"
   },
   "2026-09-27-2608-27996-should-i-use-this-synthetic-dataset-for-training-how-to-test-with-mini": {
+   "ASPP": "Atrous Spatial Pyramid Pooling",
    "DT": "Digital Twin",
    "FPR": "False-positive rate",
    "IoU": "Intersection over union",
@@ -657,6 +690,7 @@
   "2026-09-27-2609-05793-halifaxdt-a-wireless-digital-twin-from-open-geospatial-data": {
    "AMJ": "Amplitude modulation jamming",
    "CWJ-A": "Continuous-wave jamming with amplitude variation",
+   "CWJ-W": "Continuous Wave Jamming with Amplitude Variation",
    "DEM": "Digital Elevation Model",
    "DSM": "Digital Surface Model",
    "DTM": "Digital Terrain Model",
@@ -669,6 +703,7 @@
    "MTJ": "Multitone jamming",
    "NAMJ": "Noise amplitude modulation jamming",
    "NBNJ": "Narrowband noise jamming",
+   "PPNJ": "Pulsed Noise Jamming",
    "RT": "Ray Tracing",
    "SU": "Sensing Unit"
   },
@@ -694,6 +729,7 @@
    "pOED": "Parameter-focused OED"
   },
   "2026-09-27-2609-11230-kiloda-reconstructing-kilometer-scale-near-surface-wind-states-from-sp": {
+   "ECMWF": "European Centre for Medium-Range Weather Forecasts",
    "GFS": "Global Forecast System",
    "IDW": "Inverse Distance Weighting",
    "PCC": "Pattern correlation coefficient",
@@ -706,6 +742,7 @@
   "2026-09-27-2609-14926-linearized-pinn-with-pretrained-nonlinear-layers": {
    "DOE": "Department of Energy",
    "FFNN": "Fourier Feature Neural Network",
+   "KLE": "Karhunen–Loève Expansion",
    "PINNs": "Physics-informed neural networks",
    "lPINN": "Linearized Physics-Informed Neural Network",
    "rRMSE": "Relative root-mean-square error"
@@ -713,6 +750,7 @@
   "2026-09-27-2609-16375-gr-physec-real-time-channel-based-key-generation-for-physical-layer-se": {
    "KPI": "Key Performance Indicators",
    "MAC": "Medium Access Control",
+   "ONNX": "Open Neural Network Exchange",
    "OOT": "Out-of-tree",
    "RS": "Reed-Solomon",
    "RSS": "Received Signal Strength",
@@ -756,10 +794,14 @@
    "ACK": "Acknowledgement",
    "AF": "Amplify-and-Forward",
    "AMP": "Automatic Mixed Precision",
+   "DDSSO": "Dawn-Dusk Sun-Synchronous Orbit",
    "DF": "Decode-and-Forward",
    "DPS": "Diffusion Posterior Sampling",
+   "E2E": "End-to-End",
    "GF": "Generate-and-forward",
+   "HKU": "University of Hong Kong",
    "HKUST": "Hong Kong University of Science and Technology",
+   "NACK": "Negative Acknowledgement",
    "Non-SSO": "Non-Sun-synchronous orbit",
    "PDF": "Probability Density Function",
    "RTT": "Round-trip time"
@@ -809,6 +851,7 @@
    "CBR": "Channel bandwidth ratio",
    "IB": "Information bottleneck",
    "KL": "Kullback–Leibler",
+   "PCS": "Probabilistic Constellation Shaping",
    "VQ": "Vector quantized"
   },
   "2026-09-28-2606-19010-channel-charting-with-physical-channel-fingerprints-for-massive-mimo-o": {
@@ -853,6 +896,7 @@
    "EP": "Expectation Propagation",
    "GFM": "Graph foundation model",
    "GT": "Graph Transformers",
+   "ID": "In-Distribution",
    "LVM": "Large vision models",
    "MHA": "Multi-Head Attention",
    "ML": "Maximum Likelihood",
@@ -866,6 +910,7 @@
   },
   "2026-09-28-2609-06537-uav-fluid-antenna-channel-acquisition-under-intra-scan-channel-aging": {
    "FAS": "Fluid antenna system",
+   "IG": "Information Gain",
    "KL": "Kullback–Leibler"
   },
   "2026-09-28-2609-09782-channel-estimation-for-ofdm-via-delay-doppler-refinement": {
@@ -885,6 +930,7 @@
    "BC": "Beam-center reference",
    "CE": "Channel Estimation",
    "DL": "Deep Learning",
+   "TN": "Terrestrial Network",
    "UE": "User Equipment"
   },
   "2026-09-28-2609-15865-cofi-clm-a-coarse-to-fine-channel-language-model-for-finite-bit-csi-fe": {
@@ -907,6 +953,7 @@
    "DL": "Downlink",
    "MU-MISO": "Multi-user multiple-input single-output",
    "PCI": "Physical cell identifier",
+   "QAOA": "Quantum Approximate Optimization Algorithm",
    "QUBO": "Quadratic unconstrained binary optimization",
    "RIS": "Reconfigurable intelligent surfaces",
    "TTI": "Transmission time interval",
@@ -920,6 +967,7 @@
   },
   "2026-09-28-2609-21055-learning-based-near-versus-far-field-boundaries-for-ultra-massive-mimo": {
    "AUB": "American University of Beirut",
+   "CEMSE": "Computer, Electrical and Mathematical Sciences and Engineering",
    "ERD": "Effective Rayleigh distance",
    "KAUST": "King Abdullah University of Science and Technology",
    "OSR": "Office of Sponsored Research",
@@ -935,6 +983,7 @@
    "DGMP": "Distributed grid matching pursuit",
    "DMA": "Dynamic metasurface antennas",
    "EM": "Electromagnetic",
+   "EMW": "Electromagnetic Wave",
    "HMIMO": "Holographic MIMO",
    "MIP": "Mutual incoherence property",
    "RHS": "Reconfigurable holographic surfaces",
@@ -955,18 +1004,28 @@
    "CAS": "Communication-assisted sensing",
    "FBL": "Finite Blocklength",
    "FI": "Fisher Information",
+   "GA": "Gaussian Approximation",
    "MC-DE": "Monte-Carlo density-evolution",
    "MCRB": "Misspecified Cramer-Rao Bound",
    "NG": "Next-generation",
+   "SC": "Successive Cancellation",
    "UE": "User Equipment"
   },
   "2026-09-28-on-nonlinear-channel-estimation-performance": {
    "CP": "Cyclic Prefix",
-   "PSD": "Power Spectral Density"
+   "DPC": "Digital Post-Correction",
+   "EMP": "Extended Memory Polynomial",
+   "FD": "Frequency Domain",
+   "HPA": "High-Power Amplifier",
+   "MP": "Memory Polynomial",
+   "NSI": "Nonlinear System Identification",
+   "PSD": "Power Spectral Density",
+   "SRC": "Sampling Rate Conversion"
   },
   "2026-09-28-parallelism-critical-windows-and-separations-among-diffusion-language": {
    "DPI": "Data processing inequality",
-   "KL": "Kullback–Leibler"
+   "KL": "Kullback–Leibler",
+   "TC": "Total Correlation"
   },
   "2026-09-29-2025-36125-tensor-based-unsourced-random-access-for-leo-satellite-internet-of-thi": {
    "AMP": "Approximate Message Passing",
@@ -984,8 +1043,19 @@
    "TV": "Total Variation"
   },
   "2026-09-29-2026-37017-vmcm-vision-aided-multi-modal-channel-measurement-and-modeling-in-tera": {
+   "1G": "First Generation",
+   "ASA": "Azimuth Spread of Arrival",
+   "CASA": "Cluster Azimuth Spread of Arrival",
+   "CDS": "Cluster Delay Spread",
+   "CESA": "Cluster Elevation Spread of Arrival",
    "CV": "Computer Vision",
+   "ENU": "East-North-Up",
+   "ESA": "Elevation Spread of Arrival",
+   "FSPL": "Free-Space Path Loss",
+   "MCD": "Multipath Component Distance",
    "MPC": "Multipath Component",
+   "NIRS": "Non-Intelligent Reflecting Surface",
+   "PLE": "Path Loss Exponent",
    "RMS": "Root Mean Square",
    "SE": "Spectral Efficiency",
    "TR": "Technical Report"
@@ -998,6 +1068,7 @@
    "IF-VBI": "Inverse-free variational Bayesian inference",
    "MP": "Message passing",
    "RFSBL": "Robust fast sparse Bayesian learning",
+   "Turbo-OAMP": "Turbo Orthogonal Approximate Message Passing",
    "USW": "Uniform spherical wave",
    "VR": "Visibility Region"
   },
@@ -1010,6 +1081,7 @@
    "MCRB": "Misspecified Cramer-Rao bound",
    "MEO": "Medium Earth orbit",
    "NC": "No-Cooperation",
+   "NORAD": "North American Aerospace Defense Command",
    "PAB": "Position-Aided Beamforming",
    "PACE": "Positioning-aided channel estimation",
    "PSD": "Power Spectral Density",
@@ -1045,12 +1117,15 @@
   },
   "2026-09-29-2602-21469-d-flow-sgld-source-space-posterior-sampling-for-scientific-inverse-pro": {
    "CFM": "Conditional Flow Matching",
+   "DNS": "Direct Numerical Simulation",
    "DPS": "Diffusion Posterior Sampling",
    "FM": "Flow Matching",
    "KS": "Kuramoto-Sivashinsky",
    "MAE": "Mean Absolute Error",
    "OT": "Optimal Transport",
-   "PF-ODE": "Probability-flow ODE"
+   "OT-CFM": "Optimal Transport Conditional Flow Matching",
+   "PF-ODE": "Probability-flow ODE",
+   "TKE": "Turbulent Kinetic Energy"
   },
   "2026-09-29-2606-13885-learning-graph-topology-with-functional-priors-via-bilevel-optimizatio": {
    "GF": "Graph filter",
@@ -1121,6 +1196,7 @@
    "OWC": "Optical wireless communication",
    "PD": "Photodiode",
    "RMS": "Root Mean Square",
+   "STS": "Superimposed Training Sequence",
    "TD": "Time Domain",
    "TF": "Time-Frequency",
    "TPC": "Transmit precoder",
@@ -1140,6 +1216,7 @@
    "MCRR": "Multi-Channel Round Robin",
    "MEC": "Mobile Edge Computing",
    "MMF": "Max-Min Fairness",
+   "NSTC": "National Science and Technology Council",
    "PF": "Proportional Fairness",
    "RB": "Resource Block",
    "RR": "Round Robin",
@@ -1209,13 +1286,15 @@
   },
   "2026-10-02-ambient-diffusion-learning-clean-distributions-from-corrupted-data": {
    "DPS": "Diffusion Posterior Sampling",
-   "EM": "Expectation–Maximization"
+   "EM": "Expectation–Maximization",
+   "TACC": "Texas Advanced Computing Center"
   },
   "2026-10-02-can-channel-knowledge-map-help-to-predict-instantaneous-mimo-channel-s": {
    "AR": "Autoregressive",
    "EM": "Expectation–Maximization",
    "MPC": "Multipath Component",
-   "UE": "User Equipment"
+   "UE": "User Equipment",
+   "VLA": "Virtual Linear Array"
   },
   "2026-10-02-f69d81ae0d16b949c706baa6": {
    "CG": "Conjugate gradient",
@@ -1225,6 +1304,7 @@
    "DPS": "Diffusion posterior sampling",
    "GRF": "Gaussian random field",
    "KL": "Kullback–Leibler",
+   "OU": "Ornstein–Uhlenbeck",
    "SR": "Super-Resolution",
    "SW": "Sliced Wasserstein",
    "TDS": "Twisted Diffusion Sampler",
@@ -1237,7 +1317,8 @@
    "SR": "Super-Resolution"
   },
   "2026-10-02-improving-diffusion-inverse-problem-solving-with-decoupled-noise-annea": {
-   "DPS": "Diffusion Posterior Sampling"
+   "DPS": "Diffusion Posterior Sampling",
+   "HDR": "High Dynamic Range"
   },
   "2026-10-02-latent-refinement-via-flow-matching-for-training-free-linear-inverse-p": {
    "CFM": "Conditional Flow Matching",
@@ -1252,6 +1333,7 @@
   },
   "2026-10-02-solving-inverse-problems-with-flair": {
    "DPS": "Diffusion Posterior Sampling",
+   "HDC": "Hard Data Consistency",
    "KL": "Kullback–Leibler",
    "SR": "Super-Resolution"
   },
@@ -1259,6 +1341,8 @@
    "DM": "Diffusion Model",
    "DSM": "Denoising Score Matching",
    "FM": "Flow Matching",
+   "GRFP": "Graduate Research Fellowship Program",
+   "OCT": "Optical Coherence Tomography",
    "VE": "Variance Exploding",
    "VP": "Variance Preserving"
   },
@@ -1317,7 +1401,8 @@
    "CQR": "Conformalized Quantile Regression",
    "CT": "Computed Tomography",
    "LWR": "Locally-Weighted Residuals",
-   "RCPS": "Risk-controlling prediction sets"
+   "RCPS": "Risk-controlling prediction sets",
+   "RSS": "Root Sum of Squares"
   },
   "2026-10-03-2411-16043-downlink-mimo-channel-estimation-from-bits-recoverability-and-algorith": {
    "CQI": "Channel quality indicator",
@@ -1368,7 +1453,8 @@
    "RIS": "Reconfigurable intelligent surfaces",
    "RK": "Regression Kriging",
    "SLF": "Spatial loss field",
-   "SVT": "Singular value thresholding"
+   "SVT": "Singular value thresholding",
+   "VSG": "Vector Signal Generator"
   },
   "2026-10-03-dual-ascent-diffusion-for-inverse-problems": {
    "CT": "Computed Tomography",
@@ -1380,28 +1466,37 @@
    "DM": "Diffusion Model",
    "DPS": "Diffusion Posterior Sampling",
    "NN": "Nearest Neighbor",
+   "SPSD": "Symmetric Positive Semidefinite",
    "SR": "Super-Resolution"
   },
   "2026-10-03-plug-and-play-posterior-sampling-under-mismatched-measurement-and-prio": {
    "DL": "Deep Learning",
+   "MBDL": "Model-Based Deep Learning",
    "TV": "Total Variation"
   },
   "2026-10-03-principled-probabilistic-imaging-using-diffusion-models-as-plug-and-pl": {
    "DM": "Diffusion Model",
    "DPS": "Diffusion Posterior Sampling",
+   "FPR": "Fourier Phase Retrieval",
    "KL": "Kullback–Leibler"
   },
   "2026-10-03-provably-robust-score-based-diffusion-posterior-sampling-for-plug-and": {
    "DPS": "Diffusion Posterior Sampling",
+   "MALA": "Metropolis-Adjusted Langevin Algorithm",
    "NFEs": "Number of Function Evaluations",
+   "OU": "Ornstein–Uhlenbeck",
    "TV": "Total Variation"
   },
   "2026-10-03-solving-inverse-problems-via-diffusion-optimal-control": {
    "DPS": "Diffusion Posterior Sampling",
-   "SR": "Super-Resolution"
+   "PF": "Probability Flow",
+   "SR": "Super-Resolution",
+   "VESDE": "Variance-Exploding Stochastic Differential Equation",
+   "VPSDE": "Variance-Preserving Stochastic Differential Equation"
   },
   "2026-10-04-2305-03855-robust-a-optimal-experimental-design-for-bayesian-inverse-problems": {
    "AD": "Advection-diffusion",
+   "DOE": "Department of Energy",
    "KL": "Kullback–Leibler",
    "LBFGS": "Limited-memory Broyden-Fletcher-Goldfarb-Shanno",
    "OED": "Optimal experimental design",
@@ -1418,6 +1513,7 @@
    "TV": "Total Variation"
   },
   "2026-10-04-2310-15106-theoretical-analysis-of-the-radio-map-estimation-problem": {
+   "KRR": "Kernel Ridge Regression",
    "PSD": "Power Spectral Density",
    "RME": "Radio Map Estimation",
    "WTI": "Wave theory of information"
@@ -1429,24 +1525,34 @@
    "SDF": "Signed distance function"
   },
   "2026-10-04-bayesian-experimental-design-via-contrastive-diffusions": {
+   "BOED": "Bayesian Optimal Experimental Design",
+   "EIG": "Expected Information Gain",
    "KL": "Kullback–Leibler",
-   "MI": "Mutual Information"
+   "MALA": "Metropolis-Adjusted Langevin Algorithm",
+   "MI": "Mutual Information",
+   "SNIS": "Self-Normalized Importance Sampling"
   },
   "2026-10-04-equivariant-plug-and-play-image-reconstruction": {
    "CT": "Computed Tomography",
-   "SR": "Super-Resolution"
+   "SM": "Supplementary Material",
+   "SR": "Super-Resolution",
+   "TGV": "Total Generalized Variation"
   },
   "2026-10-04-equivariant-splitting-self-supervised-learning-from-incomplete-data": {
    "CT": "Computed Tomography"
   },
   "2026-10-04-flow-priors-for-linear-inverse-problems-via-iterative-corrupted-trajec": {
+   "CMU": "Carnegie Mellon University",
    "CT": "Computed Tomography",
    "DPS": "Diffusion Posterior Sampling",
    "OT": "Optimal Transport",
-   "TV": "Total Variation"
+   "TV": "Total Variation",
+   "UCLA": "University of California, Los Angeles"
   },
   "2026-10-04-generalizable-radio-frequency-radiance-fields-for-spatial-spectrum-syn": {
-   "GT": "Ground Truth"
+   "CAD": "Computer-Aided Design",
+   "GT": "Ground Truth",
+   "SDF": "Signed Distance Field"
   },
   "2026-10-04-how-much-is-a-noisy-image-worth-data-scaling-laws-for-ambient-diffusio": {
    "DM": "Diffusion Model",
@@ -1459,11 +1565,13 @@
    "DPS": "Diffusion Posterior Sampling",
    "EM": "Expectation–Maximization",
    "KL": "Kullback–Leibler",
+   "SPD": "Symmetric Positive Definite",
    "VE": "Variance Exploding"
   },
   "2026-10-04-system-embedded-diffusion-bridge-models": {
    "CT": "Computed Tomography",
    "DPS": "Diffusion Posterior Sampling",
+   "NCN": "National Science Centre",
    "OT": "Optimal Transport",
    "SGM": "Score-Based Generative Model",
    "SR": "Super-Resolution",
@@ -1472,6 +1580,7 @@
   },
   "2026-10-05-2303-05736-cram-r-rao-bounds-for-near-field-sensing-with-extremely-large-scale-mi": {
    "CPI": "Coherent Processing Interval",
+   "DFRC": "Dual-Function Radar-Communication",
    "JCAS": "Joint communication and radar/radio sensing",
    "RCS": "Radar Cross Section",
    "UPW": "Uniform plane wave",
@@ -1503,7 +1612,9 @@
    "AF-EM": "Attitude-fixed electromagnetic",
    "AOR": "Array occupation ratio",
    "BCRB": "Bayesian CRB",
+   "CPDF": "Conditional Probability Density Function",
    "EM-SIMP": "Electromagnetic simulation platform",
+   "HFSS": "High-Frequency Structure Simulator",
    "NF-EM": "Near-field electromagnetic",
    "PDF": "Probability Density Function",
    "RERR": "Relative error",
@@ -1539,6 +1650,7 @@
    "CP": "Cyclic Prefix",
    "CSI-RS": "Channel state information reference signals",
    "CU": "Communication user",
+   "DC": "Direct Current",
    "DD": "Delay-Doppler",
    "DDP": "Data-dependent precoding",
    "DRT": "Deterministic-random tradeoff",
@@ -1571,16 +1683,20 @@
    "SR": "Super-Resolution"
   },
   "2026-10-05-block-coordinate-plug-and-play-methods-for-blind-inverse-problems": {
+   "ACS": "Autocalibration Signal",
    "CT": "Computed Tomography",
    "DL": "Deep Learning",
    "TV": "Total Variation"
   },
   "2026-10-05-diffusionpde-generative-pde-solving-under-partial-observation": {
-   "DPS": "Diffusion Posterior Sampling"
+   "DPS": "Diffusion Posterior Sampling",
+   "FEM": "Finite Element Method"
   },
   "2026-10-05-learning-image-priors-through-patch-based-diffusion-models-for-solving": {
    "CT": "Computed Tomography",
    "DPS": "Diffusion Posterior Sampling",
+   "HU": "Hounsfield Unit",
+   "SVCT": "Sparse-View Computed Tomography",
    "TV": "Total Variation"
   },
   "2026-10-05-looks-too-good-to-be-true-an-information-theoretic-analysis-of-halluci": {
@@ -1588,6 +1704,7 @@
   },
   "2026-10-05-non-asymptotic-uncertainty-quantification-in-high-dimensional-learning": {
    "CT": "Computed Tomography",
+   "MCP": "Minimax Concave Penalty",
    "TV": "Total Variation"
   },
   "2026-10-05-practical-and-asymptotically-exact-conditional-sampling-in-diffusion-m": {
@@ -1596,11 +1713,17 @@
   "2026-10-08-2025-36477-amp-based-joint-activity-detection-and-channel-estimation-in-irs-aided": {
    "AMP": "Approximate Message Passing",
    "EM": "Expectation–Maximization",
+   "PFA": "Probability of False Alarm",
+   "PMD": "Probability of Missed Detection",
    "SBL": "Sparse Bayesian Learning",
    "SE": "State Evolution"
   },
+  "2026-10-08-2408-15202-canonical-form-and-finite-blocklength-bounds-for-stabilizer-codes": {
+   "DLR": "German Aerospace Center"
+  },
   "2026-10-08-2505-07991-near-field-beamfocusing-localization-and-channel-estimation-with-modul": {
    "BW": "Beamwidth",
+   "KTH": "Royal Institute of Technology",
    "LSA": "Linear sparse array",
    "MF": "Matched filter",
    "MLA": "Modular linear array",
@@ -1646,6 +1769,7 @@
   "2026-10-08-2609-13729-a-variational-optimal-transport-operator-on-incompressible-flow": {
    "CFM": "Conditional Flow Matching",
    "FV": "Finite-volume",
+   "KE": "Kinetic Energy",
    "SL": "Semi-Lagrangian",
    "VIOT": "Variational Incompressible Optimal Transport"
   },
@@ -1659,6 +1783,7 @@
    "MU": "Multi-User",
    "OP": "Outage probability",
    "SE": "Spectral efficiency",
+   "SLS": "System-Level Simulation",
    "SU": "Single-user",
    "UE": "User Equipment"
   },
@@ -1680,6 +1805,7 @@
    "IsoTV": "Isotropic Total Variation",
    "LIIF": "Local Implicit Image Function",
    "NDT": "Non-destructive testing",
+   "NTK": "Neural Tangent Kernel",
    "PSF": "Point-spread function",
    "SISR": "Single-image super-resolution",
    "SR": "Super-Resolution",
@@ -1731,6 +1857,7 @@
    "KL": "Kullback–Leibler",
    "LFI": "Likelihood-free inference",
    "MH": "Metropolis-Hastings",
+   "RWMH": "Random Walk Metropolis–Hastings",
    "SMC-ABC": "Sequential Monte Carlo-ABC",
    "TV": "Total Variation",
    "pCN": "Preconditioned Crank-Nicolson"
@@ -1738,6 +1865,7 @@
   "2026-10-08-2610-04326-lyapuflow-controlling-generative-flows-with-lyapunov-feedback-for-inve": {
    "CE": "Constraint error",
    "CL": "Conservation laws",
+   "DOE": "Department of Energy",
    "DPS": "Diffusion Posterior Sampling",
    "IC": "Initial conditions",
    "NCL": "Nonlinear conservation laws",
@@ -1759,22 +1887,31 @@
    "GRF": "Gaussian random field",
    "LNO": "Local Neural Operator",
    "LTMI": "Light transport material inference",
+   "ONR": "Office of Naval Research",
    "RAPS": "Radially Averaged Power Spectrum",
    "SWD": "Sliced Wasserstein Distance"
   },
   "2026-10-11-5a84a72a52125d7f34feaa47": {
    "BN": "Batch Normalization",
+   "BTD": "Block Term Decomposition",
    "CS": "Compressed Sensing",
+   "CSI-R": "Channel State Information at the Receiver",
    "DL": "Downlink",
    "DM": "Diffusion Model",
    "FC": "Fully Connected",
    "GPR": "Gaussian Process Regression",
    "IDW": "Inverse Distance Weighting",
+   "LAV": "Low-Altitude Vehicle",
    "MAE": "Mean Absolute Error",
    "ML": "Machine Learning",
+   "MMF": "Multimodal Fusion",
+   "MML": "Multimodal Learning",
+   "MMR": "Multimodal Representation",
    "NLOS": "Non-Line of Sight",
    "NN": "Nearest Neighbor",
+   "PAS": "Power Angular Spectrum",
    "PL": "Path Loss",
+   "REM": "Radio Environment Map",
    "RSS": "Received Signal Strength",
    "RT": "Ray Tracing"
   },
@@ -1793,7 +1930,9 @@
    "KdV": "Korteweg-de Vries",
    "OT": "Optimal Transport",
    "PDF": "Probability Density Function",
+   "SPDE": "Stochastic Partial Differential Equation",
    "TV": "Total Variation",
+   "UKRI": "United Kingdom Research and Innovation",
    "kFFM": "Kernel Functional Flow Matching"
   },
   "2026-10-11-878faa0dd39bfe89819e1f2f": {
@@ -1812,6 +1951,9 @@
    "NASA": "National Aeronautics and Space Administration"
   },
   "2026-10-11-d0843014971d4b2ec69c6d03": {
+   "CSCG": "Circularly Symmetric Complex Gaussian",
+   "DAM": "Delay Alignment Modulation",
+   "FCNN": "Fully Connected Neural Network",
    "ML": "Maximum Likelihood",
    "RSS": "Received Signal Strength",
    "UE": "User Equipment"
@@ -1848,6 +1990,7 @@
    "LLM": "Large Language Model"
   },
   "2026-10-12-07cd9352cec539825a82cc81": {
+   "ANR": "French National Research Agency",
    "CM": "Consistency models",
    "DM": "Diffusion Model",
    "KL": "Kullback–Leibler",
@@ -1859,6 +2002,7 @@
   },
   "2026-10-12-2602-11950": {
    "FSPL": "Free space path loss",
+   "GRBF": "Gaussian Radial Basis Function",
    "RT": "Ray Tracing",
    "TPS": "Thin Plate Spline"
   },
@@ -1870,6 +2014,7 @@
    "SIR": "Sequential Importance Resampling"
   },
   "2026-10-12-2603-14135-part3": {
+   "CAD": "Computer-Aided Design",
    "FEA": "Finite element analysis",
    "OCM": "Optical coherence microscopy",
    "OCT": "Optical coherence tomography"
@@ -1878,6 +2023,7 @@
    "EMA": "Exponential moving averages"
   },
   "2026-10-12-2604-02396": {
+   "A2G": "Air-to-Ground",
    "APS": "Angular power spectrum",
    "AS": "Angle spread",
    "ASA": "Azimuth spread of arrival",
@@ -1895,6 +2041,7 @@
    "64QAM": "64-ary Quadrature Amplitude Modulation",
    "BA": "Burst-aware",
    "BCJR": "Bahl-Cocke-Jelinek-Raviv",
+   "BLT": "Bilinear Transform",
    "DSP": "Digital signal processing",
    "EEPN": "Equalization-enhanced phase noise",
    "GE": "Gilbert-Elliott",
@@ -1903,7 +2050,8 @@
    "M-QAM": "M-ary quadrature amplitude modulation",
    "PER": "Packet error rate",
    "SD-FEC": "Soft-decision forward error correction",
-   "SOVA": "Soft-output Viterbi algorithm"
+   "SOVA": "Soft-output Viterbi algorithm",
+   "VA": "Viterbi Algorithm"
   },
   "2026-10-12-2606-20098": {
    "cDDIM": "Conditional denoising diffusion implicit model",
@@ -1937,6 +2085,8 @@
    "INR": "Implicit neural representation",
    "MAE": "Masked Autoencoder",
    "MCA": "Multi-head cross-attention",
+   "MSA": "Multi-Head Self-Attention",
+   "MU-MISO-OFDM": "Multi-User Multiple-Input Single-Output Orthogonal Frequency Division Multiplexing",
    "MoE": "Mixture-of-experts",
    "RMS": "Root Mean Square",
    "SL": "Supervised learning",
@@ -2014,7 +2164,9 @@
    "C-FNO": "Conditional Fourier neural operator",
    "ECE": "Expected calibration error",
    "LN": "Layer Normalization",
+   "LRMC": "Low-Rank Matrix Completion",
    "MAE": "Mean Absolute Error",
+   "MDT": "Minimization of Drive Tests",
    "PConv-DtS": "Partial-convolution densify-to-space",
    "SIREN": "Sinusoidal representation networks",
    "TS": "Technical Specification"
@@ -2026,6 +2178,8 @@
    "CNF": "Continuous Normalizing Flow",
    "DM": "Diffusion Model",
    "DPS": "Diffusion Posterior Sampling",
+   "EBM": "Energy-Based Model",
+   "EI": "Exponential Integrator",
    "TV": "Total Variation"
   },
   "2026-10-12-csi-refinenet-2607-23691": {
@@ -2038,6 +2192,7 @@
   "2026-10-12-d85362be1aed96a2": {
    "AP": "Access Point",
    "DD": "Delay-Doppler",
+   "GAI": "Generative Artificial Intelligence",
    "KL": "Kullback–Leibler",
    "TF": "Time-Frequency"
   },
@@ -2074,19 +2229,26 @@
    "EM": "Expectation–Maximization",
    "KL": "Kullback–Leibler",
    "KS": "Kuramoto-Sivashinsky",
+   "NCE": "Noise Contrastive Estimation",
    "SRR": "Spread-to-RMSE ratio",
    "TV": "Total Variation",
    "VP": "Variance-preserving"
   },
   "2026-10-12-f4-ckm": {
-   "EM": "Electromagnetic"
+   "EM": "Electromagnetic",
+   "ESNR": "Estimated Signal-to-Noise Ratio",
+   "GN": "Group Normalization",
+   "LL": "Latitude and Longitude",
+   "SF": "Shaping Filter",
+   "UB": "Upper Bound"
   },
   "2026-10-12-flow-posterior-transport": {
    "DPS": "Diffusion Posterior Sampling"
   },
   "2026-10-12-flowadmm": {
    "CG": "Conjugate Gradient",
-   "FBS": "Forward-backward splitting"
+   "FBS": "Forward-backward splitting",
+   "JVP": "Jacobian–Vector Product"
   },
   "2026-10-12-geogs-ce": {
    "3D-GS": "3D Gaussian Splatting",
@@ -2124,6 +2286,7 @@
   },
   "2026-10-12-m3f-uav": {
    "FAMG": "Failure-Aware Modality Gating",
+   "FPS": "Farthest Point Sampling",
    "GAP": "Global average pooling",
    "MFD": "Modality Failure Discriminator"
   },
@@ -2161,6 +2324,8 @@
   },
   "2026-10-12-puhno-appendix": {
    "AP": "Access Point",
+   "BSP": "Binary Space Partitioning",
+   "LF": "Low Fidelity",
    "MAE": "Mean Absolute Error",
    "RSS": "Received Signal Strength",
    "RT": "Ray Tracing",
@@ -2168,9 +2333,11 @@
   },
   "2026-10-12-puhno-main": {
    "HF-GT": "High-fidelity ground truth",
+   "ID": "In-Distribution",
    "MAE": "Mean Absolute Error",
    "RSS": "Received Signal Strength",
-   "RT": "Ray Tracing"
+   "RT": "Ray Tracing",
+   "SDF": "Signed Distance Field"
   },
   "2026-10-12-quamoe-drf": {
    "MAE": "Mean Absolute Error",
@@ -2207,6 +2374,8 @@
    "TR": "Technical Report"
   },
   "2026-10-12-rmworld-2608-20126-b": {
+   "IQR": "Interquartile Range",
+   "RBC": "Rank-Biserial Correlation",
    "TR": "Technical Report"
   },
   "2026-10-12-sigmap-full-zh": {
@@ -2244,7 +2413,8 @@
    "MAE": "Mean Absolute Error",
    "PSD": "Power Spectral Density",
    "RSS": "Received Signal Strength",
-   "RT": "Ray Tracing"
+   "RT": "Ray Tracing",
+   "SSE": "Spatial Semantic Embedding"
   },
   "2026-10-13-beta-flow-2610-13812": {
    "CT": "Computed Tomography",
@@ -2273,11 +2443,15 @@
   },
   "2026-10-13-ocl-pde-appendix-abc": {
    "AE": "Autoencoder",
+   "CSRBF": "Compactly Supported Radial Basis Function",
    "DPS": "Diffusion Posterior Sampling",
    "KL": "Kullback–Leibler"
   },
   "2026-10-13-radiodiff-inverse-twc-2026": {
-   "RM": "Radio Map"
+   "DDM": "Decoupled Diffusion Model",
+   "ERT": "Electromagnetic Ray Tracing",
+   "RM": "Radio Map",
+   "SAGIN": "Space-Air-Ground Integrated Network"
   },
   "2026-10-13-simca-guidance-2610-03503": {
    "CFM": "Conditional Flow Matching",
@@ -2294,18 +2468,22 @@
    "RTO": "Randomize-then-optimize"
   },
   "2026-10-13-vtdl-highway-otfs-2026": {
+   "ARC": "Australian Research Council",
+   "NRRP": "National Recovery and Resilience Plan",
    "RT": "Ray Tracing",
    "SCMA": "Sparse Code Multiple Access"
   },
   "2026-10-14-exact-posterior-score-2606-17048": {
    "AIRR": "AI Research Resource",
    "DPS": "Diffusion Posterior Sampling",
+   "DSIT": "Department for Science, Innovation and Technology",
    "EPS": "Exact Posterior Score",
    "GT": "Ground Truth"
   },
   "2026-10-14-joint-environmental-mobility-isac-twc3710706": {
    "DL": "Downlink",
    "EM": "Expectation–Maximization",
+   "IMM": "Interacting Multiple Model",
    "KL": "Kullback–Leibler",
    "RSS": "Received Signal Strength",
    "UL": "Uplink"
@@ -2332,6 +2510,7 @@
    "BN": "Batch normalization",
    "DC": "Deformable convolutions",
    "DSM": "Digital Surface Model",
+   "FNBW": "First Null Beamwidth",
    "GA": "Grid Anchor",
    "MACs": "Multiply–Accumulate Operations",
    "RSS": "Received Signal Strength",
@@ -2339,17 +2518,31 @@
   },
   "2026-10-14-ris-static-indoor-positioning-twc3649587": {
    "AP": "Access Point",
-   "RSS": "Received Signal Strength"
+   "RSS": "Received Signal Strength",
+   "SQP": "Sequential Quadratic Programming",
+   "TDM": "Time Division Multiplexing"
   },
   "2026-10-15-eek-physics-graph": {
+   "BFS": "Breadth-First Search",
    "DS": "Delay Spread",
+   "GO": "Geometrical Optics",
    "ML": "Machine Learning",
    "NN": "Neural Network",
    "PL": "Path Loss",
    "RT": "Ray Tracing"
   },
   "2026-10-15-ftn-coupled-interference": {
-   "CP": "Cyclic Prefix"
+   "CP": "Cyclic Prefix",
+   "EPA": "Extended Pedestrian A",
+   "ETU": "Extended Typical Urban",
+   "EVA": "Extended Vehicular A",
+   "FDE": "Frequency-Domain Equalization",
+   "FSF": "Frequency-Selective Fading",
+   "IM": "Index Modulation",
+   "LE": "Linear Estimator",
+   "LPE": "Linear Pre-Equalizer",
+   "NLE": "Nonlinear Estimator",
+   "SRRC": "Square-Root Raised Cosine"
   },
   "2026-10-15-gsbl-bnn-2610-17023": {
    "BNN": "Bayesian neural network",
@@ -2361,12 +2554,27 @@
    "VR": "Swedish Research Council"
   },
   "2026-10-15-isac-gbsm-framework": {
+   "AA": "Arrival Angle",
+   "AD": "Departure Angle",
+   "AS": "Angular Spread",
+   "ASA": "Azimuth Spread of Arrival",
+   "ASD": "Azimuth Spread of Departure",
+   "CC": "Channel Coefficients",
+   "CPM": "Cross-Polarization Matrix",
    "DS": "Delay Spread",
-   "SCM": "Spatial Channel Model"
+   "HAR": "Human Activity Recognition",
+   "LSP": "Large-Scale Parameter",
+   "SCM": "Spatial Channel Model",
+   "SF": "Shadow Fading",
+   "SP": "Scatter Point",
+   "XPR": "Cross-Polarization Ratio",
+   "ZSA": "Zenith Spread of Arrival",
+   "ZSD": "Zenith Spread of Departure"
   },
   "2026-10-15-source-space-mcmc-imf-2610-01034": {
    "DPS": "Diffusion Posterior Sampling",
    "DSM": "Denoising score matching",
+   "ESS": "Effective Sample Size",
    "FM": "Flow Matching",
    "MOE": "Ministry of Education",
    "SGFM": "Source-Guided Flow Matching",
@@ -2465,7 +2673,9 @@
   },
   "2026-10-16-phase-noise-message-passing-twc": {
    "AMP": "Approximate Message Passing",
-   "CS": "Compressed Sensing"
+   "BG": "Bernoulli-Gaussian",
+   "CS": "Compressed Sensing",
+   "EM-GAMP": "Expectation Maximization Generalized Approximate Message Passing"
   },
   "2026-10-16-rss-map-fr3-pinn-2603-00112": {
    "DM": "Diffusion Model",
@@ -2481,7 +2691,8 @@
    "MFA": "Mixtures of factor analyzers",
    "ML": "Maximum likelihood",
    "MP": "Message passing",
-   "PAST": "Projection approximation subspace tracking"
+   "PAST": "Projection approximation subspace tracking",
+   "TUM": "Technical University of Munich"
   },
   "2026-10-16-swiftchannel-2605-01931": {
    "AXI": "Advanced eXtensible Interface",
@@ -2493,9 +2704,11 @@
    "CS": "Compressed Sensing",
    "DL": "Deep Learning",
    "DMA": "Direct memory access",
+   "DSE": "Design Space Exploration",
    "DSP": "Digital signal processing slices",
    "FF": "Flip-flops",
    "HLS": "High-level Synthesis",
+   "KD": "Knowledge Distillation",
    "LUT": "Look-up tables",
    "PE": "Processing Element",
    "PL": "Programmable logic",
@@ -2519,7 +2732,8 @@
    "OOB": "Out-of-band",
    "PSD": "Power Spectral Density",
    "RRC": "Root raised cosine",
-   "SFT": "Symplectic Fourier transform"
+   "SFT": "Symplectic Fourier transform",
+   "UW-OFDM": "Unique Word Orthogonal Frequency Division Multiplexing"
   },
   "2026-10-16-xlirs-bayesian-tracking-2511-18752": {
    "ARV": "Array response vector",
@@ -2552,7 +2766,8 @@
    "ELAA": "Extremely largescale antenna array",
    "MDL": "Minimum description length",
    "RD": "Rayleigh distance",
-   "UAMP": "Unitary AMP"
+   "UAMP": "Unitary AMP",
+   "VAMP": "Vector Approximate Message Passing"
   },
   "2026-10-19-3d-localization-assisted-isac-2311-16798": {
    "ML": "Maximum Likelihood",
@@ -2562,12 +2777,14 @@
   },
   "2026-10-19-channel-charting-cotraining-tcomm2026": {
    "AE": "Autoencoder",
+   "CAE": "Convolutional Autoencoder",
    "CT": "Continuity",
    "KS": "Kruskal’s Stress",
    "MAE": "Mean Absolute Error",
    "RT": "Ray Tracing",
    "SRS": "Sounding Reference Signal",
-   "TW": "Trustworthiness"
+   "TW": "Trustworthiness",
+   "UMAP": "Uniform Manifold Approximation and Projection"
   },
   "2026-10-19-improved-triplet-channel-charting-icc2025": {
    "AE": "Autoencoder",
@@ -2576,13 +2793,18 @@
    "UEs": "User Equipments"
   },
   "2026-10-19-los-nlos-iapm-tcomm2025": {
+   "AAoA": "Azimuth Angle of Arrival",
+   "AAoD": "Azimuth Angle of Departure",
    "AP": "Access Point",
+   "EAoA": "Elevation Angle of Arrival",
+   "EAoD": "Elevation Angle of Departure",
    "MAE": "Mean Absolute Error",
    "MPC": "Multipath Component",
    "PSD": "Power Spectral Density",
    "RF": "Random Forest",
    "RSS": "Received Signal Strength",
-   "RT": "Ray Tracing"
+   "RT": "Ray Tracing",
+   "WKNN": "Weighted k-Nearest Neighbors"
   },
   "2026-10-19-weighted-random-forest-indoor-2208-10007": {
    "AP": "Access Point",
@@ -2593,6 +2815,8 @@
   "2026-10-20-channel-estimation-in-cross-frame-otfs-system-with-ultra-high-mobility-65fb4a2e": {
    "CP": "Cyclic Prefix",
    "DD": "Delay-Doppler",
+   "MP": "Message Passing",
+   "PEP": "Pairwise Error Probability",
    "SBL": "Sparse Bayesian Learning",
    "TF": "Time-Frequency"
   },
@@ -2616,6 +2840,7 @@
    "AE": "Autoencoder",
    "DM": "Diffusion Model",
    "DMs": "Diffusion models",
+   "DPM": "Dominant Path Model",
    "DPS": "Diffusion Posterior Sampling",
    "LNRE": "Log-domain normalized reconstruction error",
    "MSSIM": "Mean SSIM",
@@ -2632,6 +2857,7 @@
   "2026-10-21-channel-aging-clutter-isac-2601-05032": {
    "AR": "Autoregressive",
    "EECS": "Electrical Engineering and Computer Science",
+   "KTH": "Royal Institute of Technology",
    "MF": "Matched Filter",
    "NS": "Null-space",
    "RA": "Range-angle",
@@ -2648,6 +2874,7 @@
    "CP": "Cyclic Prefix",
    "DD": "Delay-Doppler",
    "DD-TCC": "DD domain time correlation coefficient",
+   "DDMC": "Delay-Doppler Domain Multicarrier",
    "HSR": "High-Speed Railway",
    "KS": "Kolmogorov-Smirnov",
    "LTE-R": "Long-Term Evolution for Railway",
@@ -2675,7 +2902,8 @@
    "FCN": "Fully Connected Network",
    "GPR": "Gaussian Process Regression",
    "ML": "Maximum Likelihood",
-   "TR": "Technical Report"
+   "TR": "Technical Report",
+   "vMF": "von Mises–Fisher"
   },
   "2026-10-22-continuous-time-transformer-based-channel-prediction-with-non-uni-0420e0d8": {
    "AR": "Autoregressive",
@@ -2693,9 +2921,12 @@
   "2026-10-22-semantic-latent-alignment-flow-matching": {
    "CKA": "Centered Kernel Alignment",
    "CT": "Computed Tomography",
-   "IRS": "Image Retrieval Score"
+   "IRS": "Image Retrieval Score",
+   "JVP": "Jacobian–Vector Product",
+   "TSTR": "Train on Synthetic, Test on Real"
   },
   "2026-10-22-splines-operators-part2-inverse-problems": {
+   "EPFL": "Swiss Federal Institute of Technology Lausanne",
    "LSI": "Linear shift-invariant",
    "RKHS": "Reproducing-kernel Hilbert spaces",
    "SNSF": "Swiss National Science Foundation"
@@ -2704,7 +2935,18 @@
    "BEM": "Basis Expansion Model",
    "CP": "Cyclic Prefix",
    "DD": "Delay-Doppler",
-   "SIC": "Successive Interference Cancellation"
+   "DFT-s-OTFS": "Discrete Fourier Transform Spread Orthogonal Time Frequency Space",
+   "DT": "Delay-Time",
+   "DZT": "Discrete Zak Transform",
+   "EP": "Embedded Pilot",
+   "HPA": "High-Power Amplifier",
+   "IDZT": "Inverse Discrete Zak Transform",
+   "PTS": "Partial Transmit Sequences",
+   "SIC": "Successive Interference Cancellation",
+   "SLM": "Selected Mapping",
+   "ST": "Superimposed Training",
+   "ZP": "Zero Padding",
+   "ZP-OTFS": "Zero-Padded Orthogonal Time Frequency Space"
   },
   "2026-10-23-deep-bayesian-refocus-2610-03419": {
    "DPS": "Diffusion Posterior Sampling",
@@ -2713,6 +2955,7 @@
    "LLR": "Left Lateral Recumbent",
    "PW": "Plane waves",
    "STA": "Synthetic Transmit Aperture",
+   "TGC": "Time Gain Compensation",
    "WD": "Wide beams"
   },
   "2026-10-23-navigation-with-rf-cues-embodied-perception-action-under-multipath-unc-2610-08105": {
@@ -2720,6 +2963,7 @@
    "DTG": "Distance to goal",
    "NLOS": "Non-Line of Sight",
    "RT": "Ray Tracing",
+   "SPL": "Success Weighted by Path Length",
    "SR": "Success rate"
   },
   "2026-10-23-site-geometry-and-calibration-uncertainties-in-digital-twin-enabled-ch-2607-09334": {
@@ -2749,14 +2993,25 @@
   "2026-10-24-bct-bayes-consistent-tempering-2610-27641": {
    "BCT": "Bayes-Consistent Tempering",
    "METI": "Ministry of Economy, Trade and Industry of Japan",
+   "NEDO": "New Energy and Industrial Technology Development Organization",
    "TFT": "Tempered-Flow Training"
   },
   "2026-10-24-hybrid-beamforming-optimization-for-near-field-terahertz-multi-user-sy-98ee8147": {
-   "FC": "Fully Connected"
+   "CF": "Center Frequency",
+   "DPP": "Delay-Phase Precoding",
+   "FC": "Fully Connected",
+   "HTS": "Heuristic Two-Stage",
+   "MCM": "Mean Channel Matrix",
+   "PNF": "Piecewise Near Field",
+   "PS": "Phase Shifter",
+   "SC": "Sub-Connected",
+   "TPC": "Transmit Precoding",
+   "TTD": "True Time Delay"
   },
   "2026-10-24-posterior-flow-matching-2610-13994": {
    "CD": "Chamfer distance",
    "CFM": "Conditional Flow Matching",
+   "COV": "Coverage",
    "FM": "Flow matching",
    "IS": "Inception score",
    "KL": "Kullback–Leibler",
@@ -2772,6 +3027,7 @@
    "UA-D-RME": "Uncertainty-aware distributed radio map estimation"
   },
   "2026-10-24-xl-mimo-multi-user-spatial-sharing": {
+   "BOMP": "Block Orthogonal Matching Pursuit",
    "EM": "Electromagnetic",
    "SBL": "Sparse Bayesian Learning"
   },
@@ -2779,30 +3035,60 @@
    "OT": "Optimal Transport"
   },
   "2026-10-25-digital-twin-channel-based-mmwave-spatial-propagation-characteristics-e519698d": {
+   "AAR": "Average Achievable Rate",
    "AR": "Achievable Rate",
+   "AVD": "Average Virtual Distance",
    "BN": "Batch Normalization",
+   "CD": "Chamfer Distance",
+   "CE": "Channel Embedding",
+   "CMCE": "Combined Multichannel Extraction",
    "CS": "Compressed Sensing",
    "CV": "Computer Vision",
    "DT": "Digital Twin",
+   "DTC": "Digital Twin Channel",
+   "ESBT": "Environment-Aware Beam Training",
    "FC": "Fully Connected",
    "MAE": "Mean Absolute Error",
    "NN": "Neural Network",
+   "OOB": "Out of Band",
+   "PAS": "Power Angular Spectrum",
+   "SLBP": "Supervised Learning-Based Beam Prediction",
+   "SP": "Success Percentage",
    "UT": "User Terminal"
   },
   "2026-10-25-generative-ai-empowered-user-specific-channel-digital-twin-for-efficie-e9968b52": {
+   "BA": "Beam Alignment",
+   "CC": "Channel Charting",
    "CDL-C": "Clustered Delay Line C",
+   "CF": "Classifier-Free",
+   "CM": "Channel Map",
    "DM": "Diffusion Model",
    "DT": "Digital Twin",
+   "GAI": "Generative Artificial Intelligence",
+   "HGNN": "Hierarchical Graph Neural Network",
    "IDW": "Inverse Distance Weighting",
    "MU": "Multi-User",
+   "POI": "Point of Interest",
+   "RBG": "Resource Block Group",
+   "RBGA": "Resource Block Group Allocation",
    "SA": "Self-Attention",
+   "STF": "Space-Time-Frequency",
    "TF": "Time-Frequency",
-   "UE": "User Equipment"
+   "UE": "User Equipment",
+   "cDDIM": "Conditional Denoising Diffusion Implicit Model",
+   "cDDPM": "Conditional Denoising Diffusion Probabilistic Model",
+   "cGAN": "Conditional Generative Adversarial Network"
   },
   "2026-10-25-twinpas-mmwave-dtc": {
+   "AAR": "Average Achievable Rate",
    "AR": "Achievable Rate",
+   "CD": "Chamfer Distance",
+   "CE": "Channel Embedding",
    "CS": "Compressed Sensing",
-   "MAE": "Mean Absolute Error"
+   "ESBT": "Environment-Aware Beam Training",
+   "MAE": "Mean Absolute Error",
+   "SLBP": "Supervised Learning-Based Beam Prediction",
+   "SP": "Success Proportion"
   },
   "2026-10-25-user-channel-digital-twin-p2cgnet": {
    "CDL-C": "Clustered Delay Line C",
@@ -2811,18 +3097,29 @@
    "UE": "User Equipment"
   },
   "2026-10-25-van3twin-sionna-v2x": {
+   "FCC": "Federal Communications Commission",
    "MAC": "Medium Access Control",
+   "NRRP": "National Recovery and Resilience Plan",
    "PDF": "Probability Density Function",
+   "PRR": "Packet Reception Ratio",
    "PSD": "Power Spectral Density",
    "RT": "Ray Tracing",
+   "RTK": "Real-Time Kinematic",
    "TR": "Technical Report"
   },
   "2026-10-25-van3twin-the-multi-technology-v2x-digital-twin-with-ray-tracing-in-the-52a9d05c": {
+   "CAM": "Cooperative Awareness Message",
+   "CPM": "Collective Perception Message",
    "DT": "Digital Twin",
    "MAC": "Medium Access Control",
+   "OBU": "On-Board Unit",
    "PSD": "Power Spectral Density",
+   "RAT": "Radio Access Technology",
    "RT": "Ray Tracing",
-   "TR": "Technical Report"
+   "RTK": "Real-Time Kinematic",
+   "SBR": "Shooting and Bouncing Rays",
+   "TR": "Technical Report",
+   "VDP": "Vehicle Data Provider"
   },
   "2026-10-25-velocity-ambiguity-profiles-2610-30107": {
    "CFM": "Conditional flow matching",
@@ -2835,6 +3132,7 @@
    "DT": "Delay-time",
    "FRS": "Faculty Research Scheme",
    "IDZT": "Inverse discrete Zak transform",
+   "ISM": "Indian School of Mines",
    "ZP-OTFS": "Zero-Padding Orthogonal Time Frequency Space"
   },
   "2026-10-26-afdm-model-order-2610-09970": {
@@ -2846,7 +3144,11 @@
    "SBL": "Sparse Bayesian Learning"
   },
   "2026-10-26-channel-knowledge-map-enabled-6d-movable-antenna-systems-with-kinemati": {
+   "CCS": "Cartesian Coordinate System",
    "DoF": "Degrees of Freedom",
+   "FPA": "Fixed-Position Antenna",
+   "LSE": "Log-Sum-Exp",
+   "MA": "Movable Antenna",
    "UE": "User Equipment"
   },
   "2026-10-26-weighted-adjoint-matching-2610-20035": {
@@ -2924,10 +3226,17 @@
   "2026-10-28-equivalent-sampled-delay-doppler-esdd-channel-models-for-oddm-over-hig-ff5a01c5": {
    "CG": "Conjugate Gradient",
    "CP": "Cyclic Prefix",
+   "CS": "Cyclic Suffix",
    "DD": "Delay-Doppler",
+   "DDMC": "Delay-Doppler Domain Multicarrier",
+   "DDOP": "Delay-Doppler Orthogonal Pulse",
+   "IDZT": "Inverse Discrete Zak Transform",
+   "IO": "Input-Output",
    "MC": "Multicarrier",
    "MI": "Mutual Information",
-   "ML": "Maximum Likelihood"
+   "ML": "Maximum Likelihood",
+   "OOBE": "Out-of-Band Emissions",
+   "SRRC": "Square-Root Raised Cosine"
   },
   "2026-10-28-flow-matching-with-uncertainty-quantification-and-guidance-2602-10326": {
    "AU": "Aleatoric Uncertainty",
@@ -2942,10 +3251,12 @@
    "CFM": "Conditional Flow Matching",
    "FM": "Flow Matching",
    "KL": "Kullback–Leibler",
-   "MAE": "Mean Absolute Error"
+   "MAE": "Mean Absolute Error",
+   "PSF": "Point Spread Function"
   },
   "2026-10-29-cheap-synthetic-pretraining-2610-19015": {
    "AP": "Access Point",
+   "DDP": "Distributed Data Parallel",
    "MAE": "Mean Absolute Error",
    "WSD": "Warmup-stable-decay"
   },
@@ -2979,6 +3290,7 @@
   },
   "2026-10-29-ris-piecewise-2501-02985": {
    "ANM": "Atomic norm minimization",
+   "CLRA": "Common Low-Rank Approximation",
    "CS": "Compressed Sensing",
    "DoF": "Degrees of Freedom",
    "JO": "Joint optimization",
@@ -2994,6 +3306,7 @@
    "EIRP": "Effective isotropic radiated power",
    "Orbit-NNLS": "Orbit-Centered Nonnegative Least Squares Reference",
    "RM": "Radio Map",
+   "TLE": "Two-Line Elements",
    "TR": "Technical Report"
   },
   "2026-10-30-poly-ripple-2610-31702": {
@@ -3012,6 +3325,7 @@
    "FD": "Finite-difference",
    "MAE": "Mean Absolute Error",
    "NLOS": "Non-Line of Sight",
+   "PSDR": "Path-Space Differentiable Rendering",
    "RSS": "Received Signal Strength",
    "RT": "Ray Tracing",
    "SD": "Standard Deviation",
@@ -3060,6 +3374,7 @@
    "GP": "Gaussian Process",
    "KL": "Kullback-Leibler",
    "NC": "Non-convergence",
+   "NCI": "New Radio Cell Identity",
    "RM": "Radio Map",
    "SSB": "Synchronization signal block",
    "SVT": "Singular value thresholding"
@@ -3087,7 +3402,8 @@
    "REG": "Robust Ensemble Guidance"
   },
   "2026-11-01-2610-07240-posterior-consistency-dependent-errors-nonlinear-inverse": {
-   "KL": "Kullback–Leibler"
+   "KL": "Kullback–Leibler",
+   "VAR": "Vector Autoregression"
   },
   "2026-11-01-2610-25199-chronochart-setup-agnostic-indoor-localization": {
    "CC": "Channel Charting",
@@ -3207,9 +3523,11 @@
   "2026-11-04-2610-26183-hp-pnp-flow-hybrid-time-scheduling-projection-image-restoration": {
    "CFM": "Conditional Flow Matching",
    "DRS": "Douglas-rachford splitting",
-   "FBS": "Forward-backward splitting"
+   "FBS": "Forward-backward splitting",
+   "PnP-PGD": "Plug-and-Play Proximal Gradient Descent"
   },
   "2026-11-04-2610-40723-inla-adaptive-uav-sampling-radio-environment-maps": {
+   "ADR": "Adaptive Data Rate",
    "INLA": "Integrated nested Laplace approximation",
    "REM": "Radio environment map",
    "RT": "Ray Tracing"
@@ -3229,6 +3547,7 @@
   },
   "2026-11-05-b77075cd018e2631d3efd25c": {
    "ARIA": "Advanced Research and Invention Agency",
+   "CDT": "Centre for Doctoral Training",
    "EIDF": "Edinburgh International Data Facility",
    "GAIL": "Generative Artificial Intelligence Laboratory",
    "JKO": "Jordan-Kinderlehrer-Otto",
@@ -3249,6 +3568,7 @@
    "CS": "Compressed Sensing",
    "DL": "Downlink",
    "DM": "Diffusion Model",
+   "E2E": "End-to-End",
    "ERM": "Empirical Risk Minimization",
    "GCS": "Generalized Cosine Similarity",
    "KL": "Kullback–Leibler",
@@ -3333,6 +3653,7 @@
    "DPS": "Diffusion Posterior Sampling",
    "KL": "Kullback–Leibler",
    "MCPO": "Manifold-Constrained Proximal Objective",
+   "NRF": "National Research Foundation of Korea",
    "SDO": "Shortcut Diffusion Optimization",
    "SR": "Super-Resolution",
    "SWDC": "Spectrally Weighted Data Consistency"
@@ -3349,6 +3670,7 @@
    "SBL": "Sparse Bayesian Learning"
   },
   "2026-11-08-245e5642ffae535ed02e0e76": {
+   "3GPP-UMi": "Third Generation Partnership Project Urban Microcell",
    "D-MAE": "Dynamic-region Mean Absolute Error",
    "F-MAE": "Full-map Mean Absolute Error",
    "MAE": "Mean Absolute Error",
@@ -3406,6 +3728,7 @@
    "SC": "Successive-cancellation",
    "SCL": "Successive cancellation list",
    "SNN": "Scaled nearest-neighbor",
+   "SSF": "Swedish Foundation for Strategic Research",
    "TurboAE": "Turbo autoencoder"
   },
   "2026-11-09-c5a5cb113ce090a34eb01bfe": {
@@ -3425,9 +3748,11 @@
    "CP": "Canonical Polyadic",
    "CS": "Compressed Sensing",
    "KF": "Kalman Filter",
+   "KF-CS": "Kalman Filtering with Compressed Sensing",
    "ML": "Maximum Likelihood",
    "MS": "Mobile station",
-   "SBL": "Sparse Bayesian Learning"
+   "SBL": "Sparse Bayesian Learning",
+   "SCS": "Subcarrier Spacing"
   },
   "2026-11-10-1bf1b22380a1801d44f0d9f4": {
    "ACF": "Autocorrelation function",
@@ -3478,6 +3803,7 @@
   },
   "2026-11-11-09e479285524a98946ad998c": {
    "AP": "Average Precision",
+   "BUPT": "Beijing University of Posts and Telecommunications",
    "ML": "Maximum Likelihood",
    "RTS": "Rauch-Tung-Striebel",
    "UE": "User Equipment"
@@ -3506,6 +3832,7 @@
    "CE": "Channel estimation",
    "CP": "Cyclic Prefix",
    "ETU": "Extended typical urban",
+   "HST": "High-Speed Train",
    "PDP": "Power delay profiles",
    "TS": "Technical Specification"
   },
@@ -3532,13 +3859,16 @@
    "CT": "Computed Tomography",
    "DPS": "Diffusion Posterior Sampling",
    "FWI": "Full Waveform Inversion",
+   "GRMHD": "General Relativistic Magnetohydrodynamics",
    "ML": "Machine Learning",
+   "PML": "Perfectly Matched Layer",
    "PPW": "Points per wavelength",
    "SD": "Sinkhorn divergence",
    "SI": "Stochastic interpolant",
    "VLBI": "Very Long Baseline Interferometry"
   },
   "2026-11-12-c1713fa3122f24faa368c653": {
+   "CAIRO": "Center for Artificial Intelligence and Robotics",
    "CG": "Conjugate Gradient",
    "FBS": "Forward Backward Splitting",
    "VJP": "Vector-Jacobian product"
@@ -3618,16 +3948,19 @@
    "RB": "Resource block",
    "RE": "Resource element",
    "RI": "Rank indicator",
+   "SCS": "Subcarrier Spacing",
    "SRS": "Sounding reference signal",
    "TDL-A": "Tapped Delay Line A",
    "TDL-B": "Tapped Delay Line B",
    "TDL-C": "Tapped Delay Line C",
    "TDL-D": "Tapped Delay Line D",
    "TDL-E": "Tapped Delay Line E",
+   "UMA": "University of Malaga",
    "ZOH": "Zero-order hold"
   },
   "2026-11-13-d0bb06690106ac63e0eb034c": {
    "AdaLN-zero": "Adaptive layer normalization zero",
+   "DETR": "Detection Transformer",
    "GroupNorm": "Group normalization",
    "LayerNorm": "Layer normalization",
    "MAE": "Mean Absolute Error",
@@ -3655,6 +3988,8 @@
   "2026-11-14-24b91397692367bdc6c25dc0": {
    "BFI": "Beam-forming feedback information",
    "CDI": "Channel direction information",
+   "CTDE": "Centralized Training with Decentralized Execution",
+   "Dec-POMDP": "Decentralized Partially Observable Markov Decision Process",
    "MADDPG": "Multi-Agent Deep Deterministic Policy Gradient",
    "SCA": "Successive Convex Approximation",
    "SDR": "Semidefinite relaxation"
@@ -3678,6 +4013,7 @@
    "BIM": "Beam index map",
    "CAM": "Channel Angle Map",
    "EM": "Electromagnetic",
+   "EMP": "Electromagnetic Properties",
    "LAD-CKM": "Location-agnostic dynamic CKM",
    "NN": "Neural Network",
    "RARE-Net": "Radiator Representation Network",
@@ -3734,6 +4070,7 @@
    "DM": "Diffuse Multipath",
    "MC": "Monte Carlo",
    "ML": "Maximum Likelihood",
+   "MVA": "Main Virtual Anchor",
    "OLoS": "Obstructed LoS",
    "PA": "Physical anchors",
    "PDF": "Probability Density Function",
@@ -3741,6 +4078,7 @@
    "PG": "Path gain",
    "SMC": "Specular multipath component",
    "UL": "Uplink",
+   "VA": "Virtual Anchor",
    "VNA": "Vector network analyzer"
   },
   "2026-11-14-a15a7ab4c50f65e2147cb204": {
@@ -3787,12 +4125,14 @@
    "CE": "Channel Estimation",
    "CQI": "Channel quality indicator",
    "EESM": "Exponential effective SINR mapping",
+   "FEDER": "European Regional Development Fund",
    "LA": "Link adaptation",
    "ML": "Machine Learning",
    "NLOS": "Non-Line of Sight",
    "OLLA": "Outer loop link adaptation",
    "RB": "Resource Block",
    "RE": "Resource Element",
+   "SCS": "Subcarrier Spacing",
    "SRS": "Sounding Reference Signal",
    "TCN": "Temporal Convolutional Network",
    "TDL-A": "Tapped Delay Line A",
@@ -3854,6 +4194,8 @@
    "CNF": "Continuous Normalizing Flow",
    "CRPS": "Continuous rank probability score",
    "FM": "Flow Matching",
+   "NWO": "Dutch Research Council",
+   "OCW": "Ministry of Education, Culture and Science",
    "SN": "Seasonal Naive"
   },
   "2026-11-15-c83e3a780748ff345a0c3119": {
@@ -3899,6 +4241,7 @@
    "HiHTP": "Hierarchical hard thresholding pursuit",
    "HiRIP": "Hierarchical RIP",
    "IFDM": "Interleave Frequency Division Multiplexing",
+   "MMAP": "Memory-Based Approximate Message Passing",
    "OMAP": "Orthogonal approximate message passing",
    "PSD": "Power Spectral Density",
    "PSWF": "Prolate spheroidal wave functions",
@@ -3916,6 +4259,7 @@
    "UL": "Uplink"
   },
   "2026-11-16-0e51a0fa599611bd163e320e": {
+   "CAV": "Connected and Automated Vehicle",
    "IMU": "Inertial measurement unit",
    "MAC": "Medium Access Control"
   },
@@ -3949,7 +4293,8 @@
   },
   "2026-11-16-94474fbd2b068245f1377b89": {
    "BCSD": "Bias correction and spatial disaggregation",
-   "CRPS": "Continuous ranked probability scores"
+   "CRPS": "Continuous ranked probability scores",
+   "LIIF": "Local Implicit Image Function"
   },
   "2026-11-16-969352eebe6e3bacf02d8ef5": {
    "AR": "Autoregressive",
@@ -3990,6 +4335,7 @@
   },
   "2026-11-17-2d613d0375a6485236ef44c9": {
    "CDSC": "Continuous Doppler-Spread Channels",
+   "CVAE": "Conditional Variational Autoencoder",
    "DD": "Delay-Doppler",
    "KL": "Kullback–Leibler",
    "LDSC": "Limited Doppler-Shift Channels",
@@ -4019,11 +4365,13 @@
    "JC": "Joint coverage",
    "MIW": "Mean interval width",
    "PPP": "Poisson Point Processes",
+   "PT": "Polytechnic University of Turin",
    "RevIN": "Reversible Instance Normalization",
    "STB": "Spatiotemporal Backbone",
    "TOS": "Trade-off Score",
    "TS": "Train Station",
-   "UH": "University Hospital"
+   "UH": "University Hospital",
+   "WAC": "Weighted Average Coverage"
   },
   "2026-11-17-6d3917a7ff02ebab871d25bf": {
    "NODE": "Neural Ordinary Differential Equations",
@@ -4076,6 +4424,7 @@
    "HAPS": "High-Altitude-Platform-Stations",
    "ML": "Machine Learning",
    "NMSPE": "Normalized mean squared prediction error",
+   "PDR": "Pilot-to-Data Power Ratio",
    "RRC": "Root Raised Cosine",
    "SE": "Spectral Efficiency",
    "TD": "Time Domain",
@@ -4114,6 +4463,7 @@
    "SIC": "Successive Interference Cancellation",
    "SOR": "Successive over-relaxation",
    "UE": "User Equipment",
+   "WAN": "Wide Area Network",
    "subTHz": "Sub-terahertz"
   },
   "2026-11-18-1bbe33c5b589bde35a5c8688": {
@@ -4151,6 +4501,7 @@
    "DL": "Deep Learning",
    "DPS": "Discrete Prolate Spheroidal",
    "EP": "Expectation Propagation",
+   "JCD": "Joint Channel Estimation and Signal Detection",
    "NLOS": "Non-Line of Sight",
    "RB": "Resource Block",
    "TDL-C": "Tapped Delay Line C"
@@ -4167,7 +4518,8 @@
    "SP": "Signal processing",
    "SU": "Semi-Urban",
    "TS": "Technical Specification",
-   "UE": "User Equipment"
+   "UE": "User Equipment",
+   "vRAN": "Virtualized Radio Access Network"
   },
   "2026-11-18-4ff26c1c474fdeb750ed9d17": {
    "BEM": "Basis Expansion Model",
@@ -4185,7 +4537,9 @@
   },
   "2026-11-18-ab9d9c129627bd60fceeba3f": {
    "CSCG": "Circularly symmetric complex Gaussian",
+   "DDCE": "Decision-Directed Channel Estimation",
    "ETU": "Extended Typical Urban",
+   "EVA": "Extended Vehicular A",
    "MASK": "M-ary amplitude phase shift keying",
    "MPSK": "M-ary phase shift keying",
    "RDDCE": "Reliable DDCE"
@@ -4212,7 +4566,8 @@
    "PEP": "Pairwise error probability",
    "SC": "Subcarrier",
    "SCM": "Single-carrier modulation",
-   "SIC": "Successive Interference Cancellation"
+   "SIC": "Successive Interference Cancellation",
+   "UWA": "Underwater Acoustic"
   },
   "2026-11-19-31a2a37bc865914cc5962fd3": {
    "AoI": "Age of Information",
@@ -4247,13 +4602,17 @@
    "RT": "Ray Tracing"
   },
   "2026-11-19-6d23a921b764ee2a62df479d": {
+   "ARC": "Australian Research Council",
    "BIM": "Beam index map",
    "CGM": "Channel gain map",
    "CP": "Cyclic Prefix",
    "DBSCAN": "Density based spatial clustering of applications with noise",
+   "DDAM": "Delay-Doppler Alignment Modulation",
+   "DECRA": "Discovery Early Career Researcher Award",
    "FBCM": "Forward-backward correlation matrix",
    "ISSAC": "Integrated super-resolution sensing and communication",
    "IoV": "Internet of vehicles",
+   "JADE": "Joint Angle of Departure and Doppler Shift Estimation",
    "JPDA": "Joint probabilistic data association",
    "MSSP": "Modified spatial smoothing preprocessing",
    "PC": "Personal computer",
@@ -4271,6 +4630,7 @@
   },
   "2026-11-19-75385275ab3d0b56a94c5bc8": {
    "BIM": "Beam index map",
+   "BNRist": "Beijing National Research Center for Information Science and Technology",
    "CAM": "Channel Angle Map",
    "DL": "Deep Learning",
    "EM": "Electromagnetic",
@@ -4279,6 +4639,7 @@
   },
   "2026-11-19-8e163675f5fa3aecbf7fe8a9": {
    "FPN": "Feature Pyramid Network",
+   "KFUPM": "King Fahd University of Petroleum and Minerals",
    "MAE": "Mean Absolute Error",
    "RAM": "Random access memory",
    "RT": "Ray Tracing",
@@ -4303,14 +4664,17 @@
    "UESTC": "University of Electronic Science and Technology of China"
   },
   "2026-11-19-aff45218f82f6b2e3f1ad60d": {
+   "A2G": "Air-to-Ground",
    "AO": "Alternating Optimization",
    "DRL": "Deep reinforcement learning",
    "GWO": "Grey wolf optimizer",
    "JPBTO": "Joint power, bandwidth, and trajectory optimization",
    "KAN": "Kolmogorov-Arnold networks",
+   "LAWN": "Low-Altitude Wireless Network",
    "NN": "Neural Network",
    "SC": "Statistical channel",
    "SCA": "Successive Convex Approximation",
+   "c-MLP": "Conditional Multilayer Perceptron",
    "cKAN": "Conditional Kolmogorov-Arnold network",
    "cMLP": "Conditional MLP"
   },
@@ -4320,6 +4684,7 @@
    "DD": "Delay-Doppler",
    "DRT": "Dynamic Ray Tracing",
    "GO": "Geometrical optics",
+   "KD": "k-Dimensional",
    "ML": "Machine Learning",
    "NLOSv": "Non-line-of-sight vehicle",
    "ODDM": "Orthogonal Delay-Doppler Division Multiplexing",
@@ -4335,6 +4700,7 @@
   "2026-11-20-2a6ab4f2f89a86a5c20acfd2": {
    "6GPCM": "6G pervasive channel model",
    "AAoA": "Azimuth angle of arrival",
+   "CIC": "China Institute of Communications",
    "EASA": "European Academy of Sciences and Arts",
    "ECEF": "Earth-centered Earth-fixed",
    "ENU": "East-North-Up",
@@ -4347,6 +4713,7 @@
    "RMS": "Root Mean Square",
    "SBR": "Shooting and bouncing ray",
    "STK": "Systems Tool Kit",
+   "TLE": "Two-Line Elements",
    "TR": "Technical Report",
    "UW": "University of Washington",
    "VTP": "Virtual transmission plane"
@@ -4375,10 +4742,12 @@
    "PIMRC": "Personal, Indoor and Mobile Radio Communications",
    "RCS": "Radar Cross Section",
    "TR": "Technical Report",
-   "TS": "Technical Specification"
+   "TS": "Technical Specification",
+   "XPR": "Cross-Polarization Power Ratio"
   },
   "2026-11-20-8ef67abce74c5a5e19f4474b": {
    "CE": "Conditioning encoder",
+   "DEC": "Decoder",
    "EM": "Electromagnetic",
    "HDF5": "Hierarchical Data Format version 5",
    "KL": "Kullback–Leibler",
@@ -4390,7 +4759,8 @@
    "RT": "Ray Tracing",
    "TR": "Technical Report",
    "UW": "Uncertainty weighting",
-   "cDDPM": "Conditional denoising diffusion probabilistic model"
+   "cDDPM": "Conditional denoising diffusion probabilistic model",
+   "cVAE": "Conditional Variational Autoencoder"
   },
   "2026-11-20-90c8324dc047f11cc90e98fe": {
    "EoA": "Elevation of arrival",
@@ -4401,6 +4771,7 @@
    "RT": "Ray Tracing",
    "SD": "Standard deviation",
    "SOH": "Spatial object handler",
+   "UFPA": "Federal University of Pará",
    "WB": "Wideband",
    "WCG": "Wireless channel generator"
   },
@@ -4410,6 +4781,7 @@
    "CP": "Cyclic Prefix",
    "DL": "Downlink",
    "ITS": "Intelligent transportation systems",
+   "JSPS": "Japan Society for the Promotion of Science",
    "KPM": "Key performance measurement",
    "MCHEM": "Massive Channel Emulator",
    "ML": "Machine Learning",
@@ -4426,8 +4798,10 @@
   },
   "2026-11-20-d28bfdda1c21b92038609ef2": {
    "CMD": "Correlation matrix distance",
+   "CVAE": "Conditional Variational Autoencoder",
    "EM": "Earth Mover",
    "FC": "Fully Connected",
+   "FSPL": "Free-Space Path Loss",
    "ISD": "Intersite distance",
    "KL": "Kullback–Leibler",
    "NLOS": "Non-Line of Sight",
@@ -4493,6 +4867,7 @@
    "DS-Conv": "Depthwise separable convolution",
    "MHA": "Multi-Head Attention",
    "ML": "Machine Learning",
+   "Seq2Seq": "Sequence-to-Sequence",
    "UE": "User Equipment"
   },
   "2026-11-21-cdde80f5185a2bb9a6495835": {
@@ -4500,10 +4875,12 @@
    "FM": "Flow Matching",
    "FPS": "Frames per second",
    "ML": "Machine Learning",
+   "NRF": "National Research Foundation of Korea",
    "ROI": "Region of interest",
    "UE": "User Equipment"
   },
   "2026-11-21-ce9d6164c9e2c91939e011ed": {
+   "AC": "Accumulate",
    "ANN": "Artificial neural networks",
    "GAP": "Global average pooling",
    "LIF": "Leaky integrate-and-fire",
@@ -4514,9 +4891,11 @@
   "2026-11-21-decbdfc940da76891f62af17": {
    "CS": "Compressed Sensing",
    "DL": "Downlink",
+   "DMA": "Dynamic Metasurface Antenna",
    "UE": "User Equipment",
    "UKRI": "UK Research and Innovation",
-   "UL": "Uplink"
+   "UL": "Uplink",
+   "XL": "Extremely Large"
   },
   "2026-11-21-faf323f8f61b79532cce79cb": {
    "CP": "Cyclic Prefix",
@@ -4535,10 +4914,13 @@
   "2026-11-22-0b66f41b4eaf5a47b174c1d4": {
    "CFM": "Conditional Flow Matching",
    "CG": "Conjugate Gradient",
+   "DAAD": "German Academic Exchange Service",
    "EDC": "Energy decay curve",
+   "FAU": "Friedrich Alexander University Erlangen–Nuremberg",
    "GN": "Gauss-Newton",
    "IAA": "Immersive Augmented Acoustics",
    "IRLS": "Iterative reweighted least squares",
+   "RCF": "Research Council of Finland",
    "RIR": "Room impulse response",
    "RT": "Reverberation Time",
    "ST-NMSE": "Short-time normalized mean squared error"
@@ -4617,12 +4999,14 @@
    "ViViT": "Video vision transformer"
   },
   "2026-11-23-3c9812531fe152c3f3b4caa1": {
+   "DMD": "Dynamic Mode Decomposition",
    "DMDc": "DMD with control",
    "EDMD": "Extended DMD",
    "EP": "Expectation Propagation",
    "FTLE": "Finite time Lyapunov exponent",
    "POD": "Proper orthogonal decomposition",
-   "TD": "Temporal difference"
+   "TD": "Temporal difference",
+   "VAMP": "Vector Approximate Message Passing"
   },
   "2026-11-23-55006e097d49302bae42411b": {
    "FM": "Flow matching"
@@ -4632,11 +5016,13 @@
    "CP": "Conformal prediction",
    "CRC": "Conformal risk control",
    "CREME": "Conformal REgret Miscoverage Estimate",
+   "DKW": "Dvoretzky–Kiefer–Wolfowitz",
    "IP": "Inverse power",
    "KL": "Kullback–Leibler",
    "LL": "Log-loss",
    "ML": "Machine Learning",
    "NBI": "Narrowband interference",
+   "NME": "Naive Miscoverage Estimate",
    "PAC": "Probably approximately correct",
    "PDF": "Probability Density Function",
    "ST-BCP": "Score-transformation backward conformal prediction",
@@ -4662,7 +5048,8 @@
   "2026-11-23-be985907c09e8505e14c2d43": {
    "FM": "Flow Matching",
    "KL": "Kullback–Leibler",
-   "OT": "Optimal Transport"
+   "OT": "Optimal Transport",
+   "SI": "Stochastic Interpolant"
   },
   "2026-11-23-bf9ca680a4e910a9311508b8": {
    "CFM": "Conditional Flow Matching",
@@ -4694,11 +5081,13 @@
    "MC-SURE": "Monte Carlo SURE"
   },
   "2026-11-24-0f281e1735998770f90e3e98": {
+   "CAVI": "Coordinate Ascent Variational Inference",
    "EM": "Expectation–Maximization",
    "EP": "Expectation Propagation",
    "KL": "Kullback–Leibler",
    "PDF": "Probability Density Function",
    "PN": "Phase Noise",
+   "RV": "Random Variable",
    "VB": "Variational Bayes"
   },
   "2026-11-24-2c452844b667436a897dc474": {
@@ -4765,6 +5154,7 @@
    "CDL-A": "Clustered Delay Line A",
    "CDL-D": "Clustered Delay Line D",
    "EZF": "Eigen Zero-Forcing",
+   "M-MMSE": "Multicell Minimum Mean Square Error",
    "MMSE-IRC": "Minimum Mean Square Error-Interference Rejection Combining",
    "PAD": "Prony-Based Angular-Delay Domain",
    "PDF": "Probability Density Function",
@@ -4801,6 +5191,7 @@
    "ADP": "Angle-delay profile",
    "CEP": "Circular error probable",
    "CT": "Continuity",
+   "DICHASUS": "Distributed Channel Sounder by University of Stuttgart",
    "DRMS": "Distance root mean square",
    "FCF": "Forward charting function",
    "KS": "Kruskal’s Stress",
@@ -4811,6 +5202,7 @@
   },
   "2026-11-25-8352cd31d71d7eb22223fc91": {
    "ASF": "Angular scattering function",
+   "CSEM": "Swiss Center for Electronics and Microtechnology",
    "DL": "Downlink",
    "EM": "Expectation–Maximization",
    "MDL": "Minimum description length",
@@ -4828,13 +5220,16 @@
    "US": "Uncorrelated scattering"
   },
   "2026-11-25-8724df613a585cf14361a305": {
+   "HFS": "Hard Fairness Scheduling",
    "ML": "Maximum Likelihood",
+   "MPFS": "Modified Proportional Fair Scheduling",
    "PFS": "Proportional fair scheduling",
    "UT": "User Terminal",
    "ZFBF": "Zero-forcing beamforming"
   },
   "2026-11-25-b934a98847c2514132266ee0": {
    "DE": "Divergence Error",
+   "ECMWF": "European Centre for Medium-Range Weather Forecasts",
    "MCE": "Mass-Conservation Error",
    "NVR": "Non-negativity Violation Rate",
    "PC-RF": "Physics-Constrained Rectified Flow"
@@ -4857,16 +5252,22 @@
    "CS": "Compressed Sensing",
    "HADB": "Hybrid analog/digital beamforming",
    "MPC": "Multipath Component",
+   "PPCOMP": "Parameter Perturbed Covariance Orthogonal Matching Pursuit",
    "UE": "User Equipment"
   },
   "2026-11-25-f31ef96972232d0e43e4b604": {
    "CADD": "Conditional Average Detection Delay",
    "CMIC": "Cooperative Medianet Innovation Center",
    "CUSUM": "Cumulative-sum",
+   "DTMB": "Digital Terrestrial Multimedia Broadcast",
+   "DTTB": "Digital Terrestrial Television Broadcasting",
    "FAR": "False alarm rate",
+   "GLR": "Generalized Likelihood Ratio",
    "KL": "Kullback–Leibler",
    "LD": "Log Determinant",
    "ML": "Maximum Likelihood",
+   "NERC-DTV": "National Engineering Research Center of Digital Television",
+   "WADD": "Worst-Case Average Detection Delay",
    "WL-GLR": "Window-Limited Generalized Likelihood Ratio"
   },
   "2026-11-26-1d9beca11b364e6f92ebec7b": {
@@ -4892,6 +5293,7 @@
   "2026-11-26-2245c976d6e4ce4f897fd14e": {
    "BEM": "Basis Expansion Model",
    "BN": "Batch Normalization",
+   "CCM": "Channel Covariance Matrix",
    "CS": "Compressed Sensing",
    "DL": "Deep Learning",
    "FC": "Fully Connected",
@@ -4930,11 +5332,13 @@
    "FSL": "Few-shot learning",
    "GAP": "Global average pooling",
    "SD": "Signal detection",
+   "SENet": "Squeeze-and-Excitation Network",
    "TAFE-Net": "Task-aware feature embedding network",
    "TAM": "Task-attention model",
    "WCM": "WINNER channel model"
   },
   "2026-11-26-6079bd58e3e59776e4b3df81": {
+   "CDI": "Channel Distribution Information",
    "LLF": "Log-likelihood function",
    "ML": "Maximum Likelihood"
   },
@@ -4956,13 +5360,17 @@
    "t-SNE": "T-distributed stochastic neighbor embedding"
   },
   "2026-11-26-b8e30425e6b5c40a65ecd7ff": {
+   "BTS": "Base Transceiver Station",
    "UE": "User Equipment"
   },
   "2026-11-26-c4658ff9946662d20b97c63c": {
+   "FWO": "Research Foundation Flanders",
+   "MS": "Metasurfaces",
    "OP": "Outage probability",
    "PIDL": "Physics-informed deep learning",
    "RSMA": "Rate-Splitting Multiple Access",
    "SPPP": "Spherical Poisson Point Process",
+   "TR": "Terrestrial Transmitter",
    "UE": "User Equipment"
   },
   "2026-11-26-db261ec7770ff979d2b96f7d": {
@@ -4991,9 +5399,11 @@
    "BN": "Batch Normalization",
    "CCM": "Channel correlation matrix",
    "CS": "Compressed Sensing",
+   "Conv1D": "One-Dimensional Convolution",
    "DL": "Deep Learning",
    "FC": "Fully Connected",
    "FNN": "Fully connected neural network",
+   "GAP": "Global Average Pooling",
    "HAD": "Hybrid analog-digital",
    "S-VBI": "Structured variational Bayesian inference",
    "SE": "Spectral Efficiency"
@@ -5014,18 +5424,21 @@
    "OSTBC": "Orthogonal space-time block codes",
    "PDF": "Probability Density Function",
    "PSK": "Phase-shift keying",
+   "RV": "Random Variable",
    "SEP": "Symbol error probability"
   },
   "2026-11-27-4c2b838dae3c0073a984040d": {
    "AML": "Approximate Maximum-Likelihood",
    "DL": "Downlink",
    "FBS": "Forward-Backward Splitting",
+   "KLT": "Karhunen–Loève Transform",
    "PSD": "Positive Semidefinite",
    "SDP": "Semi-definite program",
    "UL": "Uplink"
   },
   "2026-11-27-55d2bfeca6765c8809ac7b95": {
    "APS": "Angular power spectrum",
+   "BTS": "Base Transceiver Station",
    "CS": "Compressed Sensing",
    "DL": "Downlink",
    "EAPM": "Extrapolated alternating projection method",
@@ -5049,7 +5462,8 @@
    "KF": "Kalman filtering",
    "LSTD": "Long-short-term decomposition",
    "SCM": "Spatial Channel Model",
-   "SRS": "Sounding Reference Signal"
+   "SRS": "Sounding Reference Signal",
+   "XPR": "Cross-Polarization Power Ratio"
   },
   "2026-11-27-c8ad0e50d2e31a4803ba4544": {
    "MRN": "Moving relay node",
@@ -5089,6 +5503,7 @@
   "2026-11-28-7a0ff4cd02dc58a709d4ea5a": {
    "EM": "Expectation–Maximization",
    "ERM": "Empirical risk minimization",
+   "IID": "Independent and Identically Distributed",
    "IL": "Invariant learning",
    "IN": "Instance normalization",
    "IRN": "Instance Residual Normalization",
@@ -5131,7 +5546,11 @@
   "2026-11-28-cce48c4c3dc8529560e608b3": {
    "AR": "Autoregressive",
    "DoF": "Degrees of Freedom",
+   "ESS": "Effective Sample Size",
    "FAS": "Fluid antenna system",
+   "FPA": "Fixed-Position Antenna",
+   "KLT": "Karhunen–Loève Theorem",
+   "NRF": "National Research Foundation of Korea",
    "PDF": "Probability Density Function",
    "RTS": "Rauch-Tung-Striebel"
   },
@@ -5139,7 +5558,9 @@
    "ADP": "Angle-delay profile",
    "CEP": "Circular error probable",
    "CT": "Continuity",
+   "DICHASUS": "Distributed Channel Sounder by University of Stuttgart",
    "DRMS": "Distance root mean square",
+   "FBCM": "Forward-Backward Correlation Matrix",
    "FCF": "Forward charting function",
    "KS": "Kruskal’s Stress",
    "MAE": "Mean Absolute Error",
@@ -5156,8 +5577,11 @@
    "CP": "Canonical polyadic",
    "CP-ALS": "Canonical polyadic alternating least squares",
    "CS": "Compressed Sensing",
+   "Conv3D": "Three-Dimensional Convolution",
+   "ConvTranspose3D": "Transposed Three-Dimensional Convolution",
    "MC": "Monte Carlo",
    "MPS": "Metal Performance Shaders",
+   "PUC-SP": "Pontifical Catholic University of São Paulo",
    "RAM": "Random-access memory",
    "UE": "User Equipment"
   },
@@ -5214,6 +5638,8 @@
    "CU": "Centralized unit",
    "DL": "Downlink",
    "DU": "Distributed unit",
+   "E2E": "End-to-End",
+   "HAP": "High-Altitude Platform",
    "IAB": "Integrated access and backhaul",
    "MAC": "Medium access control",
    "MR": "Moving relay",
@@ -5244,7 +5670,8 @@
    "MF": "Matched Filter",
    "MRC": "Maximal ratio combining",
    "PAS": "Power azimuth spectrum",
-   "UCA": "Uniformly circular array"
+   "UCA": "Uniformly circular array",
+   "VEF": "Vietnam Education Foundation"
   },
   "2026-11-29-aca0cec3b46fabb93347a3bf": {
    "ACS": "Active Channel Sparsification",
@@ -5274,6 +5701,7 @@
   "2026-11-29-f8ccb4dd62a8930745188b8b": {
    "CTS": "Clear-To-Send",
    "DF": "Decode-and-Forward",
+   "DFKI": "German Research Center for Artificial Intelligence",
    "DL": "Deep Learning",
    "DS": "Decoding subset",
    "DSP": "Digital Signal Processors",
@@ -5281,6 +5709,7 @@
    "ORS": "Opportunistic relay selection",
    "OSTC": "Opportunistic space-time coding",
    "PRS": "Predictive relay selection",
+   "RD": "Relay-to-Destination",
    "RTS": "Ready-To-Send"
   },
   "2026-11-30-0ccdb96457cf4309a49c294a": {
@@ -5292,7 +5721,9 @@
    "IPW": "Inverse probability weighting",
    "MAR": "Missing at random",
    "MCAR": "Missing completely at random",
+   "PD": "Positive Definite",
    "PSD": "Positive Semidefinite",
+   "TPR": "True Positive Rate",
    "pAUC": "Partial AUC"
   },
   "2026-11-30-165f4f510d18509d98370b0e": {
@@ -5337,6 +5768,7 @@
   },
   "2026-11-30-a359fb08572a17e909cdf55e": {
    "GWAS": "Genome-wide association studies",
+   "MCAR": "Missing Completely at Random",
    "MCC": "Matthews correlation coefficient",
    "MCR": "Missing completely at random",
    "MUCR": "Missing uniformly and completely at random"
@@ -5368,6 +5800,7 @@
    "MSG": "Mixture of scaled Gaussian",
    "OA": "Overall accuracy",
    "ONR": "Outlier to noise ratio",
+   "RMI": "Robust Multiple Imputation",
    "RSI": "Robust stochastic imputation",
    "SCM": "Sample Covariance Matrix",
    "SPD": "Symmetric positive definite"
@@ -5403,10 +5836,13 @@
   "2026-12-01-40db3f1faa147c2d7cd9662e": {
    "APS": "Angular power spectrum",
    "DPC": "Dirty-paper coding",
+   "IF": "Interference-Free",
+   "LTH": "Faculty of Engineering at Lund University",
    "MF": "Matched Filter",
    "MPC": "Multipath Component",
    "MS": "Measurement sites",
    "NLOS": "Non-Line of Sight",
+   "SSF": "Swedish Foundation for Strategic Research",
    "UCA": "Uniform cylindrical array",
    "VNA": "Vector network analyzer",
    "VR": "Swedish Research Council"
@@ -5420,10 +5856,13 @@
    "FMPP": "Fast matrix pencil prediction",
    "JADD": "Joint angel-delay-Doppler",
    "MDL": "Minimum decription length",
+   "MMSE-IRC": "Minimum Mean Square Error Interference Rejection Combining",
+   "MP": "Matrix Pencil",
    "OTFS": "Orthogonal time frequency system",
    "PAD": "Prony-based angular-delay domain",
    "PDMA": "Path division multiple access",
    "PE": "Prediction error",
+   "SCS": "Subcarrier Spacing",
    "SE": "Spectral Efficiency",
    "SRS": "Sounding Reference Signal"
   },
@@ -5456,6 +5895,7 @@
    "PSD": "Positive Semidefinite",
    "SCM": "Sample Covariance Matrix",
    "SMI": "Sample Matrix Inversion",
+   "SQUAREM": "Squared Iterative Methods",
    "TBT": "Toeplitz-block-Toeplitz",
    "TSC": "Toeplitz Structured Covariance"
   },
@@ -5473,8 +5913,10 @@
    "SH": "Sample-and-hold",
    "SRS": "Sounding Reference Signal",
    "ST-AR": "Spatio-temporal autoregressive",
+   "TUM": "Technical University of Munich",
    "UE": "User Equipment",
    "UMA-LOS": "Urban Macro Line of Sight",
+   "UMA-NLOS": "Urban Macrocell Non-Line of Sight",
    "VKF": "Vector Kalman filter"
   },
   "2026-12-01-bd49933ef4d14667d2a31965": {
@@ -5501,6 +5943,7 @@
   "2026-12-02-20487e7c1d41e746094b0484": {
    "CLO": "Common Local Oscillator",
    "DE": "Deterministic equivalent",
+   "IDCOM": "Institute for Digital Communications",
    "LO": "Local Oscillator",
    "RMT": "Random matrix theory",
    "SDMA": "Space-division multiple access",
@@ -5533,6 +5976,7 @@
    "CVNN": "Complex-valued neural network",
    "ML": "Machine Learning",
    "NN": "Neural Network",
+   "NRF": "National Research Foundation of Korea",
    "SCM": "Spatial Channel Model",
    "UE": "User Equipment"
   },
@@ -5560,6 +6004,7 @@
    "MT": "Mobile Terminal",
    "PSD": "Power Spectral Density",
    "SP": "Single-polarized",
+   "UMIC": "Ultra High-Speed Mobile Information and Communication",
    "VP": "Vertical-polarized",
    "V–H": "Vertical-to-horizontal",
    "V–V": "Vertical-to-Vertical",
@@ -5569,6 +6014,7 @@
    "AS": "Angular spreads",
    "DL": "Downlink",
    "ES": "Exhaustive search",
+   "MMSE-SD": "Minimum Mean Square Error of Signal Detection",
    "MSE-CE": "Mean square error of channel estimation",
    "OT": "Orthogonal Training",
    "PAS": "Power angle spectrum",
@@ -5581,6 +6027,7 @@
    "ASD": "Angular standard deviation",
    "DL": "Downlink",
    "EW-MMSE": "Element-wise MMSE",
+   "ISY": "Department of Electrical Engineering",
    "MO": "Mean Only",
    "MR": "Maximum Ratio",
    "SE": "Spectral Efficiency",
@@ -5588,6 +6035,7 @@
    "UL": "Uplink"
   },
   "2026-12-02-a649711270ce62f49f3f2a4a": {
+   "ANOVA": "Analysis of Variance",
    "BS": "Binary Segmentation",
    "SPRT": "Sequential probability ratio test",
    "WBS": "Wild binary segmentation",
@@ -5616,6 +6064,7 @@
    "ML": "Maximum Likelihood",
    "MLE": "Maximum-likelihood estimate",
    "PDAF": "Probabilistic data association filter",
+   "PH": "Pilot Hopping",
    "PoA": "Price of anarchy",
    "RAP": "Random access to pilots",
    "mMTC": "Massive machine-type communication"
@@ -5626,10 +6075,12 @@
   },
   "2026-12-03-7417b1526ed2695899e6736d": {
    "BW": "Bandwidth",
+   "CDT": "Centre for Doctoral Training",
    "DL": "Downlink",
    "DRAM": "Dynamic random access memory",
    "IUI": "Inter-user interference",
    "LO": "Local Oscillator",
+   "LTH": "Faculty of Engineering at Lund University",
    "MF": "Matched Filter",
    "MU": "Multi-User",
    "MWC": "Mobile world congress",
@@ -5638,12 +6089,15 @@
    "PCIe": "Peripheral component interconnect express",
    "POC": "Proof of Concept",
    "PSS": "Primary synchronisation signal",
+   "RPI": "Rensselaer Polytechnic Institute",
    "RRH": "Remote radio heads",
    "SDR": "Software-Defined Radio",
+   "SSF": "Swedish Foundation for Strategic Research",
    "SVS": "Singular value spread",
    "TCF": "Temporal correlation function",
    "UE": "User Equipment",
-   "UL": "Uplink"
+   "UL": "Uplink",
+   "WARP": "Wireless Open-Access Research Platform"
   },
   "2026-12-03-7c485fa2f6b18c3a4c6171b6": {
    "EM": "Electromagnetic",
@@ -5709,12 +6163,17 @@
   },
   "2026-12-04-5cbe514125808e391845bc24": {
    "ASNR": "Array signal-to-noise ratio",
-   "SoI": "Signal-of-interest"
+   "FBA": "Forward-Backward Averaging",
+   "HAD": "Hybrid Analog-Digital",
+   "SoI": "Signal-of-interest",
+   "TLS-ESPRIT": "Total Least Squares Estimation of Signal Parameters via Rotational Invariance Techniques"
   },
   "2026-12-04-62995cdeacd94d174d93aa93": {
    "AC": "Aircraft",
    "AG": "Air-ground",
    "ATM": "Air traffic management",
+   "CD": "Climb and Descent",
+   "DLR": "German Aerospace Center",
    "EC": "Enroute cruise",
    "FSPL": "Free-space path loss",
    "GMP": "Ground multipath component",
@@ -5726,11 +6185,13 @@
    "MSL": "Mean sea level",
    "SESAR": "Single European Sky ATM Research",
    "SIC": "Successive Interference Cancellation",
+   "TL": "Takeoff and Landing",
    "UPRA": "Uniform planar rectangular array",
    "V-BLAST": "Vertical-bell laboratories layered space-time"
   },
   "2026-12-04-7c1bd198aa345bfb899a3bb0": {
    "AAM": "Author Accepted Manuscript",
+   "BUT": "Brno University of Technology",
    "CTF": "Channel transfer function",
    "FNWF": "Future Networks World Forum",
    "LSF": "Local scattering function",
@@ -5754,6 +6215,8 @@
    "BMBPSF": "Best measured beam power so far",
    "ESBA": "Exhaustive search beam alignment",
    "HSBA": "Hierarchical search beam alignment",
+   "LOREN": "Location-Robust Beam Alignment",
+   "MABEL": "Radio Map Beam Alignment",
    "NMBP": "Number of measured beam pairs",
    "PDF": "Probability Density Function",
    "RSS": "Received Signal Strength",
@@ -5763,10 +6226,13 @@
    "BEM": "Basis Expansion Model",
    "DLP-BEM": "Discrete Legendre polynomial basis expansion model",
    "EM": "Expectation–Maximization",
+   "MDDLS": "Data-Aided Decision-Directed Least Squares",
+   "P-LS": "Pilot-Based Least Squares",
    "UT": "User Terminal",
    "VBI": "Variational Bayesian inference"
   },
   "2026-12-04-f1107036d55c90501d622827": {
+   "BJTU": "Beijing Jiaotong University",
    "CA": "Cross-attention",
    "GP": "Gaussian Process",
    "ICC": "In-context calibration",
@@ -5778,6 +6244,7 @@
    "DL": "Deep Learning",
    "DRL": "Deep reinforcement learning",
    "HSR": "High-speed railway",
+   "KTH": "Royal Institute of Technology",
    "MAE": "Mean Absolute Error",
    "MBGD": "Minibatch gradient descent",
    "ML": "Maximum Likelihood",
@@ -5877,6 +6344,7 @@
   "2026-12-05-e60c2fce496712c65eed6c0b": {
    "AD": "Angle-delay",
    "CADA": "Conditioned angle-delay attention",
+   "CAV": "Connected and Automated Vehicle",
    "CMEP": "Cross-modal environment perception",
    "DL": "Deep Learning",
    "EACE-Net": "Environment-aided channel estimation network",
@@ -5894,6 +6362,7 @@
    "DM": "Diffusion Model",
    "DSM": "Denoising score matching",
    "EP": "Expectation Propagation",
+   "JED": "Joint Channel Estimation and Data Detection",
    "MUI": "Multi-user interference",
    "OEDM": "OAMP-enhanced diffusion model"
   },
@@ -5901,17 +6370,20 @@
    "AP": "Access Point",
    "DPC": "Dirty-paper coding",
    "DoF": "Degrees of Freedom",
+   "SP16T": "Single-Pole Sixteen-Throw",
    "SVS": "Singular value spread",
    "UE": "User Equipment"
   },
   "2026-12-06-307dbe3d660bcc8c4adfbc81": {
    "AP": "Access Point",
    "MPC": "Multipath Component",
+   "SP16T": "Single-Pole Sixteen-Throw",
    "UE": "User Equipment",
    "VS": "Virtual scatterer"
   },
   "2026-12-06-32989c264ae38063ef5ec4cc": {
    "DoF": "Degrees of Freedom",
+   "NPCG": "Normalized Parallel Channel Gain",
    "VLA": "Very Large Aperture"
   },
   "2026-12-06-356d545dd64f15fb0474dc30": {
@@ -5922,7 +6394,8 @@
   "2026-12-06-5793b1681182b4867992580a": {
    "LSP": "Large Scale Parameters",
    "MPC": "Multipath Component",
-   "RT": "Ray Tracing"
+   "RT": "Ray Tracing",
+   "XPR": "Cross-Polarization Ratio"
   },
   "2026-12-06-a3cd22ac85f1e5209e5ec064": {
    "AWG": "Arbitrary waveform generator",
@@ -5939,19 +6412,29 @@
   },
   "2026-12-06-a974ce67ad7f40298a2706f1": {
    "AP": "Access Point",
+   "BS-VR": "Base Station Visibility Region",
    "CVI": "Cluster validity indices",
    "IFT": "Inverse Fourier transform",
    "IO": "Interacting object",
+   "MCD": "Multipath Component Distance",
    "MLE": "Maximum likelihood estimator",
    "MPC": "Multipath Component",
+   "SP16T": "Single-Pole Sixteen-Throw",
    "TR": "Technical Report",
    "UE": "User Equipment",
-   "VR": "Visibility Region"
+   "UE-VR": "User Equipment Visibility Region",
+   "VR": "Visibility Region",
+   "non-WSS": "Non-Wide-Sense Stationary"
   },
   "2026-12-06-bf81e0dab8c6b435c2731d46": {
+   "AARX": "Antenna Array Receiver",
+   "DICHASUS": "Distributed Channel Sounder by University of Stuttgart",
    "JCAS": "Joint Communication and Sensing",
+   "MOBTX": "Mobile Transmitter",
    "NN": "Neural Network",
    "PLL": "Phase locked loop",
+   "RAM": "Random Access Memory",
+   "REFTX": "Reference Transmitter",
    "SDR": "Software-defined radios",
    "STO": "Sampling time offset",
    "UE": "User Equipment"
@@ -5962,7 +6445,10 @@
    "TR": "Technical Report"
   },
   "2026-12-06-e259f1320fad2824e566c94f": {
-   "LO": "Local Oscillator"
+   "AARX": "Antenna Array Receiver",
+   "LO": "Local Oscillator",
+   "MOBTX": "Mobile Transmitter",
+   "REFTX": "Reference Transmitter"
   },
   "2026-12-07-068a912864a8211e1db96f28": {
    "CT": "Continuity",
@@ -5999,10 +6485,13 @@
    "UE": "User Equipment"
   },
   "2026-12-07-6f55388f98151420a43c2619": {
+   "ADP": "Angle-Delay Profile",
    "CDL": "Cluster Delay Line",
    "CT": "Continuity",
+   "DTL": "Deep Tensor Learning",
    "FCN": "Fully Connected Network",
    "KS": "Kruskal’s Stress",
+   "TCL": "Tensor Contraction Layer",
    "TW": "Trustworthiness",
    "UE": "User Equipment",
    "t-SNE": "T-Distributed Stochastic Neighbor Embedding"
@@ -6052,7 +6541,8 @@
    "RP": "Reference Points",
    "RSS": "Received Signal Strength",
    "SGL": "Sparse Group Lasso",
-   "SVM": "Support-Vector Machines"
+   "SVM": "Support-Vector Machines",
+   "UTM": "Universiti Teknologi Malaysia"
   },
   "2026-12-08-14071bc6ce7111ed6f0549c5": {
    "DL": "Downlink",
@@ -6065,14 +6555,19 @@
    "UL": "Uplink"
   },
   "2026-12-08-76af121781ffa7386df35ebd": {
+   "3D-UMa": "Three-Dimensional Urban Macrocell",
    "DL": "Downlink",
    "EAPM": "Extrapolated alternating projection method",
+   "H-APS": "Horizontally Polarized Angular Power Spectrum",
    "SE": "Squared error",
    "UE": "User Equipment",
-   "UL": "Uplink"
+   "UL": "Uplink",
+   "V-APS": "Vertically Polarized Angular Power Spectrum",
+   "XPR": "Cross-Polarization Power Ratio"
   },
   "2026-12-08-a1520bd032814185aa2d5845": {
    "ALA": "Antenna-layout-aware",
+   "M-MMSE": "Multicell Minimum Mean Square Error",
    "UE": "User Equipment"
   },
   "2026-12-08-a30f81547e9e2ed8233c43ee": {
@@ -6170,6 +6665,8 @@
   },
   "2026-12-09-6de293a36c328d7ff29e96fa": {
    "BLUE": "Best linear unbiased estimator",
+   "ISY": "Department of Electrical Engineering",
+   "KTH": "Royal Institute of Technology",
    "PE": "Polynomial expansion",
    "PEACH": "Polynomial ExpAnsion CHannel",
    "SINR": "Signal-to-interference-and-noise ratio",
@@ -6189,6 +6686,7 @@
    "MPC": "Multipath Component",
    "NLOS": "Non-Line of Sight",
    "PPCOMP": "Parameter Perturbed Covariance OMP",
+   "PPOMP": "Parameter Perturbed Orthogonal Matching Pursuit",
    "PPSOMP": "Parameter perturbed SOMP",
    "SMV": "Single measurement vector",
    "UE": "User Equipment"
@@ -6207,6 +6705,7 @@
    "ED": "Eigen-decomposition",
    "JSDM": "Joint spatial division and multiplexing",
    "MU": "Multiple users",
+   "NRF": "National Research Foundation of Korea",
    "TDT": "Toeplitz distribution theorem"
   },
   "2026-12-09-ddf9262970ea37c8733346c2": {
@@ -6238,10 +6737,13 @@
   "2026-12-10-299cf4eb9094491874d0e046": {
    "AAE": "Average Angle Error",
    "APE": "Average Power Error",
+   "CAD": "Computer-Aided Design",
    "EC": "Energy conservation",
    "EM": "Electromagnetic",
    "GT": "Ground Truth",
    "PBR": "Physically-based rendering",
+   "REC": "Reconstructed Meshes",
+   "UCLA": "University of California, Los Angeles",
    "log-MAE": "Log mean absolute error"
   },
   "2026-12-10-433aebb47fe630a7084c3fb5": {
@@ -6291,20 +6793,25 @@
    "BPDA": "Boston Planning and Development Administration",
    "CRS": "Coordinate Reference System",
    "CSV": "Comma Separated Values",
+   "DAS": "Distributed Antenna System",
    "DT": "Digital Twin",
    "EM": "Electromagnetic",
    "GIS": "Geographic Information System",
    "LOD": "Level of Detail",
    "NTIA": "National Telecommunications and Information Administration",
+   "PLY": "Polygon File Format",
    "PWSCIF": "Public Wireless Supply Chain Innovation Fund",
    "RT": "Ray Tracing",
    "SUMO": "Simulation of Urban MObility",
    "WGS84": "World Geodetic System 1984"
   },
   "2026-12-11-0c0401f45e4cc67ecd7c04be": {
+   "CLT": "Central Limit Theorem",
    "ESD": "Empirical spectral distribution",
    "LESD": "Limiting empirical spectral distribution",
-   "MANOVA": "Multivariate Analysis of Variance"
+   "MANOVA": "Multivariate Analysis of Variance",
+   "PC": "Principal Component",
+   "WSC": "Whiten-Shrink-Recolor"
   },
   "2026-12-11-106534690fb80680eba0cd39": {
    "CCPG": "Channel Conditional Parameter Generation",
@@ -6331,6 +6838,7 @@
   "2026-12-11-a6d9db000a558544db4001de": {
    "AIRM": "Affine-Invariant Riemannian Metric",
    "AMV": "Asymptotic minimum variance",
+   "GLS": "Generalized Least Squares",
    "HPD": "Hermitian positive definite",
    "JBLD": "Jensen-Bregman LogDet",
    "LE": "Log-Euclidean",
@@ -6344,10 +6852,12 @@
    "PSD": "Power Spectral Density"
   },
   "2026-12-11-b5ad9b17c6b6a16fda4f8f77": {
+   "APS": "Angular Power Spectrum",
    "BLMMSE": "Bussgang linear minimum mean square error",
    "DG": "Dithering generator",
    "DSP": "Digital signal processor",
    "EE": "Energy efficiency",
+   "MCML": "Munich Center for Machine Learning",
    "RB": "Resource Block",
    "TR": "Technical Report",
    "UL": "Uplink",
@@ -6359,6 +6869,7 @@
    "DL": "Downlink",
    "DM": "Deviation metric",
    "MSF": "Mean spatial frequency",
+   "PAS": "Power Angular Spectrum",
    "UE": "User Equipment",
    "UL": "Uplink"
   },
@@ -6373,13 +6884,16 @@
    "NLOS": "Non-Line of Sight"
   },
   "2026-12-12-16daa942391e2bfb16cd94fb": {
+   "CWGN": "Circular White Gaussian Noise",
    "G-BOMP": "Generalized block orthogonal matching pursuit",
    "RP": "Random Phase",
    "UE": "User Equipment"
   },
   "2026-12-12-4e781c2edc6cf5af44f34055": {
    "AS": "Academia Sinica",
+   "ASU": "Arizona State University",
    "ECE": "Electrical and Computer Engineering",
+   "ICE": "Institute of Communication Engineering",
    "NSTC": "National Science and Technology Council",
    "NSYSU": "National Sun Yat-sen University",
    "NYC": "New York City",
@@ -6402,6 +6916,7 @@
    "MTCPD": "Mode-tensorized canonical polyadic decomposition",
    "PCM": "Phase coherence metric",
    "SRS": "Sounding Reference Signal",
+   "SU": "Single User",
    "TR": "Technical Report",
    "UE": "User Equipment"
   },
@@ -6422,9 +6937,13 @@
    "CTD": "Compressed tensor decomposition",
    "DD": "Double directional",
    "DP": "Dual polarized",
+   "J-OMP": "Joint Orthogonal Matching Pursuit",
    "ML": "Maximum Likelihood",
+   "MS": "Mobile Station",
    "NLOS": "Non-Line of Sight",
    "SCM": "Spatial Channel Model",
+   "SCME": "Spatial Channel Model Extension",
+   "SPS": "Signal Processing Society",
    "U-ESPRIT": "Unitary ESPRIT"
   },
   "2026-12-12-d88e157bbb16fc913f62f73d": {
@@ -6433,8 +6952,10 @@
    "KL": "Kullback-Leibler",
    "NF": "Near Field",
    "NLOS": "Non-Line of Sight",
+   "O2I": "Outdoor-to-Indoor",
    "TR": "Technical Report",
    "TTD": "True-time-delay",
+   "USW": "Uniform Spherical Wave",
    "UT": "User Terminal",
    "WB-CL-KL": "Wideband Cross-subcarrier Kullback-Leibler"
   },
@@ -6450,6 +6971,7 @@
   },
   "2026-12-13-0adb65d809224a98ad8ca015": {
    "EM": "Expectation–Maximization",
+   "EPA": "Extended Pedestrian A",
    "MR": "Maximum Ratio",
    "NLOS": "Non-Line of Sight"
   },
@@ -6498,6 +7020,7 @@
    "UE": "User Equipment"
   },
   "2026-12-13-d08d288c6bf80cf95705c0d2": {
+   "2DFT": "Two-Dimensional Discrete Fourier Transform",
    "AMP": "Approximate Message Passing",
    "CG": "Conjugate Gradient",
    "CoFEM": "Covariance-Free Expectation Maximization",
@@ -6511,6 +7034,8 @@
    "ABF": "Analog beamforming",
    "ACF": "Autocorrelation function",
    "CS": "Compressed Sensing",
+   "ERDF": "European Regional Development Fund",
+   "FPU": "University Faculty Training Program",
    "HBF": "Hybrid beamforming",
    "KF": "Kalman filtering",
    "NN": "Neural Network",
@@ -6518,9 +7043,11 @@
    "SIC": "Successive Interference Cancellation",
    "SSE": "Sum of squared errors",
    "TSDCE": "Transformed spatial domain channel estimation",
+   "UPV": "Polytechnic University of Valencia",
    "WLS": "Weighted Least Squares"
   },
   "2026-12-13-e4c08c1756af0e5d64ba9ee5": {
+   "2DIF": "Two-Dimensional Ice Filling",
    "AMP": "Approximate Message Passing",
    "CAP-MIMO": "Continuous-aperture MIMO",
    "CS": "Compressed Sensing",
@@ -6529,15 +7056,19 @@
    "FAS": "Fluid antenna systems",
    "GPR": "Gaussian Process Regression",
    "H-MIMO": "Holographic MIMO",
+   "IF": "Ice Filling",
    "MI": "Mutual Information",
    "ML": "Maximum Likelihood",
-   "QP": "Quadradic programming"
+   "QP": "Quadradic programming",
+   "RHS": "Reconfigurable Holographic Surface",
+   "TS-2DIF": "Two-Stage Two-Dimensional Ice Filling"
   },
   "2026-12-13-eae5f604ddc285f4b958e3f9": {
    "16QAM": "16-ary Quadrature Amplitude Modulation",
    "BiGAMP": "Bilinear Generalized Approximate Message Passing",
    "DS": "Doubly selective",
    "ECC": "Error correcting code",
+   "JED": "Joint Channel Estimation and Data Detection",
    "KL": "Kullback–Leibler",
    "LMMSE-QVB": "Linear minimum mean-squared error quantized VB",
    "MF-QVB": "Matched-filter quantized VB",
@@ -6574,6 +7105,7 @@
    "CPP": "Chirp-Periodic Prefix",
    "DPA-BEM": "Doppler-Prior-Adaptive Basis Expansion Model",
    "GCE-BEM": "Generalized complex exponential basis expansion model",
+   "GCE-BEM-SBL": "Generalized Complex Exponential Basis Expansion Model with Sparse Bayesian Learning",
    "TDL-C": "Tapped Delay Line C"
   },
   "2026-12-14-5fa7a8b3c5a8b15be48b0326": {
@@ -6583,17 +7115,23 @@
    "FM": "Flow Matching",
    "LDAMP": "Learned denoising-based approximate message passing",
    "PMIF": "Parallel-measurement interpolant flow",
+   "PnP-FM": "Plug-and-Play Flow Matching",
    "RC-Flow": "Recursive Flow",
    "TR": "Technical Report"
   },
   "2026-12-14-726dc5bd3ebf71665360de09": {
    "BN": "Batch Normalization",
+   "CConv1D": "One-Dimensional Causal Convolution",
+   "Conv1D": "One-Dimensional Convolution",
+   "Conv2D": "Two-Dimensional Convolution",
    "DA": "Data-aided",
+   "DEI": "Department of Electrical, Electronic and Information Engineering",
    "MAC": "Multiply–Accumulate",
    "MACs": "Multiply–Accumulate Operations",
    "PA": "Pilot-Aided",
    "SE": "Spectral Efficiency",
    "TCN": "Temporal Convolutional Network",
+   "TConv2D": "Transposed Two-Dimensional Convolution",
    "UE": "User Equipment"
   },
   "2026-12-14-a606d6c69fdfa6d8ee8efee8": {
@@ -6603,12 +7141,14 @@
    "DL": "Deep Learning",
    "DS-Conv": "Depthwise separable convolution",
    "FC": "Fully Connected",
+   "FD": "Frequency Domain",
    "GAP": "Global average pooling",
    "GN": "Group normalization",
    "NLOS": "Non-Line of Sight",
    "TD": "Time Domain"
   },
   "2026-12-14-bead95e05c125ad6512314a5": {
+   "AdaLN-Zero": "Adaptive Layer Normalization with Zero-Initialized Residual Modulation",
    "CDL-C": "Clustered Delay Line C",
    "CDL-D": "Clustered Delay Line D",
    "DDPM-Net": "Denoising diffusion probabilistic model network",
@@ -6666,7 +7206,8 @@
   },
   "2026-12-15-1e8f1a84a743fe3ef3aa4210": {
    "MA": "Movable Antenna",
-   "PGS-VP": "Prior-guided geometry-state variable-projection method"
+   "PGS-VP": "Prior-guided geometry-state variable-projection method",
+   "TRF": "Trust Region Reflective"
   },
   "2026-12-15-4665283bf8fe7793ac7f8b07": {
    "AR": "Autoregressive",
@@ -6684,6 +7225,7 @@
    "RE": "Resource Element",
    "RS": "Reference signal",
    "SCB": "Spatial correlation block",
+   "SFANet": "Sparsity Feature Abstraction Network",
    "SFCCE": "Spatial & Frequency Concentration-based Channel Estimation",
    "SSM": "State space model",
    "SWC": "Sparsity weight coefficient",
@@ -6702,12 +7244,14 @@
    "LSF": "Large-scale fading",
    "ML": "Maximum Likelihood",
    "MPA": "Movable planar arrays",
+   "PGA": "Projected Gradient Ascent",
    "RSLS": "Reduced-subspace least squares",
    "SDM": "Scatterer distribution map",
    "UDM": "UE distribution map",
    "UM-MIMO": "Ultra-massive multiple-input multiple-output"
   },
   "2026-12-16-318d5c65fc5e7eb88d8cc7a0": {
+   "ConcreteAE": "Concrete Autoencoder",
    "STE": "Straight-Through Estimator",
    "eURLLC": "Extreme ultra-reliable and low-latency communication"
   },
@@ -6725,6 +7269,7 @@
    "DDIM": "Denoising Diffusion Implicit Models",
    "DMCE": "Diffusion model-based channel estimator",
    "DPS": "Diffusion Posterior Sampling",
+   "GAE": "Generalized Advantage Estimation",
    "LSF": "Large-scale fading",
    "PA-Diff": "Physics-Aware Diffusion",
    "SCOV": "Sample covariance LMMSE",
@@ -6747,8 +7292,10 @@
    "APS": "Angular power spectrum",
    "DCCM": "Downlink channel covariance matrix",
    "DL": "Downlink",
+   "FC-HAD": "Fully Connected Hybrid Analog-Digital",
    "FD": "Fully digital",
    "HAD": "Hybrid analog and digital",
+   "PC-HAD": "Partially Connected Hybrid Analog-Digital",
    "UCCM": "Uplink channel covariance matrix",
    "UL": "Uplink"
   },
@@ -6761,7 +7308,8 @@
    "AR": "Autoregressive",
    "FF-BF": "Far-Field Block-Fading",
    "FF-TV": "Far-Field Time-Varying",
-   "NF-BF": "Near-field Block-Fading"
+   "NF-BF": "Near-field Block-Fading",
+   "NF-TV": "Near-Field Time-Varying"
   },
   "2026-12-16-c6f377dcba32944a224df54c": {
    "AO": "Alternating Optimization",
@@ -6806,9 +7354,14 @@
    "DeepJSCC": "Deep joint source channel coding",
    "GFM": "Generative Foundation Model",
    "IAF-ICP": "Industry Alignment Fund-Industry Collaboration Projects",
+   "ICON": "Intelligent Connectivity and Networks/Systems Group",
+   "KB": "Knowledge Base",
+   "KMITL": "King Mongkut’s Institute of Technology Ladkrabang",
    "MAC": "Multiple Access Channel",
    "ML": "Machine Learning",
+   "NTU-CCTF": "Nanyang Technological University Centre for Computational Technologies in Finance",
    "PER": "Packet error rate",
+   "TCE": "Token Communication Efficiency",
    "TER": "Token error rate"
   },
   "2026-12-17-21787fb4234390c86584bd38": {
@@ -6826,11 +7379,13 @@
    "PE": "Positional Encoding",
    "QP": "Quantization parameter",
    "STE": "Straight-through estimator",
+   "SigLIP": "Sigmoid Language-Image Pre-training",
    "UEP": "Unequal error protection"
   },
   "2026-12-17-35f6ea8782d23b0dd6a4372c": {
    "AR": "Autoregressive",
    "CPI": "Coherent Processing Interval",
+   "DU": "Distributed Unit",
    "EE": "Energy Efficiency"
   },
   "2026-12-17-3828b0fc5527dd559d9f5bbf": {
@@ -6841,11 +7396,16 @@
    "VSS": "Visual state space"
   },
   "2026-12-17-465034bb39cab1904fb9e1d9": {
+   "DCP": "Conditional Diffusion Posterior",
+   "DUNP": "Unconditional Diffusion without Historical Channel State Information",
+   "DUPP": "Unconditional Diffusion with Posterior-Only Historical Channel State Information Injection",
    "FAS": "Fluid antenna systems",
+   "GP-ST": "Spatiotemporal Gaussian Process",
    "SBL": "Sparse Bayesian Learning"
   },
   "2026-12-17-475966b6cd9e38653ff3a46d": {
    "HR": "High-resolution",
+   "LR": "Low Resolution",
    "MAC": "Multiply–Accumulate",
    "RSTB": "Residual Swin-T blocks",
    "SC": "Semantic Communication",
@@ -6855,8 +7415,10 @@
    "TSPA": "Task-sensitive power allocation"
   },
   "2026-12-17-4d11d60abb7726fd88a96abd": {
+   "KB": "Knowledge Base",
    "KDC": "Knowledge-Driven Communication",
    "MAC": "Media Access Control",
+   "NSDI": "Networked Systems Design and Implementation",
    "RAG": "Retrieval-augmented generation",
    "SVC": "Scalable Video Coding",
    "dHash": "Difference hash",
@@ -6864,7 +7426,10 @@
   },
   "2026-12-17-4f9f6afd570619c0e097402e": {
    "AE": "Autoencoder",
+   "DIAG": "Department of Computer, Control, and Management Engineering",
+   "DIET": "Department of Information Engineering, Electronics, and Telecommunications",
    "DJSCC": "Deep joint source channel coding",
+   "MEH": "Mobile Edge Host",
    "MHA": "Multi-Head Attention"
   },
   "2026-12-17-50e471484efba570df2b6fd0": {
@@ -6876,7 +7441,8 @@
   },
   "2026-12-17-6ab7e7c7f16732f116687542": {
    "ML": "Maximum Likelihood",
-   "MLM": "Masked language model"
+   "MLM": "Masked language model",
+   "NRF": "National Research Foundation of Korea"
   },
   "2026-12-17-6d0a77e6cf6c7796bc3ddb21": {
    "CE": "Channel Estimation",
@@ -6895,6 +7461,7 @@
    "DeepJSCC": "Deep joint source channel coding",
    "GFM": "Generative Foundation Model",
    "ICS": "Institute for Communication Systems",
+   "KB": "Knowledge Base",
    "MAC": "Multiple Access Channel",
    "ML": "Machine Learning",
    "PER": "Packet error rate",
@@ -6908,6 +7475,7 @@
    "EWF": "Expanding window fountain",
    "LMM": "Large Multimodal Model",
    "LT": "Luby transform",
+   "MIB": "Most Important Block",
    "RSD": "Robust soliton distribution",
    "UEP": "Unequal error protection"
   },
@@ -6915,13 +7483,16 @@
    "DC": "Direct current",
    "NTSCC": "Nonlinear transform source-channel coding",
    "RD": "Rate-distortion",
+   "ROI": "Region of Interest",
    "SDR": "Software-Defined Radio",
    "SSCC": "Separate source-channel coding",
    "TG-SSCC": "Token-Guided Separate Source-Channel Coding",
    "UEP": "Unequal-error-protection"
   },
   "2026-12-17-875889d525c49991a7c0e9a9": {
+   "1G": "First Generation",
    "AI-RAN": "AI-enabled radio access network",
+   "C-V2X": "Cellular Vehicle-to-Everything",
    "CCE": "Collaborative Communication Efficiency",
    "GSM8K": "Grade School Math 8K",
    "IARO": "Intelligence-aware resource orchestration",
@@ -6933,6 +7504,8 @@
    "SLM": "Small Language Models"
   },
   "2026-12-17-885f6f5cf5cb02bf677f550a": {
+   "CU": "Communication User",
+   "Dec-POMDP": "Decentralized Partially Observable Markov Decision Process",
    "FP": "Fractional programming",
    "GAE": "Generalized advantage estimation",
    "I-Token": "Intent token",
@@ -6943,12 +7516,17 @@
    "S-Token": "State token",
    "SCA": "Successive Convex Approximation",
    "SI-TokCom": "State-intent TokCom",
-   "SPEB": "Squared position error bound"
+   "SPEB": "Squared position error bound",
+   "ST": "Sensing Target"
   },
   "2026-12-17-9bbd6234e9316a90a65b592f": {
    "CE": "Cross-Entropy",
    "CLIPSIM": "CLIP similarity",
+   "FAD": "Fréchet Audio Distance",
    "SLM": "Small Language Models",
+   "T2A": "Text-to-Audio",
+   "T2I": "Text-to-Image",
+   "T2V": "Text-to-Video",
    "VQA": "Visual question answering"
   },
   "2026-12-17-a251b084fcb5807030fdc5ee": {
@@ -7006,6 +7584,7 @@
    "SAFAN": "Spatial-Attentive Fluid Antenna Network"
   },
   "2026-12-17-c9f46fde4d31f8bf404720a9": {
+   "ADJSCC": "Attention-Based Deep Joint Source-Channel Coding",
    "D-JSCC": "Deep joint source channel coding",
    "ICCC": "International Conference on Communications in China",
    "SCL": "Successive Cancellation List",
@@ -7015,25 +7594,34 @@
   },
   "2026-12-17-ccdd5b1ba93767c0e46d07f7": {
    "AA": "Alternating-Attention",
+   "BE": "Bandwidth Efficiency",
    "CBR": "Channel Bandwidth Ratio",
    "CD": "Chamfer Distance",
    "CKA": "Centered kernel alignment",
    "CLIS": "Cross-Layer Inverse Solver",
+   "CR": "Channel Robustness",
    "CosSim": "Cosine similarity",
+   "DA": "Data Availability",
+   "DC": "Direct Current",
    "DLCD": "Dual-Level Channel Demodulation",
    "DLCM": "Dual-Level Channel Modulation",
    "DTN": "Digital twin networks",
+   "EL": "End-to-End Latency",
+   "GF": "Geometric Fidelity",
    "LARA": "Layer-Adaptive Rate Allocation",
    "MVS": "Multi-view stereo",
    "RRE": "Relative Rotation Error",
    "RTE": "Relative Translation Error",
    "SSCC": "Separate source-channel coding",
    "SfM": "Structure-from-Motion",
+   "TV": "Task Versatility",
    "VGGT": "Visual Geometry Grounded Transformer",
    "VGTT": "Visual Geometry Token Transmission",
    "VPTT": "Visual patch token transmission"
   },
   "2026-12-17-ce379e4ed0fabc9ea7da26bf": {
+   "2D-DCT": "Two-Dimensional Discrete Cosine Transform",
+   "AGV": "Automated Guided Vehicle",
    "CoordAtt": "Coordinate attention",
    "DL": "Deep Learning",
    "FFN": "Feed-forward networks",
@@ -7089,6 +7677,7 @@
    "DeepJSCC": "Deep joint source channel coding",
    "GFM": "Generative Foundation Model",
    "ICS": "Institute for Communication Systems",
+   "KB": "Knowledge Base",
    "MAC": "Multiple Access Channel",
    "ML": "Machine Learning",
    "PER": "Packet error rate",
@@ -7100,9 +7689,11 @@
    "DeepJSCC": "Deep joint source channel coding",
    "GFM": "Generative Foundation Model",
    "ICS": "Institute for Communication Systems",
+   "KB": "Knowledge Base",
    "MAC": "Multiple Access Channel",
    "ML": "Machine Learning",
-   "PER": "Packet error rate"
+   "PER": "Packet error rate",
+   "TCE": "Token Communication Bandwidth Efficiency"
   },
   "2026-12-17-eceb101367e73ed5f54496ac": {
    "CE": "Cross-Entropy",
@@ -7118,10 +7709,12 @@
    "VOS": "Video object segmentation"
   },
   "2026-12-17-ed03881b68be8d21fd40a072": {
+   "A2A": "Agent-to-Agent",
    "BC": "Bit Consumption",
    "CEAI": "Collaborative embodied artificial intelligence",
    "CINC": "Center for Intelligent Networking and Communications",
    "GFM": "Generative Foundation Model",
+   "H2H": "Human-to-Human",
    "MCP": "Model context protocol",
    "TER": "Token error rate",
    "TS": "Transport Steps",
@@ -7137,7 +7730,8 @@
    "LR": "Low Resolution",
    "MLLM": "Multimodal Large Language Models",
    "MTSC": "Multi-Task SemCom",
-   "SFT": "Supervised fine-tuning"
+   "SFT": "Supervised fine-tuning",
+   "VQA": "Visual Question Answering"
   },
   "2026-12-18-07b237d47806d947901a63f7": {
    "DL": "Deep Learning",
@@ -7153,6 +7747,7 @@
   "2026-12-18-26aaf197d7739ebf503fac55": {
    "CV": "Computer Vision",
    "DL": "Deep Learning",
+   "PEF": "Predict, Encode, and Feedback",
    "STE": "Straight-through estimator",
    "UE": "User Equipment"
   },
@@ -7174,8 +7769,12 @@
   "2026-12-18-7e2f03775a84c1a93be53741": {
    "CPP": "Chirp periodic prefix",
    "EM": "Expectation–Maximization",
+   "LEO-NTN": "Low Earth Orbit Non-Terrestrial Network",
    "MR-OffG-SBL": "Manifold-retraction off-grid SBL",
    "NC": "Normalized correlation",
+   "OffGrid-SBL-1st": "First-Order Off-Grid Sparse Bayesian Learning",
+   "OffGrid-SBL-2nd": "Second-Order Off-Grid Sparse Bayesian Learning",
+   "OnGrid-SBL": "On-Grid Sparse Bayesian Learning",
    "SBL": "Sparse Bayesian Learning"
   },
   "2026-12-18-9a51e6daf4d80360a9e6921a": {
@@ -7191,11 +7790,13 @@
    "IRC": "Interference-rejection combining"
   },
   "2026-12-18-d540cbd8d90b3c7b1222692e": {
+   "ADP": "Angle-Delay Dissimilarity",
    "CC": "Channel Charting",
    "CIRA": "Channel impulse response amplitude",
    "CS": "Cosine dissimilarity",
    "CT": "Continuity",
    "EM": "Electromagnetic",
+   "EWA": "Elliptical Weighted Average",
    "KS": "Kruskal’s Stress",
    "MPC": "Multipath Component",
    "OT": "Optimal Transport",
@@ -7235,26 +7836,32 @@
   "2026-12-19-2dc8ef7114f2ecad3a947514": {
    "CIESIN": "Center for International Earth Science Information Net-work",
    "CV": "Cross-Validation",
+   "DWCV": "Distance-Weighted Cross-Validation",
    "EROS": "Earth Resources Observation and Science",
    "ESS": "Effective sample sizes",
    "HRK": "Heteroskedastic regression-kriging",
    "IWCV": "Importance-weighted cross-validation",
+   "LOBOCV": "Leave-One-Block-Out Cross-Validation",
    "LOO": "Leave-one-out",
    "LPD": "Local point density",
    "OOB": "Out-of-bag",
    "RF": "Random Forest",
    "RK": "Regression-kriging",
+   "TPI": "Topographic Position Index",
    "TRI": "Topographic roughness index",
-   "TWCV": "Target-Weighted Cross-Validation"
+   "TWCV": "Target-Weighted Cross-Validation",
+   "kNNDM": "k-Nearest-Neighbor Distance Matching"
   },
   "2026-12-19-5b990836e67c97fabb611e63": {
    "TR": "Technical Report"
   },
   "2026-12-19-5f531e6f201c288b23125ee4": {
+   "ACPR": "Aging-Aware Confidence-Guided Port Reconstruction",
    "FAMA": "Fluid antenna multiple access",
    "FAS": "Fluid antenna systems"
   },
   "2026-12-19-adf11ec1df2b7c1a6b7b92b4": {
+   "A2G": "Air-to-Ground",
    "AG": "Adaptive greedy",
    "AR": "Autoregressive",
    "EA-PS": "Environment-aware predictive sampling",
@@ -7271,12 +7878,14 @@
    "EW": "Equally weighted",
    "GFC": "Global financial crisis",
    "GLS": "Generalized least squares",
+   "INDPROD": "Industrial Production Growth",
    "MSFE": "Mean squared forecasting error",
    "NIPA": "National income and product accounts",
    "OLS": "Ordinary least squares",
    "RGDP": "Real gross domestic product",
    "RMSFE": "Root mean squared forecasting errors",
-   "SPF": "Survey of Professional Forecasters"
+   "SPF": "Survey of Professional Forecasters",
+   "UNEMP": "Civilian Unemployment Rate"
   },
   "2026-12-19-e1f1d2088d172a3b9e6a45c0": {
    "DL": "Downlink",
@@ -7424,7 +8033,8 @@
    "MPC": "Multipath Component",
    "RT": "Ray Tracing",
    "THz-TDS": "THz time-domain spectroscopy",
-   "UE": "User Equipment"
+   "UE": "User Equipment",
+   "VNA": "Vector Network Analyzer"
   },
   "2512-04283": {
    "DM": "Diffusion Model",
@@ -7481,6 +8091,7 @@
    "BG": "Bernoulli-Gaussian",
    "CS": "Compressed Sensing",
    "EM": "Expectation-maximization",
+   "JST": "Japan Science and Technology Agency",
    "KL": "Kullback–Leibler",
    "RRI": "Right-rotationally invariant",
    "SE": "State Evolution",
@@ -7558,7 +8169,10 @@
   "5G": "Fifth Generation",
   "5G-NR": "Fifth Generation New Radio",
   "6G": "Sixth Generation",
+  "A2G": "Air-to-Ground",
   "AAU": "Active Antenna Unit",
+  "AAoA": "Azimuth Angle of Arrival",
+  "AAoD": "Azimuth Angle of Departure",
   "ACF": "Autocorrelation Function",
   "ADAM": "Adaptive Moment Estimation",
   "ADC": "Analog-to-Digital Converter",
@@ -7572,11 +8186,13 @@
   "AIC": "Akaike Information Criterion",
   "AISTATS": "International Conference on Artificial Intelligence and Statistics",
   "ANN": "Artificial Neural Network",
+  "ANOVA": "Analysis of Variance",
   "AOA": "Angle of Arrival",
   "AOD": "Angle of Departure",
   "API": "Application Programming Interface",
   "ARQ": "Automatic Repeat Request",
   "ASIC": "Application-Specific Integrated Circuit",
+  "ASPP": "Atrous Spatial Pyramid Pooling",
   "AUC": "Area Under the Curve",
   "AWGN": "Additive White Gaussian Noise",
   "AdaLN": "Adaptive Layer Normalization",
@@ -7638,6 +8254,7 @@
   "CSIT": "Channel State Information at the Transmitter",
   "CSMA": "Carrier Sense Multiple Access",
   "CUDA": "Compute Unified Device Architecture",
+  "CVAE": "Conditional Variational Autoencoder",
   "CVPR": "Conference on Computer Vision and Pattern Recognition",
   "CoMP": "Coordinated Multipoint",
   "ConvLSTM": "Convolutional Long Short-Term Memory",
@@ -7654,6 +8271,7 @@
   "DFG": "German Research Foundation",
   "DFT": "Discrete Fourier Transform",
   "DFT-s-OFDM": "Discrete Fourier Transform Spread Orthogonal Frequency Division Multiplexing",
+  "DICHASUS": "Distributed Channel Sounder by University of Stuttgart",
   "DIP": "Deep Image Prior",
   "DL-CARS": "Downlink Calibration Reference Signal",
   "DM-RS": "Demodulation Reference Signal",
@@ -7671,6 +8289,9 @@
   "DnCNN": "Denoising Convolutional Neural Network",
   "DoA": "Direction of Arrival",
   "DoD": "Direction of Departure",
+  "E2E": "End-to-End",
+  "EAoA": "Elevation Angle of Arrival",
+  "EAoD": "Elevation Angle of Departure",
   "ECDF": "Empirical Cumulative Distribution Function",
   "EDSR": "Enhanced Deep Super-Resolution",
   "EIRP": "Equivalent Isotropically Radiated Power",
@@ -7686,6 +8307,7 @@
   "EU": "European Union",
   "EVD": "Eigenvalue Decomposition",
   "EVM": "Error Vector Magnitude",
+  "FAD": "Fréchet Audio Distance",
   "FAS": "Fluid Antenna System",
   "FBP": "Filtered Back Projection",
   "FD-MIMO": "Full-Dimension Multiple-Input Multiple-Output",
@@ -7716,6 +8338,7 @@
   "FR1": "Frequency Range 1",
   "FR2": "Frequency Range 2",
   "FR3": "Frequency Range 3",
+  "FSPL": "Free-Space Path Loss",
   "FWA": "Fixed Wireless Access",
   "FWHM": "Full Width at Half Maximum",
   "FiLM": "Feature-wise Linear Modulation",
@@ -7762,6 +8385,7 @@
   "ICRA": "International Conference on Robotics and Automation",
   "IDAFT": "Inverse Discrete Affine Fourier Transform",
   "IDFT": "Inverse Discrete Fourier Transform",
+  "IDZT": "Inverse Discrete Zak Transform",
   "IEEE": "Institute of Electrical and Electronics Engineers",
   "IFFT": "Inverse Fast Fourier Transform",
   "IHT": "Iterative Hard Thresholding",
@@ -7790,6 +8414,7 @@
   "JPEG": "Joint Photographic Experts Group",
   "JSCC": "Joint Source-Channel Coding",
   "JSDM": "Joint Spatial Division and Multiplexing",
+  "JVP": "Jacobian–Vector Product",
   "KAIST": "Korea Advanced Institute of Science and Technology",
   "KDE": "Kernel Density Estimation",
   "KID": "Kernel Inception Distance",
@@ -7829,10 +8454,13 @@
   "LiDAR": "Light Detection and Ranging",
   "LoRA": "Low-Rank Adaptation",
   "LoS": "Line of Sight",
+  "M-MMSE": "Multicell Minimum Mean Square Error",
   "MAB": "Multi-Armed Bandit",
+  "MALA": "Metropolis-Adjusted Langevin Algorithm",
   "MAML": "Model-Agnostic Meta-Learning",
   "MAP": "Maximum A Posteriori",
   "MATLAB": "Matrix Laboratory",
+  "MCD": "Multipath Component Distance",
   "MCMC": "Markov Chain Monte Carlo",
   "MCS": "Modulation and Coding Scheme",
   "MDS": "Multidimensional Scaling",
@@ -7862,7 +8490,7 @@
   "MRI": "Magnetic Resonance Imaging",
   "MRT": "Maximum Ratio Transmission",
   "MSE": "Mean Square Error",
-  "MSIT": "Ministry of Science and ICT",
+  "MSIT": "Ministry of Science and Information and Communication Technology",
   "MU-MIMO": "Multi-User Multiple-Input Multiple-Output",
   "MU-MISO": "Multi-User Multiple-Input Single-Output",
   "MUSIC": "Multiple Signal Classification",
@@ -7898,6 +8526,7 @@
   "NeRF": "Neural Radiance Field",
   "NeurIPS": "Conference on Neural Information Processing Systems",
   "O-RAN": "Open Radio Access Network",
+  "O2I": "Outdoor-to-Indoor",
   "OAMP": "Orthogonal Approximate Message Passing",
   "ODE": "Ordinary Differential Equation",
   "ODEs": "Ordinary Differential Equations",
@@ -7977,6 +8606,7 @@
   "RSSI": "Received Signal Strength Indicator",
   "RSSs": "Received Signal Strengths",
   "RSU": "Roadside Unit",
+  "RTK": "Real-Time Kinematic",
   "RX": "Receiver",
   "RZF": "Regularized Zero Forcing",
   "ReLU": "Rectified Linear Unit",
@@ -8011,6 +8641,7 @@
   "SPAD": "Single-Photon Avalanche Diode",
   "SPAWC": "Signal Processing Advances in Wireless Communications",
   "SPICE": "Sparse Iterative Covariance-Based Estimation",
+  "SRRC": "Square-Root Raised Cosine",
   "SSIM": "Structural Similarity Index Measure",
   "STBC": "Space-Time Block Coding",
   "STFT": "Short-Time Fourier Transform",
@@ -8022,6 +8653,7 @@
   "SW-UCB": "Sliding-Window Upper Confidence Bound",
   "SWIPT": "Simultaneous Wireless Information and Power Transfer",
   "SemCom": "Semantic Communication",
+  "Seq2Seq": "Sequence-to-Sequence",
   "SiLU": "Sigmoid Linear Unit",
   "SyncE": "Synchronous Ethernet",
   "TBS": "Transport Block Size",
@@ -8081,11 +8713,14 @@
   "V2V": "Vehicle-to-Vehicle",
   "V2X": "Vehicle-to-Everything",
   "VAE": "Variational Autoencoder",
+  "VAMP": "Vector Approximate Message Passing",
   "VGG": "Visual Geometry Group",
   "VJP": "Vector–Jacobian Product",
   "VLM": "Vision-Language Model",
+  "VNA": "Vector Network Analyzer",
   "VQ": "Vector Quantization",
   "VQ-VAE": "Vector Quantized Variational Autoencoder",
+  "VQA": "Visual Question Answering",
   "VRAM": "Video Random Access Memory",
   "ViT": "Vision Transformer",
   "ViTs": "Vision Transformers",
@@ -8102,6 +8737,7 @@
   "XL-MIMO": "Extremely Large-Scale Multiple-Input Multiple-Output",
   "XML": "Extensible Markup Language",
   "XPD": "Cross-Polarization Discrimination",
+  "XPR": "Cross-Polarization Power Ratio",
   "XR": "Extended Reality",
   "ZC": "Zadoff–Chu",
   "ZF": "Zero Forcing",
@@ -8110,6 +8746,7 @@
   "ZOH": "Zero-Order Hold",
   "ZoA": "Zenith Angle of Arrival",
   "ZoD": "Zenith Angle of Departure",
+  "cVAE": "Conditional Variational Autoencoder",
   "eCPRI": "Evolved Common Public Radio Interface",
   "eMBB": "Enhanced Mobile Broadband",
   "eNB": "Evolved Node B",
