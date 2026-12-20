@@ -28,6 +28,6 @@
 - `assets/js/paper-marks.js` 是渲染和点击的唯一入口；`assets/js/paper-marks-sync.js` 是公开同步与合并模块，必须在 `paper-marks.js` 后加载，包含在论文库和详情页。
 - 网络失败、没有 token 或未启用共享时，论文库卡片、详情页按钮、筛选和浏览器本地存储应照常工作。
 - 默认不自动上传，也不能把任何 PAT 写到源码、localStorage、sessionStorage、URL、Git 提交或日志。临时输入框在上传尝试结束后清空。
-- 公共数据任何人都可读取，仓库提交历史也会保留旧快照。**不要扩展为自动公开文学摘录、私人笔记或其他无关记录。**
+- 公共数据任何人都可读取，仓库提交历史也会保留旧快照。**不要扩展为自动公开文学摘录、私人笔记或其他无关记录。** 论文正文与个人译文页面的划线和批注另有两份独立的公开文件：`assets/data/paper-highlights-shared.json`（`/papers/`）与 `assets/data/translation-highlights-shared.json`（`/translations/`、`/posts/`），均由 2026-12-19 用户单独授权（见 [paper-highlights-github-sync.md](paper-highlights-github-sync.md)、[translation-highlights-github-sync.md](translation-highlights-github-sync.md)）；三者字段、入口和授权范围不同，不要混用，也不要因此放宽 `/tidbits/` 等未授权内容的私密边界。
 - 页面新增同步入口为默认折叠，无 JS 框架、第三方依赖、图片、PDF 或大文件。维护时保持 `paper.id` 稳定，保留四项标记独立筛选与两种页面入口。
 - 简单合并采用客户端时间戳，若两台设备时钟严重不准或两端在同一毫秒更新同一项，则无法保证真实发生顺序。正常个人使用建议设备自动校时，避免在不同设备同时修改同一标记。
