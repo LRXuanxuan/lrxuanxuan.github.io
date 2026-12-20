@@ -1,0 +1,138 @@
+/* Slay the Princess · reader shared by the routes and achievement guides */
+:root{
+  color-scheme:light dark;
+  --paper:#f9f6ee;--ink:#29221f;--dim:#75665c;--rule:#dcd1c1;--wash:#eee8dd;
+  --accent:#902d2a;--focus:#fae9dc;--serif:Georgia,"Songti SC",SimSun,serif;
+  --tools:76px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#1e1c1b;--ink:#f0eadd;--dim:#c3b5a6;--rule:#4c433b;--wash:#302b27;--accent:#f3a79c;--focus:#3c2726}
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:var(--tools)}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 "PingFang SC","Microsoft YaHei",sans-serif}
+h1,h2,h3,p{margin:0}
+a{color:var(--accent);text-underline-offset:.24em;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,currentColor 48%,transparent)}
+a:hover{text-decoration:underline;text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1224px;width:92%;margin:auto}
+.skip{position:absolute;top:-80px;left:4%;background:var(--paper);padding:.4rem 1rem;z-index:6}
+.skip:focus{top:8px}
+header{background:#25211f;color:#fbf4e7;border-top:4px solid #9b3834;padding:18px 0 26px}
+.folio{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:#dccdb7;margin-bottom:24px}
+.folio a{color:inherit;text-decoration:none}
+.folio a:focus-visible{outline-color:currentColor}
+.folio [lang]{display:flex;align-items:center;gap:12px;flex:1;margin:0 24px;font:13px Georgia,serif;letter-spacing:.19em;text-transform:uppercase}
+.folio [lang]::before,.folio [lang]::after{content:"";height:1px;background:#584c42;flex:1}
+.title h1{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;font:normal clamp(2rem,4vw,3.1rem)/1.18 var(--serif)}
+.title b{font-size:.57em;color:#efc3ac;letter-spacing:.05em}
+header p{margin-top:10px;font-size:14px;color:#ddd1bf}
+.tools{position:sticky;top:0;z-index:3;border-bottom:1px solid var(--rule);background:var(--paper)}
+.tools .wrap,.tabs,.filters{display:flex;align-items:center;gap:10px}
+.tools .wrap{min-height:62px}
+.tabs{gap:23px;padding-right:18px;align-self:stretch}
+.tabs a{color:var(--dim);text-decoration:none;border-bottom:3px solid transparent;display:flex;align-items:center;font-size:15px;font-weight:700;white-space:nowrap}
+.tabs a:is(:hover,[aria-current]){color:var(--accent);border-color:currentColor}
+.filters{flex:1;justify-content:flex-end;min-width:0}
+input,select,button{font:inherit;color:inherit;border:1px solid var(--rule);border-radius:5px;background:var(--paper);font-size:14px;padding:0 .7rem;height:38px;min-width:0}
+input{width:min(375px,100%)}
+select,button{cursor:pointer;flex-shrink:0}
+button:hover,select:hover{background:var(--wash)}
+.tools output{margin-left:auto;font-size:14px;min-width:80px;text-align:right;color:var(--accent)}
+#jump{display:none}
+.layout{display:grid;grid-template-columns:215px minmax(0,1fr);gap:5%;align-items:start;padding:26px 0 50px}
+aside{position:sticky;top:var(--tools);max-height:calc(100vh - var(--tools) - 14px);padding-right:12px;overflow:auto;scrollbar-width:thin;scrollbar-color:var(--rule) transparent}
+aside h2{padding:0 9px 5px;color:var(--dim);font-size:13px;font-weight:500;letter-spacing:.12em}
+aside a+h2{margin-top:18px}
+aside a{display:flex;align-items:baseline;justify-content:space-between;gap:6px;color:var(--ink);font-size:14px;padding:4px 9px;text-decoration:none;border-left:2px solid transparent}
+aside small{font:14px Georgia,serif;color:var(--dim)}
+aside a:is(:hover,[aria-current]){background:var(--wash);border-color:var(--accent);color:var(--accent);text-decoration:none}
+aside a:focus-visible{outline-offset:-2px}
+main{min-width:0;overflow-wrap:anywhere}
+.intro,.hint{background:var(--wash);border-left:3px solid var(--accent);font-size:14px;padding:11px 15px;margin:0 0 22px}
+.intro p{margin-top:4px}
+section{border-top:2px solid var(--ink);margin-bottom:38px}
+.sectionhead{display:flex;gap:12px;align-items:center;justify-content:space-between;margin:15px 0 10px}
+.sectionhead small{font-size:12px;color:var(--accent);letter-spacing:.12em}
+.sectionhead h2{font:700 clamp(22px,2.2vw,28px)/1.4 var(--serif)}
+.sectionhead h2 a{color:inherit;text-decoration:none}
+.cross{font-size:14px;flex-shrink:0;border:1px solid var(--rule);border-radius:5px;padding:6px 12px;text-decoration:none}
+.cross:hover{background:var(--wash);text-decoration:none}
+.back,.related,.sources,.full{color:var(--dim);font-size:13px}
+.back{margin-bottom:8px}
+.note{font-size:15px;margin:7px 0 14px}
+.hint{margin:10px 0 14px;border-left-color:var(--rule)}
+.branchset h3{color:var(--accent);font-size:14px;letter-spacing:.05em;padding:9px 0 6px}
+.entry{display:grid;border-top:1px solid var(--rule);gap:20px;align-items:start;padding:14px 0;font-size:15px;break-inside:avoid}
+.entry:hover{background:color-mix(in srgb,var(--wash) 45%,transparent)}
+.choice{grid-template-columns:minmax(0,1fr) auto minmax(210px,29%);gap:15px}
+.choice>span{color:var(--dim)}
+.choice p,.choice small{font-size:14px;color:var(--dim);display:block}
+.choice a{font-weight:700;display:inline-block}
+.choice a span{font-size:12px}
+.badge{grid-template-columns:minmax(205px,31%) 1fr}
+.badge:target{background:var(--focus);border-left:3px solid var(--accent);padding-inline:12px}
+.badge h3{font-size:16px;line-height:1.5}
+.badge i{display:block;color:var(--dim);font:italic 14px/1.4 Georgia,serif;margin-top:3px}
+.badge small{font-size:12px;color:var(--dim);font-variant-numeric:tabular-nums}
+.badge[data-kind="容器之心"] small{color:var(--accent)}
+.related{border-top:1px solid var(--rule);padding:10px 0 5px}
+.sources a,.related a{display:inline-block}
+.sources a{margin-right:.7rem;color:inherit}
+.full{display:inline-block;color:var(--accent);margin:10px 0}
+footer{padding-top:16px;border-top:1px solid var(--rule);font-size:14px}
+footer p{margin:12px 0 4px;color:var(--dim)}
+@media(max-width:960px){
+  aside{display:none}.layout{display:block;padding-top:18px}
+  #jump{display:block;width:112px;min-width:90px;flex-shrink:1}
+  .tabs{gap:14px;padding-right:4px}
+  .filters,.tools .wrap{gap:7px}
+  .tools output{min-width:70px}
+}
+@media(max-width:810px){
+  :root{--tools:110px}
+  .tools .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:5px 10px;padding:4px 0 8px}
+  .tabs{gap:15px;min-height:40px}
+  .tabs a{font-size:14px}
+  #jump{width:min(100%,165px);height:34px;margin-left:auto;min-width:0}
+  .filters{grid-row:2;grid-column:1/-1}
+  input{width:100%}
+  input,select,button{padding:0 7px;font-size:13px}
+  .tools output{font-size:12px;min-width:0;white-space:nowrap}
+}
+@media(max-width:600px){
+  .wrap{width:91%}
+  header{padding:12px 0 17px}
+  .folio{margin-bottom:17px;font-size:12px}
+  .folio [lang]{margin:0 8px;letter-spacing:.07em;font-size:11px;gap:5px}
+  .title h1{flex-direction:column}
+  header p,.hint,.intro{font-size:13px}
+  .sectionhead{margin-top:12px;gap:7px}
+  .sectionhead h2{font-size:21px}
+  .cross{font-size:13px;padding:5px 7px}
+  .choice{grid-template-columns:minmax(0,1fr) 14px 31%;gap:6px}
+  .choice p,.choice small{font-size:13px}
+  .choice,.note{font-size:14px}
+  .badge{display:block}
+  .badge p{margin-top:8px}
+  .badge i{font-size:13px}
+  .tabs{gap:11px}
+  section{margin-bottom:28px}
+}
+@media(max-width:420px){
+  .tools .wrap{grid-template-columns:auto minmax(0,1fr);gap:6px}
+  .tools output{display:none}
+  #jump{width:98%}
+  .filters select{max-width:104px}
+  #query{font-size:13px}
+}
+@media print{
+  header{background:none;color:#111;padding:0 0 14px}
+  header p,.title b{color:#111}
+  .folio,.tools,aside,.cross,.skip,.full{display:none!important}
+  .layout{display:block;padding:0}.wrap{width:100%}
+  .entry{font-size:10pt;padding:7px 0}
+  .sectionhead,.note,.hint,.branchset h3{break-after:avoid}
+  section{margin-bottom:18px}
+}
