@@ -68,6 +68,11 @@ jobs:
           ruby-version: 3.4
           bundler-cache: true
 
+      - name: Expand English terms in Chinese translations
+        run: |
+          python3 tools/test_translation_terms.py
+          python3 tools/expand_translation_terms.py --apply
+
       - name: Build site
         run: bundle exec jekyll b -d "_site${{ steps.pages.outputs.base_path }}"
         env:
