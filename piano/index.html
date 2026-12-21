@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#faf8f2">
   <title>日签里的钢琴曲 · Ruixuan's Corner</title>
   <meta name="description" content="日签里听过的歌，编成无踏板也能弹的双手简谱。选一首，放慢速度，跟着小节练习。">
-  <link rel="stylesheet" href="./score.css?v=3">
-  <script type="module" src="./score.js?v=3"></script>
+  <link rel="stylesheet" href="./score.css?v=4">
+  <script type="module" src="./score.js?v=4"></script>
 </head>
 <body>
   <aside id="shelf" aria-label="曲库">
@@ -45,9 +45,14 @@
         <div id="versions" role="group" aria-label="选择版本"></div>
         <span id="rating" aria-label="难度"></span>
         <span id="meta"></span>
+        <div class="sing-along" role="group" aria-label="跟唱">
+          <button id="sing" aria-pressed="false" title="显示谱行下方的歌词，开启时从 LRCLIB 加载">歌词</button>
+          <button id="timing" aria-haspopup="dialog" aria-label="调整歌词或导入 LRC" title="调整歌词或导入 LRC" hidden><i data-icon="sliders"></i></button>
+        </div>
         <label class="size"><i data-icon="type"></i><select id="size" aria-label="谱面字号"><option value="compact">紧凑</option><option value="auto" selected>适中</option><option value="large">大字</option></select></label>
       </div>
     </header>
+    <div id="lyricError" role="status" hidden>在线歌词未载入。<button id="retryLyrics">重试</button><button id="addLyrics">导入 LRC</button></div>
     <div id="stage" tabindex="0" aria-label="双手简谱，点击小节定位">
       <p id="notice" role="status">正在打开乐谱…</p>
       <noscript>请开启 JavaScript，或<a href="https://github.com/LRXuanxuan/lrxuanxuan.github.io/releases/tag/piano-volumes-1-2">下载 PDF 和示范音频</a>。</noscript>
@@ -81,6 +86,27 @@
     </footer>
   </main>
   <dialog id="drawer" aria-label="曲库"></dialog>
+  <dialog id="syncBox" aria-labelledby="syncTitle">
+    <form method="dialog"><button class="icon" aria-label="关闭"><i data-icon="close"></i></button></form>
+    <h2 id="syncTitle">跟唱设置</h2>
+    <p id="lyricTrack"></p>
+    <h3>调整这一首的歌词位置</h3>
+    <div class="sync-controls">
+      <button id="earlier">提前半小节</button>
+      <output id="shift" aria-live="polite"></output>
+      <button id="later">推后半小节</button>
+    </div>
+    <button id="resetShift">恢复原位</button>
+    <h3>歌词来源</h3>
+    <p id="origin" role="status"></p>
+    <p>开启歌词后，浏览器会向 <a href="https://lrclib.net/" target="_blank" rel="noopener noreferrer">LRCLIB</a> 请求当前曲目的同步歌词。唱句按这版简谱的段落和小节分行，部分自由唱腔和合声为近似定位。</p>
+    <div class="sync-controls">
+      <button id="importLrc">导入本地 LRC</button>
+      <button id="useOnline">使用在线歌词</button>
+    </div>
+    <input type="file" id="lyricFile" accept=".lrc,.txt,text/plain" hidden>
+    <p class="note">可选与原唱录音匹配的带时间戳歌词。文件只在本页读取，不会上传，刷新即清除。开关和每首的偏移量保存在当前浏览器。</p>
+  </dialog>
   <dialog id="sheet" aria-labelledby="heading">
     <form method="dialog"><button class="icon" aria-label="关闭"><i data-icon="close"></i></button></form>
     <h2 id="heading"></h2>
@@ -94,6 +120,9 @@
     </section>
     <section id="help">
       <h3>练习提示</h3><p id="tips"></p>
+      <h3>跟着哼唱</h3>
+      <p>点「歌词」从 LRCLIB 加载原唱歌词。点唱句回到对应小节，点歌词旁的调节图标可以微调位置。纯器乐部分不占歌词空间。</p>
+      <button id="helpLyrics">调整位置或导入本地 LRC</button>
       <h3>怎样跟谱</h3>
       <p>每行从左到右读。并排显示时先左后右，再转到下一排。轻点小节定位，拖动进度条或选择段落跳转。播放前倒数一小节，续播时直接接上。</p>
       <p>方向键换行，空格播放或暂停。循环按钮反复播放当前一行。练左手可以选「右手」合奏，选「静音」只看小节移动。「专注读谱」可收起曲库和标题。</p>

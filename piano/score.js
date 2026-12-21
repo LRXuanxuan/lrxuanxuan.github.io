@@ -1,4 +1,5 @@
 import { Piano } from './audio.js';
+import { createLyrics } from './lyrics.js';
 
 const $ = id => document.getElementById(id);
 const stage = $('stage'), paper = $('paper');
@@ -9,6 +10,7 @@ const collections = {basic:'1',plus:'1',main:'2',third:'3'};
 const headings = {'1':'第一辑  /  入门与提升','2':'第二辑  /  进阶','3':'第三辑  /  乔尼与滚石'};
 const svgNS = 'http://www.w3.org/2000/svg';
 const paths = {
+  sliders:'M2 7h4m5 0h11M2 17h11m5 0h4M6 7a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0M13 17a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0',
   back:'M20 12H4m7-7-7 7 7 7',
   close:'M5 5l14 14M5 19 19 5',
   search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 6 6',
@@ -54,6 +56,7 @@ async function read(key) {
 let catalog = [], filter = 'all', request = 0, track, edition, score;
 let tick = 0, bar = 0, lines = [], boxes = [], looping = false;
 let manualBar = null, resizing = false, pendingFrame, lastWidth, lastHeight;
+const lyrics = createLyrics({layout,jump,current:()=>tick});
 const audioAvailable = !!(window.AudioContext || window.webkitAudioContext);
 if (!audioAvailable) {
   $('hand').value = '3';
@@ -187,6 +190,7 @@ async function openScore(item, version) {
   buildLines();
   layout();
   paint(tick,true);
+  lyrics.connect(item,score,lines);
   if (resume) start(false);
 }
 async function route() {
@@ -234,6 +238,7 @@ function metadata() {
 }
 function paint(pos, force=false) {
   tick = pos;
+  lyrics.follow(pos);
   const prev = boxes[bar]?.line;
   if (!force && pos>=score.starts[bar] && pos<score.starts[bar+1]) return;
   bar = Math.max(0,score.starts.findIndex(t=>t>Math.min(tick,score.starts[boxes.length]-.001))-1);
@@ -254,7 +259,7 @@ function reveal(index, force=true) {
   const box = boxes[index];
   if (!box || paper.hidden) return;
   const parent = stage.getBoundingClientRect();
-  const rect = box.line.el.getBoundingClientRect();
+  const rect = (box.line.wrapper || box.line.el).getBoundingClientRect();
   if (!rect.height) return;
   const hit = box.hit.getBoundingClientRect();
   // Leave the page still while another complete line is visible ahead.
@@ -262,7 +267,7 @@ function reveal(index, force=true) {
   const ahead = Math.max(0, Math.min(rect.height,room*.55));
   if (!force && stage.scrollWidth<=stage.clientWidth &&
       rect.top>=parent.top-1 && rect.bottom+ahead<=parent.bottom+1) return;
-  const previous = Math.max(0,Math.round(room*.32/rect.height));
+  const previous = Math.max(0,Math.min(Math.floor(room/rect.height),Math.round(room*.32/rect.height)));
   const top = rect.top-parent.top+stage.scrollTop-previous*rect.height-3;
   let left = 0;
   if (stage.scrollWidth>stage.clientWidth) left = (hit.left+hit.right-parent.left-parent.right)/2+stage.scrollLeft;
