@@ -2,8 +2,11 @@ import { Piano } from './audio.js';
 
 const $ = id => document.getElementById(id);
 const stage = $('stage'), paper = $('paper');
-const release = 'https://github.com/LRXuanxuan/lrxuanxuan.github.io/releases/download/piano-volumes-1-2/';
-const labels = {basic:'第一辑 · 入门版', plus:'第一辑 · 提升版', main:'第二辑'};
+const release = key => 'https://github.com/LRXuanxuan/lrxuanxuan.github.io/releases/download/' +
+  (key === 'third' ? 'piano-volume-3/' : 'piano-volumes-1-2/');
+const labels = {basic:'第一辑 · 入门版', plus:'第一辑 · 提升版', main:'第二辑', third:'第三辑'};
+const collections = {basic:'1',plus:'1',main:'2',third:'3'};
+const headings = {'1':'第一辑  /  入门与提升','2':'第二辑  /  进阶','3':'第三辑  /  乔尼与滚石'};
 const svgNS = 'http://www.w3.org/2000/svg';
 const paths = {
   back:'M20 12H4m7-7-7 7 7 7',
@@ -43,7 +46,7 @@ function node(tag, text, cls) {
   return el;
 }
 async function read(key) {
-  const res = await fetch('./data/' + key + '.json');
+  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=3' : ''));
   if (!res.ok) throw Error('Cannot load ' + key);
   return res.json();
 }
@@ -66,17 +69,19 @@ const player = new Piano(t => paint(t), running => {
   $('toast').textContent = message;
 });
 const aliases = ['寂静之声 沉默之声','山鹰之歌 老鹰之歌','顺其自然','滑铁卢日落 滑铁卢黄昏','答案在风中飘扬','昨日','没有意外','','愿你在此','让你感受我的爱','','纽约唯一的男孩','美国曲调','漫长而曲折的路','我的一生','斯卡布罗集市 斯卡布罗市集','有一盏永不熄灭的灯','','','','假塑料树','星期天早晨','','完美的一天','忧郁河上的金桥 恶水上的大桥'];
-const normalize = s => s.normalize('NFD').toLowerCase().replace(/[\u0300-\u036f\s’'.…-]/g,'');
+aliases.push('一箱你 乔尼 琼尼','最后一次见理查德 乔尼 琼尼','河流 乔尼 琼尼',
+  ...['野马','月光一英里','照亮','玩火','涂成黑色 漆黑','不能总是如愿','甜蜜的弗吉尼亚','枯花','遥远的眼睛','给我庇护'].map(s=>'滚石 '+s));
+const normalize = s => s.normalize('NFD').toLowerCase().replace(/[\u0300-\u036f\s’'.,…-]/g,'');
 function list() {
   const q = normalize($('search').value);
   const result = document.createDocumentFragment();
   let volume;
   for (const item of catalog) {
-    const set = item.versions.length === 2 ? '1' : '2';
+    const set = collections[item.versions[0].key];
     if (filter !== 'all' && set !== filter) continue;
     if (!normalize([item.id,item.title,item.artist,aliases[+item.id-1]].join(' ')).includes(q)) continue;
     if (set !== volume) {
-      result.append(node('h3',set === '1' ? '第一辑  /  入门与提升' : '第二辑  /  进阶'));
+      result.append(node('h3',headings[set]));
       volume = set;
     }
     const button = node('button',null,'track');
@@ -173,7 +178,7 @@ async function openScore(item, version) {
       button.onclick = () => { if (v !== edition) openScore(item,v); };
       $('versions').append(button);
     }
-  } else $('versions').append(node('span','第二辑'));
+  } else $('versions').append(node('span',labels[version.key]));
   for (const b of document.querySelectorAll('.track')) b.setAttribute('aria-current',String(b.dataset.id===item.id));
   revealTrack();
   $('part').replaceChildren();
@@ -384,13 +389,13 @@ function modal(downloads) {
   $('downloads').hidden = !downloads;
   $('help').hidden = downloads;
   if (downloads) {
-    const base = release+track.id+'-'+edition.key;
+    const base = release(edition.key)+track.id+'-'+edition.key;
     $('single').replaceChildren(link(base+'-a4.pdf','A4 竖版 PDF'),link(base+'-y700.pdf','Y700 横版 PDF'),
       link(base+'.mp3','钢琴 MP3'),link(base+'.mid','双手 MIDI'));
     $('books').replaceChildren();
     for (const [key,title] of Object.entries(labels)) {
       const row = node('div');
-      row.append(node('span',title),link(release+key+'-a4.pdf','A4'),link(release+key+'-y700.pdf','Y700'));
+      row.append(node('span',title),link(release(key)+key+'-a4.pdf','A4'),link(release(key)+key+'-y700.pdf','Y700'));
       $('books').append(row);
     }
   } else {

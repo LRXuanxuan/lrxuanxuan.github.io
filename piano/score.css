@@ -204,6 +204,7 @@ footer select:disabled {color:white;opacity:.9}
   .brand {grid-column:1/-1}
   #library h1,.count {display:none}
   #filters {margin-top:0}
+  #filters button {font-size:13px;white-space:nowrap}
 }
 @media(max-height:400px) and (max-width:680px) and (orientation:landscape) {
   #meta,.location output {display:none}
