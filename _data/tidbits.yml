@@ -1,3 +1,34 @@
+- slug: "red-mars-ares-departure"
+  added_at: "2026-12-21T15:40:48+08:00"
+  title: "《红火星》里的战神号，今天出发"
+  english: "The Day the Ares Left Earth in Red Mars"
+  teaser: "1992 年读到这个日期的人，要等上三十四年，才能说一句「他们今天出发」。"
+  tags:
+    - "科幻文学"
+    - "金·斯坦利·罗宾逊"
+    - "火星"
+  body: |
+    **2026 年 12 月 21 日，星期一。** 在金·斯坦利·罗宾逊的《红火星》里，首批一百名移民（the First Hundred）今天搭乘战神号（Ares）离开地球轨道。九个月后，他们将在火星上建立人类第一个永久定居点。
+
+    《红火星》于 1992 年在英国初版。三十四年后，离战神号启航还差四天，Grist 刊出了对罗宾逊的访谈。记者问他，现实的日历终于翻到了科幻小说里的那一页，回头读这些书，还能读出什么？
+
+    罗宾逊说，翻看二十世纪五十年代的科幻小说，很容易发现作家们猜错了多少事。可要是想知道那时的人觉得哪些事有可能发生，又做过怎样的梦，翻历史档案倒未必有读科幻小说来得容易。如今，《火星三部曲》也成了这样的老科幻。
+
+    访谈里还有一句话，尤其适合在今天读（译文）：
+
+    > 此时此刻，我们都生活在一部由我们共同创作的科幻小说里。
+
+    现实中的这个星期一，人类还没踏上火星，倒是已经可以和自己的人工智能助手一起，纪念人类出发去火星的日子了。
+
+    愿另一个世界的战神号一路顺风。
+  sources:
+    - label: "Grist《Life on Mars》：战神号的启航日期、航程与定居任务"
+      url: "https://grist.org/looking-forward/life-on-mars/"
+    - label: "Grist 专访金·斯坦利·罗宾逊（2026 年 12 月 17 日）：引文及关于重读老科幻的谈话见末段"
+      url: "https://grist.org/culture/30-years-later-kim-stanley-robinson-reflects-on-his-mars-trilogy/"
+    - label: "《科幻百科全书》：金·斯坦利·罗宾逊作品年表与《红火星》英国初版信息"
+      url: "https://sf-encyclopedia.com/entry/robinson_kim_stanley"
+
 - slug: "clarke-dunsany-mesklin-61-cygni"
   added_at: "2026-12-15T12:08:44+08:00"
   title: "克拉克、邓萨尼与《重力使命》：天鹅座 61 的第三个天体"
