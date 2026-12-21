@@ -1,0 +1,419 @@
+import { Piano } from './audio.js';
+
+const $ = id => document.getElementById(id);
+const stage = $('stage'), paper = $('paper');
+const release = 'https://github.com/LRXuanxuan/lrxuanxuan.github.io/releases/download/piano-volumes-1-2/';
+const labels = {basic:'第一辑 · 入门版', plus:'第一辑 · 提升版', main:'第二辑'};
+const svgNS = 'http://www.w3.org/2000/svg';
+const paths = {
+  back:'M20 12H4m7-7-7 7 7 7',
+  close:'M5 5l14 14M5 19 19 5',
+  search:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 6 6',
+  list:'M3 5h17M3 11h9M3 17h5m12-7v7a3 2.4 0 1 1-3-2h3M20 10l2-1',
+  info:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM12 11v6M12 7v.3',
+  download:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',
+  expand:'M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6',
+  collapse:'M9 3v6H3m12-6v6h6M9 21v-6H3m12 6v-6h6',
+  type:'M2 19 8 5l6 14M5 14h6m5-3c7-3 6 2 6 8m0-5c-9-1-8 9 0 3',
+  start:'M5 5v14m14-14L8 12l11 7Z',
+  prev:'M15 5l-7 7 7 7', next:'M9 5l7 7-7 7',
+  play:'M7 4v16l13-8Z',pause:'M6 5h3v14H6zM15 5h3v14h-3z',
+  repeat:'M17 2l4 4-4 4m4-4H7a4 4 0 0 0-4 4v2m4 10-4-4 4-4m-4 4h14a4 4 0 0 0 4-4v-2'
+};
+function icon(name) {
+  const svg = document.createElementNS(svgNS,'svg');
+  svg.setAttribute('viewBox','0 0 24 24');
+  svg.setAttribute('aria-hidden','true');
+  const p = document.createElementNS(svgNS,'path');
+  for (const [key, value] of Object.entries({d:paths[name], stroke:'currentColor',
+    'stroke-width':1.8, 'stroke-linecap':'round', 'stroke-linejoin':'round',
+    fill:['play','pause'].includes(name) ? 'currentColor' : 'none'})) p.setAttribute(key,value);
+  svg.append(p);
+  return svg;
+}
+document.querySelectorAll('[data-icon]').forEach(n => n.replaceWith(icon(n.dataset.icon)));
+function label(btn, value) {
+  btn.title = value;
+  btn.setAttribute('aria-label', value);
+}
+function node(tag, text, cls) {
+  const el = document.createElement(tag);
+  if (text != null) el.textContent = text;
+  if (cls) el.className = cls;
+  return el;
+}
+async function read(key) {
+  const res = await fetch('./data/' + key + '.json');
+  if (!res.ok) throw Error('Cannot load ' + key);
+  return res.json();
+}
+
+let catalog = [], filter = 'all', request = 0, track, edition, score;
+let tick = 0, bar = 0, lines = [], boxes = [], looping = false;
+let manualBar = null, resizing = false, pendingFrame, lastWidth, lastHeight;
+const audioAvailable = !!(window.AudioContext || window.webkitAudioContext);
+if (!audioAvailable) {
+  $('hand').value = '3';
+  $('hand').disabled = true;
+  $('hand').title = '浏览器不支持琴声，已启用静音跟谱。可从下载菜单获取 MP3。';
+  $('help').prepend(node('p',$('hand').title));
+}
+const player = new Piano(t => paint(t), running => {
+  $('play').replaceChildren(icon(running ? 'pause' : 'play'));
+  label($('play'), running ? '暂停' : '播放');
+}, message => {
+  $('toast').hidden = !message;
+  $('toast').textContent = message;
+});
+const aliases = ['寂静之声 沉默之声','山鹰之歌 老鹰之歌','顺其自然','滑铁卢日落 滑铁卢黄昏','答案在风中飘扬','昨日','没有意外','','愿你在此','让你感受我的爱','','纽约唯一的男孩','美国曲调','漫长而曲折的路','我的一生','斯卡布罗集市 斯卡布罗市集','有一盏永不熄灭的灯','','','','假塑料树','星期天早晨','','完美的一天','忧郁河上的金桥 恶水上的大桥'];
+const normalize = s => s.normalize('NFD').toLowerCase().replace(/[\u0300-\u036f\s’'.…-]/g,'');
+function list() {
+  const q = normalize($('search').value);
+  const result = document.createDocumentFragment();
+  let volume;
+  for (const item of catalog) {
+    const set = item.versions.length === 2 ? '1' : '2';
+    if (filter !== 'all' && set !== filter) continue;
+    if (!normalize([item.id,item.title,item.artist,aliases[+item.id-1]].join(' ')).includes(q)) continue;
+    if (set !== volume) {
+      result.append(node('h3',set === '1' ? '第一辑  /  入门与提升' : '第二辑  /  进阶'));
+      volume = set;
+    }
+    const button = node('button',null,'track');
+    button.dataset.id = item.id;
+    const text = node('span');
+    text.append(node('b',item.title),node('small',item.artist));
+    button.append(node('span',item.id,'seq'),text);
+    button.setAttribute('aria-current',String(track === item));
+    button.onclick = () => {
+      if ($('drawer').open) $('drawer').close();
+      if (track !== item) openScore(item,item.versions.find(v=>v.key===edition?.key) || item.versions[0]);
+    };
+    result.append(button);
+  }
+  if (!result.childElementCount) result.append(node('p','没有找到，试试歌手名或编号。'));
+  $('tracks').replaceChildren(result);
+}
+$('search').oninput = list;
+$('filters').onclick = e => {
+  if (!e.target.dataset.set) return;
+  filter = e.target.dataset.set;
+  for (const b of $('filters').children) b.setAttribute('aria-pressed',String(b.dataset.set === filter));
+  list();
+};
+function revealTrack() {
+  const btn = $('tracks').querySelector('[aria-current=true]');
+  if (btn) btn.scrollIntoView({block:'nearest'});
+}
+$('browse').onclick = () => {
+  $('drawer').append($('library'));
+  $('drawer').showModal();
+  $('closeList').focus();
+  revealTrack();
+};
+$('closeList').onclick = () => $('drawer').close();
+$('drawer').onclose = () => $('shelf').append($('library'));
+for (const dialog of document.querySelectorAll('dialog')) {
+  dialog.addEventListener('click',e => {
+    if (e.target !== dialog) return;
+    const r = dialog.getBoundingClientRect();
+    if (e.clientX<r.left || e.clientX>r.right || e.clientY<r.top || e.clientY>r.bottom) dialog.close();
+  });
+}
+function showError(again) {
+  const retry = node('button','重新加载');
+  retry.onclick = again;
+  $('notice').replaceChildren('曲谱加载失败，',retry);
+  $('notice').hidden = false;
+}
+async function openScore(item, version) {
+  const serial = ++request;
+  const same = track === item;
+  const resume = same && player.running;
+  player.stop();
+  const key = item.id + '-' + version.key;
+  $('notice').hidden = false;
+  $('notice').textContent = '正在打开 ' + item.title + '…';
+  $('paper').hidden = true;
+  $('stage').setAttribute('aria-busy','true');
+  $('play').disabled = true;
+  let song;
+  try { song = await read(key); }
+  catch {
+    if (request === serial) {
+      $('stage').removeAttribute('aria-busy');
+      showError(() => openScore(item,version));
+      $('paper').hidden = false;
+      $('play').disabled = !score;
+    }
+    return;
+  }
+  if (serial !== request) return;
+  track = item;
+  edition = version;
+  score = song;
+  if (!same) {tick = 0; looping = false;}
+  manualBar = null;
+  $('play').disabled = false;
+  $('notice').hidden = true;
+  $('paper').hidden = false;
+  $('stage').removeAttribute('aria-busy');
+  document.title = item.title + ' · ' + labels[version.key] + ' | 日签里的钢琴曲';
+  history.replaceState(null,'','#' + key);
+  $('title').textContent = item.title;
+  $('byline').textContent = item.id + '　/　' + item.artist;
+  $('title').title = item.title;
+  $('rating').textContent = '★'.repeat(version.stars);
+  $('rating').setAttribute('aria-label','难度 ' + version.stars + ' 星');
+  $('versions').replaceChildren();
+  if (item.versions.length > 1) {
+    for (const v of item.versions) {
+      const button = node('button',v.key === 'basic' ? '入门' : '提升');
+      button.setAttribute('aria-pressed',String(version===v));
+      button.onclick = () => { if (v !== edition) openScore(item,v); };
+      $('versions').append(button);
+    }
+  } else $('versions').append(node('span','第二辑'));
+  for (const b of document.querySelectorAll('.track')) b.setAttribute('aria-current',String(b.dataset.id===item.id));
+  revealTrack();
+  $('part').replaceChildren();
+  for (const [idx, title] of Object.entries(score.parts)) $('part').add(new Option((+idx+1)+' '+title,idx));
+  $('bar').max = version.bars;
+  buildLines();
+  layout();
+  paint(tick,true);
+  if (resume) start(false);
+}
+async function route() {
+  const [id,key] = location.hash.slice(1).split('-');
+  const item = catalog.find(s => s.id===id) || catalog[0];
+  if (item) await openScore(item,item.versions.find(v=>v.key===key) || item.versions[0]);
+}
+function buildLines() {
+  const group = document.createDocumentFragment();
+  lines = [];
+  boxes = [];
+  for (const {svg,loc} of score.rows) {
+    const el = document.createElementNS(svgNS,'svg');
+    el.setAttribute('viewBox','0 0 1024 173');
+    el.setAttribute('class','line');
+    // The local score exporter allow-lists the SVG elements and attributes.
+    el.innerHTML = svg;
+    const line = {el, first:loc[0][0], end:loc[loc.length-1][0]+1, index:lines.length};
+    lines.push(line);
+    for (const [index,x,w] of loc) {
+      const hit = document.createElementNS(svgNS,'rect');
+      for (const [attr,value] of Object.entries({x,y:0,width:w,height:173,class:'target',
+        'data-bar':index,role:'button','aria-label':'第 '+(index+1)+' 小节'})) hit.setAttribute(attr,value);
+      el.append(hit);
+      boxes[index] = {line,hit};
+    }
+    group.append(el);
+  }
+  paper.replaceChildren(group);
+}
+paper.onclick = event => {
+  const hit = event.target.closest('[data-bar]');
+  if (hit) jump(+hit.dataset.bar);
+};
+const mark = document.createElementNS(svgNS,'rect');
+mark.setAttribute('class','mark');
+mark.setAttribute('y',1);
+mark.setAttribute('height',171);
+mark.setAttribute('rx',10);
+function metadata() {
+  if (!score) return;
+  const meter = score.sigs[bar];
+  const speed = Math.round(score.bpm * (meter==='6/8' ? 2/3 : 1) * +$('speed').value);
+  $('meta').textContent = '1=C　' + meter + '　' + (meter==='6/8' ? '♩. ' : '♩ ') + speed;
+}
+function paint(pos, force=false) {
+  tick = pos;
+  const prev = boxes[bar]?.line;
+  if (!force && pos>=score.starts[bar] && pos<score.starts[bar+1]) return;
+  bar = Math.max(0,score.starts.findIndex(t=>t>Math.min(tick,score.starts[boxes.length]-.001))-1);
+  const {line,hit} = boxes[bar];
+  line.el.prepend(mark);
+  for (const k of ['x','width']) mark.setAttribute(k,hit.getAttribute(k));
+  if (prev) prev.el.classList.remove('loop');
+  line.el.classList.toggle('loop',looping);
+  $('repeat').setAttribute('aria-pressed',String(looping));
+  $('bar').value = bar+1;
+  $('bar').style.setProperty('--percent',bar / Math.max(1,boxes.length-1)*100+'%');
+  $('number').textContent = (bar+1)+' / '+boxes.length;
+  $('part').value = Object.keys(score.parts).filter(i=>+i<=bar).pop();
+  metadata();
+  if (force || line!==prev || paper.scrollWidth > stage.clientWidth) reveal(bar,force);
+}
+function reveal(index, force=true) {
+  const box = boxes[index];
+  if (!box || paper.hidden) return;
+  const parent = stage.getBoundingClientRect();
+  const rect = box.line.el.getBoundingClientRect();
+  if (!rect.height) return;
+  const hit = box.hit.getBoundingClientRect();
+  // Leave the page still while another complete line is visible ahead.
+  const room = stage.clientHeight-rect.height;
+  const ahead = Math.max(0, Math.min(rect.height,room*.55));
+  if (!force && stage.scrollWidth<=stage.clientWidth &&
+      rect.top>=parent.top-1 && rect.bottom+ahead<=parent.bottom+1) return;
+  const previous = Math.max(0,Math.round(room*.32/rect.height));
+  const top = rect.top-parent.top+stage.scrollTop-previous*rect.height-3;
+  let left = 0;
+  if (stage.scrollWidth>stage.clientWidth) left = (hit.left+hit.right-parent.left-parent.right)/2+stage.scrollLeft;
+  const smooth = !force && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  stage.scrollTo({top:Math.max(0,top),left:Math.max(0,left),behavior:smooth?'smooth':'auto'});
+}
+
+// Keep a musical position through reflow, even when browsing away from playback.
+stage.addEventListener('scroll', () => {
+  if (!score || player.running || resizing || paper.hidden ||
+      lastWidth!==stage.clientWidth || lastHeight!==stage.clientHeight) return;
+  const r = stage.getBoundingClientRect();
+  const current = boxes[bar].line.el.getBoundingClientRect();
+  if (current.top>=r.top-1 && current.bottom<=r.bottom+1) {
+    manualBar = null;
+    return;
+  }
+  const visible = lines.find(l=>l.el.getBoundingClientRect().bottom>r.top+r.height*.32);
+  if (visible) manualBar = visible.first;
+},{passive:true});
+function layout() {
+  if (!score) return;
+  resizing = true;
+  const size = $('size').value;
+  const width = stage.clientWidth;
+  const landscape = matchMedia('(orientation: landscape)').matches;
+  const short = stage.clientHeight <= 490;
+  const two = size==='compact' ? width>=667 :
+    size==='auto' && ((landscape && width>=680 && short) || width>=890);
+  paper.dataset.cols = two ? '2' : '1';
+  paper.dataset.size = size;
+  lastWidth = width;
+  lastHeight = stage.clientHeight;
+  cancelAnimationFrame(pendingFrame);
+  pendingFrame = requestAnimationFrame(()=>{
+    reveal(player.running ? bar : (manualBar ?? bar));
+    resizing = false;
+  });
+}
+if ('ResizeObserver' in window) new ResizeObserver(layout).observe(stage);
+window.addEventListener('resize',layout);
+window.addEventListener('orientationchange',layout);
+window.visualViewport?.addEventListener('resize',layout);
+$('size').onchange = layout;
+$('focus').onclick = () => {
+  const on = document.body.classList.toggle('focus');
+  $('focus').setAttribute('aria-pressed',String(on));
+  $('focus').replaceChildren(icon(on ? 'collapse':'expand'));
+  label($('focus'),on ? '退出专注' : '专注读谱');
+  if (on && document.fullscreenEnabled && !document.fullscreenElement) {
+    document.documentElement.requestFullscreen().catch(()=>{});
+  } else if (!on && document.fullscreenElement) document.exitFullscreen().catch(()=>{});
+  layout();
+};
+document.addEventListener('fullscreenchange',()=>{
+  if (!document.fullscreenElement && document.body.classList.contains('focus')) $('focus').click();
+});
+
+function start(count) {
+  if (!score || $('play').disabled) return;
+  manualBar = null;
+  if (tick>=score.starts[boxes.length]) paint(0,true);
+  reveal(bar);
+  const {first,end} = boxes[bar].line;
+  const loop = looping ? [score.starts[first],score.starts[end]] : null;
+  player.start(score,tick,{speed:+$('speed').value,hand:+$('hand').value,loop,count});
+}
+function jump(index) {
+  if (!score || paper.hidden) return;
+  manualBar = null;
+  const next = Math.max(0,Math.min(boxes.length-1,index));
+  paint(score.starts[next],true);
+  if (player.running) start(false);
+}
+function move(delta) {
+  if (!score) return;
+  const n = boxes[bar].line.index;
+  jump(lines[Math.min(lines.length-1,Math.max(0,n+delta))].first);
+}
+$('play').onclick = () => player.running ? player.stop() : start(score?.starts.includes(tick));
+$('part').onchange = () => jump(+$('part').value);
+$('bar').oninput = () => jump(+$('bar').value-1);
+$('home').onclick = () => jump(0);
+$('prev').onclick = () => move(-1);
+$('next').onclick = () => move(1);
+$('repeat').onclick = () => {
+  if (!score) return;
+  looping = !looping;
+  if (looping) jump(boxes[bar].line.first);
+  else {
+    paint(tick,true);
+    if (player.running) start(false);
+  }
+};
+$('speed').onchange = $('hand').onchange = () => {
+  metadata();
+  if (player.running) start(false);
+};
+window.addEventListener('keydown', e=>{
+  if (e.altKey || e.ctrlKey || e.metaKey || $('drawer').open || $('sheet').open ||
+      e.target.matches('select,input,textarea')) return;
+  if (e.key==='Escape' && document.body.classList.contains('focus')) $('focus').click();
+  if (e.key===' ' && e.target.matches('button:focus-visible')) return;
+  if (![' ','ArrowRight','ArrowLeft'].includes(e.key)) return;
+  e.preventDefault();
+  if (e.key===' ') $('play').click();
+  else move(e.key==='ArrowRight' ? 1 : -1);
+});
+document.addEventListener('visibilitychange',()=>{ if (document.hidden) player.stop(); });
+window.addEventListener('pagehide',()=>player.stop());
+
+function link(url,text) {
+  const a = node('a',text);
+  a.href = url;
+  a.target = '_blank';
+  a.rel = 'noopener noreferrer';
+  return a;
+}
+function modal(downloads) {
+  if (!track) return;
+  player.stop();
+  $('heading').textContent = track.title;
+  $('details').textContent = [track.artist,labels[edition.key],edition.bars+' 小节'].join('　·　');
+  $('downloads').hidden = !downloads;
+  $('help').hidden = downloads;
+  if (downloads) {
+    const base = release+track.id+'-'+edition.key;
+    $('single').replaceChildren(link(base+'-a4.pdf','A4 竖版 PDF'),link(base+'-y700.pdf','Y700 横版 PDF'),
+      link(base+'.mp3','钢琴 MP3'),link(base+'.mid','双手 MIDI'));
+    $('books').replaceChildren();
+    for (const [key,title] of Object.entries(labels)) {
+      const row = node('div');
+      row.append(node('span',title),link(release+key+'-a4.pdf','A4'),link(release+key+'-y700.pdf','Y700'));
+      $('books').append(row);
+    }
+  } else {
+    $('tips').textContent = score.tips.join(' ');
+    $('refs').replaceChildren();
+    for (const [url,name] of score.src) {
+      const item = node('li');
+      item.append(link(url,name));
+      $('refs').append(item);
+    }
+  }
+  $('sheet').showModal();
+  $('sheet').scrollTop = 0;
+}
+$('guide').onclick = () => modal(false);
+$('save').onclick = () => modal(true);
+async function init() {
+  try { catalog = await read('catalog'); }
+  catch { showError(init); return; }
+  const count = catalog.reduce((n,s)=>n+s.versions.length,0);
+  $('totals').textContent = catalog.length+' 首曲子　·　'+count+' 个版本';
+  list();
+  await route();
+  window.addEventListener('hashchange',route);
+}
+init();

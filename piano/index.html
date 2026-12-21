@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#faf8f2">
+  <title>日签里的钢琴曲 · Ruixuan's Corner</title>
+  <meta name="description" content="日签里听过的歌，编成无踏板也能弹的双手简谱。选一首，放慢速度，跟着小节练习。">
+  <link rel="stylesheet" href="./score.css">
+  <script type="module" src="./score.js"></script>
+</head>
+<body>
+  <aside id="shelf" aria-label="曲库">
+    <section id="library">
+      <div class="libhead">
+        <div class="brand">
+          <a href="/"><i data-icon="back"></i> Ruixuan’s Corner</a>
+          <button id="closeList" class="icon" aria-label="收起曲库"><i data-icon="close"></i></button>
+        </div>
+        <h1>日签里的钢琴曲</h1>
+        <div class="count"><span id="totals"></span><span class="pianokeys" aria-hidden="true"></span></div>
+        <label class="search"><i data-icon="search"></i><input type="search" id="search" placeholder="搜索曲名、歌手或编号" aria-label="搜索曲目"></label>
+        <nav id="filters" aria-label="按辑筛选">
+          <button data-set="all" aria-pressed="true">全部</button><button data-set="1" aria-pressed="false">第一辑</button><button data-set="2" aria-pressed="false">第二辑</button>
+        </nav>
+      </div>
+      <div id="tracks"></div>
+    </section>
+  </aside>
+  <main>
+    <header>
+      <div class="headline">
+        <button id="browse" aria-label="选曲" aria-haspopup="dialog"><i data-icon="list"></i><span>选曲</span></button>
+        <div class="identity">
+          <div id="byline"></div>
+          <h2 id="title">日签里的钢琴曲</h2>
+        </div>
+        <div class="tools">
+          <button id="guide" title="读谱与练习提示" aria-label="读谱与练习提示"><i data-icon="info"></i><span>读谱</span></button>
+          <button id="save" aria-label="下载乐谱和音频" title="下载乐谱和音频"><i data-icon="download"></i><span>下载</span></button>
+          <button id="focus" title="专注读谱" aria-label="专注读谱" aria-pressed="false"><i data-icon="expand"></i></button>
+        </div>
+      </div>
+      <div class="sub">
+        <div id="versions" role="group" aria-label="选择版本"></div>
+        <span id="rating" aria-label="难度"></span>
+        <span id="meta"></span>
+        <label class="size"><i data-icon="type"></i><select id="size" aria-label="谱面字号"><option value="compact">紧凑</option><option value="auto" selected>适中</option><option value="large">大字</option></select></label>
+      </div>
+    </header>
+    <div id="stage" tabindex="0" aria-label="双手简谱，点击小节定位">
+      <p id="notice" role="status">正在打开乐谱…</p>
+      <noscript>请开启 JavaScript，或<a href="https://github.com/LRXuanxuan/lrxuanxuan.github.io/releases/tag/piano-volumes-1-2">下载 PDF 和示范音频</a>。</noscript>
+      <div id="paper"></div>
+    </div>
+    <div id="toast" role="status" hidden></div>
+    <footer>
+      <label class="timeline">
+        <input type="range" min="1" max="1" value="1" step="1" id="bar" aria-label="跳到指定小节">
+      </label>
+      <div class="controls">
+        <div class="location">
+          <select id="part" aria-label="跳转段落"></select>
+          <output id="number" for="bar"></output>
+        </div>
+        <div class="transport">
+          <button id="home" title="回到开头" aria-label="回到开头"><i data-icon="start"></i></button>
+          <button id="prev" title="上一行" aria-label="上一行"><i data-icon="prev"></i></button>
+          <button id="play" title="播放" aria-label="播放"><i data-icon="play"></i></button>
+          <button id="next" title="下一行" aria-label="下一行"><i data-icon="next"></i></button>
+          <button id="repeat" title="循环本行" aria-label="循环本行" aria-pressed="false"><i data-icon="repeat"></i></button>
+        </div>
+        <div class="options">
+          <select id="speed" aria-label="播放速度">
+            <option value=".4">0.4×</option><option value=".5">0.5×</option><option value=".65">0.65×</option>
+            <option value=".75" selected>0.75×</option><option value=".85">0.85×</option><option value="1">1×</option><option value="1.2">1.2×</option>
+          </select>
+          <select id="hand" aria-label="试听声部"><option value="2">双手</option><option value="0">右手</option><option value="1">左手</option><option value="3">静音</option></select>
+        </div>
+      </div>
+    </footer>
+  </main>
+  <dialog id="drawer" aria-label="曲库"></dialog>
+  <dialog id="sheet" aria-labelledby="heading">
+    <form method="dialog"><button class="icon" aria-label="关闭"><i data-icon="close"></i></button></form>
+    <h2 id="heading"></h2>
+    <p id="details"></p>
+    <section id="downloads">
+      <h3>当前版本</h3>
+      <div id="single" class="files"></div>
+      <h3>合订本 · PDF</h3>
+      <div id="books"></div>
+      <p class="note">文件托管在 GitHub，点选后才会下载。MP3 为钢琴示范，MIDI 保留左右手声部。</p>
+    </section>
+    <section id="help">
+      <h3>练习提示</h3><p id="tips"></p>
+      <h3>怎样跟谱</h3>
+      <p>每行从左到右读。并排显示时先左后右，再转到下一排。轻点小节定位，拖动进度条或选择段落跳转。播放前倒数一小节，续播时直接接上。</p>
+      <p>方向键换行，空格播放或暂停。循环按钮反复播放当前一行。练左手可以选「右手」合奏，选「静音」只看小节移动。「专注读谱」可收起曲库和标题。</p>
+      <h3>双手简谱</h3>
+      <p><b>1 = C</b>，无点的 1 是中央 C。深色为右手，<strong>绿色为左手</strong>，上下对齐一起按。上下圆点表示高低八度。棕色小字是指法，1 为拇指，5 为小指。</p>
+      <p>0 表示休止，下划一线、两线分别表示八分、十六分音符。右侧圆点延长一半，横线延一拍，连线下的同音只弹一次。升降号仅作用于紧随的音。6/8 按两组各三个八分音符数拍。</p>
+      <p>p 轻，mp 略轻，mf 略强，f 强。星级为各版本的相对难度。网页按谱面事件演奏，不支持采样时使用合成音。</p>
+      <h3>编配与参考</h3>
+      <p>个人双手练习编配，部分旋律、段落和调性有所调整，未逐音核对原唱。原曲归各自权利人所有。</p>
+      <ul id="refs"></ul>
+      <p class="note">钢琴采样来自 Alexander Holm 的 <a href="https://archive.org/details/SalamanderGrandPianoV3" target="_blank" rel="noopener">Salamander Grand Piano V3</a>（<a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>）。采样经 @audio-samples 分发，播放时调整了音高、时长和音量。</p>
+    </section>
+  </dialog>
+</body>
+</html>
