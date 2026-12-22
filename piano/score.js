@@ -3,10 +3,10 @@ import { createLyrics } from './lyrics.js?v=5';
 
 const $ = id => document.getElementById(id);
 const stage = $('stage'), paper = $('paper');
-const labels = {basic:'第一辑 · 入门版', plus:'第一辑 · 提升版', main:'第二辑', third:'第三辑', fourth:'第四辑', fifth:'第五辑'};
-const buttons = {basic:'入门',plus:'提升',main:'原版',fifth:'挑战'};
-const collections = {basic:'1',plus:'1',main:'2',third:'3',fourth:'4',fifth:'5'};
-const headings = {'1':'第一辑  /  入门与提升','2':'第二辑  /  进阶','3':'第三辑  /  乔尼与滚石',
+const labels = {plus:'第一辑 · 提升版', main:'第二辑', third:'第三辑', fourth:'第四辑', fifth:'第五辑'};
+const buttons = {plus:'提升',main:'原版',fifth:'挑战'};
+const collections = {plus:'1',main:'2',third:'3',fourth:'4',fifth:'5'};
+const headings = {'1':'第一辑  /  提升版','2':'第二辑  /  进阶','3':'第三辑  /  乔尼与滚石',
   '4':'第四辑  /  旋律与和声','5':'第五辑  /  独奏挑战'};
 const release = key => 'https://github.com/LRXuanxuan/lrxuanxuan.github.io/releases/download/' +
   (+collections[key] >= 3 ? 'piano-volume-' + collections[key] + '/' : 'piano-volumes-1-2/');
@@ -51,7 +51,7 @@ function node(tag, text, cls) {
   return el;
 }
 async function read(key) {
-  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=5' : ''));
+  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=6' : ''));
   if (!res.ok) throw Error('Cannot load ' + key);
   return res.json();
 }
@@ -103,9 +103,13 @@ function list() {
     const button = node('button',null,'track');
     button.dataset.id = item.id;
     const text = node('span');
-    const added = item.versions.length>1 && item.versions.some(v=>v.key==='fifth');
-    const note = added && filter==='all' ? '另有挑战版' : grade(versions[0]);
-    text.append(node('b',item.title),node('small',[item.artist,note].filter(Boolean).join(' · ')));
+    text.append(node('b',item.title));
+    if (versions.length > 1) {
+      const levels = versions.map(v => (buttons[v.key] || labels[v.key]) + ' ' + grade(v));
+      text.append(node('small',item.artist),node('small',levels.join(' · ')));
+    } else {
+      text.append(node('small',[item.artist,grade(versions[0])].filter(Boolean).join(' · ')));
+    }
     button.append(node('span',item.id,'seq'),text);
     button.setAttribute('aria-current',String(track === item && inFilter(edition)));
     button.onclick = () => {
