@@ -301,3 +301,44 @@ footer .controls #part {padding-left:2px;background-color:transparent}
   .sub:has(#versions button:nth-child(3)) .size {gap:1px}
 }
 @media(prefers-reduced-motion:reduce) {*{scroll-behavior:auto!important}}
+
+/* The pedal strip lives inside the corresponding SVG, above optional lyrics. */
+.pedal-tools {display:inline-flex;align-items:center;flex:none;margin-left:auto;border:1px solid var(--rule);border-radius:8px}
+.pedal-tools + .sing-along {margin-left:0}
+.pedal-tools button {min-height:31px;padding:0 10px;color:#68438b;white-space:nowrap;font-weight:600}
+.pedal-tools button[aria-pressed=true] {background:#68438b;color:#fff;border-radius:7px 0 0 7px}
+#nextPedal {padding:0 6px}
+#nextPedal svg {width:16px}
+.pedal-span {color:#69468a;pointer-events:none}
+.pedal-span text {font:600 26px "Microsoft Yahei",system-ui,sans-serif;text-anchor:middle;dominant-baseline:central;fill:currentColor}
+.pedal-span path {stroke:currentColor;stroke-width:2.7;stroke-linecap:round;fill:none}
+.pedal-span.holding {color:#982e0a}
+.pedal-span.holding path {stroke-width:6}
+.pedKey {color:#68438b;white-space:nowrap}
+#pedalNote {padding:4px 10px;text-align:center;background:#fff1d8;color:#604320;font-size:13px}
+@media(max-width:880px) {
+  .sub {gap:8px}
+  .pedal-span text {font-size:29px}
+}
+@media(max-width:690px),(orientation:landscape) and (max-height:550px) {
+  .pedal-tools button {padding:0 6px;min-height:28px}
+  #nextPedal {padding:0 4px}
+  .sub,body.focus .sub {gap:4px}
+  #rating {display:none}
+}
+@media(max-width:445px) {
+  #meta {word-spacing:-2px;letter-spacing:-.35px}
+  body.focus #meta {display:none}
+  .sub:has(#versions button:nth-child(3)) #meta {display:none}
+}
+@media(max-width:385px) {
+  .sub:has(button#pedal[aria-pressed=true]) #meta {display:none}
+}
+@media(max-width:358px) {
+  .sub:has(#versions button:nth-child(2)) #meta {display:none}
+  #versions button, body.focus #versions button {padding:0 4px}
+}
+@media(max-width:350px) {
+  body.focus header {padding-inline:3px}
+  body.focus #versions button {padding-inline:3px}
+}

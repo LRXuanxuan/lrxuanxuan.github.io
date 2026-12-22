@@ -110,7 +110,7 @@ export class Piano {
     const notes = hand === 3 ? [] : song.events.filter(([t, d, h]) =>
       (hand === 2 || h === hand) && t < hi && t + d > (loop ? lo : from));
 
-    this.onFrame(from);
+    this.onFrame(from, false);
     if (navigator.wakeLock) {
       navigator.wakeLock.request('screen').then(lock => {
         if (this.run === run) run.lock = lock;
@@ -198,7 +198,7 @@ export class Piano {
         if (this.run === run) this.stop(true);
         return;
       }
-      this.onFrame(loop && wall >= grid.at(hi) ? grid.tick(grid.at(lo) + (wall - grid.at(hi)) % span) : pos);
+      this.onFrame(loop && wall >= grid.at(hi) ? grid.tick(grid.at(lo) + (wall - grid.at(hi)) % span) : pos, elapsed >= 0);
       if (this.run === run) run.frame = requestAnimationFrame(draw);
     };
     if (notes.length) {

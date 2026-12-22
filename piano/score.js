@@ -1,12 +1,13 @@
-import { Piano,scoreClock } from './audio.js?v=5';
-import { createLyrics } from './lyrics.js?v=9';
+import { Piano,scoreClock } from './audio.js?v=6';
+import { createLyrics } from './lyrics.js?v=10';
+import { createPedals } from './pedal.js?v=1';
 
 const $ = id => document.getElementById(id);
 const stage = $('stage'), paper = $('paper');
 const labels = {plus:'第一辑 · 提升版', main:'第二辑', third:'第三辑', fourth:'第四辑', fifth:'第五辑',
   sixth:'第六辑',seventh:'第七辑'};
 const buttons = {plus:'提升',main:'原版',fifth:'挑战'};
-const collections = {plus:'1',main:'2',third:'3',fourth:'4',fifth:'5',love:'5',sixth:'6',seventh:'7'};
+const collections = {plus:'1',early:'1',main:'2',third:'3',fourth:'4',fifth:'5',love:'5',sixth:'6',seventh:'7'};
 const headings = {'1':'第一辑  /  提升版','2':'第二辑  /  进阶','3':'第三辑  /  乔尼与滚石',
   '4':'第四辑  /  旋律与和声','5':'第五辑  /  独奏挑战',
   '6':'第六辑  /  双人和声与西蒙独唱','7':'第七辑  /  披头士'};
@@ -54,7 +55,7 @@ function node(tag, text, cls) {
   return el;
 }
 async function read(key) {
-  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=9' : ''));
+  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=10' : ''));
   if (!res.ok) throw Error('Cannot load ' + key);
   return res.json();
 }
@@ -62,6 +63,8 @@ async function read(key) {
 let catalog = [], filter = 'all', request = 0, track, edition, score;
 let tick = 0, bar = 0, lines = [], boxes = [], looping = false;
 let manualBar = null, resizing = false, pendingFrame, lastWidth, lastHeight;
+let playingNotes=false;
+const pedals = createPedals({layout,jump,position:()=>({tick,bar,playingNotes})});
 const lyrics = createLyrics({layout,jump,current:()=>tick});
 const audioAvailable = !!(window.AudioContext || window.webkitAudioContext);
 if (!audioAvailable) {
@@ -70,7 +73,11 @@ if (!audioAvailable) {
   $('hand').title = '浏览器不支持琴声，已启用静音跟谱。可从下载菜单获取 MP3。';
   $('help').prepend(node('p',$('hand').title));
 }
-const player = new Piano(t => paint(t), running => {
+const player = new Piano((t,started=false) => {
+  playingNotes=started;
+  paint(t);
+}, running => {
+  if (!running) {playingNotes=false; pedals.follow(-1,bar);}
   $('play').replaceChildren(icon(running ? 'pause' : 'play'));
   label($('play'), running ? '暂停' : '播放');
 }, message => {
@@ -182,7 +189,7 @@ async function openScore(item, version) {
   $('stage').setAttribute('aria-busy','true');
   $('play').disabled = true;
   let song;
-  try { song = await read(key); }
+  try { song = await read(item.id+'-'+(version.asset || version.key)); }
   catch {
     if (request === serial) {
       $('stage').removeAttribute('aria-busy');
@@ -229,6 +236,7 @@ async function openScore(item, version) {
   for (const [idx, title] of Object.entries(score.parts)) $('part').add(new Option((+idx+1)+' '+title,idx));
   $('bar').max = version.bars;
   buildLines();
+  pedals.connect(key,score,boxes);
   layout();
   paint(tick,true);
   // Different recordings can have different verses, cue times and saved offsets.
@@ -283,8 +291,10 @@ function paint(pos, force=false) {
   tick = pos;
   lyrics.follow(pos);
   const prev = boxes[bar]?.line;
-  if (!force && pos>=score.starts[bar] && pos<score.starts[bar+1]) return;
-  bar = Math.max(0,score.starts.findIndex(t=>t>Math.min(tick,score.starts[boxes.length]-.001))-1);
+  const unchanged=pos>=score.starts[bar] && pos<score.starts[bar+1];
+  if (!unchanged) bar = Math.max(0,score.starts.findIndex(t=>t>Math.min(tick,score.starts[boxes.length]-.001))-1);
+  pedals.follow(playingNotes ? pos : -1,bar);
+  if (!force && unchanged) return;
   const {line,hit} = boxes[bar];
   line.el.prepend(mark);
   for (const k of ['x','width']) mark.setAttribute(k,hit.getAttribute(k));
@@ -437,13 +447,13 @@ function modal(downloads) {
   $('downloads').hidden = !downloads;
   $('help').hidden = downloads;
   if (downloads) {
-    const base = release(edition.key)+track.id+'-'+edition.key;
+    const base = release(edition.key)+track.id+'-'+(edition.asset || edition.key);
     $('single').replaceChildren(link(base+'-a4.pdf','A4 竖版 PDF'),link(base+'-y700.pdf','Y700 横版 PDF'),
       link(base+'.mp3','钢琴 MP3'),link(base+'.mid','双手 MIDI'));
     $('books').replaceChildren();
     for (const [key,title] of Object.entries(labels)) {
       const row = node('div');
-      const book = release(key) + (key === 'fifth' ? 'fifth-v3' : key);
+      const book = release(key) + (key === 'fifth' ? 'fifth-v4' : key === 'plus' && edition.key!=='early' ? 'plus-v2' : key);
       row.append(node('span',title),link(book+'-a4.pdf','A4'),link(book+'-y700.pdf','Y700'));
       $('books').append(row);
     }

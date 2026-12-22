@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#faf8f2">
   <title>日签里的钢琴曲 · Ruixuan's Corner</title>
   <meta name="description" content="日签里听过的歌，编成无踏板也能弹的双手简谱。选一首，放慢速度，跟着小节练习。">
-  <link rel="stylesheet" href="./score.css?v=9">
-  <script type="module" src="./score.js?v=9"></script>
+  <link rel="stylesheet" href="./score.css?v=10">
+  <script type="module" src="./score.js?v=10"></script>
 </head>
 <body>
   <aside id="shelf" aria-label="曲库">
@@ -52,6 +52,10 @@
         <div id="versions" role="group" aria-label="选择版本"></div>
         <span id="rating" aria-label="难度"></span>
         <span id="meta"></span>
+        <div class="pedal-tools" role="group" aria-label="延音踏板">
+          <button id="pedal" aria-pressed="false" aria-label="显示延音踏板提示" title="在左手下方显示可选的延音踏板位置">踏板</button>
+          <button id="nextPedal" aria-label="跳到下一处踏板提示" title="跳到下一处踏板提示" hidden><i data-icon="next"></i></button>
+        </div>
         <div class="sing-along" role="group" aria-label="跟唱">
           <button id="sing" aria-pressed="false" title="显示谱行下方的歌词，开启时从 LRCLIB 加载">歌词</button>
           <button id="timing" aria-haspopup="dialog" aria-label="调整歌词或导入 LRC" title="调整歌词或导入 LRC" hidden><i data-icon="sliders"></i></button>
@@ -59,6 +63,7 @@
         <label class="size"><i data-icon="type"></i><select id="size" aria-label="谱面字号"><option value="compact">紧凑</option><option value="auto" selected>适中</option><option value="large">大字</option></select></label>
       </div>
     </header>
+    <div id="pedalNote" role="status" hidden>踏板提示暂不可用。点「踏板」重试，仍可照原谱弹奏。</div>
     <div id="lyricError" role="status" hidden>在线歌词未载入。<button id="retryLyrics">重试</button><button id="addLyrics">导入 LRC</button></div>
     <div id="stage" tabindex="0" aria-label="双手简谱，点击小节定位">
       <p id="notice" role="status">正在打开乐谱…</p>
@@ -127,6 +132,9 @@
     </section>
     <section id="help">
       <h3>练习提示</h3><p id="tips"></p>
+      <h3>延音踏板 · 可选</h3>
+      <p>点「踏板」看左手下方的紫色标记，点旁边的箭头跳到下一处。<b class="pedKey">踩 ── 松</b> 表示先弹响「踩」上方的音，随即踩下右踏板。沿线保持，播放时线条会变为棕色。到「松」处放开，别把旧音带到下一组。没画线的地方让脚休息。</p>
+      <p>先从一小段试起，声音发浑就早松一点。提示按这版谱的低音、和声和停顿选取，快歌可能只标收尾。开关只影响谱面，网页示范和下载音频仍按原谱播放。</p>
       <h3>跟着哼唱</h3>
       <p>点「歌词」从 LRCLIB 加载原唱歌词。点唱句回到对应小节，点歌词旁的调节图标可以微调位置。纯器乐部分不占歌词空间。</p>
       <button id="helpLyrics">调整位置或导入本地 LRC</button>
