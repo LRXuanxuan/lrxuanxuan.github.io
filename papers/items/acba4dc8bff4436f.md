@@ -9,7 +9,7 @@ toc: true
 {% raw %}
 [← 返回论文库](/papers/?paper=acba4dc8bff4436f)
 
-[本篇日报说明](/papers/items/acba4dc8bff4436f/#paper-report) · [全文翻译（待补齐）](/papers/items/acba4dc8bff4436f/#paper-translation)
+[本篇日报说明](/papers/items/acba4dc8bff4436f/#paper-report) · [阅读全文翻译](/papers/translations/2026-12-22-3601e6254d4048b2ee3482c4/)
 
 **推荐日期：** 2026-12-22 · **发表状态：** 已接受待刊
 

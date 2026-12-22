@@ -6582,5 +6582,165 @@
   "full": true,
   "public": true,
   "label": "阅读全文翻译"
+ },
+ "4d6dc36dbdde2e7b": {
+  "url": "/papers/translations/2026-12-21-37d60a00e118ba1e8196abdc/",
+  "title": "面向人工智能（Artificial Intelligence，AI）原生无线接入网（Radio Access Network，RAN）的时延感知场景专用波束管理｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 14 式；表格 15 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "0ee6388b485a3b09": {
+  "url": "/papers/translations/2026-12-21-06216fd7fd25f37d4a3f4886/",
+  "title": "数字孪生（Digital Twin，DT）赋能的多发送接收点（Transmission Reception Point，TRP）网络波束预测｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 19 式；表格 16 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "23934be39c821726": {
+  "url": "/papers/translations/2026-12-21-e553f59b37887f383134bea8/",
+  "title": "无小区大规模多输入多输出（Multiple-Input Multiple-Output，MIMO）系统中广域信道制图的分布式算法｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 12 式；表格 19 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "3ec48e732beb0ca4": {
+  "url": "/papers/translations/2026-12-21-817a978a9618c9dbc7f783ef/",
+  "title": "面向数字孪生辅助工业第六代移动通信（Sixth Generation，6G）环境的第二频率范围（Frequency Range 2，FR2）开放无线接入网（Open Radio Access Network，Open RAN）主动式波束管理｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 7 页全节；编号公式 3 式；表格 35 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "ef74c368a6fda36f": {
+  "url": "/papers/translations/2026-12-21-9211fc39e0550b4ead9e2db8/",
+  "title": "利用基于人工智能（Artificial Intelligence，AI）的信道预测迈向第六代移动通信（Sixth Generation，6G）无失败移动性｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 19 式；表格 18 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "e40b330b339dbe27": {
+  "url": "/papers/translations/2026-12-21-a3919adf4df487e4f09d73b8/",
+  "title": "6G（Sixth Generation，第六代移动通信）黄金频段的代价：第三频率范围（Frequency Range 3，FR3）的波束管理工作量评估｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 6 式；表格 5 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "ed851aceed93bb9c": {
+  "url": "/papers/translations/2026-12-21-317a3222fdcce20a6ee660f5/",
+  "title": "DuGDA（Dual-Branch Geometry-Aware Domain Adaptation Network，双分支几何感知域适应网络）：室内定位多模态域适应从抽象特征匹配到几何流形对齐｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 0 式；表格 23 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "1788ef3ea2493da8": {
+  "url": "/papers/translations/2026-12-21-c5de9534c60cbd2f0a7a1a3f/",
+  "title": "一种基于激光雷达（Light Detection and Ranging，LiDAR）–视觉联合感知的新型动态信道图构建原型｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 21 式；表格 20 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "0ee83a12485d1800": {
+  "url": "/papers/translations/2026-12-21-b0ac03879d3bea0f6d57d4fa/",
+  "title": "基于稀疏信道测量的传播感知无线电地图超分辨率方法｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 9 式；表格 17 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "4fec8f613331f2cf": {
+  "url": "/papers/translations/2026-12-21-65139b30f1f285759c053141/",
+  "title": "面向无人机（Unmanned Aerial Vehicle，UAV）毫米波（millimeter-wave，mmWave）通信的多模态波束预测：对视觉退化的稳健性｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 17 式；表格 7 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "18f3a0d5def729c3": {
+  "url": "/papers/translations/2026-12-22-62f2e534a0efb18261ed2052/",
+  "title": "面向隧道高速铁路通信的泄漏同轴电缆（Leaky Coaxial Cable，LCX）多输入多输出（Multiple-Input Multiple-Output，MIMO）：深度学习增强的信道状态信息（Channel State Information，CSI）预测｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 23 式；表格 2 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "0c9ac7594c1fdf01": {
+  "url": "/papers/translations/2026-12-22-b291c9f7481c6a0dbd8034a5/",
+  "title": "信道老化下有源可重构智能表面（Reconfigurable Intelligent Surface，RIS）辅助高移动性车对基础设施（Vehicle-to-Infrastructure，V2I）的预测波束成形｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 7 页全节；编号公式 24 式；表格 7 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "05c94610841332cc": {
+  "url": "/papers/translations/2026-12-22-9233a89ad3f5649507a9b6a9/",
+  "title": "CRS-LLM（Cooperative Radio-Side Information，协作无线侧信息；Large Language Model，大语言模型）：面向毫米波（Millimeter-Wave，mmWave）车与万物（Vehicle-to-Everything，V2X）通信的基于生成式预训练 Transformer（Generative Pre-trained Transformer，GPT）风格主干的协作联合基站（Base Station，BS）–波束预测｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 30 式；无表格；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "75760ecb27c59e39": {
+  "url": "/papers/translations/2026-12-22-4d278545b3eeb85beae47336/",
+  "title": "面向通感一体化（Integrated Sensing and Communications，ISAC）的第五代移动通信（Fifth Generation，5G）新空口（New Radio，NR）兼容多域信道估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 22 式；表格 12 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "acba4dc8bff4436f": {
+  "url": "/papers/translations/2026-12-22-3601e6254d4048b2ee3482c4/",
+  "title": "利用观测历史的无线跟踪顺序发射协方差优化｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 49 式；无表格；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "604b519f05b7dc79": {
+  "url": "/papers/translations/2026-12-22-3ecf80f1e40d9e62c72d19b0/",
+  "title": "基于压缩感知的仿射频分复用（Affine Frequency Division Multiplexing，AFDM）系统离网信道估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 27 式；无表格；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "e446c298dba691a4": {
+  "url": "/papers/translations/2026-12-22-053abf6ad92abdebcc3038bd/",
+  "title": "ChannelQwen：面向位置感知波束预测的专家路由视觉语言模型｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 10 式；表格 26 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "5ebd74a4763a01ea": {
+  "url": "/papers/translations/2026-12-22-5a87e8d3ec15f180e60ac83c/",
+  "title": "基于非对称图掩码自动编码器（Asymmetric Graph Masked Autoencoder，AGMAE）的平面流体天线系统（Fluid Antenna System，FAS）辅助毫米波系统信道外推｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 15 式；无表格；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "f843f4a99b89f103": {
+  "url": "/papers/translations/2026-12-22-e96be753f5717e8c63cbc094/",
+  "title": "存在耦合失配的动态超表面天线（Dynamic Metasurface Antenna，DMA）宽带信道估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 37 式；表格 16 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "9334f8e1243ff8e7": {
+  "url": "/papers/translations/2026-12-22-349f7705ec0df14245c17377/",
+  "title": "仿射频分复用（Affine Frequency Division Multiplexing，AFDM）系统中采用马蹄先验的变分贝叶斯信道估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 56 式；表格 9 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
  }
 }

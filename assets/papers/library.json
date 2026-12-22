@@ -193,7 +193,13 @@
       "report_entry_url": "/papers/reports/2026-12-22/#paper-9334f8e1243ff8e7",
       "paper_url": "/papers/items/9334f8e1243ff8e7/",
       "paper_report_url": "/papers/items/9334f8e1243ff8e7/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-22-349f7705ec0df14245c17377/#paper-9334f8e1243ff8e7",
+          "scope": "全文中文译文",
+          "title": "Variational Bayesian Channel Estimation with Horseshoe Prior for AFDM Systems"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-31-next-generation-signal-processing-architecture-and-waveforms-intelligent-3cls-0#:~:text=Variational%20Bayesian%20Channel%20Estimation%20with%20Horseshoe%20Prior%20for%20AFDM%20Systems",
         "https://globecom2026.ieee-globecom.org/events/ws-31-next-generation-signal-processing-architecture-and-waveforms-intelligent-3cls-0",
@@ -205,10 +211,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/9334f8e1243ff8e7/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-22-349f7705ec0df14245c17377/#paper-9334f8e1243ff8e7",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "f843f4a99b89f103",
@@ -245,7 +251,13 @@
       "report_entry_url": "/papers/reports/2026-12-22/#paper-f843f4a99b89f103",
       "paper_url": "/papers/items/f843f4a99b89f103/",
       "paper_report_url": "/papers/items/f843f4a99b89f103/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-22-e96be753f5717e8c63cbc094/#paper-f843f4a99b89f103",
+          "scope": "全文中文译文",
+          "title": "Wideband Channel Estimation for Dynamic Metasurface Antennas with Coupling Mismatch"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-12-wavefront-engineering-and-shaping-6g-wireless-systems-wave6g-2026-0#:~:text=Wideband%20Channel%20Estimation%20for%20Dynamic%20Metasurface%20Antennas%20with%20Coupling%20Mismatch",
         "https://globecom2026.ieee-globecom.org/events/ws-12-wavefront-engineering-and-shaping-6g-wireless-systems-wave6g-2026-0",
@@ -257,10 +269,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/f843f4a99b89f103/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-22-e96be753f5717e8c63cbc094/#paper-f843f4a99b89f103",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "5ebd74a4763a01ea",
@@ -297,7 +309,13 @@
       "report_entry_url": "/papers/reports/2026-12-22/#paper-5ebd74a4763a01ea",
       "paper_url": "/papers/items/5ebd74a4763a01ea/",
       "paper_report_url": "/papers/items/5ebd74a4763a01ea/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-22-5a87e8d3ec15f180e60ac83c/#paper-5ebd74a4763a01ea",
+          "scope": "全文中文译文",
+          "title": "AGMAE-Based Channel Extrapolation in Planar FAS-Assisted Millimeter-Wave Systems"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-11-8th-workshop-fluid-antenna-system-fas-6g-0#:~:text=AGMAE-Based%20Channel%20Extrapolation%20in%20Planar%20FAS-Assisted%20Millimeter-Wave%20Systems",
         "https://globecom2026.ieee-globecom.org/events/ws-11-8th-workshop-fluid-antenna-system-fas-6g-0",
@@ -309,10 +327,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/5ebd74a4763a01ea/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-22-5a87e8d3ec15f180e60ac83c/#paper-5ebd74a4763a01ea",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "e446c298dba691a4",
@@ -349,7 +367,13 @@
       "report_entry_url": "/papers/reports/2026-12-22/#paper-e446c298dba691a4",
       "paper_url": "/papers/items/e446c298dba691a4/",
       "paper_report_url": "/papers/items/e446c298dba691a4/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-22-053abf6ad92abdebcc3038bd/#paper-e446c298dba691a4",
+          "scope": "全文中文译文",
+          "title": "ChannelQwen: An Expert-Routed Vision-Language Model for Position-Aware Beam Prediction"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/mlcn-6-smart-beamforming#:~:text=ChannelQwen%3A%20An%20Expert-Routed%20Vision-Language%20Model%20for%20Position-Aware%20Beam%20Prediction",
         "https://globecom2026.ieee-globecom.org/events/mlcn-6-smart-beamforming",
@@ -361,10 +385,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/e446c298dba691a4/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-22-053abf6ad92abdebcc3038bd/#paper-e446c298dba691a4",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "604b519f05b7dc79",
@@ -401,7 +425,13 @@
       "report_entry_url": "/papers/reports/2026-12-22/#paper-604b519f05b7dc79",
       "paper_url": "/papers/items/604b519f05b7dc79/",
       "paper_report_url": "/papers/items/604b519f05b7dc79/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-22-3ecf80f1e40d9e62c72d19b0/#paper-604b519f05b7dc79",
+          "scope": "全文中文译文",
+          "title": "Compressed Sensing-Based Off-Grid Channel Estimation for AFDM Systems"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/spc-2-afdm-and-delay-doppler-communication#:~:text=Compressed%20Sensing-Based%20Off-Grid%20Channel%20Estimation%20for%20AFDM%20Systems",
         "https://globecom2026.ieee-globecom.org/events/spc-2-afdm-and-delay-doppler-communication",
@@ -413,10 +443,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/604b519f05b7dc79/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-22-3ecf80f1e40d9e62c72d19b0/#paper-604b519f05b7dc79",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "acba4dc8bff4436f",
@@ -453,7 +483,13 @@
       "report_entry_url": "/papers/reports/2026-12-22/#paper-acba4dc8bff4436f",
       "paper_url": "/papers/items/acba4dc8bff4436f/",
       "paper_report_url": "/papers/items/acba4dc8bff4436f/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-22-3601e6254d4048b2ee3482c4/#paper-acba4dc8bff4436f",
+          "scope": "全文中文译文",
+          "title": "Sequential Transmit Covariance Optimization for Wireless Tracking Exploiting Observation History"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2609.10124",
         "https://globecom2026.ieee-globecom.org/events/spc-8-localization-radio-mapping-and-positioning",
@@ -466,10 +502,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/acba4dc8bff4436f/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-22-3601e6254d4048b2ee3482c4/#paper-acba4dc8bff4436f",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "75760ecb27c59e39",
@@ -506,7 +542,13 @@
       "report_entry_url": "/papers/reports/2026-12-22/#paper-75760ecb27c59e39",
       "paper_url": "/papers/items/75760ecb27c59e39/",
       "paper_report_url": "/papers/items/75760ecb27c59e39/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-22-4d278545b3eeb85beae47336/#paper-75760ecb27c59e39",
+          "scope": "全文中文译文",
+          "title": "5G NR-Compatible Multi-Domain Channel Estimation for ISAC"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/spc-4-integrated-sensing-and-communication#:~:text=5G%20NR-Compatible%20Multi-Domain%20Channel%20Estimation%20for%20ISAC",
         "https://globecom2026.ieee-globecom.org/events/spc-4-integrated-sensing-and-communication",
@@ -518,10 +560,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/75760ecb27c59e39/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-22-4d278545b3eeb85beae47336/#paper-75760ecb27c59e39",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "05c94610841332cc",
@@ -558,7 +600,13 @@
       "report_entry_url": "/papers/reports/2026-12-22/#paper-05c94610841332cc",
       "paper_url": "/papers/items/05c94610841332cc/",
       "paper_report_url": "/papers/items/05c94610841332cc/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-22-9233a89ad3f5649507a9b6a9/#paper-05c94610841332cc",
+          "scope": "全文中文译文",
+          "title": "CRS-LLM: Cooperative Joint BS-Beam Prediction with a GPT-Style Backbone for mmWave V2X"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2604.27945",
         "https://globecom2026.ieee-globecom.org/events/wc-10-near-field-beam-training-and-advanced-arrays",
@@ -571,10 +619,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/05c94610841332cc/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-22-9233a89ad3f5649507a9b6a9/#paper-05c94610841332cc",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "0c9ac7594c1fdf01",
@@ -611,7 +659,13 @@
       "report_entry_url": "/papers/reports/2026-12-22/#paper-0c9ac7594c1fdf01",
       "paper_url": "/papers/items/0c9ac7594c1fdf01/",
       "paper_report_url": "/papers/items/0c9ac7594c1fdf01/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-22-b291c9f7481c6a0dbd8034a5/#paper-0c9ac7594c1fdf01",
+          "scope": "全文中文译文",
+          "title": "Predictive Beamforming for Active-RIS-Assisted High-Mobility V2I under Channel Aging"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-18-reconfigurable-multi-functional-intelligent-and-holographic-surfaces-6g-0#:~:text=Predictive%20Beamforming%20for%20Active-RIS-Assisted%20High-Mobility%20V2I%20under%20Channel%20Aging",
         "https://globecom2026.ieee-globecom.org/events/ws-18-reconfigurable-multi-functional-intelligent-and-holographic-surfaces-6g-0",
@@ -623,10 +677,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/0c9ac7594c1fdf01/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-22-b291c9f7481c6a0dbd8034a5/#paper-0c9ac7594c1fdf01",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "18f3a0d5def729c3",
@@ -663,7 +717,13 @@
       "report_entry_url": "/papers/reports/2026-12-22/#paper-18f3a0d5def729c3",
       "paper_url": "/papers/items/18f3a0d5def729c3/",
       "paper_report_url": "/papers/items/18f3a0d5def729c3/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-22-62f2e534a0efb18261ed2052/#paper-18f3a0d5def729c3",
+          "scope": "全文中文译文",
+          "title": "LCX-MIMO with Deep Learning-Enhanced CSI Prediction for High-Speed Railway Communication in Tunnels"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-01-7th-workshop-emerging-topics-6g-communications-0#:~:text=LCX-MIMO%20with%20Deep%20Learning-Enhanced%20CSI%20Prediction%20for%20High-Speed%20Railway%20Communication%20in%20Tunnels",
         "https://globecom2026.ieee-globecom.org/events/ws-01-7th-workshop-emerging-topics-6g-communications-0",
@@ -675,10 +735,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "running",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/18f3a0d5def729c3/#paper-translation",
-      "full_translation_label": "全文翻译（进行中）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-22-62f2e534a0efb18261ed2052/#paper-18f3a0d5def729c3",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "4fec8f613331f2cf",
@@ -715,7 +775,13 @@
       "report_entry_url": "/papers/reports/2026-12-21/#paper-4fec8f613331f2cf",
       "paper_url": "/papers/items/4fec8f613331f2cf/",
       "paper_report_url": "/papers/items/4fec8f613331f2cf/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-21-65139b30f1f285759c053141/#paper-4fec8f613331f2cf",
+          "scope": "全文中文译文",
+          "title": "Multimodal Beam Prediction for UAV mmWave Communications: Robustness to Visual Degradation"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/sac-ac-p-topics-ac-interactive#:~:text=Multimodal%20Beam%20Prediction%20for%20UAV%20mmWave%20Communications%3A%20Robustness%20to%20Visual%20Degradation",
         "https://globecom2026.ieee-globecom.org/events/sac-ac-p-topics-ac-interactive",
@@ -727,10 +793,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/4fec8f613331f2cf/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-21-65139b30f1f285759c053141/#paper-4fec8f613331f2cf",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "0ee83a12485d1800",
@@ -767,7 +833,13 @@
       "report_entry_url": "/papers/reports/2026-12-21/#paper-0ee83a12485d1800",
       "paper_url": "/papers/items/0ee83a12485d1800/",
       "paper_report_url": "/papers/items/0ee83a12485d1800/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-21-b0ac03879d3bea0f6d57d4fa/#paper-0ee83a12485d1800",
+          "scope": "全文中文译文",
+          "title": "A Propagation-Aware Radio Map Super-Resolution Method from Sparse Channel Measurements"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/spc-8-localization-radio-mapping-and-positioning#:~:text=A%20Propagation-Aware%20Radio%20Map%20Super-Resolution%20Method%20from%20Sparse%20Channel%20Measurements",
         "https://globecom2026.ieee-globecom.org/events/spc-8-localization-radio-mapping-and-positioning",
@@ -779,10 +851,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/0ee83a12485d1800/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-21-b0ac03879d3bea0f6d57d4fa/#paper-0ee83a12485d1800",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "1788ef3ea2493da8",
@@ -819,7 +891,13 @@
       "report_entry_url": "/papers/reports/2026-12-21/#paper-1788ef3ea2493da8",
       "paper_url": "/papers/items/1788ef3ea2493da8/",
       "paper_report_url": "/papers/items/1788ef3ea2493da8/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-21-c5de9534c60cbd2f0a7a1a3f/#paper-1788ef3ea2493da8",
+          "scope": "全文中文译文",
+          "title": "A Novel Dynamic Channel Map Construction Prototype via LiDAR-Vision Joint Perception"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/craen-5-radio-map#:~:text=A%20Novel%20Dynamic%20Channel%20Map%20Construction%20Prototype%20via%20LiDAR-Vision%20Joint%20Perception",
         "https://globecom2026.ieee-globecom.org/events/craen-5-radio-map",
@@ -831,10 +909,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/1788ef3ea2493da8/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-21-c5de9534c60cbd2f0a7a1a3f/#paper-1788ef3ea2493da8",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "ed851aceed93bb9c",
@@ -871,7 +949,13 @@
       "report_entry_url": "/papers/reports/2026-12-21/#paper-ed851aceed93bb9c",
       "paper_url": "/papers/items/ed851aceed93bb9c/",
       "paper_report_url": "/papers/items/ed851aceed93bb9c/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-21-317a3222fdcce20a6ee660f5/#paper-ed851aceed93bb9c",
+          "scope": "全文中文译文",
+          "title": "DuGDA: From Abstract Feature Matching to Geometric Manifold Alignment for Multimodal Domain Adaptation in Indoor Localization"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive#:~:text=DuGDA%3A%20From%20Abstract%20Feature%20Matching%20to%20Geometric%20Manifold%20Alignment%20for%20Multimodal%20Domain%20Adaptation%20in%20Indoor%20Localization",
         "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive",
@@ -883,10 +967,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/ed851aceed93bb9c/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-21-317a3222fdcce20a6ee660f5/#paper-ed851aceed93bb9c",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "e40b330b339dbe27",
@@ -923,7 +1007,13 @@
       "report_entry_url": "/papers/reports/2026-12-21/#paper-e40b330b339dbe27",
       "paper_url": "/papers/items/e40b330b339dbe27/",
       "paper_report_url": "/papers/items/e40b330b339dbe27/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-21-a3919adf4df487e4f09d73b8/#paper-e40b330b339dbe27",
+          "scope": "全文中文译文",
+          "title": "The Price of the Golden 6G Band: Evaluation of Beam Management Effort in FR3"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2609.16839",
         "https://globecom2026.ieee-globecom.org/events/mwn-p2-topics-mwn-interactive",
@@ -936,10 +1026,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/e40b330b339dbe27/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-21-a3919adf4df487e4f09d73b8/#paper-e40b330b339dbe27",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "ef74c368a6fda36f",
@@ -976,7 +1066,13 @@
       "report_entry_url": "/papers/reports/2026-12-21/#paper-ef74c368a6fda36f",
       "paper_url": "/papers/items/ef74c368a6fda36f/",
       "paper_report_url": "/papers/items/ef74c368a6fda36f/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-21-9211fc39e0550b4ead9e2db8/#paper-ef74c368a6fda36f",
+          "scope": "全文中文译文",
+          "title": "Toward Failure-Free Mobility in 6G using AI-Based Channel Prediction"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/mwn-p1-topics-mwn-interactive#:~:text=Toward%20Failure-Free%20Mobility%20in%206G%20using%20AI-Based%20Channel%20Prediction",
         "https://globecom2026.ieee-globecom.org/events/mwn-p1-topics-mwn-interactive",
@@ -988,10 +1084,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/ef74c368a6fda36f/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-21-9211fc39e0550b4ead9e2db8/#paper-ef74c368a6fda36f",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "3ec48e732beb0ca4",
@@ -1028,7 +1124,13 @@
       "report_entry_url": "/papers/reports/2026-12-21/#paper-3ec48e732beb0ca4",
       "paper_url": "/papers/items/3ec48e732beb0ca4/",
       "paper_report_url": "/papers/items/3ec48e732beb0ca4/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-21-817a978a9618c9dbc7f783ef/#paper-3ec48e732beb0ca4",
+          "scope": "全文中文译文",
+          "title": "Proactive Beam Management in FR2 Open RAN for Digital Twin-Assisted Industrial 6G Environments"
+        }
+      ],
       "links": [
         "https://comnets.etit.tu-dortmund.de/storages/cni-etit/r/Research/Publications/2026/Wagner_2026_GLOBECOM/Wagner_Globecom_AuthorsVersion.pdf",
         "https://globecom2026.ieee-globecom.org/events/mwn-11-digital-twins-and-open-ran",
@@ -1041,10 +1143,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/3ec48e732beb0ca4/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-21-817a978a9618c9dbc7f783ef/#paper-3ec48e732beb0ca4",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "23934be39c821726",
@@ -1081,7 +1183,13 @@
       "report_entry_url": "/papers/reports/2026-12-21/#paper-23934be39c821726",
       "paper_url": "/papers/items/23934be39c821726/",
       "paper_report_url": "/papers/items/23934be39c821726/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-21-e553f59b37887f383134bea8/#paper-23934be39c821726",
+          "scope": "全文中文译文",
+          "title": "Distributed Algorithms for Wide-Area Channel Charting in Cell-Free Massive MIMO Systems"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive#:~:text=Distributed%20Algorithms%20for%20Wide-Area%20Channel%20Charting%20in%20Cell-Free%20Massive%20MIMO%20Systems",
         "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive",
@@ -1094,10 +1202,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/23934be39c821726/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-21-e553f59b37887f383134bea8/#paper-23934be39c821726",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "0ee6388b485a3b09",
@@ -1134,7 +1242,13 @@
       "report_entry_url": "/papers/reports/2026-12-21/#paper-0ee6388b485a3b09",
       "paper_url": "/papers/items/0ee6388b485a3b09/",
       "paper_report_url": "/papers/items/0ee6388b485a3b09/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-21-06216fd7fd25f37d4a3f4886/#paper-0ee6388b485a3b09",
+          "scope": "全文中文译文",
+          "title": "Digital Twin-Enabled Beam Prediction for Multi-TRP Networks"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-23-5th-ieee-globecom-workshop-digital-twins-over-nextg-wireless-networks#:~:text=Digital%20Twin-Enabled%20Beam%20Prediction%20for%20Multi-TRP%20Networks",
         "https://globecom2026.ieee-globecom.org/events/ws-23-5th-ieee-globecom-workshop-digital-twins-over-nextg-wireless-networks",
@@ -1146,10 +1260,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/0ee6388b485a3b09/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-21-06216fd7fd25f37d4a3f4886/#paper-0ee6388b485a3b09",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "4d6dc36dbdde2e7b",
@@ -1186,7 +1300,13 @@
       "report_entry_url": "/papers/reports/2026-12-21/#paper-4d6dc36dbdde2e7b",
       "paper_url": "/papers/items/4d6dc36dbdde2e7b/",
       "paper_report_url": "/papers/items/4d6dc36dbdde2e7b/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-21-37d60a00e118ba1e8196abdc/#paper-4d6dc36dbdde2e7b",
+          "scope": "全文中文译文",
+          "title": "Delay-Aware Site-Specific Beam Management for AI-Native RANs"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-35-edge-intelligence-meets-ai-native-ran-theory-algorithm-and-implementation-0#:~:text=Delay-Aware%20Site-Specific%20Beam%20Management%20for%20AI-Native%20RANs",
         "https://globecom2026.ieee-globecom.org/events/ws-35-edge-intelligence-meets-ai-native-ran-theory-algorithm-and-implementation-0",
@@ -1198,10 +1318,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "running",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/4d6dc36dbdde2e7b/#paper-translation",
-      "full_translation_label": "全文翻译（进行中）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-21-37d60a00e118ba1e8196abdc/#paper-4d6dc36dbdde2e7b",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "445498988bd60c4a",
@@ -59429,6 +59549,226 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-22",
+      "url": "/papers/translations/2026-12-22-e96be753f5717e8c63cbc094/",
+      "slug": "2026-12-22-e96be753f5717e8c63cbc094",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Wideband Channel Estimation for Dynamic Metasurface Antennas with Coupling Mismatch",
+      "paper_id": "gc26-2026009744",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-22-e96be753f5717e8c63cbc094.md"
+    },
+    {
+      "date": "2026-12-22",
+      "url": "/papers/translations/2026-12-22-b291c9f7481c6a0dbd8034a5/",
+      "slug": "2026-12-22-b291c9f7481c6a0dbd8034a5",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Predictive Beamforming for Active-RIS-Assisted High-Mobility V2I under Channel Aging",
+      "paper_id": "gc26-2026009810",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-22-b291c9f7481c6a0dbd8034a5.md"
+    },
+    {
+      "date": "2026-12-22",
+      "url": "/papers/translations/2026-12-22-9233a89ad3f5649507a9b6a9/",
+      "slug": "2026-12-22-9233a89ad3f5649507a9b6a9",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "CRS-LLM: Cooperative Joint BS-Beam Prediction with a GPT-Style Backbone for mmWave V2X",
+      "paper_id": "gc26-2026007637",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-22-9233a89ad3f5649507a9b6a9.md"
+    },
+    {
+      "date": "2026-12-22",
+      "url": "/papers/translations/2026-12-22-62f2e534a0efb18261ed2052/",
+      "slug": "2026-12-22-62f2e534a0efb18261ed2052",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "LCX-MIMO with Deep Learning-Enhanced CSI Prediction for High-Speed Railway Communication in Tunnels",
+      "paper_id": "gc26-2026009196",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-22-62f2e534a0efb18261ed2052.md"
+    },
+    {
+      "date": "2026-12-22",
+      "url": "/papers/translations/2026-12-22-5a87e8d3ec15f180e60ac83c/",
+      "slug": "2026-12-22-5a87e8d3ec15f180e60ac83c",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "AGMAE-Based Channel Extrapolation in Planar FAS-Assisted Millimeter-Wave Systems",
+      "paper_id": "gc26-2026009366",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-22-5a87e8d3ec15f180e60ac83c.md"
+    },
+    {
+      "date": "2026-12-22",
+      "url": "/papers/translations/2026-12-22-4d278545b3eeb85beae47336/",
+      "slug": "2026-12-22-4d278545b3eeb85beae47336",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "5G NR-Compatible Multi-Domain Channel Estimation for ISAC",
+      "paper_id": "gc26-2026007794",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-22-4d278545b3eeb85beae47336.md"
+    },
+    {
+      "date": "2026-12-22",
+      "url": "/papers/translations/2026-12-22-3ecf80f1e40d9e62c72d19b0/",
+      "slug": "2026-12-22-3ecf80f1e40d9e62c72d19b0",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Compressed Sensing-Based Off-Grid Channel Estimation for AFDM Systems",
+      "paper_id": "gc26-2026006927",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-22-3ecf80f1e40d9e62c72d19b0.md"
+    },
+    {
+      "date": "2026-12-22",
+      "url": "/papers/translations/2026-12-22-3601e6254d4048b2ee3482c4/",
+      "slug": "2026-12-22-3601e6254d4048b2ee3482c4",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Sequential Transmit Covariance Optimization for Wireless Tracking Exploiting Observation History",
+      "paper_id": "gc26-2026008694",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-22-3601e6254d4048b2ee3482c4.md"
+    },
+    {
+      "date": "2026-12-22",
+      "url": "/papers/translations/2026-12-22-349f7705ec0df14245c17377/",
+      "slug": "2026-12-22-349f7705ec0df14245c17377",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Variational Bayesian Channel Estimation with Horseshoe Prior for AFDM Systems",
+      "paper_id": "gc26-2026009226",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-22-349f7705ec0df14245c17377.md"
+    },
+    {
+      "date": "2026-12-22",
+      "url": "/papers/translations/2026-12-22-053abf6ad92abdebcc3038bd/",
+      "slug": "2026-12-22-053abf6ad92abdebcc3038bd",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "ChannelQwen: An Expert-Routed Vision-Language Model for Position-Aware Beam Prediction",
+      "paper_id": "gc26-2026007440",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-22-053abf6ad92abdebcc3038bd.md"
+    },
+    {
+      "date": "2026-12-21",
+      "url": "/papers/translations/2026-12-21-e553f59b37887f383134bea8/",
+      "slug": "2026-12-21-e553f59b37887f383134bea8",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Distributed Algorithms for Wide-Area Channel Charting in Cell-Free Massive MIMO Systems",
+      "paper_id": "gc26-2026008617",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-21-e553f59b37887f383134bea8.md"
+    },
+    {
+      "date": "2026-12-21",
+      "url": "/papers/translations/2026-12-21-c5de9534c60cbd2f0a7a1a3f/",
+      "slug": "2026-12-21-c5de9534c60cbd2f0a7a1a3f",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "A Novel Dynamic Channel Map Construction Prototype via LiDAR-Vision Joint Perception",
+      "paper_id": "gc26-2026007028",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-21-c5de9534c60cbd2f0a7a1a3f.md"
+    },
+    {
+      "date": "2026-12-21",
+      "url": "/papers/translations/2026-12-21-b0ac03879d3bea0f6d57d4fa/",
+      "slug": "2026-12-21-b0ac03879d3bea0f6d57d4fa",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "A Propagation-Aware Radio Map Super-Resolution Method from Sparse Channel Measurements",
+      "paper_id": "gc26-2026007774",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-21-b0ac03879d3bea0f6d57d4fa.md"
+    },
+    {
+      "date": "2026-12-21",
+      "url": "/papers/translations/2026-12-21-a3919adf4df487e4f09d73b8/",
+      "slug": "2026-12-21-a3919adf4df487e4f09d73b8",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "The Price of the Golden 6G Band: Evaluation of Beam Management Effort in FR3",
+      "paper_id": "gc26-2026007939",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-21-a3919adf4df487e4f09d73b8.md"
+    },
+    {
+      "date": "2026-12-21",
+      "url": "/papers/translations/2026-12-21-9211fc39e0550b4ead9e2db8/",
+      "slug": "2026-12-21-9211fc39e0550b4ead9e2db8",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Toward Failure-Free Mobility in 6G using AI-Based Channel Prediction",
+      "paper_id": "gc26-2026006993",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-21-9211fc39e0550b4ead9e2db8.md"
+    },
+    {
+      "date": "2026-12-21",
+      "url": "/papers/translations/2026-12-21-817a978a9618c9dbc7f783ef/",
+      "slug": "2026-12-21-817a978a9618c9dbc7f783ef",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Proactive Beam Management in FR2 Open RAN for Digital Twin-Assisted Industrial 6G Environments",
+      "paper_id": "gc26-2026008149",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-21-817a978a9618c9dbc7f783ef.md"
+    },
+    {
+      "date": "2026-12-21",
+      "url": "/papers/translations/2026-12-21-65139b30f1f285759c053141/",
+      "slug": "2026-12-21-65139b30f1f285759c053141",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Multimodal Beam Prediction for UAV mmWave Communications: Robustness to Visual Degradation",
+      "paper_id": "gc26-2026007300",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-21-65139b30f1f285759c053141.md"
+    },
+    {
+      "date": "2026-12-21",
+      "url": "/papers/translations/2026-12-21-37d60a00e118ba1e8196abdc/",
+      "slug": "2026-12-21-37d60a00e118ba1e8196abdc",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Delay-Aware Site-Specific Beam Management for AI-Native RANs",
+      "paper_id": "gc26-2026009017",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-21-37d60a00e118ba1e8196abdc.md"
+    },
+    {
+      "date": "2026-12-21",
+      "url": "/papers/translations/2026-12-21-317a3222fdcce20a6ee660f5/",
+      "slug": "2026-12-21-317a3222fdcce20a6ee660f5",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "DuGDA: From Abstract Feature Matching to Geometric Manifold Alignment for Multimodal Domain Adaptation in Indoor Localization",
+      "paper_id": "gc26-2026007612",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-21-317a3222fdcce20a6ee660f5.md"
+    },
+    {
+      "date": "2026-12-21",
+      "url": "/papers/translations/2026-12-21-06216fd7fd25f37d4a3f4886/",
+      "slug": "2026-12-21-06216fd7fd25f37d4a3f4886",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Digital Twin-Enabled Beam Prediction for Multi-TRP Networks",
+      "paper_id": "gc26-2026009609",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-21-06216fd7fd25f37d4a3f4886.md"
+    },
     {
       "date": "2026-12-20",
       "url": "/papers/translations/2026-12-20-f96664d13e2932b5fa85d5b1/",
