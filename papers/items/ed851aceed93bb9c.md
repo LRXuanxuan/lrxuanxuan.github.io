@@ -9,7 +9,7 @@ toc: true
 {% raw %}
 [← 返回论文库](/papers/?paper=ed851aceed93bb9c)
 
-[本篇日报说明](/papers/items/ed851aceed93bb9c/#paper-report) · [全文翻译（待补齐）](/papers/items/ed851aceed93bb9c/#paper-translation)
+[本篇日报说明](/papers/items/ed851aceed93bb9c/#paper-report) · [阅读全文翻译](/papers/translations/2026-12-21-317a3222fdcce20a6ee660f5/)
 
 **推荐日期：** 2026-12-21 · **发表状态：** 已接受待刊
 
