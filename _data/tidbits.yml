@@ -1,3 +1,30 @@
+- slug: "norwegian-wood-two-openings"
+  added_at: "2026-12-22T17:51:45+08:00"
+  title: "《挪威的森林》原来有两个开头"
+  english: "The Two Openings of Norwegian Wood"
+  teaser: "1965 年录下的另一版里，西塔琴一开场奏的竟是桥段的旋律。六十一年后，这个录音正式公开了。"
+  tags:
+    - "音乐"
+    - "The Beatles"
+    - "日签彩蛋"
+  body: |
+    1965 年 10 月 12 日，披头士开始录制后来收入《Rubber Soul》的《Norwegian Wood (This Bird Has Flown)》。乐队对当天的版本不太满意，九天后又录了三遍。其中第二遍（Second Version – Take 2）在 2026 年 9 月 14 日由 Apple Corps 和环球音乐正式发行。
+
+    这两个录音都用到了乔治·哈里森的西塔琴，但开头奏的并不是同一段旋律：专辑里的版本先用乐器奏主歌旋律，另一版却让哈里森用叠录的西塔琴先奏桥段旋律。
+
+    哈里森曾回忆，他在拍摄电影《Help!》时接触了西塔琴的声音，后来在伦敦买了一把便宜的西塔琴。给《Norwegian Wood》录音的时候，他试着在琴上摸索出合适的音符，就这样把它加进了歌里。
+
+    不妨把下面两个版本各听十秒。同一首歌，连第一句尚未唱出口，就已经走上了两条不同的小路。
+  sources:
+    - label: "The Beatles 官方：2026 年 9 月 14 日发行说明及录音细节"
+      url: "https://www.thebeatles.com/beatles-release-new-recording-norwegian-wood-bird-has-flown-second-version-take-2"
+    - label: "The Beatles 官方：歌曲资料与 1965 年录音日期"
+      url: "https://www.thebeatles.com/norwegian-wood-bird-has-flown"
+    - label: "第二次录音的 Take 2：官方试听"
+      url: "https://www.youtube.com/watch?v=EI4KMHVQYEQ"
+    - label: "《Rubber Soul》专辑版（2009 年重制）：官方试听"
+      url: "https://www.youtube.com/watch?v=Y_V6y1ZCg_8"
+
 - slug: "du-fu-cypress-shen-kuo"
   added_at: "2026-12-21T17:20:27+08:00"
   title: "杜甫的柏树，究竟有多粗？"
