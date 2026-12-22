@@ -1,13 +1,15 @@
 import { Piano,scoreClock } from './audio.js?v=5';
-import { createLyrics } from './lyrics.js?v=8';
+import { createLyrics } from './lyrics.js?v=9';
 
 const $ = id => document.getElementById(id);
 const stage = $('stage'), paper = $('paper');
-const labels = {plus:'第一辑 · 提升版', main:'第二辑', third:'第三辑', fourth:'第四辑', fifth:'第五辑'};
+const labels = {plus:'第一辑 · 提升版', main:'第二辑', third:'第三辑', fourth:'第四辑', fifth:'第五辑',
+  sixth:'第六辑',seventh:'第七辑'};
 const buttons = {plus:'提升',main:'原版',fifth:'挑战'};
-const collections = {plus:'1',main:'2',third:'3',fourth:'4',fifth:'5',love:'5'};
+const collections = {plus:'1',main:'2',third:'3',fourth:'4',fifth:'5',love:'5',sixth:'6',seventh:'7'};
 const headings = {'1':'第一辑  /  提升版','2':'第二辑  /  进阶','3':'第三辑  /  乔尼与滚石',
-  '4':'第四辑  /  旋律与和声','5':'第五辑  /  独奏挑战'};
+  '4':'第四辑  /  旋律与和声','5':'第五辑  /  独奏挑战',
+  '6':'第六辑  /  双人和声与西蒙独唱','7':'第七辑  /  披头士'};
 const release = key => 'https://github.com/LRXuanxuan/lrxuanxuan.github.io/releases/download/' +
   (+collections[key] >= 3 ? 'piano-volume-' + collections[key] + '/' : 'piano-volumes-1-2/');
 const editionName = v => v.label || labels[v.key];
@@ -52,7 +54,7 @@ function node(tag, text, cls) {
   return el;
 }
 async function read(key) {
-  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=8' : ''));
+  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=9' : ''));
   if (!res.ok) throw Error('Cannot load ' + key);
   return res.json();
 }
@@ -83,7 +85,20 @@ aliases.push('汉娜 亨特','无人 为谁','金色梦乡 承受重负','雪地
   '爱情是场必输的游戏','山上的傻瓜','野孩子','十四行诗','我知道结束了','每一粒沙','如此美好','绿色',
   '男孩又做错了','雷霆之路','沉默的脸','失望','刀刃','多年后依然疯狂','因为','生命中的一天','舒适的麻木',
   '苦乐交响曲','空中大演出','只在梦中','闪耀吧疯狂的钻石','仪式','怪异的三角恋','真正的信仰','冰淇淋钢琴','手鼓先生 鲍勃 迪伦','往日篇章 鲍勃 迪伦','爱的王冠','加州梦','让爱统治我','穿越宇宙','巴巴 奥莱利','当我的吉他轻轻哭泣 吉他在哭泣 白专 白色专辑 White Album Love Demo 抒情');
-const normalize = s => s.normalize('NFD').toLowerCase().replace(/[\u0300-\u036f\s’'.,…→-]/g,'');
+aliases.push('归途 回家之路 归心似箭','多云 阴天','四月她会来 四月女郎','布利克街 布里克街',
+  '星期三凌晨三点 周三清晨三点','凯西之歌 凯西的歌','花儿不向雨水低头 花不为雨折腰','致艾米莉 献给艾米丽',
+  '第五十九街桥之歌 59街桥 感觉真好','美国 美利坚','老朋友 书挡 书立主题','我的小镇',
+  '邓肯','悄悄溜走 渐行渐远','为了你的爱','无言的眼睛 沉默的眼睛');
+aliases.push('我愿意 我会','我爱她','挪威的森林 挪威森林','米歇尔 蜜雪儿',
+  '如果我坠入爱河 如果我爱上你','无处可去的人 无处之人','这里那里到处 这里那里和每个地方','某种东西 有些事',
+  '黑鸟 乌鸫','埃莉诺里格比 艾莉诺里格比','章鱼花园 章鱼的花园','太阳出来了 太阳来了',
+  '便士巷 潘尼巷','永远的草莓地 草莓园 草莓田','你从不给我你的钱 你从来不给我钱','嘿裘德 嘿朱德 嘿裘迪 嗨裘德');
+const artistAliases = {
+  'Simon & Garfunkel':'西蒙和加芬克尔 西蒙与加芬克尔 西蒙加芬克尔',
+  'Paul Simon':'保罗西蒙',
+  'The Beatles':'披头士 甲壳虫 披头四'
+};
+const normalize = s => s.normalize('NFD').toLowerCase().replace(/[\u0300-\u036f\s’'.,·…→-]/g,'');
 // Follow the printed volume order without changing old song IDs or bookmarks.
 const fifthOrder = item => item.versions.find(v => collections[v.key] === '5')?.order ?? Infinity;
 const inFilter = version => filter==='all' || collections[version?.key]===filter;
@@ -96,7 +111,7 @@ function list() {
     const versions = item.versions.filter(inFilter);
     if (!versions.length) continue;
     const set = collections[versions[0].key];
-    if (!normalize([item.id,item.title,item.artist,aliases[+item.id-1]].join(' ')).includes(q)) continue;
+    if (!normalize([item.id,item.title,item.artist,aliases[+item.id-1],artistAliases[item.artist]].join(' ')).includes(q)) continue;
     if (set !== volume) {
       result.append(node('h3',headings[set]));
       volume = set;
@@ -122,6 +137,7 @@ function list() {
   }
   if (!result.childElementCount) result.append(node('p','没有找到，试试歌手名或编号。'));
   $('tracks').replaceChildren(result);
+  $('tracks').scrollTop = 0;
 }
 $('search').oninput = list;
 $('filters').onclick = e => {
