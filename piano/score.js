@@ -1,15 +1,16 @@
 import { Piano,scoreClock } from './audio.js?v=5';
-import { createLyrics } from './lyrics.js?v=5';
+import { createLyrics } from './lyrics.js?v=7';
 
 const $ = id => document.getElementById(id);
 const stage = $('stage'), paper = $('paper');
 const labels = {plus:'第一辑 · 提升版', main:'第二辑', third:'第三辑', fourth:'第四辑', fifth:'第五辑'};
 const buttons = {plus:'提升',main:'原版',fifth:'挑战'};
-const collections = {plus:'1',main:'2',third:'3',fourth:'4',fifth:'5'};
+const collections = {plus:'1',main:'2',third:'3',fourth:'4',fifth:'5',love:'5'};
 const headings = {'1':'第一辑  /  提升版','2':'第二辑  /  进阶','3':'第三辑  /  乔尼与滚石',
   '4':'第四辑  /  旋律与和声','5':'第五辑  /  独奏挑战'};
 const release = key => 'https://github.com/LRXuanxuan/lrxuanxuan.github.io/releases/download/' +
   (+collections[key] >= 3 ? 'piano-volume-' + collections[key] + '/' : 'piano-volumes-1-2/');
+const editionName = v => v.label || labels[v.key];
 const grade = v => v.grade ? '约 ' + String(v.grade).replace(/级$/,'') + ' 级' : '';
 const svgNS = 'http://www.w3.org/2000/svg';
 const paths = {
@@ -51,7 +52,7 @@ function node(tag, text, cls) {
   return el;
 }
 async function read(key) {
-  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=6' : ''));
+  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=7' : ''));
   if (!res.ok) throw Error('Cannot load ' + key);
   return res.json();
 }
@@ -81,7 +82,7 @@ aliases.push('汉娜 亨特','无人 为谁','金色梦乡 承受重负','雪地
   '河流 斯普林斯汀','她离家了 离家出走','昨夜我梦见有人爱我','回到黑暗','脚步','自行车','我的老伴 乔尼 琼尼',
   '爱情是场必输的游戏','山上的傻瓜','野孩子','十四行诗','我知道结束了','每一粒沙','如此美好','绿色',
   '男孩又做错了','雷霆之路','沉默的脸','失望','刀刃','多年后依然疯狂','因为','生命中的一天','舒适的麻木',
-  '苦乐交响曲','空中大演出','只在梦中','闪耀吧疯狂的钻石','仪式','怪异的三角恋','真正的信仰','冰淇淋钢琴','手鼓先生 鲍勃 迪伦','往日篇章 鲍勃 迪伦','爱的王冠','加州梦','让爱统治我','穿越宇宙','巴巴 奥莱利');
+  '苦乐交响曲','空中大演出','只在梦中','闪耀吧疯狂的钻石','仪式','怪异的三角恋','真正的信仰','冰淇淋钢琴','手鼓先生 鲍勃 迪伦','往日篇章 鲍勃 迪伦','爱的王冠','加州梦','让爱统治我','穿越宇宙','巴巴 奥莱利','当我的吉他轻轻哭泣 吉他在哭泣 白专 白色专辑 White Album Love Demo 抒情');
 const normalize = s => s.normalize('NFD').toLowerCase().replace(/[\u0300-\u036f\s’'.,…→-]/g,'');
 // Keep IDs stable across volumes. Two songs return after track ten in volume five.
 const fifthOrder = id => id==='25' ? 73 : id==='01' ? 74 : +id>72 ? +id+2 : +id;
@@ -105,7 +106,7 @@ function list() {
     const text = node('span');
     text.append(node('b',item.title));
     if (versions.length > 1) {
-      const levels = versions.map(v => (buttons[v.key] || labels[v.key]) + ' ' + grade(v));
+      const levels = versions.map(v => (v.short || buttons[v.key] || labels[v.key]) + ' ' + grade(v));
       text.append(node('small',item.artist),node('small',levels.join(' · ')));
     } else {
       text.append(node('small',[item.artist,grade(versions[0])].filter(Boolean).join(' · ')));
@@ -188,7 +189,7 @@ async function openScore(item, version) {
   $('notice').hidden = true;
   $('paper').hidden = false;
   $('stage').removeAttribute('aria-busy');
-  document.title = item.title + ' · ' + labels[version.key] + ' | 日签里的钢琴曲';
+  document.title = item.title + ' · ' + editionName(version) + ' | 日签里的钢琴曲';
   history.replaceState(null,'','#' + key);
   $('title').textContent = item.title;
   $('byline').textContent = item.id + '　/　' + item.artist;
@@ -199,13 +200,13 @@ async function openScore(item, version) {
   $('versions').replaceChildren();
   if (item.versions.length > 1) {
     for (const v of item.versions) {
-      const button = node('button',buttons[v.key] || labels[v.key]);
-      button.title = [labels[v.key],grade(v)].filter(Boolean).join(' · ');
+      const button = node('button',v.short || buttons[v.key] || labels[v.key]);
+      button.title = [editionName(v),grade(v)].filter(Boolean).join(' · ');
       button.setAttribute('aria-pressed',String(version===v));
       button.onclick = () => { if (v !== edition) openScore(item,v); };
       $('versions').append(button);
     }
-  } else $('versions').append(node('span',labels[version.key]));
+  } else $('versions').append(node('span',editionName(version)));
   for (const b of document.querySelectorAll('.track')) b.setAttribute('aria-current',String(b.dataset.id===item.id && inFilter(version)));
   revealTrack();
   $('part').replaceChildren();
@@ -214,7 +215,9 @@ async function openScore(item, version) {
   buildLines();
   layout();
   paint(tick,true);
-  lyrics.connect(item,score,lines,version.key);
+  // Different recordings can have different verses, cue times and saved offsets.
+  const lyricTrack = version.lyricId ? {...item, id:version.lyricId, title:song.title} : item;
+  lyrics.connect(lyricTrack,score,lines);
   if (same && wasPlaying) start(false);
 }
 async function route() {
@@ -414,7 +417,7 @@ function modal(downloads) {
   if (!track) return;
   player.stop();
   $('heading').textContent = track.title;
-  $('details').textContent = [track.artist,labels[edition.key],edition.bars+' 小节',grade(edition)].filter(Boolean).join('　·　');
+  $('details').textContent = [track.artist,editionName(edition),edition.bars+' 小节',grade(edition)].filter(Boolean).join('　·　');
   $('downloads').hidden = !downloads;
   $('help').hidden = downloads;
   if (downloads) {
@@ -424,7 +427,8 @@ function modal(downloads) {
     $('books').replaceChildren();
     for (const [key,title] of Object.entries(labels)) {
       const row = node('div');
-      row.append(node('span',title),link(release(key)+key+'-a4.pdf','A4'),link(release(key)+key+'-y700.pdf','Y700'));
+      const book = release(key) + (key === 'fifth' ? 'fifth-v2' : key);
+      row.append(node('span',title),link(book+'-a4.pdf','A4'),link(book+'-y700.pdf','Y700'));
       $('books').append(row);
     }
   } else {
