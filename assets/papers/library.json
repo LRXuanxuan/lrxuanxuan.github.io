@@ -194,7 +194,13 @@
       "report_entry_url": "/papers/reports/2026-12-23/#paper-74e42c3e3703db9c",
       "paper_url": "/papers/items/74e42c3e3703db9c/",
       "paper_report_url": "/papers/items/74e42c3e3703db9c/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-23-9caa1194067aa9f72a3621ad/#paper-74e42c3e3703db9c",
+          "scope": "全文中文译文",
+          "title": "Conditional Diffusion Transformer for Generative Site-Specific Beamforming"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/wc-17-radio-maps-and-site-specific-wireless-intelligence#:~:text=Conditional%20Diffusion%20Transformer%20for%20Generative%20Site-Specific%20Beamforming",
         "https://globecom2026.ieee-globecom.org/events/wc-17-radio-maps-and-site-specific-wireless-intelligence",
@@ -206,10 +212,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/74e42c3e3703db9c/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-23-9caa1194067aa9f72a3621ad/#paper-74e42c3e3703db9c",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "6b5ca064dd1ed2a2",
@@ -246,7 +252,13 @@
       "report_entry_url": "/papers/reports/2026-12-23/#paper-6b5ca064dd1ed2a2",
       "paper_url": "/papers/items/6b5ca064dd1ed2a2/",
       "paper_report_url": "/papers/items/6b5ca064dd1ed2a2/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-23-fdcc52b191bafd4bad462707/#paper-6b5ca064dd1ed2a2",
+          "scope": "全文中文译文",
+          "title": "Site-Specific Beamforming from RSRP Feedback via Conditional Flow Matching"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive#:~:text=Site-Specific%20Beamforming%20from%20RSRP%20Feedback%20via%20Conditional%20Flow%20Matching",
         "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive",
@@ -258,10 +270,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/6b5ca064dd1ed2a2/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-23-fdcc52b191bafd4bad462707/#paper-6b5ca064dd1ed2a2",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "9e689deb1fd380a1",
@@ -298,7 +310,13 @@
       "report_entry_url": "/papers/reports/2026-12-23/#paper-9e689deb1fd380a1",
       "paper_url": "/papers/items/9e689deb1fd380a1/",
       "paper_report_url": "/papers/items/9e689deb1fd380a1/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-23-b019d9180530fd0bffb5cc18/#paper-9e689deb1fd380a1",
+          "scope": "全文中文译文",
+          "title": "Multi-RF Mutual Information-Based Active Joint Beam Alignment and Channel Learning for mmWave Initial Access"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems#:~:text=Multi-RF%20Mutual%20Information-Based%20Active%20Joint%20Beam%20Alignment%20and%20Channel%20Learning%20for%20mmWave%20Initial%20Access",
         "https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems",
@@ -310,10 +328,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/9e689deb1fd380a1/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-23-b019d9180530fd0bffb5cc18/#paper-9e689deb1fd380a1",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "7c648034240a0b9a",
@@ -350,7 +368,13 @@
       "report_entry_url": "/papers/reports/2026-12-23/#paper-7c648034240a0b9a",
       "paper_url": "/papers/items/7c648034240a0b9a/",
       "paper_report_url": "/papers/items/7c648034240a0b9a/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-23-235bb0224272a7209618b0af/#paper-7c648034240a0b9a",
+          "scope": "全文中文译文",
+          "title": "Low-Complexity Hybrid-Field Channel Estimation for Non-Square UPA-Assisted XL-MIMO Systems"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems#:~:text=Low-Complexity%20Hybrid-Field%20Channel%20Estimation%20for%20Non-Square%20UPA-Assisted%20XL-MIMO%20Systems",
         "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems",
@@ -362,10 +386,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/7c648034240a0b9a/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-23-235bb0224272a7209618b0af/#paper-7c648034240a0b9a",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "4dcf885febf1661e",
@@ -402,7 +426,13 @@
       "report_entry_url": "/papers/reports/2026-12-23/#paper-4dcf885febf1661e",
       "paper_url": "/papers/items/4dcf885febf1661e/",
       "paper_report_url": "/papers/items/4dcf885febf1661e/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-23-5bd685b8e3231e0cd71e40b0/#paper-4dcf885febf1661e",
+          "scope": "全文中文译文",
+          "title": "Sensing Angle-Assisted Sparse Bayesian Learning for Channel Estimation in ISAC"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond#:~:text=Sensing%20Angle-Assisted%20Sparse%20Bayesian%20Learning%20for%20Channel%20Estimation%20in%20ISAC",
         "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond",
@@ -414,10 +444,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/4dcf885febf1661e/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-23-5bd685b8e3231e0cd71e40b0/#paper-4dcf885febf1661e",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "d13fb3fab066089c",
@@ -454,7 +484,13 @@
       "report_entry_url": "/papers/reports/2026-12-23/#paper-d13fb3fab066089c",
       "paper_url": "/papers/items/d13fb3fab066089c/",
       "paper_report_url": "/papers/items/d13fb3fab066089c/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-23-2cc0144ddcc0d25a2fd3844d/#paper-d13fb3fab066089c",
+          "scope": "全文中文译文",
+          "title": "FUNet: Feature-Modulated UNet with Dual Pilot Fusion for Channel Estimation"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-01-7th-workshop-emerging-topics-6g-communications-0#:~:text=FUNet%3A%20Feature-Modulated%20UNet%20with%20Dual%20Pilot%20Fusion%20for%20Channel%20Estimation",
         "https://globecom2026.ieee-globecom.org/events/ws-01-7th-workshop-emerging-topics-6g-communications-0",
@@ -466,10 +502,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/d13fb3fab066089c/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-23-2cc0144ddcc0d25a2fd3844d/#paper-d13fb3fab066089c",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "8a869eeeeadb6f60",
@@ -506,7 +542,13 @@
       "report_entry_url": "/papers/reports/2026-12-23/#paper-8a869eeeeadb6f60",
       "paper_url": "/papers/items/8a869eeeeadb6f60/",
       "paper_report_url": "/papers/items/8a869eeeeadb6f60/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-23-a5fe87e90f16ce8a399557f3/#paper-8a869eeeeadb6f60",
+          "scope": "全文中文译文",
+          "title": "Doppler Wideband Effect Modeling and Channel Compensation for Wireless Sensing"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/spc-9-radar-wireless-sensing-and-parameter-estimation#:~:text=Doppler%20Wideband%20Effect%20Modeling%20and%20Channel%20Compensation%20for%20Wireless%20Sensing",
         "https://globecom2026.ieee-globecom.org/events/spc-9-radar-wireless-sensing-and-parameter-estimation",
@@ -518,10 +560,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/8a869eeeeadb6f60/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-23-a5fe87e90f16ce8a399557f3/#paper-8a869eeeeadb6f60",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "24707125fdde0d02",
@@ -558,7 +600,13 @@
       "report_entry_url": "/papers/reports/2026-12-23/#paper-24707125fdde0d02",
       "paper_url": "/papers/items/24707125fdde0d02/",
       "paper_report_url": "/papers/items/24707125fdde0d02/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-23-3aaddaf89aeb4300a6d9db9d/#paper-24707125fdde0d02",
+          "scope": "全文中文译文",
+          "title": "When Outdated Information Matters: Optimal Fusion with Memory for Multi-Sensor Networked Control with Random Delay"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/iotsn-5-distributed-storage-data-fusion-and-federated-learning-iot#:~:text=When%20Outdated%20Information%20Matters%3A%20Optimal%20Fusion%20with%20Memory%20for%20Multi-Sensor%20Networked%20Control%20with%20Random%20Delay",
         "https://globecom2026.ieee-globecom.org/events/iotsn-5-distributed-storage-data-fusion-and-federated-learning-iot",
@@ -570,10 +618,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/24707125fdde0d02/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-23-3aaddaf89aeb4300a6d9db9d/#paper-24707125fdde0d02",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "c58f2d502ca51604",
@@ -610,7 +658,13 @@
       "report_entry_url": "/papers/reports/2026-12-23/#paper-c58f2d502ca51604",
       "paper_url": "/papers/items/c58f2d502ca51604/",
       "paper_report_url": "/papers/items/c58f2d502ca51604/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-23-61b57629556df991dc7f129a/#paper-c58f2d502ca51604",
+          "scope": "全文中文译文",
+          "title": "Persistent Spatio-Kinematic Multipath Tracking for Predictive ISAC in Dynamic Environments"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Persistent%20Spatio-Kinematic%20Multipath%20Tracking%20for%20Predictive%20ISAC%20in%20Dynamic%20Environments",
         "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive",
@@ -622,10 +676,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/c58f2d502ca51604/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-23-61b57629556df991dc7f129a/#paper-c58f2d502ca51604",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "99f568bee3757b22",
@@ -662,7 +716,13 @@
       "report_entry_url": "/papers/reports/2026-12-23/#paper-99f568bee3757b22",
       "paper_url": "/papers/items/99f568bee3757b22/",
       "paper_report_url": "/papers/items/99f568bee3757b22/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-23-cbf107364e354d765df47f4f/#paper-99f568bee3757b22",
+          "scope": "全文中文译文",
+          "title": "Packet-Level Complex CIR Tracking for Communication-Native mmWave Sensing: An 802.11ad Testbed"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2609.15622",
         "https://globecom2026.ieee-globecom.org/events/ws-34-workshop-sensing-native-radio-access-networks-6g-waves-services-0",
@@ -675,10 +735,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "running",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/99f568bee3757b22/#paper-translation",
-      "full_translation_label": "全文翻译（进行中）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-23-cbf107364e354d765df47f4f/#paper-99f568bee3757b22",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "9334f8e1243ff8e7",
@@ -60082,6 +60142,116 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-23",
+      "url": "/papers/translations/2026-12-23-fdcc52b191bafd4bad462707/",
+      "slug": "2026-12-23-fdcc52b191bafd4bad462707",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Site-Specific Beamforming from RSRP Feedback via Conditional Flow Matching",
+      "paper_id": "gc26-2026008097",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-23-fdcc52b191bafd4bad462707.md"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "/papers/translations/2026-12-23-cbf107364e354d765df47f4f/",
+      "slug": "2026-12-23-cbf107364e354d765df47f4f",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Packet-Level Complex CIR Tracking for Communication-Native mmWave Sensing: An 802.11ad Testbed",
+      "paper_id": "gc26-2026009682",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-23-cbf107364e354d765df47f4f.md"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "/papers/translations/2026-12-23-b019d9180530fd0bffb5cc18/",
+      "slug": "2026-12-23-b019d9180530fd0bffb5cc18",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Multi-RF Mutual Information-Based Active Joint Beam Alignment and Channel Learning for mmWave Initial Access",
+      "paper_id": "gc26-2026007837",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-23-b019d9180530fd0bffb5cc18.md"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "/papers/translations/2026-12-23-a5fe87e90f16ce8a399557f3/",
+      "slug": "2026-12-23-a5fe87e90f16ce8a399557f3",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Doppler Wideband Effect Modeling and Channel Compensation for Wireless Sensing",
+      "paper_id": "gc26-2026007254",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-23-a5fe87e90f16ce8a399557f3.md"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "/papers/translations/2026-12-23-9caa1194067aa9f72a3621ad/",
+      "slug": "2026-12-23-9caa1194067aa9f72a3621ad",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Conditional Diffusion Transformer for Generative Site-Specific Beamforming",
+      "paper_id": "gc26-2026007742",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-23-9caa1194067aa9f72a3621ad.md"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "/papers/translations/2026-12-23-61b57629556df991dc7f129a/",
+      "slug": "2026-12-23-61b57629556df991dc7f129a",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Persistent Spatio-Kinematic Multipath Tracking for Predictive ISAC in Dynamic Environments",
+      "paper_id": "gc26-2026007688",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-23-61b57629556df991dc7f129a.md"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "/papers/translations/2026-12-23-5bd685b8e3231e0cd71e40b0/",
+      "slug": "2026-12-23-5bd685b8e3231e0cd71e40b0",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Sensing Angle-Assisted Sparse Bayesian Learning for Channel Estimation in ISAC",
+      "paper_id": "gc26-2026009081",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-23-5bd685b8e3231e0cd71e40b0.md"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "/papers/translations/2026-12-23-3aaddaf89aeb4300a6d9db9d/",
+      "slug": "2026-12-23-3aaddaf89aeb4300a6d9db9d",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "When Outdated Information Matters: Optimal Fusion with Memory for Multi-Sensor Networked Control with Random Delay",
+      "paper_id": "gc26-2026007872",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-23-3aaddaf89aeb4300a6d9db9d.md"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "/papers/translations/2026-12-23-2cc0144ddcc0d25a2fd3844d/",
+      "slug": "2026-12-23-2cc0144ddcc0d25a2fd3844d",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "FUNet: Feature-Modulated UNet with Dual Pilot Fusion for Channel Estimation",
+      "paper_id": "gc26-2026008982",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-23-2cc0144ddcc0d25a2fd3844d.md"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "/papers/translations/2026-12-23-235bb0224272a7209618b0af/",
+      "slug": "2026-12-23-235bb0224272a7209618b0af",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Low-Complexity Hybrid-Field Channel Estimation for Non-Square UPA-Assisted XL-MIMO Systems",
+      "paper_id": "gc26-2026007015",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-23-235bb0224272a7209618b0af.md"
+    },
     {
       "date": "2026-12-22",
       "url": "/papers/translations/2026-12-22-e96be753f5717e8c63cbc094/",

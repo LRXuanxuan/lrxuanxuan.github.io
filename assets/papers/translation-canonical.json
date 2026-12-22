@@ -6742,5 +6742,85 @@
   "full": true,
   "public": true,
   "label": "阅读全文翻译"
+ },
+ "99f568bee3757b22": {
+  "url": "/papers/translations/2026-12-23-cbf107364e354d765df47f4f/",
+  "title": "面向通信原生毫米波（Millimetre-Wave，mmWave）感知的分组级复数信道冲激响应（Channel Impulse Response，CIR）跟踪：802.11ad 测试平台｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 7 式；表格 3 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "c58f2d502ca51604": {
+  "url": "/papers/translations/2026-12-23-61b57629556df991dc7f129a/",
+  "title": "动态环境中面向预测式通信感知一体化（Integrated Sensing and Communication，ISAC）的持续空域–运动学多径跟踪｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 15 式；无表格；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "24707125fdde0d02": {
+  "url": "/papers/translations/2026-12-23-3aaddaf89aeb4300a6d9db9d/",
+  "title": "当过时信息发挥作用：具有随机时延的多传感器网络化控制的有记忆最优融合｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 36 式；无表格；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "8a869eeeeadb6f60": {
+  "url": "/papers/translations/2026-12-23-a5fe87e90f16ce8a399557f3/",
+  "title": "面向无线感知的多普勒宽带效应建模与信道补偿｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 28 式；无表格；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "d13fb3fab066089c": {
+  "url": "/papers/translations/2026-12-23-2cc0144ddcc0d25a2fd3844d/",
+  "title": "FUNet（Feature-Modulated UNet with Dual Pilot Fusion）：面向信道估计的双导频融合特征调制 UNet｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 16 式；表格 3 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "4dcf885febf1661e": {
+  "url": "/papers/translations/2026-12-23-5bd685b8e3231e0cd71e40b0/",
+  "title": "通信感知一体化（Integrated Sensing and Communications，ISAC）中用于信道估计的感知角度辅助稀疏贝叶斯学习｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 31 式；表格 5 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "7c648034240a0b9a": {
+  "url": "/papers/translations/2026-12-23-235bb0224272a7209618b0af/",
+  "title": "非方形均匀平面阵列（Uniform Planar Array，UPA）辅助超大规模多输入多输出（Extremely Large-Scale Multiple-Input Multiple-Output，XL-MIMO）系统的低复杂度混合场信道估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 30 式；无表格；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "9e689deb1fd380a1": {
+  "url": "/papers/translations/2026-12-23-b019d9180530fd0bffb5cc18/",
+  "title": "面向毫米波（Millimeter Wave，mmWave）初始接入的基于互信息多射频（Radio Frequency，RF）主动联合波束对齐与信道学习｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 25 式；表格 3 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "6b5ca064dd1ed2a2": {
+  "url": "/papers/translations/2026-12-23-fdcc52b191bafd4bad462707/",
+  "title": "基于参考信号接收功率（Reference-Signal-Received-Power，RSRP）反馈和条件流匹配（Conditional Flow Matching，CFM）的站点特定波束成形｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 28 式；表格 2 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "74e42c3e3703db9c": {
+  "url": "/papers/translations/2026-12-23-9caa1194067aa9f72a3621ad/",
+  "title": "用于生成式站点特定波束成形的条件扩散 Transformer（Conditional Diffusion Transformer，DiT）｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 18 式；无表格；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
  }
 }

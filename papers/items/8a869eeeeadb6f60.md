@@ -9,7 +9,7 @@ toc: true
 {% raw %}
 [← 返回论文库](/papers/?paper=8a869eeeeadb6f60)
 
-[本篇日报说明](/papers/items/8a869eeeeadb6f60/#paper-report) · [全文翻译（待补齐）](/papers/items/8a869eeeeadb6f60/#paper-translation)
+[本篇日报说明](/papers/items/8a869eeeeadb6f60/#paper-report) · [阅读全文翻译](/papers/translations/2026-12-23-a5fe87e90f16ce8a399557f3/)
 
 **推荐日期：** 2026-12-23 · **发表状态：** 已接受待刊
 
