@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "每日论文推荐.xlsx",
-  "source_sha256": "0c7e43171a173a1142eb775a00e013036cf84c9785c32bed5ff98d11a4ac56a2",
+  "source_sha256": "0b58cfe483e838080424e386e4354ada9b465f757c2c905ff898ed4df3c0ec33",
   "translation_progress": {
     "target": 315,
     "completed": 281,
@@ -23,7 +23,7 @@
   "sheets": [
     {
       "name": "每日论文推荐",
-      "count": 870,
+      "count": 880,
       "headers": [
         "日期",
         "标题",
@@ -45,8 +45,9 @@
       ]
     }
   ],
-  "total": 1046,
+  "total": 1056,
   "dates": [
+    "2026-12-23",
     "2026-12-22",
     "2026-12-21",
     "2026-12-20",
@@ -156,8 +157,529 @@
     "2026-07-12",
     "2026-07-11"
   ],
-  "latest_date": "2026-12-22",
+  "latest_date": "2026-12-23",
   "papers": [
+    {
+      "id": "74e42c3e3703db9c",
+      "date": "2026-12-23",
+      "title": "Conditional Diffusion Transformer for Generative Site-Specific Beamforming",
+      "sheet": "每日论文推荐",
+      "row": 881,
+      "fields": {
+        "日期": "2026-12-23",
+        "标题": "Conditional Diffusion Transformer for Generative Site-Specific Beamforming",
+        "内容": "Ruihang Jiang, Zhaolin Wang, Yuanwei Liu。当探测功率被噪声污染，生成的恒模波束能否保持增益？条件 DiT 以探测 RSRP 为输入，在训练中加入不同强度的噪声，推理用 250 步 DDIM 生成多束候选，再按接收增益选择。 图 4 在 boston5g_28 噪声实验中固定候选数 32，输入 SNR 从 32 dB 降至 −4 dB，粗扫 64 束和 8 束时归一化波束成形增益分别变化 3.44 和 1.80 dB。变化小不表示绝对增益更高。",
+        "契合方向": "噪声增强扩散模型与波束复测",
+        "推荐理由": "与前篇形成计算和复测对照。固定场地划分、粗扫码本及候选数，把真值排序换成同一有噪测量排序，比较错选率与净速率。两文原始曲线不能直接排出优劣。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-10。已接受待刊。会议论文集 2026007742.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-17-radio-maps-and-site-specific-wireless-intelligence#:~:text=Conditional%20Diffusion%20Transformer%20for%20Generative%20Site-Specific%20Beamforming\n主办方议程。原文见会议论文集 2026007742.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-17-radio-maps-and-site-specific-wireless-intelligence",
+        "筛选备注": "式 (18) 计入额外 32 次测量。离线选择以真实信道模拟用户端，不直接证明有噪复测的可靠性。确定性 Transformer 只需一次前向计算。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Conditional+Diffusion+Transformer+for+Generative+Site-Specific+Beamforming%22+in%3Areadme&type=repositories",
+        "反馈匹配": "噪声增强扩散模型与波束复测",
+        "反馈权重说明": "与前篇形成计算和复测对照。固定场地划分、粗扫码本及候选数，把真值排序换成同一有噪测量排序，比较错选率与净速率。两文原始曲线不能直接排出优劣。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-17-radio-maps-and-site-specific-wireless-intelligence#:~:text=Conditional%20Diffusion%20Transformer%20for%20Generative%20Site-Specific%20Beamforming",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-17-radio-maps-and-site-specific-wireless-intelligence",
+        "代码/数据状态": "https://github.com/search?q=%22Conditional+Diffusion+Transformer+for+Generative+Site-Specific+Beamforming%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-23/",
+      "report_section": "## 10. Conditional Diffusion Transformer for Generative Site-Specific Beamforming\n\nRuihang Jiang, Zhaolin Wang, Yuanwei Liu。IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-10。噪声增强扩散模型与波束复测\n\n当探测功率被噪声污染，生成的恒模波束能否保持增益？条件 DiT 以探测 RSRP 为输入，在训练中加入不同强度的噪声，推理用 250 步 DDIM 生成多束候选，再按接收增益选择。\n\n图 4 在 boston5g_28 噪声实验中固定候选数 32，输入 SNR 从 32 dB 降至 −4 dB，粗扫 64 束和 8 束时归一化波束成形增益分别变化 3.44 和 1.80 dB。变化小不表示绝对增益更高。\n\n**适用条件** 式 (18) 计入额外 32 次测量。离线选择以真实信道模拟用户端，不直接证明有噪复测的可靠性。确定性 Transformer 只需一次前向计算。\n\n**迁移对照** 与前篇形成计算和复测对照。固定场地划分、粗扫码本及候选数，把真值排序换成同一有噪测量排序，比较错选率与净速率。两文原始曲线不能直接排出优劣。\n\n**发表核验** 已接受待刊。会议论文集 2026007742.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/wc-17-radio-maps-and-site-specific-wireless-intelligence#:~:text=Conditional%20Diffusion%20Transformer%20for%20Generative%20Site-Specific%20Beamforming)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Conditional+Diffusion+Transformer+for+Generative+Site-Specific+Beamforming%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-23/#paper-74e42c3e3703db9c",
+      "paper_url": "/papers/items/74e42c3e3703db9c/",
+      "paper_report_url": "/papers/items/74e42c3e3703db9c/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/wc-17-radio-maps-and-site-specific-wireless-intelligence#:~:text=Conditional%20Diffusion%20Transformer%20for%20Generative%20Site-Specific%20Beamforming",
+        "https://globecom2026.ieee-globecom.org/events/wc-17-radio-maps-and-site-specific-wireless-intelligence",
+        "https://github.com/search?q=%22Conditional+Diffusion+Transformer+for+Generative+Site-Specific+Beamforming%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/wc-17-radio-maps-and-site-specific-wireless-intelligence#:~:text=Conditional%20Diffusion%20Transformer%20for%20Generative%20Site-Specific%20Beamforming"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/74e42c3e3703db9c/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "6b5ca064dd1ed2a2",
+      "date": "2026-12-23",
+      "title": "Site-Specific Beamforming from RSRP Feedback via Conditional Flow Matching",
+      "sheet": "每日论文推荐",
+      "row": 880,
+      "fields": {
+        "日期": "2026-12-23",
+        "标题": "Site-Specific Beamforming from RSRP Feedback via Conditional Flow Matching",
+        "内容": "Cheng-Jie Zhao, Zhaolin Wang, Yuanwei Liu。粗扫功率对应多个可行波束时应如何决策？GenSSBF 用 DFT 探测的 RSRP 向量调制条件流速度场，将高斯样本映射到恒模波束，再发射候选，由用户反馈最强者。 算法 2 与式 (24) 中，每个样本采用 40 步 Euler 积分。默认粗扫 64 束、复测 8 束。仿真随候选数增加接近 MRT，遮挡丰富的 O1B 场景中多候选价值更明显。",
+        "契合方向": "功率反馈条件下的流匹配选束",
+        "推荐理由": "需改造。与直接生成复信道的工作分开比较。固定总探测次数和用户反馈规则，令确定性方法也输出相同数量的候选，另报波束成形增益与采样延迟。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-09。已接受待刊。会议论文集 2026008097.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive#:~:text=Site-Specific%20Beamforming%20from%20RSRP%20Feedback%20via%20Conditional%20Flow%20Matching\n主办方议程。原文见会议论文集 2026008097.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive",
+        "筛选备注": "在线探测为 64＋8 束。复测提供新增信息，功率反馈无法单独确定全局相位。采样轨迹可并行，步数不等于墙钟时延。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Site-Specific+Beamforming+from+RSRP+Feedback+via+Conditional+Flow+Matching%22+in%3Areadme&type=repositories",
+        "反馈匹配": "功率反馈条件下的流匹配选束",
+        "反馈权重说明": "需改造。与直接生成复信道的工作分开比较。固定总探测次数和用户反馈规则，令确定性方法也输出相同数量的候选，另报波束成形增益与采样延迟。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive#:~:text=Site-Specific%20Beamforming%20from%20RSRP%20Feedback%20via%20Conditional%20Flow%20Matching",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive",
+        "代码/数据状态": "https://github.com/search?q=%22Site-Specific+Beamforming+from+RSRP+Feedback+via+Conditional+Flow+Matching%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-23/",
+      "report_section": "## 9. Site-Specific Beamforming from RSRP Feedback via Conditional Flow Matching\n\nCheng-Jie Zhao, Zhaolin Wang, Yuanwei Liu。IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-09。功率反馈条件下的流匹配选束\n\n粗扫功率对应多个可行波束时应如何决策？GenSSBF 用 DFT 探测的 RSRP 向量调制条件流速度场，将高斯样本映射到恒模波束，再发射候选，由用户反馈最强者。\n\n算法 2 与式 (24) 中，每个样本采用 40 步 Euler 积分。默认粗扫 64 束、复测 8 束。仿真随候选数增加接近 MRT，遮挡丰富的 O1B 场景中多候选价值更明显。\n\n**适用条件** 在线探测为 64＋8 束。复测提供新增信息，功率反馈无法单独确定全局相位。采样轨迹可并行，步数不等于墙钟时延。\n\n**迁移对照** 需改造。与直接生成复信道的工作分开比较。固定总探测次数和用户反馈规则，令确定性方法也输出相同数量的候选，另报波束成形增益与采样延迟。\n\n**发表核验** 已接受待刊。会议论文集 2026008097.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive#:~:text=Site-Specific%20Beamforming%20from%20RSRP%20Feedback%20via%20Conditional%20Flow%20Matching)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Site-Specific+Beamforming+from+RSRP+Feedback+via+Conditional+Flow+Matching%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-23/#paper-6b5ca064dd1ed2a2",
+      "paper_url": "/papers/items/6b5ca064dd1ed2a2/",
+      "paper_report_url": "/papers/items/6b5ca064dd1ed2a2/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive#:~:text=Site-Specific%20Beamforming%20from%20RSRP%20Feedback%20via%20Conditional%20Flow%20Matching",
+        "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive",
+        "https://github.com/search?q=%22Site-Specific+Beamforming+from+RSRP+Feedback+via+Conditional+Flow+Matching%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/wc-p2-advanced-mimo-beamforming-and-emerging-wireless-technologies-interactive#:~:text=Site-Specific%20Beamforming%20from%20RSRP%20Feedback%20via%20Conditional%20Flow%20Matching"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/6b5ca064dd1ed2a2/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "9e689deb1fd380a1",
+      "date": "2026-12-23",
+      "title": "Multi-RF Mutual Information-Based Active Joint Beam Alignment and Channel Learning for mmWave Initial Access",
+      "sheet": "每日论文推荐",
+      "row": 879,
+      "fields": {
+        "日期": "2026-12-23",
+        "标题": "Multi-RF Mutual Information-Based Active Joint Beam Alignment and Channel Learning for mmWave Initial Access",
+        "内容": "Sanu Kumar, Chandra R. Murthy, Neelesh B. Mehta。下一束该测哪里？MI-BACL 根据用户历次导频的接收结果更新到达角和复增益的联合信念，用条件互信息下界从码本选择下一组接收向量。 图 2 和图 4 固定 14 次导频发送。两条射频链相对一条，在角度检测错误率 0.01 和复增益 MSE 0.01 处所需 SNR 分别低 4.5 和 3.3 dB。",
+        "契合方向": "主动探测与复增益联合估计",
+        "推荐理由": "主动采样基线。固定射频链数和复观测总数，只改变下一束选择准则。与定期刷新整图相比，可检验对后验不确定性最大的方向补测是否更有效。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-09。已接受待刊。会议论文集 2026007837.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems#:~:text=Multi-RF%20Mutual%20Information-Based%20Active%20Joint%20Beam%20Alignment%20and%20Channel%20Learning%20for%20mmWave%20Initial%20Access\n主办方议程。原文见会议论文集 2026007837.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems",
+        "筛选备注": "主实验使用离散角度，尚需检验离格与多簇情形。增加射频链改变了并行观测数量。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Multi-RF+Mutual+Information-Based+Active+Joint+Beam+Alignment+and+Channel+Learning+for+mmWave+Initial+Access%22+in%3Areadme&type=repositories",
+        "反馈匹配": "主动探测与复增益联合估计",
+        "反馈权重说明": "主动采样基线。固定射频链数和复观测总数，只改变下一束选择准则。与定期刷新整图相比，可检验对后验不确定性最大的方向补测是否更有效。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems#:~:text=Multi-RF%20Mutual%20Information-Based%20Active%20Joint%20Beam%20Alignment%20and%20Channel%20Learning%20for%20mmWave%20Initial%20Access",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems",
+        "代码/数据状态": "https://github.com/search?q=%22Multi-RF+Mutual+Information-Based+Active+Joint+Beam+Alignment+and+Channel+Learning+for+mmWave+Initial+Access%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-23/",
+      "report_section": "## 8. Multi-RF Mutual Information-Based Active Joint Beam Alignment and Channel Learning for mmWave Initial Access\n\nSanu Kumar, Chandra R. Murthy, Neelesh B. Mehta。IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-09。主动探测与复增益联合估计\n\n下一束该测哪里？MI-BACL 根据用户历次导频的接收结果更新到达角和复增益的联合信念，用条件互信息下界从码本选择下一组接收向量。\n\n图 2 和图 4 固定 14 次导频发送。两条射频链相对一条，在角度检测错误率 0.01 和复增益 MSE 0.01 处所需 SNR 分别低 4.5 和 3.3 dB。\n\n**适用条件** 主实验使用离散角度，尚需检验离格与多簇情形。增加射频链改变了并行观测数量。\n\n**迁移对照** 主动采样基线。固定射频链数和复观测总数，只改变下一束选择准则。与定期刷新整图相比，可检验对后验不确定性最大的方向补测是否更有效。\n\n**发表核验** 已接受待刊。会议论文集 2026007837.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems#:~:text=Multi-RF%20Mutual%20Information-Based%20Active%20Joint%20Beam%20Alignment%20and%20Channel%20Learning%20for%20mmWave%20Initial%20Access)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Multi-RF+Mutual+Information-Based+Active+Joint+Beam+Alignment+and+Channel+Learning+for+mmWave+Initial+Access%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-23/#paper-9e689deb1fd380a1",
+      "paper_url": "/papers/items/9e689deb1fd380a1/",
+      "paper_report_url": "/papers/items/9e689deb1fd380a1/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems#:~:text=Multi-RF%20Mutual%20Information-Based%20Active%20Joint%20Beam%20Alignment%20and%20Channel%20Learning%20for%20mmWave%20Initial%20Access",
+        "https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems",
+        "https://github.com/search?q=%22Multi-RF+Mutual+Information-Based+Active+Joint+Beam+Alignment+and+Channel+Learning+for+mmWave+Initial+Access%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems#:~:text=Multi-RF%20Mutual%20Information-Based%20Active%20Joint%20Beam%20Alignment%20and%20Channel%20Learning%20for%20mmWave%20Initial%20Access"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/9e689deb1fd380a1/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "7c648034240a0b9a",
+      "date": "2026-12-23",
+      "title": "Low-Complexity Hybrid-Field Channel Estimation for Non-Square UPA-Assisted XL-MIMO Systems",
+      "sheet": "每日论文推荐",
+      "row": 878,
+      "fields": {
+        "日期": "2026-12-23",
+        "标题": "Low-Complexity Hybrid-Field Channel Estimation for Non-Square UPA-Assisted XL-MIMO Systems",
+        "内容": "Yilong Liu, Xi Yang, Binggui Zhou, Yu Han。短竖直孔径会让相邻俯仰角难以分开。作者从上行导频阵列响应出发，双向线性预测虚拟阵元，用 Ex-DFT-NOMP 提取俯仰角，再以混合场 DFrFT-NOMP 和子空间配对恢复其余路径参数及复信道。 图 3(a) 低 SNR 下扩到 55 个阵元的俯仰角估计最准确，高 SNR 时过度递推会累积误差。图 3(b) 另给出了整信道 NMSE。",
+        "契合方向": "非方形阵列的空间外推",
+        "推荐理由": "可作结构化基线。固定真实阵元和导频，对比不同外推长度下的未测误差，检验何时应停止扩展。区别于时间预测，这里延伸的是同一时刻的阵列孔径。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-09。已接受待刊。会议论文集 2026007015v2.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems#:~:text=Low-Complexity%20Hybrid-Field%20Channel%20Estimation%20for%20Non-Square%20UPA-Assisted%20XL-MIMO%20Systems\n主办方议程。原文见会议论文集 2026007015v2.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems",
+        "筛选备注": "虚拟孔径没有带来独立观测。阵元轴上的指数结构与抽样方式限制了它向任意稀疏波束掩码的迁移。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Low-Complexity+Hybrid-Field+Channel+Estimation+for+Non-Square+UPA-Assisted+XL-MIMO+Systems%22+in%3Areadme&type=repositories",
+        "反馈匹配": "非方形阵列的空间外推",
+        "反馈权重说明": "可作结构化基线。固定真实阵元和导频，对比不同外推长度下的未测误差，检验何时应停止扩展。区别于时间预测，这里延伸的是同一时刻的阵列孔径。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems#:~:text=Low-Complexity%20Hybrid-Field%20Channel%20Estimation%20for%20Non-Square%20UPA-Assisted%20XL-MIMO%20Systems",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems",
+        "代码/数据状态": "https://github.com/search?q=%22Low-Complexity+Hybrid-Field+Channel+Estimation+for+Non-Square+UPA-Assisted+XL-MIMO+Systems%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-23/",
+      "report_section": "## 7. Low-Complexity Hybrid-Field Channel Estimation for Non-Square UPA-Assisted XL-MIMO Systems\n\nYilong Liu, Xi Yang, Binggui Zhou, Yu Han。IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-09。非方形阵列的空间外推\n\n短竖直孔径会让相邻俯仰角难以分开。作者从上行导频阵列响应出发，双向线性预测虚拟阵元，用 Ex-DFT-NOMP 提取俯仰角，再以混合场 DFrFT-NOMP 和子空间配对恢复其余路径参数及复信道。\n\n图 3(a) 低 SNR 下扩到 55 个阵元的俯仰角估计最准确，高 SNR 时过度递推会累积误差。图 3(b) 另给出了整信道 NMSE。\n\n**适用条件** 虚拟孔径没有带来独立观测。阵元轴上的指数结构与抽样方式限制了它向任意稀疏波束掩码的迁移。\n\n**迁移对照** 可作结构化基线。固定真实阵元和导频，对比不同外推长度下的未测误差，检验何时应停止扩展。区别于时间预测，这里延伸的是同一时刻的阵列孔径。\n\n**发表核验** 已接受待刊。会议论文集 2026007015v2.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems#:~:text=Low-Complexity%20Hybrid-Field%20Channel%20Estimation%20for%20Non-Square%20UPA-Assisted%20XL-MIMO%20Systems)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Low-Complexity+Hybrid-Field+Channel+Estimation+for+Non-Square+UPA-Assisted+XL-MIMO+Systems%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-23/#paper-7c648034240a0b9a",
+      "paper_url": "/papers/items/7c648034240a0b9a/",
+      "paper_report_url": "/papers/items/7c648034240a0b9a/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems#:~:text=Low-Complexity%20Hybrid-Field%20Channel%20Estimation%20for%20Non-Square%20UPA-Assisted%20XL-MIMO%20Systems",
+        "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems",
+        "https://github.com/search?q=%22Low-Complexity+Hybrid-Field+Channel+Estimation+for+Non-Square+UPA-Assisted+XL-MIMO+Systems%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/spc-5-near-field-and-xl-mimo-systems#:~:text=Low-Complexity%20Hybrid-Field%20Channel%20Estimation%20for%20Non-Square%20UPA-Assisted%20XL-MIMO%20Systems"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/7c648034240a0b9a/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "4dcf885febf1661e",
+      "date": "2026-12-23",
+      "title": "Sensing Angle-Assisted Sparse Bayesian Learning for Channel Estimation in ISAC",
+      "sheet": "每日论文推荐",
+      "row": 877,
+      "fields": {
+        "日期": "2026-12-23",
+        "标题": "Sensing Angle-Assisted Sparse Bayesian Learning for Channel Estimation in ISAC",
+        "内容": "Yuanyi Liang, Xiaoxu Zhang, Chang Liu, Yue Xiao, Li Hao。感知到的角度如何影响通信信道恢复？基站先从感知导频回波估计角支撑，再用它调整上行通信导频恢复中的稀疏先验。ASBL 引入角度信息，CoFe-ASBL 用对角估计和并行共轭梯度求解替代显式求逆。 图 2(a) 固定感知 SNR 为 15 dB，作者报告 ASBL 和 CoFe-ASBL 相对 OMP 分别约有 2 和 4 dB 的性能优势。图 2(c) 在两侧均为 15 dB 时比较迭代收敛。",
+        "契合方向": "共享散射角与稀疏贝叶斯估计",
+        "推荐理由": "可改成角度先验基线。保持通信导频、字典、求解器和先验强度相同，只平移支撑位置，比较正确、错位和不加偏好的恢复结果，检验未测方向何时需要回退。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 Workshop，2026 年。场次日期 2026-12-07。已接受待刊。会议论文集 2026009081.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond#:~:text=Sensing%20Angle-Assisted%20Sparse%20Bayesian%20Learning%20for%20Channel%20Estimation%20in%20ISAC\n主办方议程。原文见会议论文集 2026009081.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond",
+        "筛选备注": "对 OMP 的差距同时包含推断算法与额外感知信息。共享散射假设不保证地图失配时仍有收益。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Sensing+Angle-Assisted+Sparse+Bayesian+Learning+for+Channel+Estimation+in+ISAC%22+in%3Areadme&type=repositories",
+        "反馈匹配": "共享散射角与稀疏贝叶斯估计",
+        "反馈权重说明": "可改成角度先验基线。保持通信导频、字典、求解器和先验强度相同，只平移支撑位置，比较正确、错位和不加偏好的恢复结果，检验未测方向何时需要回退。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond#:~:text=Sensing%20Angle-Assisted%20Sparse%20Bayesian%20Learning%20for%20Channel%20Estimation%20in%20ISAC",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond",
+        "代码/数据状态": "https://github.com/search?q=%22Sensing+Angle-Assisted+Sparse+Bayesian+Learning+for+Channel+Estimation+in+ISAC%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-23/",
+      "report_section": "## 6. Sensing Angle-Assisted Sparse Bayesian Learning for Channel Estimation in ISAC\n\nYuanyi Liang, Xiaoxu Zhang, Chang Liu, Yue Xiao, Li Hao。IEEE GLOBECOM 2026 Workshop，2026 年。场次日期 2026-12-07。共享散射角与稀疏贝叶斯估计\n\n感知到的角度如何影响通信信道恢复？基站先从感知导频回波估计角支撑，再用它调整上行通信导频恢复中的稀疏先验。ASBL 引入角度信息，CoFe-ASBL 用对角估计和并行共轭梯度求解替代显式求逆。\n\n图 2(a) 固定感知 SNR 为 15 dB，作者报告 ASBL 和 CoFe-ASBL 相对 OMP 分别约有 2 和 4 dB 的性能优势。图 2(c) 在两侧均为 15 dB 时比较迭代收敛。\n\n**适用条件** 对 OMP 的差距同时包含推断算法与额外感知信息。共享散射假设不保证地图失配时仍有收益。\n\n**迁移对照** 可改成角度先验基线。保持通信导频、字典、求解器和先验强度相同，只平移支撑位置，比较正确、错位和不加偏好的恢复结果，检验未测方向何时需要回退。\n\n**发表核验** 已接受待刊。会议论文集 2026009081.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond#:~:text=Sensing%20Angle-Assisted%20Sparse%20Bayesian%20Learning%20for%20Channel%20Estimation%20in%20ISAC)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Sensing+Angle-Assisted+Sparse+Bayesian+Learning+for+Channel+Estimation+in+ISAC%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-23/#paper-4dcf885febf1661e",
+      "paper_url": "/papers/items/4dcf885febf1661e/",
+      "paper_report_url": "/papers/items/4dcf885febf1661e/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond#:~:text=Sensing%20Angle-Assisted%20Sparse%20Bayesian%20Learning%20for%20Channel%20Estimation%20in%20ISAC",
+        "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond",
+        "https://github.com/search?q=%22Sensing+Angle-Assisted+Sparse+Bayesian+Learning+for+Channel+Estimation+in+ISAC%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond#:~:text=Sensing%20Angle-Assisted%20Sparse%20Bayesian%20Learning%20for%20Channel%20Estimation%20in%20ISAC"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/4dcf885febf1661e/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "d13fb3fab066089c",
+      "date": "2026-12-23",
+      "title": "FUNet: Feature-Modulated UNet with Dual Pilot Fusion for Channel Estimation",
+      "sheet": "每日论文推荐",
+      "row": 876,
+      "fields": {
+        "日期": "2026-12-23",
+        "标题": "FUNet: Feature-Modulated UNet with Dual Pilot Fusion for Channel Estimation",
+        "内容": "Ke Ma, Xinran Fang, Feng Wang, Rui Zeng, Lihui Lei, Shu Tan。历史参考信号能否补充当前导频的相关性信息？FUNet 将当前 DMRS 的 LS 估计送入 UNet，用 CNN-GRU 编码历史 TRS 的 LS 序列，再由 FiLM 调制瓶颈特征。 图 3 比较特征拼接与调制。图 4 中 TDL-D 下相对最强基线的平均 NMSE 改善为 1.27 dB。表 I 将 TRS 编码的 1.08M FLOPs 按 20 槽周期摊为每槽 54K。",
+        "契合方向": "历史参考信号辅助的同帧估计",
+        "推荐理由": "需改造为同帧对照。与只看导频密度的实验相比，可缓存同一历史特征并人为延后一次更新，固定当前 DMRS 和权重，在多普勒突变前后分别看已测与未测方向的误差。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 Workshop，2026 年。场次日期 2026-12-07。已接受待刊。会议论文集 2026008982.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-01-7th-workshop-emerging-topics-6g-communications-0#:~:text=FUNet%3A%20Feature-Modulated%20UNet%20with%20Dual%20Pilot%20Fusion%20for%20Channel%20Estimation\n主办方议程。原文见会议论文集 2026008982.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-01-7th-workshop-emerging-topics-6g-communications-0",
+        "筛选备注": "推理时仍有目标时隙的 DMRS。平均开销也不能代表刷新槽的峰值延迟。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22FUNet%3A+Feature-Modulated+UNet+with+Dual+Pilot+Fusion+for+Channel+Estimation%22+in%3Areadme&type=repositories",
+        "反馈匹配": "历史参考信号辅助的同帧估计",
+        "反馈权重说明": "需改造为同帧对照。与只看导频密度的实验相比，可缓存同一历史特征并人为延后一次更新，固定当前 DMRS 和权重，在多普勒突变前后分别看已测与未测方向的误差。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-01-7th-workshop-emerging-topics-6g-communications-0#:~:text=FUNet%3A%20Feature-Modulated%20UNet%20with%20Dual%20Pilot%20Fusion%20for%20Channel%20Estimation",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-01-7th-workshop-emerging-topics-6g-communications-0",
+        "代码/数据状态": "https://github.com/search?q=%22FUNet%3A+Feature-Modulated+UNet+with+Dual+Pilot+Fusion+for+Channel+Estimation%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-23/",
+      "report_section": "## 5. FUNet: Feature-Modulated UNet with Dual Pilot Fusion for Channel Estimation\n\nKe Ma, Xinran Fang, Feng Wang, Rui Zeng, Lihui Lei, Shu Tan。IEEE GLOBECOM 2026 Workshop，2026 年。场次日期 2026-12-07。历史参考信号辅助的同帧估计\n\n历史参考信号能否补充当前导频的相关性信息？FUNet 将当前 DMRS 的 LS 估计送入 UNet，用 CNN-GRU 编码历史 TRS 的 LS 序列，再由 FiLM 调制瓶颈特征。\n\n图 3 比较特征拼接与调制。图 4 中 TDL-D 下相对最强基线的平均 NMSE 改善为 1.27 dB。表 I 将 TRS 编码的 1.08M FLOPs 按 20 槽周期摊为每槽 54K。\n\n**适用条件** 推理时仍有目标时隙的 DMRS。平均开销也不能代表刷新槽的峰值延迟。\n\n**迁移对照** 需改造为同帧对照。与只看导频密度的实验相比，可缓存同一历史特征并人为延后一次更新，固定当前 DMRS 和权重，在多普勒突变前后分别看已测与未测方向的误差。\n\n**发表核验** 已接受待刊。会议论文集 2026008982.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/ws-01-7th-workshop-emerging-topics-6g-communications-0#:~:text=FUNet%3A%20Feature-Modulated%20UNet%20with%20Dual%20Pilot%20Fusion%20for%20Channel%20Estimation)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22FUNet%3A+Feature-Modulated+UNet+with+Dual+Pilot+Fusion+for+Channel+Estimation%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-23/#paper-d13fb3fab066089c",
+      "paper_url": "/papers/items/d13fb3fab066089c/",
+      "paper_report_url": "/papers/items/d13fb3fab066089c/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/ws-01-7th-workshop-emerging-topics-6g-communications-0#:~:text=FUNet%3A%20Feature-Modulated%20UNet%20with%20Dual%20Pilot%20Fusion%20for%20Channel%20Estimation",
+        "https://globecom2026.ieee-globecom.org/events/ws-01-7th-workshop-emerging-topics-6g-communications-0",
+        "https://github.com/search?q=%22FUNet%3A+Feature-Modulated+UNet+with+Dual+Pilot+Fusion+for+Channel+Estimation%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/ws-01-7th-workshop-emerging-topics-6g-communications-0#:~:text=FUNet%3A%20Feature-Modulated%20UNet%20with%20Dual%20Pilot%20Fusion%20for%20Channel%20Estimation"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/d13fb3fab066089c/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "8a869eeeeadb6f60",
+      "date": "2026-12-23",
+      "title": "Doppler Wideband Effect Modeling and Channel Compensation for Wireless Sensing",
+      "sheet": "每日论文推荐",
+      "row": 875,
+      "fields": {
+        "日期": "2026-12-23",
+        "标题": "Doppler Wideband Effect Modeling and Channel Compensation for Wireless Sensing",
+        "内容": "Mian Qin, Shaoshuai Fan, Xuzhen Zhu。何时不能对所有子载波沿用同一多普勒？同一基站收发 OFDM，利用回波估计目标距离和速度。Joint Compensation and Search 先重构相位以减轻时频扩散，再在粗估计邻域做超分辨搜索。 图 6、7 固定载频 30 GHz、带宽 1 GHz、时长 10 ms。目标速度增加时传统二维 FFT 的误差上升，补偿后距离和速度 RMSE 下降，局部搜索进一步改善结果。",
+        "契合方向": "宽带多普勒失配与参数估计",
+        "推荐理由": "物理基线。区别于校正所有抽头共有的相位，只将单程预测器的公共多普勒换成随子载波变化的相位推进，固定最后导频和时距，检查带边与中心的残差斜率。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-10。已接受待刊。会议论文集 2026007254.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/spc-9-radar-wireless-sensing-and-parameter-estimation#:~:text=Doppler%20Wideband%20Effect%20Modeling%20and%20Channel%20Compensation%20for%20Wireless%20Sensing\n主办方议程。原文见会议论文集 2026007254.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/spc-9-radar-wireless-sensing-and-parameter-estimation",
+        "筛选备注": "单站回波含往返传播，参数误差曲线不能直接代表单程通信的预测性能。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Doppler+Wideband+Effect+Modeling+and+Channel+Compensation+for+Wireless+Sensing%22+in%3Areadme&type=repositories",
+        "反馈匹配": "宽带多普勒失配与参数估计",
+        "反馈权重说明": "物理基线。区别于校正所有抽头共有的相位，只将单程预测器的公共多普勒换成随子载波变化的相位推进，固定最后导频和时距，检查带边与中心的残差斜率。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/spc-9-radar-wireless-sensing-and-parameter-estimation#:~:text=Doppler%20Wideband%20Effect%20Modeling%20and%20Channel%20Compensation%20for%20Wireless%20Sensing",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/spc-9-radar-wireless-sensing-and-parameter-estimation",
+        "代码/数据状态": "https://github.com/search?q=%22Doppler+Wideband+Effect+Modeling+and+Channel+Compensation+for+Wireless+Sensing%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-23/",
+      "report_section": "## 4. Doppler Wideband Effect Modeling and Channel Compensation for Wireless Sensing\n\nMian Qin, Shaoshuai Fan, Xuzhen Zhu。IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-10。宽带多普勒失配与参数估计\n\n何时不能对所有子载波沿用同一多普勒？同一基站收发 OFDM，利用回波估计目标距离和速度。Joint Compensation and Search 先重构相位以减轻时频扩散，再在粗估计邻域做超分辨搜索。\n\n图 6、7 固定载频 30 GHz、带宽 1 GHz、时长 10 ms。目标速度增加时传统二维 FFT 的误差上升，补偿后距离和速度 RMSE 下降，局部搜索进一步改善结果。\n\n**适用条件** 单站回波含往返传播，参数误差曲线不能直接代表单程通信的预测性能。\n\n**迁移对照** 物理基线。区别于校正所有抽头共有的相位，只将单程预测器的公共多普勒换成随子载波变化的相位推进，固定最后导频和时距，检查带边与中心的残差斜率。\n\n**发表核验** 已接受待刊。会议论文集 2026007254.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/spc-9-radar-wireless-sensing-and-parameter-estimation#:~:text=Doppler%20Wideband%20Effect%20Modeling%20and%20Channel%20Compensation%20for%20Wireless%20Sensing)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Doppler+Wideband+Effect+Modeling+and+Channel+Compensation+for+Wireless+Sensing%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-23/#paper-8a869eeeeadb6f60",
+      "paper_url": "/papers/items/8a869eeeeadb6f60/",
+      "paper_report_url": "/papers/items/8a869eeeeadb6f60/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/spc-9-radar-wireless-sensing-and-parameter-estimation#:~:text=Doppler%20Wideband%20Effect%20Modeling%20and%20Channel%20Compensation%20for%20Wireless%20Sensing",
+        "https://globecom2026.ieee-globecom.org/events/spc-9-radar-wireless-sensing-and-parameter-estimation",
+        "https://github.com/search?q=%22Doppler+Wideband+Effect+Modeling+and+Channel+Compensation+for+Wireless+Sensing%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/spc-9-radar-wireless-sensing-and-parameter-estimation#:~:text=Doppler%20Wideband%20Effect%20Modeling%20and%20Channel%20Compensation%20for%20Wireless%20Sensing"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/8a869eeeeadb6f60/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "24707125fdde0d02",
+      "date": "2026-12-23",
+      "title": "When Outdated Information Matters: Optimal Fusion with Memory for Multi-Sensor Networked Control with Random Delay",
+      "sheet": "每日论文推荐",
+      "row": 874,
+      "fields": {
+        "日期": "2026-12-23",
+        "标题": "When Outdated Information Matters: Optimal Fusion with Memory for Multi-Sensor Networked Control with Random Delay",
+        "内容": "Jia Zhang, Wei Feng, Vincent Lau, Chih-Chun Wang。各传感器的最新估计是否已经足够？在线性二次高斯控制中，控制器接收随机延迟的量化状态估计。Cumulative State Fusion 在扩展状态上进行卡尔曼递推，计入量化误差和跨传感器相关性。 图 2 最左端量化误差可忽略时，CSF 的平均状态平方范数比只用最新信息的 FSF 低约 15%。文中将无限精度下的极限与有限精度仿真分开。",
+        "契合方向": "随机延迟下的历史信息融合",
+        "推荐理由": "理论参考。把迟到导频的采集时刻和到达时刻分开，固定截止时刻已到达的包，只改变是否保留旧估计的条件创新量。与单纯延长输入窗口相比，可检验重复计数造成的过度自信。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-09。已接受待刊。会议论文集 2026007872.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/iotsn-5-distributed-storage-data-fusion-and-federated-learning-iot#:~:text=When%20Outdated%20Information%20Matters%3A%20Optimal%20Fusion%20with%20Memory%20for%20Multi-Sensor%20Networked%20Control%20with%20Random%20Delay\n主办方议程。原文见会议论文集 2026007872.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/iotsn-5-distributed-storage-data-fusion-and-federated-learning-iot",
+        "筛选备注": "指标是闭环控制状态的二阶矩。增益取决于系统动态和误差相关性，不能按比例换算为信道 NMSE。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22When+Outdated+Information+Matters%3A+Optimal+Fusion+with+Memory+for+Multi-Sensor+Networked+Control+with+Random+Delay%22+in%3Areadme&type=repositories",
+        "反馈匹配": "随机延迟下的历史信息融合",
+        "反馈权重说明": "理论参考。把迟到导频的采集时刻和到达时刻分开，固定截止时刻已到达的包，只改变是否保留旧估计的条件创新量。与单纯延长输入窗口相比，可检验重复计数造成的过度自信。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/iotsn-5-distributed-storage-data-fusion-and-federated-learning-iot#:~:text=When%20Outdated%20Information%20Matters%3A%20Optimal%20Fusion%20with%20Memory%20for%20Multi-Sensor%20Networked%20Control%20with%20Random%20Delay",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/iotsn-5-distributed-storage-data-fusion-and-federated-learning-iot",
+        "代码/数据状态": "https://github.com/search?q=%22When+Outdated+Information+Matters%3A+Optimal+Fusion+with+Memory+for+Multi-Sensor+Networked+Control+with+Random+Delay%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-23/",
+      "report_section": "## 3. When Outdated Information Matters: Optimal Fusion with Memory for Multi-Sensor Networked Control with Random Delay\n\nJia Zhang, Wei Feng, Vincent Lau, Chih-Chun Wang。IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-09。随机延迟下的历史信息融合\n\n各传感器的最新估计是否已经足够？在线性二次高斯控制中，控制器接收随机延迟的量化状态估计。Cumulative State Fusion 在扩展状态上进行卡尔曼递推，计入量化误差和跨传感器相关性。\n\n图 2 最左端量化误差可忽略时，CSF 的平均状态平方范数比只用最新信息的 FSF 低约 15%。文中将无限精度下的极限与有限精度仿真分开。\n\n**适用条件** 指标是闭环控制状态的二阶矩。增益取决于系统动态和误差相关性，不能按比例换算为信道 NMSE。\n\n**迁移对照** 理论参考。把迟到导频的采集时刻和到达时刻分开，固定截止时刻已到达的包，只改变是否保留旧估计的条件创新量。与单纯延长输入窗口相比，可检验重复计数造成的过度自信。\n\n**发表核验** 已接受待刊。会议论文集 2026007872.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/iotsn-5-distributed-storage-data-fusion-and-federated-learning-iot#:~:text=When%20Outdated%20Information%20Matters%3A%20Optimal%20Fusion%20with%20Memory%20for%20Multi-Sensor%20Networked%20Control%20with%20Random%20Delay)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22When+Outdated+Information+Matters%3A+Optimal+Fusion+with+Memory+for+Multi-Sensor+Networked+Control+with+Random+Delay%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-23/#paper-24707125fdde0d02",
+      "paper_url": "/papers/items/24707125fdde0d02/",
+      "paper_report_url": "/papers/items/24707125fdde0d02/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/iotsn-5-distributed-storage-data-fusion-and-federated-learning-iot#:~:text=When%20Outdated%20Information%20Matters%3A%20Optimal%20Fusion%20with%20Memory%20for%20Multi-Sensor%20Networked%20Control%20with%20Random%20Delay",
+        "https://globecom2026.ieee-globecom.org/events/iotsn-5-distributed-storage-data-fusion-and-federated-learning-iot",
+        "https://github.com/search?q=%22When+Outdated+Information+Matters%3A+Optimal+Fusion+with+Memory+for+Multi-Sensor+Networked+Control+with+Random+Delay%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/iotsn-5-distributed-storage-data-fusion-and-federated-learning-iot#:~:text=When%20Outdated%20Information%20Matters%3A%20Optimal%20Fusion%20with%20Memory%20for%20Multi-Sensor%20Networked%20Control%20with%20Random%20Delay"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/24707125fdde0d02/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "c58f2d502ca51604",
+      "date": "2026-12-23",
+      "title": "Persistent Spatio-Kinematic Multipath Tracking for Predictive ISAC in Dynamic Environments",
+      "sheet": "每日论文推荐",
+      "row": 873,
+      "fields": {
+        "日期": "2026-12-23",
+        "标题": "Persistent Spatio-Kinematic Multipath Tracking for Predictive ISAC in Dynamic Environments",
+        "内容": "Xigang Gao, Haoyu Wang, Zhi Sun。两条路径角度接近时，历史轨迹会不会串线？作者从逐帧 CSI 提取时延、多普勒和角度，用二分图匹配关联路径。遮挡时由 LSTM 编码历史运动状态，神经随机微分方程外推轨迹。 射线追踪与交通仿真中，图 4 报告超过九成评估帧的定位误差在 1 m 内。图 7 扫描 1–5 ms 探测参考信号周期，混合视距与非视距场景中 DDA Tracking+AI 的预测 NMSE 优于文中对照。",
+        "契合方向": "遮挡期间的多径跟踪与信道预测",
+        "推荐理由": "需改造。沿用相同的含噪导频与路径提取器，只替换遮挡段外推规则。分别报告持续可见、失联和重现时同一终点的复信道 NMSE 与误块率，检查错误关联有无跨帧延续。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-08。已接受待刊。会议论文集 2026007688.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Persistent%20Spatio-Kinematic%20Multipath%20Tracking%20for%20Predictive%20ISAC%20in%20Dynamic%20Environments\n主办方议程。原文见会议论文集 2026007688.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive",
+        "筛选备注": "图 7 横轴是 SRS 周期。仅凭周期无法确定从最后一个可用导频到每个目标的时距、跨帧相位基准或区间内误差如何聚合。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Persistent+Spatio-Kinematic+Multipath+Tracking+for+Predictive+ISAC+in+Dynamic+Environments%22+in%3Areadme&type=repositories",
+        "反馈匹配": "遮挡期间的多径跟踪与信道预测",
+        "反馈权重说明": "需改造。沿用相同的含噪导频与路径提取器，只替换遮挡段外推规则。分别报告持续可见、失联和重现时同一终点的复信道 NMSE 与误块率，检查错误关联有无跨帧延续。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Persistent%20Spatio-Kinematic%20Multipath%20Tracking%20for%20Predictive%20ISAC%20in%20Dynamic%20Environments",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive",
+        "代码/数据状态": "https://github.com/search?q=%22Persistent+Spatio-Kinematic+Multipath+Tracking+for+Predictive+ISAC+in+Dynamic+Environments%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-23/",
+      "report_section": "## 2. Persistent Spatio-Kinematic Multipath Tracking for Predictive ISAC in Dynamic Environments\n\nXigang Gao, Haoyu Wang, Zhi Sun。IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-08。遮挡期间的多径跟踪与信道预测\n\n两条路径角度接近时，历史轨迹会不会串线？作者从逐帧 CSI 提取时延、多普勒和角度，用二分图匹配关联路径。遮挡时由 LSTM 编码历史运动状态，神经随机微分方程外推轨迹。\n\n射线追踪与交通仿真中，图 4 报告超过九成评估帧的定位误差在 1 m 内。图 7 扫描 1–5 ms 探测参考信号周期，混合视距与非视距场景中 DDA Tracking+AI 的预测 NMSE 优于文中对照。\n\n**适用条件** 图 7 横轴是 SRS 周期。仅凭周期无法确定从最后一个可用导频到每个目标的时距、跨帧相位基准或区间内误差如何聚合。\n\n**迁移对照** 需改造。沿用相同的含噪导频与路径提取器，只替换遮挡段外推规则。分别报告持续可见、失联和重现时同一终点的复信道 NMSE 与误块率，检查错误关联有无跨帧延续。\n\n**发表核验** 已接受待刊。会议论文集 2026007688.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Persistent%20Spatio-Kinematic%20Multipath%20Tracking%20for%20Predictive%20ISAC%20in%20Dynamic%20Environments)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Persistent+Spatio-Kinematic+Multipath+Tracking+for+Predictive+ISAC+in+Dynamic+Environments%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-23/#paper-c58f2d502ca51604",
+      "paper_url": "/papers/items/c58f2d502ca51604/",
+      "paper_report_url": "/papers/items/c58f2d502ca51604/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Persistent%20Spatio-Kinematic%20Multipath%20Tracking%20for%20Predictive%20ISAC%20in%20Dynamic%20Environments",
+        "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive",
+        "https://github.com/search?q=%22Persistent+Spatio-Kinematic+Multipath+Tracking+for+Predictive+ISAC+in+Dynamic+Environments%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Persistent%20Spatio-Kinematic%20Multipath%20Tracking%20for%20Predictive%20ISAC%20in%20Dynamic%20Environments"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/c58f2d502ca51604/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "99f568bee3757b22",
+      "date": "2026-12-23",
+      "title": "Packet-Level Complex CIR Tracking for Communication-Native mmWave Sensing: An 802.11ad Testbed",
+      "sheet": "每日论文推荐",
+      "row": 872,
+      "fields": {
+        "日期": "2026-12-23",
+        "标题": "Packet-Level Complex CIR Tracking for Communication-Native mmWave Sensing: An 802.11ad Testbed",
+        "内容": "Raquel Marina Noguera Oishi, Haoqiu Xiong, Hany Assasa, Sofie Pollin。共享射频参考后，跨包相位还能直接比较吗？作者从 60 GHz 802.11ad 测试台逐包读出 128 抽头复冲激响应。式 (3)–(6) 用对数幅度的中位模板对齐时延，再扣除静态反射径相位。 表 I 的 39 段记录中，依次做时间戳规整、时延对齐和相噪补偿后，呼吸波形绝对相关系数中位数为 0.41、0.52、0.61。",
+        "契合方向": "实测复信道的跨包相位参考",
+        "推荐理由": "需改造。相较只比较不同预测时距，先冻结历史时延模板，再检验静态径校相的增量。预测时保留最后导频的参考系，禁止用未来真值重新对相。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 Workshop，2026 年。场次日期 2026-12-11。已接受待刊。会议论文集 2026009682.pdf。议程确认录用，尚未核实 Xplore 出版。相关预印本 arXiv 2609.15622。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2609.15622",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-34-workshop-sensing-native-radio-access-networks-6g-waves-services-0",
+        "筛选备注": "依赖可分离的静态参考径。整段中位模板和呼吸信号的零相位滤波不能原样用于在线预测。指标衡量呼吸波形。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Packet-Level+Complex+CIR+Tracking+for+Communication-Native+mmWave+Sensing%3A+An+802.11ad+Testbed%22+in%3Areadme&type=repositories",
+        "反馈匹配": "实测复信道的跨包相位参考",
+        "反馈权重说明": "需改造。相较只比较不同预测时距，先冻结历史时延模板，再检验静态径校相的增量。预测时保留最后导频的参考系，禁止用未来真值重新对相。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2609.15622",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-34-workshop-sensing-native-radio-access-networks-6g-waves-services-0",
+        "代码/数据状态": "https://github.com/search?q=%22Packet-Level+Complex+CIR+Tracking+for+Communication-Native+mmWave+Sensing%3A+An+802.11ad+Testbed%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-23/",
+      "report_section": "## 1. Packet-Level Complex CIR Tracking for Communication-Native mmWave Sensing: An 802.11ad Testbed\n\nRaquel Marina Noguera Oishi, Haoqiu Xiong, Hany Assasa, Sofie Pollin。IEEE GLOBECOM 2026 Workshop，2026 年。场次日期 2026-12-11。实测复信道的跨包相位参考\n\n共享射频参考后，跨包相位还能直接比较吗？作者从 60 GHz 802.11ad 测试台逐包读出 128 抽头复冲激响应。式 (3)–(6) 用对数幅度的中位模板对齐时延，再扣除静态反射径相位。\n\n表 I 的 39 段记录中，依次做时间戳规整、时延对齐和相噪补偿后，呼吸波形绝对相关系数中位数为 0.41、0.52、0.61。\n\n**适用条件** 依赖可分离的静态参考径。整段中位模板和呼吸信号的零相位滤波不能原样用于在线预测。指标衡量呼吸波形。\n\n**迁移对照** 需改造。相较只比较不同预测时距，先冻结历史时延模板，再检验静态径校相的增量。预测时保留最后导频的参考系，禁止用未来真值重新对相。\n\n**发表核验** 已接受待刊。会议论文集 2026009682.pdf。议程确认录用，尚未核实 Xplore 出版。相关预印本 arXiv 2609.15622。[会议议程](https://globecom2026.ieee-globecom.org/events/ws-34-workshop-sensing-native-radio-access-networks-6g-waves-services-0#:~:text=Packet-Level%20Complex%20CIR%20Tracking%20for%20Communication-Native%20mmWave%20Sensing%3A%20An%20802.11ad%20Testbed)。[相关预印本 PDF](https://arxiv.org/pdf/2609.15622)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Packet-Level+Complex+CIR+Tracking+for+Communication-Native+mmWave+Sensing%3A+An+802.11ad+Testbed%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-23/#paper-99f568bee3757b22",
+      "paper_url": "/papers/items/99f568bee3757b22/",
+      "paper_report_url": "/papers/items/99f568bee3757b22/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2609.15622",
+        "https://globecom2026.ieee-globecom.org/events/ws-34-workshop-sensing-native-radio-access-networks-6g-waves-services-0",
+        "https://github.com/search?q=%22Packet-Level+Complex+CIR+Tracking+for+Communication-Native+mmWave+Sensing%3A+An+802.11ad+Testbed%22+in%3Areadme&type=repositories",
+        "https://globecom2026.ieee-globecom.org/events/ws-34-workshop-sensing-native-radio-access-networks-6g-waves-services-0#:~:text=Packet-Level%20Complex%20CIR%20Tracking%20for%20Communication-Native%20mmWave%20Sensing%3A%20An%20802.11ad%20Testbed"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2609.15622"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "running",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/99f568bee3757b22/#paper-translation",
+      "full_translation_label": "全文翻译（进行中）"
+    },
     {
       "id": "9334f8e1243ff8e7",
       "date": "2026-12-22",
@@ -58401,6 +58923,17 @@
   ],
   "reports": [
     {
+      "date": "2026-12-23",
+      "url": "/papers/reports/2026-12-23/",
+      "source_file": "2026-12-23_每日前沿论文推荐.md",
+      "slug": "2026-12-23",
+      "covered_dates": [
+        "2026-12-23"
+      ],
+      "title": "2026-12-23 每日前沿论文推荐",
+      "download": "/assets/papers/reports/2026-12-23.md"
+    },
+    {
       "date": "2026-12-22",
       "url": "/papers/reports/2026-12-22/",
       "source_file": "2026-12-22_每日前沿论文推荐.md",
@@ -71474,9 +72007,9 @@
   "pdf_mode": "links_only",
   "workbook_table": {
     "url": "/papers/table/",
-    "source_sha256": "0c7e43171a173a1142eb775a00e013036cf84c9785c32bed5ff98d11a4ac56a2",
+    "source_sha256": "0b58cfe483e838080424e386e4354ada9b465f757c2c905ff898ed4df3c0ec33",
     "sheet": "每日论文推荐",
-    "row_count": 870,
+    "row_count": 880,
     "headers": [
       "日期",
       "标题",
