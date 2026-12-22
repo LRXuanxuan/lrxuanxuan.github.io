@@ -1,5 +1,5 @@
 import { Piano,scoreClock } from './audio.js?v=5';
-import { createLyrics } from './lyrics.js?v=7';
+import { createLyrics } from './lyrics.js?v=8';
 
 const $ = id => document.getElementById(id);
 const stage = $('stage'), paper = $('paper');
@@ -52,7 +52,7 @@ function node(tag, text, cls) {
   return el;
 }
 async function read(key) {
-  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=7' : ''));
+  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=8' : ''));
   if (!res.ok) throw Error('Cannot load ' + key);
   return res.json();
 }
@@ -84,14 +84,14 @@ aliases.push('汉娜 亨特','无人 为谁','金色梦乡 承受重负','雪地
   '男孩又做错了','雷霆之路','沉默的脸','失望','刀刃','多年后依然疯狂','因为','生命中的一天','舒适的麻木',
   '苦乐交响曲','空中大演出','只在梦中','闪耀吧疯狂的钻石','仪式','怪异的三角恋','真正的信仰','冰淇淋钢琴','手鼓先生 鲍勃 迪伦','往日篇章 鲍勃 迪伦','爱的王冠','加州梦','让爱统治我','穿越宇宙','巴巴 奥莱利','当我的吉他轻轻哭泣 吉他在哭泣 白专 白色专辑 White Album Love Demo 抒情');
 const normalize = s => s.normalize('NFD').toLowerCase().replace(/[\u0300-\u036f\s’'.,…→-]/g,'');
-// Keep IDs stable across volumes. Two songs return after track ten in volume five.
-const fifthOrder = id => id==='25' ? 73 : id==='01' ? 74 : +id>72 ? +id+2 : +id;
+// Follow the printed volume order without changing old song IDs or bookmarks.
+const fifthOrder = item => item.versions.find(v => collections[v.key] === '5')?.order ?? Infinity;
 const inFilter = version => filter==='all' || collections[version?.key]===filter;
 function list() {
   const q = normalize($('search').value);
   const result = document.createDocumentFragment();
   let volume;
-  const entries = filter==='5' ? [...catalog].sort((a,b)=>fifthOrder(a.id)-fifthOrder(b.id)) : catalog;
+  const entries = filter==='5' ? [...catalog].sort((a,b)=>fifthOrder(a)-fifthOrder(b)) : catalog;
   for (const item of entries) {
     const versions = item.versions.filter(inFilter);
     if (!versions.length) continue;
@@ -427,7 +427,7 @@ function modal(downloads) {
     $('books').replaceChildren();
     for (const [key,title] of Object.entries(labels)) {
       const row = node('div');
-      const book = release(key) + (key === 'fifth' ? 'fifth-v2' : key);
+      const book = release(key) + (key === 'fifth' ? 'fifth-v3' : key);
       row.append(node('span',title),link(book+'-a4.pdf','A4'),link(book+'-y700.pdf','Y700'));
       $('books').append(row);
     }
