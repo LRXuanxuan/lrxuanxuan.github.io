@@ -74,6 +74,19 @@ async function request(url) {
     return await res.json();
   } finally { clearTimeout(timeout); }
 }
+// A medley has one score timeline and two commercial recording clocks.
+// Offset the latter before matching cues to the score. The lyric text itself
+// is never written to disk or sent to the site.
+async function recordedCues(config) {
+  const records = [{id:config.id, offset:0}, ...(config.additional || [])];
+  const groups = await Promise.all(records.map(async ({id, offset}, i) => {
+    const data = await request('https://lrclib.net/api/get/'+id);
+    if (data.id!==id || !data.syncedLyrics) throw Error('No lyrics');
+    const cut = records[i+1]?.offset ?? Infinity;
+    return parseLrc(data.syncedLyrics).map(c=>({...c, sec:c.sec+offset})).filter(c=>c.sec<cut);
+  }));
+  return groups.flat();
+}
 function pref(key,value) {
   try {
     if (value===undefined) return localStorage.getItem('piano-'+key);
@@ -139,9 +152,10 @@ export function createLyrics({layout,jump,current}) {
     $('shift').textContent = shift() ? (shift()>0?'+':'')+shift()+' 小节' : '原位';
     $('earlier').disabled = shift()<=-8;
     $('later').disabled = shift()>=8;
+    const note = schedule?.[track.id]?.note;
     $('origin').textContent = imported.has(track.id) ? '本地 LRC · 仅当前页面' :
       !$('lyricError').hidden ? '在线歌词暂时不可用，可重试或选择本地文件。' :
-      'LRCLIB · '+(cues ? '已加载' : enabled ? '载入中' : '已关闭');
+      'LRCLIB · '+(cues ? note || '已加载' : enabled ? '载入中' : '已关闭');
   }
   async function refresh() {
     const serial=++token, id=track.id;
@@ -157,14 +171,12 @@ export function createLyrics({layout,jump,current}) {
     if (!enabled) return;
     toggle.setAttribute('aria-busy','true');
     try {
-      schedule ??= await request('./data/timing.json');
+      schedule ??= await request('./data/timing.json?v=5');
       if (serial!==token) return;
       const config = schedule[id];
       if (!config) throw Error('Missing timing');
       if (!imported.has(id) && !online.has(id)) {
-        const data = await request('https://lrclib.net/api/get/'+config.id);
-        if (data.id!==config.id || !data.syncedLyrics) throw Error('No lyrics');
-        online.set(id,parseLrc(data.syncedLyrics));
+        online.set(id,await recordedCues(config));
       }
       if (serial!==token) return;
       cues = imported.get(id) || online.get(id);

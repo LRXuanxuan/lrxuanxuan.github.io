@@ -1,13 +1,16 @@
-import { Piano } from './audio.js';
-import { createLyrics } from './lyrics.js';
+import { Piano,scoreClock } from './audio.js?v=5';
+import { createLyrics } from './lyrics.js?v=5';
 
 const $ = id => document.getElementById(id);
 const stage = $('stage'), paper = $('paper');
+const labels = {basic:'第一辑 · 入门版', plus:'第一辑 · 提升版', main:'第二辑', third:'第三辑', fourth:'第四辑', fifth:'第五辑'};
+const buttons = {basic:'入门',plus:'提升',main:'原版',fifth:'挑战'};
+const collections = {basic:'1',plus:'1',main:'2',third:'3',fourth:'4',fifth:'5'};
+const headings = {'1':'第一辑  /  入门与提升','2':'第二辑  /  进阶','3':'第三辑  /  乔尼与滚石',
+  '4':'第四辑  /  旋律与和声','5':'第五辑  /  独奏挑战'};
 const release = key => 'https://github.com/LRXuanxuan/lrxuanxuan.github.io/releases/download/' +
-  (key === 'third' ? 'piano-volume-3/' : 'piano-volumes-1-2/');
-const labels = {basic:'第一辑 · 入门版', plus:'第一辑 · 提升版', main:'第二辑', third:'第三辑'};
-const collections = {basic:'1',plus:'1',main:'2',third:'3'};
-const headings = {'1':'第一辑  /  入门与提升','2':'第二辑  /  进阶','3':'第三辑  /  乔尼与滚石'};
+  (+collections[key] >= 3 ? 'piano-volume-' + collections[key] + '/' : 'piano-volumes-1-2/');
+const grade = v => v.grade ? '约 ' + String(v.grade).replace(/级$/,'') + ' 级' : '';
 const svgNS = 'http://www.w3.org/2000/svg';
 const paths = {
   sliders:'M2 7h4m5 0h11M2 17h11m5 0h4M6 7a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0M13 17a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0',
@@ -48,7 +51,7 @@ function node(tag, text, cls) {
   return el;
 }
 async function read(key) {
-  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=3' : ''));
+  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=5' : ''));
   if (!res.ok) throw Error('Cannot load ' + key);
   return res.json();
 }
@@ -74,14 +77,24 @@ const player = new Piano(t => paint(t), running => {
 const aliases = ['寂静之声 沉默之声','山鹰之歌 老鹰之歌','顺其自然','滑铁卢日落 滑铁卢黄昏','答案在风中飘扬','昨日','没有意外','','愿你在此','让你感受我的爱','','纽约唯一的男孩','美国曲调','漫长而曲折的路','我的一生','斯卡布罗集市 斯卡布罗市集','有一盏永不熄灭的灯','','','','假塑料树','星期天早晨','','完美的一天','忧郁河上的金桥 恶水上的大桥'];
 aliases.push('一箱你 乔尼 琼尼','最后一次见理查德 乔尼 琼尼','河流 乔尼 琼尼',
   ...['野马','月光一英里','照亮','玩火','涂成黑色 漆黑','不能总是如愿','甜蜜的弗吉尼亚','枯花','遥远的眼睛','给我庇护'].map(s=>'滚石 '+s));
-const normalize = s => s.normalize('NFD').toLowerCase().replace(/[\u0300-\u036f\s’'.,…-]/g,'');
+aliases.push('汉娜 亨特','无人 为谁','金色梦乡 承受重负','雪地里的狐狸','拳击手 拳手','蓝色 乔尼 琼尼',
+  '河流 斯普林斯汀','她离家了 离家出走','昨夜我梦见有人爱我','回到黑暗','脚步','自行车','我的老伴 乔尼 琼尼',
+  '爱情是场必输的游戏','山上的傻瓜','野孩子','十四行诗','我知道结束了','每一粒沙','如此美好','绿色',
+  '男孩又做错了','雷霆之路','沉默的脸','失望','刀刃','多年后依然疯狂','因为','生命中的一天','舒适的麻木',
+  '苦乐交响曲','空中大演出','只在梦中','闪耀吧疯狂的钻石','仪式','怪异的三角恋','真正的信仰','冰淇淋钢琴','手鼓先生 鲍勃 迪伦','往日篇章 鲍勃 迪伦','爱的王冠','加州梦','让爱统治我','穿越宇宙','巴巴 奥莱利');
+const normalize = s => s.normalize('NFD').toLowerCase().replace(/[\u0300-\u036f\s’'.,…→-]/g,'');
+// Keep IDs stable across volumes. Two songs return after track ten in volume five.
+const fifthOrder = id => id==='25' ? 73 : id==='01' ? 74 : +id>72 ? +id+2 : +id;
+const inFilter = version => filter==='all' || collections[version?.key]===filter;
 function list() {
   const q = normalize($('search').value);
   const result = document.createDocumentFragment();
   let volume;
-  for (const item of catalog) {
-    const set = collections[item.versions[0].key];
-    if (filter !== 'all' && set !== filter) continue;
+  const entries = filter==='5' ? [...catalog].sort((a,b)=>fifthOrder(a.id)-fifthOrder(b.id)) : catalog;
+  for (const item of entries) {
+    const versions = item.versions.filter(inFilter);
+    if (!versions.length) continue;
+    const set = collections[versions[0].key];
     if (!normalize([item.id,item.title,item.artist,aliases[+item.id-1]].join(' ')).includes(q)) continue;
     if (set !== volume) {
       result.append(node('h3',headings[set]));
@@ -90,12 +103,15 @@ function list() {
     const button = node('button',null,'track');
     button.dataset.id = item.id;
     const text = node('span');
-    text.append(node('b',item.title),node('small',item.artist));
+    const added = item.versions.length>1 && item.versions.some(v=>v.key==='fifth');
+    const note = added && filter==='all' ? '另有挑战版' : grade(versions[0]);
+    text.append(node('b',item.title),node('small',[item.artist,note].filter(Boolean).join(' · ')));
     button.append(node('span',item.id,'seq'),text);
-    button.setAttribute('aria-current',String(track === item));
+    button.setAttribute('aria-current',String(track === item && inFilter(edition)));
     button.onclick = () => {
       if ($('drawer').open) $('drawer').close();
-      if (track !== item) openScore(item,item.versions.find(v=>v.key===edition?.key) || item.versions[0]);
+      const selected = versions.find(v=>v.key===edition?.key) || versions[0];
+      if (track !== item || selected !== edition) openScore(item,selected);
     };
     result.append(button);
   }
@@ -136,8 +152,7 @@ function showError(again) {
 }
 async function openScore(item, version) {
   const serial = ++request;
-  const same = track === item;
-  const resume = same && player.running;
+  const wasPlaying = track === item && player.running;
   player.stop();
   const key = item.id + '-' + version.key;
   $('notice').hidden = false;
@@ -157,6 +172,9 @@ async function openScore(item, version) {
     return;
   }
   if (serial !== request) return;
+  // Rehearse the same passage across editions when the bar grid matches.
+  const same = track === item && score.starts.length === song.starts.length &&
+    score.starts.every((t,i)=>t===song.starts[i]);
   track = item;
   edition = version;
   score = song;
@@ -172,17 +190,19 @@ async function openScore(item, version) {
   $('byline').textContent = item.id + '　/　' + item.artist;
   $('title').title = item.title;
   $('rating').textContent = '★'.repeat(version.stars);
-  $('rating').setAttribute('aria-label','难度 ' + version.stars + ' 星');
+  if (version.grade) $('rating').append(node('span',grade(version)));
+  $('rating').setAttribute('aria-label','难度 ' + version.stars + ' 星 ' + grade(version));
   $('versions').replaceChildren();
   if (item.versions.length > 1) {
     for (const v of item.versions) {
-      const button = node('button',v.key === 'basic' ? '入门' : '提升');
+      const button = node('button',buttons[v.key] || labels[v.key]);
+      button.title = [labels[v.key],grade(v)].filter(Boolean).join(' · ');
       button.setAttribute('aria-pressed',String(version===v));
       button.onclick = () => { if (v !== edition) openScore(item,v); };
       $('versions').append(button);
     }
   } else $('versions').append(node('span',labels[version.key]));
-  for (const b of document.querySelectorAll('.track')) b.setAttribute('aria-current',String(b.dataset.id===item.id));
+  for (const b of document.querySelectorAll('.track')) b.setAttribute('aria-current',String(b.dataset.id===item.id && inFilter(version)));
   revealTrack();
   $('part').replaceChildren();
   for (const [idx, title] of Object.entries(score.parts)) $('part').add(new Option((+idx+1)+' '+title,idx));
@@ -190,8 +210,8 @@ async function openScore(item, version) {
   buildLines();
   layout();
   paint(tick,true);
-  lyrics.connect(item,score,lines);
-  if (resume) start(false);
+  lyrics.connect(item,score,lines,version.key);
+  if (same && wasPlaying) start(false);
 }
 async function route() {
   const [id,key] = location.hash.slice(1).split('-');
@@ -233,7 +253,7 @@ mark.setAttribute('rx',10);
 function metadata() {
   if (!score) return;
   const meter = score.sigs[bar];
-  const speed = Math.round(score.bpm * (meter==='6/8' ? 2/3 : 1) * +$('speed').value);
+  const speed = Math.round(score.bpm / scoreClock(score).factor(score.starts[bar]) * (meter==='6/8' ? 2/3 : 1) * +$('speed').value);
   $('meta').textContent = '1=C　' + meter + '　' + (meter==='6/8' ? '♩. ' : '♩ ') + speed;
 }
 function paint(pos, force=false) {
@@ -390,7 +410,7 @@ function modal(downloads) {
   if (!track) return;
   player.stop();
   $('heading').textContent = track.title;
-  $('details').textContent = [track.artist,labels[edition.key],edition.bars+' 小节'].join('　·　');
+  $('details').textContent = [track.artist,labels[edition.key],edition.bars+' 小节',grade(edition)].filter(Boolean).join('　·　');
   $('downloads').hidden = !downloads;
   $('help').hidden = downloads;
   if (downloads) {
@@ -405,6 +425,8 @@ function modal(downloads) {
     }
   } else {
     $('tips').textContent = score.tips.join(' ');
+    $('faith').hidden = !score.faith;
+    $('faith').textContent = score.faith || '';
     $('refs').replaceChildren();
     for (const [url,name] of score.src) {
       const item = node('li');

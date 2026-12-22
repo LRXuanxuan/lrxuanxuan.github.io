@@ -1,3 +1,20 @@
+export function scoreClock(song) {
+  const sections = [[0,0,1]];
+  for (const [index, speed] of Object.entries(song.speeds || {})) {
+    const t = song.starts[+index], [a,b,slope] = sections.at(-1);
+    sections.push([t,b+(t-a)*slope,song.bpm/speed]);
+  }
+  const part = (value,k=0) => {
+    let i=sections.length-1;
+    while (i && sections[i][k]>value) --i;
+    return sections[i];
+  };
+  return {
+    at(t) {const [a,b,m]=part(t);return b+(t-a)*m;},
+    tick(u) {const [a,b,m]=part(u,1);return a+(u-b)/m;},
+    factor(t) {return part(t)[2];}
+  };
+}
 // Positions are sixteenth notes. Only the count-in depends on the current meter.
 const dynamics = { p: 0.114, mp: 0.136, mf: 0.153, f: 0.169 };
 const sampleKey = pitch => Math.max(39, Math.min(84, 3 * Math.round(pitch / 3)));
@@ -88,6 +105,7 @@ export class Piano {
     const bar = song.starts.findIndex(t => t > from) - 1;
     const prep = count ? song.starts[bar + 1] - song.starts[bar] : 0;
     const beat = song.sigs[bar] === '6/8' ? 6 : 4;
+    const grid = scoreClock(song);
     const rate = 15 / (song.bpm * speed);
     const notes = hand === 3 ? [] : song.events.filter(([t, d, h]) =>
       (hand === 2 || h === hand) && t < hi && t + d > (loop ? lo : from));
@@ -116,7 +134,7 @@ export class Piano {
         }
         const keys = new Set();
         for (const [t, d, , pitches] of notes) {
-          if ((t - from) * rate > 2.5) break;
+          if ((grid.at(t) - grid.at(from)) * rate > 2.5) break;
           if (t + d > from) pitches.forEach(p => keys.add(sampleKey(p)));
         }
         const ready = Promise.all([...keys].map(key => this.load(key)));
@@ -136,31 +154,31 @@ export class Piano {
 
     // Schedule past loop boundaries ahead of time. The same clock drives the
     // cursor, so a busy animation frame never changes the musical tempo.
-    const anchor = clock() + prep * rate + 0.035;
-    const span = hi - lo;
+    const anchor = clock() + prep * rate * grid.factor(from) + 0.035;
+    const span = grid.at(hi) - grid.at(lo);
     let origin = from, at = anchor, next = 0, preload = 0;
     const pump = () => {
       const now = clock();
       while (at <= now + 0.20) {
         while (preload < notes.length) {
           const [t, d, , pitches] = notes[preload];
-          if (at + (t - origin) * rate > now + 3) break;
+          if (at + (grid.at(t) - grid.at(origin)) * rate > now + 3) break;
           if (t + d > origin) pitches.forEach(p => this.load(sampleKey(p)));
           preload++;
         }
         while (next < notes.length) {
           const [t, d, h, pitches, dyn] = notes[next];
-          const when = Math.max(now + 0.002, at + Math.max(0, t - origin) * rate);
+          const when = Math.max(now + 0.002, at + Math.max(0, grid.at(t) - grid.at(origin)) * rate);
           if (when > now + 0.2) return;
           next++;
-          const length = at + (Math.min(t + d, hi) - origin) * rate - when - 0.018;
+          const length = at + (grid.at(Math.min(t + d, hi)) - grid.at(origin)) * rate - when - 0.018;
           if (length < 0.025) continue;
           const amp = (dynamics[dyn] || dynamics.mp) * (h ? 0.71 : 1);
           pitches.forEach((p, i) => this.note(run.bus, p, when, length,
             i === pitches.length - 1 ? amp : amp * 0.74));
         }
         if (!loop) return;
-        at += (hi - origin) * rate;
+        at += (grid.at(hi) - grid.at(origin)) * rate;
         origin = lo;
         next = preload = 0;
       }
@@ -170,16 +188,17 @@ export class Piano {
     const draw = () => {
       if (this.run !== run) return;
       const elapsed = (clock() - anchor) / rate;
-      const n = Math.min(prep / beat, Math.ceil(-elapsed / beat));
+      const n = Math.min(prep / beat, Math.ceil(-elapsed / grid.factor(from) / beat));
       const message = n > 0 ? '预备  ' + n : '';
       if (label !== message) this.onMessage(label = message);
-      const pos = from + Math.max(0, elapsed);
+      const wall = grid.at(from) + Math.max(0, elapsed);
+      const pos = grid.tick(wall);
       if (!loop && pos >= total) {
         this.onFrame(total);
         if (this.run === run) this.stop(true);
         return;
       }
-      this.onFrame(pos >= hi ? lo + (pos - hi) % span : pos);
+      this.onFrame(loop && wall >= grid.at(hi) ? grid.tick(grid.at(lo) + (wall - grid.at(hi)) % span) : pos);
       if (this.run === run) run.frame = requestAnimationFrame(draw);
     };
     if (notes.length) {

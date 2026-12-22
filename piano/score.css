@@ -40,7 +40,8 @@ dialog::backdrop {background:#102c2f69}
 .search input {flex:1;font-size:14px; outline:0;color:var(--ink);height:100%}
 .search:focus-within {border-color:var(--jade)}
 #filters {margin-top:12px; border-bottom:1px solid var(--rule)}
-#filters button {border-radius:0;flex:1;font-size:14px;color:var(--dim);border-bottom:2px solid transparent; height:40px}
+#filters button {border-radius:0;flex:1;white-space:nowrap;font-size:13px;color:var(--dim);border-bottom:2px solid transparent;height:40px}
+#filters button:first-child {flex:.8}
 #filters button[aria-pressed=true] {border-color:var(--jade);color:var(--jade);font-weight:650}
 #tracks {overflow-y:auto; scrollbar-width:thin; scrollbar-color:#c3d1c8 transparent; overscroll-behavior:contain; padding:6px 11px 20px}
 #tracks h3 {font:600 12px/2 system-ui,sans-serif; color:var(--dim);letter-spacing:.12em;padding:10px 12px 4px}
@@ -66,11 +67,12 @@ header {border-bottom:1px solid var(--rule);padding:21px clamp(16px,2.6vw,50px) 
 .sub {gap:14px; margin-top:12px; color:var(--dim);font-size:13px;font-variant-numeric:tabular-nums}
 #meta {white-space:nowrap}
 #versions {gap:2px;background:#efefe8; border-radius:8px; padding:3px}
-#versions button {min-height:29px; padding:0 13px; border-radius:6px}
+#versions button {min-height:29px; padding:0 13px; border-radius:6px; white-space:nowrap}
 #versions button[aria-pressed=true] {background:var(--jade);color:white}
 #versions:empty {display:none}
 #versions > span {padding:3px 6px; font-weight:600; color:var(--jade)}
-#rating {color:var(--gold); font-size:14px;letter-spacing:1px}
+#rating {color:var(--gold);font-size:14px;letter-spacing:1px;white-space:nowrap}
+#rating span {margin-left:8px;color:var(--dim);font-size:13px;letter-spacing:0}
 .size {margin-left:auto; gap:4px}
 .size svg {width:18px}
 .size select {height:32px}
@@ -149,6 +151,7 @@ footer select:disabled {color:white;opacity:.9}
   #paper {padding:6px 2px 18px;column-gap:4px}
 }
 @media(max-width:620px) {
+  #rating span {display:none}
   header {padding:8px 10px 6px}
   .headline {gap:6px}
   #title {font-size:18px}
@@ -200,7 +203,8 @@ footer select:disabled {color:white;opacity:.9}
   #paper[data-cols="1"][data-size=compact] {max-width:435px}
   #paper[data-size=large] {width:100%;max-width:715px}
   #drawer {width:min(520px,95vw)}
-  .libhead {padding:8px 14px 0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .libhead {padding:8px 14px 0;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:10px}
+  .search {min-width:0}
   .brand {grid-column:1/-1}
   #library h1,.count {display:none}
   #filters {margin-top:0}
@@ -280,5 +284,22 @@ footer .controls #part {padding-left:2px;background-color:transparent}
 @media(max-width:350px) {
   #versions button {padding:0 5px}
   .size select {max-width:48px}
+}
+@media(max-width:445px) {
+  .sub:has(#versions button:nth-child(3)) #rating {display:none}
+  #versions button {padding:0 6px}
+  .libhead {padding-left:14px;padding-right:14px}
+}
+@media(orientation:landscape) and (max-width:445px) {
+  .libhead {grid-template-columns:minmax(0,1fr);gap:2px}
+  .search {height:30px}
+}
+@media(max-width:370px) {
+  .sub:has(#versions button:nth-child(3)) #meta {font-size:11px}
+  body:not(.focus) #versions button {padding:0 4px}
+}
+@media(max-width:340px) {
+  #filters button {font-size:12px}
+  .sub:has(#versions button:nth-child(3)) .size {gap:1px}
 }
 @media(prefers-reduced-motion:reduce) {*{scroll-behavior:auto!important}}

@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#faf8f2">
   <title>日签里的钢琴曲 · Ruixuan's Corner</title>
   <meta name="description" content="日签里听过的歌，编成无踏板也能弹的双手简谱。选一首，放慢速度，跟着小节练习。">
-  <link rel="stylesheet" href="./score.css?v=4">
-  <script type="module" src="./score.js?v=4"></script>
+  <link rel="stylesheet" href="./score.css?v=5">
+  <script type="module" src="./score.js?v=5"></script>
 </head>
 <body>
   <aside id="shelf" aria-label="曲库">
@@ -19,9 +19,14 @@
         </div>
         <h1>日签里的钢琴曲</h1>
         <div class="count"><span id="totals"></span><span class="pianokeys" aria-hidden="true"></span></div>
-        <label class="search"><i data-icon="search"></i><input type="search" id="search" placeholder="搜索曲名、歌手或编号" aria-label="搜索曲目"></label>
+        <label class="search"><i data-icon="search"></i><input type="search" id="search" placeholder="曲名、歌手或编号" aria-label="搜索曲目"></label>
         <nav id="filters" aria-label="按辑筛选">
-          <button data-set="all" aria-pressed="true">全部</button><button data-set="1" aria-pressed="false">第一辑</button><button data-set="2" aria-pressed="false">第二辑</button><button data-set="3" aria-pressed="false">第三辑</button>
+          <button data-set="all" aria-pressed="true">全部</button>
+          <button data-set="1" aria-pressed="false">第一辑</button>
+          <button data-set="2" aria-pressed="false">第二辑</button>
+          <button data-set="3" aria-pressed="false">第三辑</button>
+          <button data-set="4" aria-pressed="false">第四辑</button>
+          <button data-set="5" aria-pressed="false">第五辑</button>
         </nav>
       </div>
       <div id="tracks"></div>
@@ -129,8 +134,9 @@
       <h3>双手简谱</h3>
       <p><b>1 = C</b>，无点的 1 是中央 C。深色为右手，<strong>绿色为左手</strong>，上下对齐一起按。上下圆点表示高低八度。棕色小字是指法，1 为拇指，5 为小指。</p>
       <p>0 表示休止，下划一线、两线分别表示八分、十六分音符。右侧圆点延长一半，横线延一拍，连线下的同音只弹一次。升降号仅作用于紧随的音。6/8 按两组各三个八分音符数拍。</p>
-      <p>p 轻，mp 略轻，mf 略强，f 强。星级为各版本的相对难度。网页按谱面事件演奏，不支持采样时使用合成音。</p>
+      <p>p 轻，mp 略轻，mf 略强，f 强。星级表示各版本的相对难度。标出的级数是按单排键电子琴演奏技巧估算的练习参考。网页按谱面事件演奏，不支持采样时使用合成音。</p>
       <h3>编配与参考</h3>
+      <p id="faith" hidden></p>
       <p>个人双手练习编配，部分旋律、段落和调性有所调整，未逐音核对原唱。原曲归各自权利人所有。</p>
       <ul id="refs"></ul>
       <p class="note">钢琴采样来自 Alexander Holm 的 <a href="https://archive.org/details/SalamanderGrandPianoV3" target="_blank" rel="noopener">Salamander Grand Piano V3</a>（<a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>）。采样经 @audio-samples 分发，播放时调整了音高、时长和音量。</p>
