@@ -9,7 +9,7 @@ toc: true
 {% raw %}
 [← 返回论文库](/papers/?paper=43ee6badf579eece)
 
-[本篇日报说明](/papers/items/43ee6badf579eece/#paper-report) · [全文翻译（待补齐）](/papers/items/43ee6badf579eece/#paper-translation)
+[本篇日报说明](/papers/items/43ee6badf579eece/#paper-report) · [阅读全文翻译](/papers/translations/2026-12-24-2902f0240b148245d3de47bc/)
 
 **推荐日期：** 2026-12-24 · **发表状态：** 预印本/状态未确认
 
