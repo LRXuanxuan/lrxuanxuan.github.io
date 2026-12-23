@@ -171,7 +171,7 @@ export function createLyrics({layout,jump,current}) {
     if (!enabled) return;
     toggle.setAttribute('aria-busy','true');
     try {
-      schedule ??= await request('./data/timing.json?v=10');
+      schedule ??= await request('./data/timing.json?v=11');
       if (serial!==token) return;
       const config = schedule[id];
       if (!config) throw Error('Missing timing');

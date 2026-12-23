@@ -1,13 +1,13 @@
 import { Piano,scoreClock } from './audio.js?v=6';
-import { createLyrics } from './lyrics.js?v=10';
-import { createPedals } from './pedal.js?v=1';
+import { createLyrics } from './lyrics.js?v=11';
+import { createPedals } from './pedal.js?v=2';
 
 const $ = id => document.getElementById(id);
 const stage = $('stage'), paper = $('paper');
 const labels = {plus:'第一辑 · 提升版', main:'第二辑', third:'第三辑', fourth:'第四辑', fifth:'第五辑',
   sixth:'第六辑',seventh:'第七辑'};
 const buttons = {plus:'提升',main:'原版',fifth:'挑战'};
-const collections = {plus:'1',early:'1',main:'2',third:'3',fourth:'4',fifth:'5',love:'5',sixth:'6',seventh:'7'};
+const collections = {plus:'1',main:'2',third:'3',fourth:'4',fifth:'5',love:'5',sixth:'6',seventh:'7'};
 const headings = {'1':'第一辑  /  提升版','2':'第二辑  /  进阶','3':'第三辑  /  乔尼与滚石',
   '4':'第四辑  /  旋律与和声','5':'第五辑  /  独奏挑战',
   '6':'第六辑  /  双人和声与西蒙独唱','7':'第七辑  /  披头士'};
@@ -55,7 +55,7 @@ function node(tag, text, cls) {
   return el;
 }
 async function read(key) {
-  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=10' : ''));
+  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=11' : ''));
   if (!res.ok) throw Error('Cannot load ' + key);
   return res.json();
 }
@@ -453,7 +453,7 @@ function modal(downloads) {
     $('books').replaceChildren();
     for (const [key,title] of Object.entries(labels)) {
       const row = node('div');
-      const book = release(key) + (key === 'fifth' ? 'fifth-v4' : key === 'plus' && edition.key!=='early' ? 'plus-v2' : key);
+      const book = release(key) + (key === 'fifth' ? 'fifth-v5' : key === 'plus' ? 'plus-v2' : key);
       row.append(node('span',title),link(book+'-a4.pdf','A4'),link(book+'-y700.pdf','Y700'));
       $('books').append(row);
     }
