@@ -6822,5 +6822,85 @@
   "full": true,
   "public": true,
   "label": "阅读全文翻译"
+ },
+ "76e91370f0885a59": {
+  "url": "/papers/translations/2026-12-24-f69e615063b7d59ca53e3787/",
+  "title": "MambaCSP：面向硬件高效信道状态预测（Channel State Prediction，CSP）的混合注意力状态空间模型｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 23 式；表格 14 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "8deebe33f918242a": {
+  "url": "/papers/translations/2026-12-24-90acbe6d0fdae1d198f699fa/",
+  "title": "水声（Underwater Acoustic，UWA）信道的轻量级长度自适应预测｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 19 式；表格 7 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "43ee6badf579eece": {
+  "url": "/papers/translations/2026-12-24-2902f0240b148245d3de47bc/",
+  "title": "无蜂窝大规模多输入多输出（Multiple-Input Multiple-Output，MIMO）中基于数据辅助信道跟踪的导频去污染｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 13 页全节；编号公式 78 式；表格 4 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "dd162758f6ff3f7e": {
+  "url": "/papers/translations/2026-12-24-adfa90d81a4a9987da983f9d/",
+  "title": "一种面向高移动性通信的新型时延-多普勒域辅助正交频分复用（Orthogonal Frequency Division Multiplexing，OFDM）系统｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 28 式；表格 3 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "d61eecdae9be4f3e": {
+  "url": "/papers/translations/2026-12-24-98b9d0ef9e5828ac2e4cf2ef/",
+  "title": "多用户多输入多输出正交频分复用（Multi-User Multiple-Input Multiple-Output Orthogonal Frequency-Division Multiplexing，MU-MIMO-OFDM）中用于联合信道及载波频偏（Carrier Frequency Offset，CFO）估计的消息空间时延域去噪｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 56 式；表格 10 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "62da7ca97a2498e1": {
+  "url": "/papers/translations/2026-12-24-fa4c0122f4e2b30c477a8a0f/",
+  "title": "高移动性卫星网络中用于信道估计的神经网络增强卡尔曼滤波｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 33 式；表格 5 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "dbc7bd4592510228": {
+  "url": "/papers/translations/2026-12-24-aafcea2488031230da52e47e/",
+  "title": "面向高移动性信道的编码多输入多输出（Multiple-Input Multiple-Output，MIMO）交织频分复用（Interleave Frequency Division Multiplexing，IFDM）多时隙跨域迭代检测｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 30 式；无表格；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "1af7b85545a07eb6": {
+  "url": "/papers/translations/2026-12-24-0c0f492bd79ec00cc92f4645/",
+  "title": "CCQ-SubFormer：面向多目标二维波达方向（Direction-of-Arrival，DOA）估计的跨子阵协方差关系建模｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 5 页全节；编号公式 14 式；表格 14 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "8d8410c8fb6e4ddb": {
+  "url": "/papers/translations/2026-12-24-119906327218401c5d51aedb/",
+  "title": "相位噪声下正交频分复用（Orthogonal Frequency-Division Multiplexing，OFDM）系统的混合单站和双站目标定位感知｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 39 式；表格 13 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "6ddaf0d28eb7b840": {
+  "url": "/papers/translations/2026-12-24-9fc5aedef68d9efa1e2b1c41/",
+  "title": "不完美信道下的无线信号去噪：一种噪声到噪声学习方法｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 18 式；表格 4 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
  }
 }

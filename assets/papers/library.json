@@ -196,7 +196,13 @@
       "report_entry_url": "/papers/reports/2026-12-24/#paper-6ddaf0d28eb7b840",
       "paper_url": "/papers/items/6ddaf0d28eb7b840/",
       "paper_report_url": "/papers/items/6ddaf0d28eb7b840/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-24-9fc5aedef68d9efa1e2b1c41/#paper-6ddaf0d28eb7b840",
+          "scope": "全文中文译文",
+          "title": "Denoising Wireless Signals under Imperfect Channels: A Noise-to-Noise Learning Approach"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-32-sustainable-ai-next-generation-wireless-communications-and-networking-0#:~:text=Denoising%20Wireless%20Signals%20under%20Imperfect%20Channels%3A%20A%20Noise-to-Noise%20Learning%20Approach",
         "https://globecom2026.ieee-globecom.org/events/ws-32-sustainable-ai-next-generation-wireless-communications-and-networking-0",
@@ -211,10 +217,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/6ddaf0d28eb7b840/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-24-9fc5aedef68d9efa1e2b1c41/#paper-6ddaf0d28eb7b840",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "8d8410c8fb6e4ddb",
@@ -251,7 +257,13 @@
       "report_entry_url": "/papers/reports/2026-12-24/#paper-8d8410c8fb6e4ddb",
       "paper_url": "/papers/items/8d8410c8fb6e4ddb/",
       "paper_report_url": "/papers/items/8d8410c8fb6e4ddb/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-24-119906327218401c5d51aedb/#paper-8d8410c8fb6e4ddb",
+          "scope": "全文中文译文",
+          "title": "Hybrid Monostatic and Bistatic Sensing for Target Localization in OFDM Systems under Phase Noise"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2610.19987",
         "https://globecom2026.ieee-globecom.org/events/ws-16-3rd-ieee-globecom-workshop-positioning-and-sensing-over-wireless-networks-0",
@@ -264,10 +276,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/8d8410c8fb6e4ddb/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-24-119906327218401c5d51aedb/#paper-8d8410c8fb6e4ddb",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "1af7b85545a07eb6",
@@ -304,7 +316,13 @@
       "report_entry_url": "/papers/reports/2026-12-24/#paper-1af7b85545a07eb6",
       "paper_url": "/papers/items/1af7b85545a07eb6/",
       "paper_report_url": "/papers/items/1af7b85545a07eb6/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-24-0c0f492bd79ec00cc92f4645/#paper-1af7b85545a07eb6",
+          "scope": "全文中文译文",
+          "title": "CCQ-SubFormer: Cross-Subarray Covariance Relation Modeling for Multi-Target 2-D DOA Estimation"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond#:~:text=CCQ-SubFormer%3A%20Cross-Subarray%20Covariance%20Relation%20Modeling%20for%20Multi-Target%202-D%20DOA%20Estimation",
         "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond",
@@ -316,10 +334,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/1af7b85545a07eb6/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-24-0c0f492bd79ec00cc92f4645/#paper-1af7b85545a07eb6",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "dbc7bd4592510228",
@@ -356,7 +374,13 @@
       "report_entry_url": "/papers/reports/2026-12-24/#paper-dbc7bd4592510228",
       "paper_url": "/papers/items/dbc7bd4592510228/",
       "paper_report_url": "/papers/items/dbc7bd4592510228/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-24-aafcea2488031230da52e47e/#paper-dbc7bd4592510228",
+          "scope": "全文中文译文",
+          "title": "Multi-Slot Cross-Domain Iterative Detection for Coded MIMO-IFDM in High-Mobility Channels"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/wc-p1-channel-estimation-detection-and-learning-wireless-systems-interactive#:~:text=Multi-Slot%20Cross-Domain%20Iterative%20Detection%20for%20Coded%20MIMO-IFDM%20in%20High-Mobility%20Channels",
         "https://globecom2026.ieee-globecom.org/events/wc-p1-channel-estimation-detection-and-learning-wireless-systems-interactive",
@@ -368,10 +392,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/dbc7bd4592510228/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-24-aafcea2488031230da52e47e/#paper-dbc7bd4592510228",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "62da7ca97a2498e1",
@@ -408,7 +432,13 @@
       "report_entry_url": "/papers/reports/2026-12-24/#paper-62da7ca97a2498e1",
       "paper_url": "/papers/items/62da7ca97a2498e1/",
       "paper_report_url": "/papers/items/62da7ca97a2498e1/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-24-fa4c0122f4e2b30c477a8a0f/#paper-62da7ca97a2498e1",
+          "scope": "全文中文译文",
+          "title": "Neural Netwok-Enhanced Kalman Filtering for Channel Estimation in High-Mobility Satellite Networks"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ssc-p1-topics-ssc-interactive#:~:text=Neural%20Netwok-Enhanced%20Kalman%20Filtering%20for%20Channel%20Estimation%20in%20High-Mobility%20Satellite%20Networks",
         "https://globecom2026.ieee-globecom.org/events/ssc-p1-topics-ssc-interactive",
@@ -420,10 +450,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/62da7ca97a2498e1/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-24-fa4c0122f4e2b30c477a8a0f/#paper-62da7ca97a2498e1",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "d61eecdae9be4f3e",
@@ -460,7 +490,13 @@
       "report_entry_url": "/papers/reports/2026-12-24/#paper-d61eecdae9be4f3e",
       "paper_url": "/papers/items/d61eecdae9be4f3e/",
       "paper_report_url": "/papers/items/d61eecdae9be4f3e/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-24-98b9d0ef9e5828ac2e4cf2ef/#paper-d61eecdae9be4f3e",
+          "scope": "全文中文译文",
+          "title": "Message-Space Delay-Domain Denoising for Joint Channel and CFO Estimation in MU-MIMO-OFDM"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive#:~:text=Message-Space%20Delay-Domain%20Denoising%20for%20Joint%20Channel%20and%20CFO%20Estimation%20in%20MU-MIMO-OFDM",
         "https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive",
@@ -472,10 +508,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/d61eecdae9be4f3e/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-24-98b9d0ef9e5828ac2e4cf2ef/#paper-d61eecdae9be4f3e",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "dd162758f6ff3f7e",
@@ -512,7 +548,13 @@
       "report_entry_url": "/papers/reports/2026-12-24/#paper-dd162758f6ff3f7e",
       "paper_url": "/papers/items/dd162758f6ff3f7e/",
       "paper_report_url": "/papers/items/dd162758f6ff3f7e/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-24-adfa90d81a4a9987da983f9d/#paper-dd162758f6ff3f7e",
+          "scope": "全文中文译文",
+          "title": "A Novel Delay-Doppler Domain Aided OFDM System for High-Mobility Communications"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication#:~:text=A%20Novel%20Delay-Doppler%20Domain%20Aided%20OFDM%20System%20for%20High-Mobility%20Communications",
         "https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication",
@@ -524,10 +566,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/dd162758f6ff3f7e/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-24-adfa90d81a4a9987da983f9d/#paper-dd162758f6ff3f7e",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "43ee6badf579eece",
@@ -564,7 +606,13 @@
       "report_entry_url": "/papers/reports/2026-12-24/#paper-43ee6badf579eece",
       "paper_url": "/papers/items/43ee6badf579eece/",
       "paper_report_url": "/papers/items/43ee6badf579eece/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-24-2902f0240b148245d3de47bc/#paper-43ee6badf579eece",
+          "scope": "全文中文译文",
+          "title": "Pilot Decontamination via Data-aided Channel Tracking in Cell-free Massive MIMO"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2610.29883",
         "https://arxiv.org/abs/2610.29883",
@@ -576,10 +624,10 @@
       ],
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/43ee6badf579eece/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-24-2902f0240b148245d3de47bc/#paper-43ee6badf579eece",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "8deebe33f918242a",
@@ -616,7 +664,13 @@
       "report_entry_url": "/papers/reports/2026-12-24/#paper-8deebe33f918242a",
       "paper_url": "/papers/items/8deebe33f918242a/",
       "paper_report_url": "/papers/items/8deebe33f918242a/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-24-90acbe6d0fdae1d198f699fa/#paper-8deebe33f918242a",
+          "scope": "全文中文译文",
+          "title": "Lightweight Length-Adaptive Prediction for Underwater Acoustic Channels"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive#:~:text=Lightweight%20Length-Adaptive%20Prediction%20for%20Underwater%20Acoustic%20Channels",
         "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive",
@@ -628,10 +682,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/8deebe33f918242a/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-24-90acbe6d0fdae1d198f699fa/#paper-8deebe33f918242a",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "76e91370f0885a59",
@@ -669,7 +723,13 @@
       "report_entry_url": "/papers/reports/2026-12-24/#paper-76e91370f0885a59",
       "paper_url": "/papers/items/76e91370f0885a59/",
       "paper_report_url": "/papers/items/76e91370f0885a59/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-24-f69e615063b7d59ca53e3787/#paper-76e91370f0885a59",
+          "scope": "全文中文译文",
+          "title": "MambaCSP: Hybrid-Attention State Space Models for Hardware-Efficient Channel State Prediction"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2604.21957",
         "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive",
@@ -685,10 +745,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "running",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/76e91370f0885a59/#paper-translation",
-      "full_translation_label": "全文翻译（进行中）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-24-f69e615063b7d59ca53e3787/#paper-76e91370f0885a59",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "74e42c3e3703db9c",
@@ -60684,6 +60744,116 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-24",
+      "url": "/papers/translations/2026-12-24-fa4c0122f4e2b30c477a8a0f/",
+      "slug": "2026-12-24-fa4c0122f4e2b30c477a8a0f",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Neural Netwok-Enhanced Kalman Filtering for Channel Estimation in High-Mobility Satellite Networks",
+      "paper_id": "gc26-2026008396",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-24-fa4c0122f4e2b30c477a8a0f.md"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "/papers/translations/2026-12-24-f69e615063b7d59ca53e3787/",
+      "slug": "2026-12-24-f69e615063b7d59ca53e3787",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "MambaCSP: Hybrid-Attention State Space Models for Hardware-Efficient Channel State Prediction",
+      "paper_id": "gc26-2026007341",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-24-f69e615063b7d59ca53e3787.md"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "/papers/translations/2026-12-24-adfa90d81a4a9987da983f9d/",
+      "slug": "2026-12-24-adfa90d81a4a9987da983f9d",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "A Novel Delay-Doppler Domain Aided OFDM System for High-Mobility Communications",
+      "paper_id": "gc26-2026006566",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-24-adfa90d81a4a9987da983f9d.md"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "/papers/translations/2026-12-24-aafcea2488031230da52e47e/",
+      "slug": "2026-12-24-aafcea2488031230da52e47e",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Multi-Slot Cross-Domain Iterative Detection for Coded MIMO-IFDM in High-Mobility Channels",
+      "paper_id": "gc26-2026007895",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-24-aafcea2488031230da52e47e.md"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "/papers/translations/2026-12-24-9fc5aedef68d9efa1e2b1c41/",
+      "slug": "2026-12-24-9fc5aedef68d9efa1e2b1c41",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Denoising Wireless Signals under Imperfect Channels: A Noise-to-Noise Learning Approach",
+      "paper_id": "gc26-2026008983",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-24-9fc5aedef68d9efa1e2b1c41.md"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "/papers/translations/2026-12-24-98b9d0ef9e5828ac2e4cf2ef/",
+      "slug": "2026-12-24-98b9d0ef9e5828ac2e4cf2ef",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Message-Space Delay-Domain Denoising for Joint Channel and CFO Estimation in MU-MIMO-OFDM",
+      "paper_id": "gc26-2026006754",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-24-98b9d0ef9e5828ac2e4cf2ef.md"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "/papers/translations/2026-12-24-90acbe6d0fdae1d198f699fa/",
+      "slug": "2026-12-24-90acbe6d0fdae1d198f699fa",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Lightweight Length-Adaptive Prediction for Underwater Acoustic Channels",
+      "paper_id": "gc26-2026006948",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-24-90acbe6d0fdae1d198f699fa.md"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "/papers/translations/2026-12-24-2902f0240b148245d3de47bc/",
+      "slug": "2026-12-24-2902f0240b148245d3de47bc",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Pilot Decontamination via Data-aided Channel Tracking in Cell-free Massive MIMO",
+      "paper_id": "arxiv-2610.29883",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-24-2902f0240b148245d3de47bc.md"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "/papers/translations/2026-12-24-119906327218401c5d51aedb/",
+      "slug": "2026-12-24-119906327218401c5d51aedb",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Hybrid Monostatic and Bistatic Sensing for Target Localization in OFDM Systems under Phase Noise",
+      "paper_id": "gc26-2026009494",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-24-119906327218401c5d51aedb.md"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "/papers/translations/2026-12-24-0c0f492bd79ec00cc92f4645/",
+      "slug": "2026-12-24-0c0f492bd79ec00cc92f4645",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "CCQ-SubFormer: Cross-Subarray Covariance Relation Modeling for Multi-Target 2-D DOA Estimation",
+      "paper_id": "gc26-2026009393",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-24-0c0f492bd79ec00cc92f4645.md"
+    },
     {
       "date": "2026-12-23",
       "url": "/papers/translations/2026-12-23-fdcc52b191bafd4bad462707/",
