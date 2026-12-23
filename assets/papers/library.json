@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "每日论文推荐.xlsx",
-  "source_sha256": "0b58cfe483e838080424e386e4354ada9b465f757c2c905ff898ed4df3c0ec33",
+  "source_sha256": "d5d66d997ed791421a5374153482d25f3562b355c37798e08221ab5fd5a41172",
   "translation_progress": {
     "target": 315,
     "completed": 281,
@@ -23,7 +23,7 @@
   "sheets": [
     {
       "name": "每日论文推荐",
-      "count": 880,
+      "count": 890,
       "headers": [
         "日期",
         "标题",
@@ -45,8 +45,9 @@
       ]
     }
   ],
-  "total": 1056,
+  "total": 1066,
   "dates": [
+    "2026-12-24",
     "2026-12-23",
     "2026-12-22",
     "2026-12-21",
@@ -157,8 +158,538 @@
     "2026-07-12",
     "2026-07-11"
   ],
-  "latest_date": "2026-12-23",
+  "latest_date": "2026-12-24",
   "papers": [
+    {
+      "id": "6ddaf0d28eb7b840",
+      "date": "2026-12-24",
+      "title": "Denoising Wireless Signals under Imperfect Channels: A Noise-to-Noise Learning Approach",
+      "sheet": "每日论文推荐",
+      "row": 891,
+      "fields": {
+        "日期": "2026-12-24",
+        "标题": "Denoising Wireless Signals under Imperfect Channels: A Noise-to-Noise Learning Approach",
+        "内容": "Zhiyi Tian, Zelin Ji, Kuojun Yang, Wuhuang Huang, Peng Ye。N2ND 用同一波形的两次独立退化观测训练 CNN-GRU 编解码器，以信号熵调节编码维度。推导依赖校准后的条件无偏假设，目标是恢复波形。 图 4 在 20 dB 的 QPSK 示例中显示带内谱形得到保留。图 5 显示输入为 0 dB 且信道估计误差较大时，去噪表现受限。",
+        "契合方向": "没有干净标签时，两次含噪观测能否互相监督？",
+        "推荐理由": "需改造。相较用一次校准 CSI 直接监督，可固定测试帧和回放噪声，对比独立采集配对与同一标签重复加噪。只有前者通过相位和时间对齐检查后才讨论原始测量噪声。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 Workshop，2026 年。场次日期 2026-12-11。已接受待刊。会议论文集 2026008983.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-32-sustainable-ai-next-generation-wireless-communications-and-networking-0#:~:text=Denoising%20Wireless%20Signals%20under%20Imperfect%20Channels%3A%20A%20Noise-to-Noise%20Learning%20Approach\n主办方议程。原文见会议论文集 2026008983.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-32-sustainable-ai-next-generation-wireless-communications-and-networking-0",
+        "筛选备注": "同一份实测 CSI 离线叠加两次独立噪声，仍共享原始测量偏差。两份标签的误差独立性需要另行检验。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/ZelinJi/N2ND",
+        "代码/数据状态": "作者预告/部分代码。同作者 N2ND 仓库对应另一题名的稿件，有训练与作图脚本，未确认会议版逐图对应，未见明确许可证。https://github.com/ZelinJi/N2ND",
+        "反馈匹配": "没有干净标签时，两次含噪观测能否互相监督？",
+        "反馈权重说明": "需改造。相较用一次校准 CSI 直接监督，可固定测试帧和回放噪声，对比独立采集配对与同一标签重复加噪。只有前者通过相位和时间对齐检查后才讨论原始测量噪声。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-32-sustainable-ai-next-generation-wireless-communications-and-networking-0#:~:text=Denoising%20Wireless%20Signals%20under%20Imperfect%20Channels%3A%20A%20Noise-to-Noise%20Learning%20Approach",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-32-sustainable-ai-next-generation-wireless-communications-and-networking-0",
+        "代码链接": "https://github.com/ZelinJi/N2ND",
+        "代码/数据状态": "https://github.com/ZelinJi/N2ND"
+      },
+      "report_url": "/papers/reports/2026-12-24/",
+      "report_section": "## 10. Denoising Wireless Signals under Imperfect Channels: A Noise-to-Noise Learning Approach\n\nZhiyi Tian, Zelin Ji, Kuojun Yang, Wuhuang Huang, Peng Ye。IEEE GLOBECOM 2026 Workshop，2026 年。场次日期 2026-12-11。没有干净标签时，两次含噪观测能否互相监督？\n\nN2ND 用同一波形的两次独立退化观测训练 CNN-GRU 编解码器，以信号熵调节编码维度。推导依赖校准后的条件无偏假设，目标是恢复波形。\n\n图 4 在 20 dB 的 QPSK 示例中显示带内谱形得到保留。图 5 显示输入为 0 dB 且信道估计误差较大时，去噪表现受限。\n\n**适用条件** 同一份实测 CSI 离线叠加两次独立噪声，仍共享原始测量偏差。两份标签的误差独立性需要另行检验。\n\n**迁移对照** 需改造。相较用一次校准 CSI 直接监督，可固定测试帧和回放噪声，对比独立采集配对与同一标签重复加噪。只有前者通过相位和时间对齐检查后才讨论原始测量噪声。\n\n**发表核验** 已接受待刊。会议论文集 2026008983.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/ws-32-sustainable-ai-next-generation-wireless-communications-and-networking-0#:~:text=Denoising%20Wireless%20Signals%20under%20Imperfect%20Channels%3A%20A%20Noise-to-Noise%20Learning%20Approach)。\n\n**代码** 作者预告/部分代码。同作者 N2ND 仓库对应另一题名的稿件，有训练与作图脚本，未确认会议版逐图对应，未见明确许可证。[作者仓库](https://github.com/ZelinJi/N2ND)。[精确题名检索](https://github.com/search?q=%22Denoising+Wireless+Signals+under+Imperfect+Channels%3A+A+Noise-to-Noise+Learning+Approach%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-24/#paper-6ddaf0d28eb7b840",
+      "paper_url": "/papers/items/6ddaf0d28eb7b840/",
+      "paper_report_url": "/papers/items/6ddaf0d28eb7b840/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/ws-32-sustainable-ai-next-generation-wireless-communications-and-networking-0#:~:text=Denoising%20Wireless%20Signals%20under%20Imperfect%20Channels%3A%20A%20Noise-to-Noise%20Learning%20Approach",
+        "https://globecom2026.ieee-globecom.org/events/ws-32-sustainable-ai-next-generation-wireless-communications-and-networking-0",
+        "https://github.com/ZelinJi/N2ND",
+        "https://github.com/search?q=%22Denoising+Wireless+Signals+under+Imperfect+Channels%3A+A+Noise-to-Noise+Learning+Approach%22+in%3Areadme&type=repositories"
+      ],
+      "github": [
+        "https://github.com/ZelinJi/N2ND"
+      ],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/ws-32-sustainable-ai-next-generation-wireless-communications-and-networking-0#:~:text=Denoising%20Wireless%20Signals%20under%20Imperfect%20Channels%3A%20A%20Noise-to-Noise%20Learning%20Approach"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/6ddaf0d28eb7b840/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "8d8410c8fb6e4ddb",
+      "date": "2026-12-24",
+      "title": "Hybrid Monostatic and Bistatic Sensing for Target Localization in OFDM Systems under Phase Noise",
+      "sheet": "每日论文推荐",
+      "row": 890,
+      "fields": {
+        "日期": "2026-12-24",
+        "标题": "Hybrid Monostatic and Bistatic Sensing for Target Localization in OFDM Systems under Phase Noise",
+        "内容": "Lucía Pallarés Rodríguez, Musa Furkan Keskin, Alireza Pourafzal, José A. López Salcedo, Gonzalo Seco-Granados, Henk Wymeersch。作者从两个节点叠加的单站和双站 OFDM 回波推导残余相位噪声的联合统计。单站共用本振能部分抵消相噪，双站路径受独立本振影响，目标是估计位置。 图 3 随振荡器带宽增大，忽略相噪的失配下界明显恶化，利用相噪统计的混合克拉美–罗界在所示配置中接近无相噪界。",
+        "契合方向": "共享与独立本振怎样改变可利用的相关性？",
+        "推荐理由": "理论参考。相较统一去掉整帧公共相位，单独检验分站相位漂移对跨块协方差的影响。在只用历史参考的条件下看相位误差和未测方向 NMSE。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 Workshop，2026 年。场次日期 2026-12-07。已接受待刊。会议论文集 2026009494.pdf。议程确认录用，尚未核实 Xplore 出版。预印本 arXiv 2610.19987。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2610.19987",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-16-3rd-ieee-globecom-workshop-positioning-and-sensing-over-wireless-networks-0",
+        "筛选备注": "论文比较定位误差下界。它没有给出实测复 CSI 的跨位置相干时间，也没有检验地图更新算法。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Hybrid+Monostatic+and+Bistatic+Sensing+for+Target+Localization+in+OFDM+Systems+under+Phase+Noise%22+in%3Areadme&type=repositories",
+        "反馈匹配": "共享与独立本振怎样改变可利用的相关性？",
+        "反馈权重说明": "理论参考。相较统一去掉整帧公共相位，单独检验分站相位漂移对跨块协方差的影响。在只用历史参考的条件下看相位误差和未测方向 NMSE。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2610.19987",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-16-3rd-ieee-globecom-workshop-positioning-and-sensing-over-wireless-networks-0",
+        "代码/数据状态": "https://github.com/search?q=%22Hybrid+Monostatic+and+Bistatic+Sensing+for+Target+Localization+in+OFDM+Systems+under+Phase+Noise%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-24/",
+      "report_section": "## 9. Hybrid Monostatic and Bistatic Sensing for Target Localization in OFDM Systems under Phase Noise\n\nLucía Pallarés Rodríguez, Musa Furkan Keskin, Alireza Pourafzal, José A. López Salcedo, Gonzalo Seco-Granados, Henk Wymeersch。IEEE GLOBECOM 2026 Workshop，2026 年。场次日期 2026-12-07。共享与独立本振怎样改变可利用的相关性？\n\n作者从两个节点叠加的单站和双站 OFDM 回波推导残余相位噪声的联合统计。单站共用本振能部分抵消相噪，双站路径受独立本振影响，目标是估计位置。\n\n图 3 随振荡器带宽增大，忽略相噪的失配下界明显恶化，利用相噪统计的混合克拉美–罗界在所示配置中接近无相噪界。\n\n**适用条件** 论文比较定位误差下界。它没有给出实测复 CSI 的跨位置相干时间，也没有检验地图更新算法。\n\n**迁移对照** 理论参考。相较统一去掉整帧公共相位，单独检验分站相位漂移对跨块协方差的影响。在只用历史参考的条件下看相位误差和未测方向 NMSE。\n\n**发表核验** 已接受待刊。会议论文集 2026009494.pdf。议程确认录用，尚未核实 Xplore 出版。预印本 arXiv 2610.19987。[会议议程](https://globecom2026.ieee-globecom.org/events/ws-16-3rd-ieee-globecom-workshop-positioning-and-sensing-over-wireless-networks-0#:~:text=Hybrid%20Monostatic%20and%20Bistatic%20Sensing%20for%20Target%20Localization%20in%20OFDM%20Systems%20under%20Phase%20Noise)。[相关预印本 PDF](https://arxiv.org/pdf/2610.19987)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Hybrid+Monostatic+and+Bistatic+Sensing+for+Target+Localization+in+OFDM+Systems+under+Phase+Noise%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-24/#paper-8d8410c8fb6e4ddb",
+      "paper_url": "/papers/items/8d8410c8fb6e4ddb/",
+      "paper_report_url": "/papers/items/8d8410c8fb6e4ddb/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2610.19987",
+        "https://globecom2026.ieee-globecom.org/events/ws-16-3rd-ieee-globecom-workshop-positioning-and-sensing-over-wireless-networks-0",
+        "https://github.com/search?q=%22Hybrid+Monostatic+and+Bistatic+Sensing+for+Target+Localization+in+OFDM+Systems+under+Phase+Noise%22+in%3Areadme&type=repositories",
+        "https://globecom2026.ieee-globecom.org/events/ws-16-3rd-ieee-globecom-workshop-positioning-and-sensing-over-wireless-networks-0#:~:text=Hybrid%20Monostatic%20and%20Bistatic%20Sensing%20for%20Target%20Localization%20in%20OFDM%20Systems%20under%20Phase%20Noise"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2610.19987"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/8d8410c8fb6e4ddb/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "1af7b85545a07eb6",
+      "date": "2026-12-24",
+      "title": "CCQ-SubFormer: Cross-Subarray Covariance Relation Modeling for Multi-Target 2-D DOA Estimation",
+      "sheet": "每日论文推荐",
+      "row": 889,
+      "fields": {
+        "日期": "2026-12-24",
+        "标题": "CCQ-SubFormer: Cross-Subarray Covariance Relation Modeling for Multi-Target 2-D DOA Estimation",
+        "内容": "Yiming Ma, Chao Zhang, Liang Guo, Jian Song。CCQ-SubFormer 把阵列快拍协方差拆成有向的子阵内和子阵间矩阵块，预测无序的方位角、天顶角集合。作者在 DeepMIMO 路径上改变信源相关性、目标数和快拍数。 图 3 在 0 dB、四个完全相干目标时，CCQ 的角度 RMSE 为 6.36°，AAETR-2D 为 10.90°。两个目标时，多数相关系数下 AAETR-2D 更好。",
+        "契合方向": "何时值得保留跨子阵协方差？",
+        "推荐理由": "可作结构消融参考。相较只变邻居数量，固定去均值、幅度标定及邻域样本，在相同子阵划分下只收缩跨块项，检验稀疏覆盖时未测方向是否反而受损。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 Workshop，2026 年。场次日期 2026-12-07。已接受待刊。会议论文集 2026009393.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond#:~:text=CCQ-SubFormer%3A%20Cross-Subarray%20Covariance%20Relation%20Modeling%20for%20Multi-Target%202-D%20DOA%20Estimation\n主办方议程。原文见会议论文集 2026009393.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond",
+        "筛选备注": "给定目标数，固定 8×8 阵列，每用户仅保留一条视距径。指标是角度误差，未验证跨场地复信道恢复。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22CCQ-SubFormer%3A+Cross-Subarray+Covariance+Relation+Modeling+for+Multi-Target+2-D+DOA+Estimation%22+in%3Areadme&type=repositories",
+        "反馈匹配": "何时值得保留跨子阵协方差？",
+        "反馈权重说明": "可作结构消融参考。相较只变邻居数量，固定去均值、幅度标定及邻域样本，在相同子阵划分下只收缩跨块项，检验稀疏覆盖时未测方向是否反而受损。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond#:~:text=CCQ-SubFormer%3A%20Cross-Subarray%20Covariance%20Relation%20Modeling%20for%20Multi-Target%202-D%20DOA%20Estimation",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond",
+        "代码/数据状态": "https://github.com/search?q=%22CCQ-SubFormer%3A+Cross-Subarray+Covariance+Relation+Modeling+for+Multi-Target+2-D+DOA+Estimation%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-24/",
+      "report_section": "## 8. CCQ-SubFormer: Cross-Subarray Covariance Relation Modeling for Multi-Target 2-D DOA Estimation\n\nYiming Ma, Chao Zhang, Liang Guo, Jian Song。IEEE GLOBECOM 2026 Workshop，2026 年。场次日期 2026-12-07。何时值得保留跨子阵协方差？\n\nCCQ-SubFormer 把阵列快拍协方差拆成有向的子阵内和子阵间矩阵块，预测无序的方位角、天顶角集合。作者在 DeepMIMO 路径上改变信源相关性、目标数和快拍数。\n\n图 3 在 0 dB、四个完全相干目标时，CCQ 的角度 RMSE 为 6.36°，AAETR-2D 为 10.90°。两个目标时，多数相关系数下 AAETR-2D 更好。\n\n**适用条件** 给定目标数，固定 8×8 阵列，每用户仅保留一条视距径。指标是角度误差，未验证跨场地复信道恢复。\n\n**迁移对照** 可作结构消融参考。相较只变邻居数量，固定去均值、幅度标定及邻域样本，在相同子阵划分下只收缩跨块项，检验稀疏覆盖时未测方向是否反而受损。\n\n**发表核验** 已接受待刊。会议论文集 2026009393.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond#:~:text=CCQ-SubFormer%3A%20Cross-Subarray%20Covariance%20Relation%20Modeling%20for%20Multi-Target%202-D%20DOA%20Estimation)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22CCQ-SubFormer%3A+Cross-Subarray+Covariance+Relation+Modeling+for+Multi-Target+2-D+DOA+Estimation%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-24/#paper-1af7b85545a07eb6",
+      "paper_url": "/papers/items/1af7b85545a07eb6/",
+      "paper_report_url": "/papers/items/1af7b85545a07eb6/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond#:~:text=CCQ-SubFormer%3A%20Cross-Subarray%20Covariance%20Relation%20Modeling%20for%20Multi-Target%202-D%20DOA%20Estimation",
+        "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond",
+        "https://github.com/search?q=%22CCQ-SubFormer%3A+Cross-Subarray+Covariance+Relation+Modeling+for+Multi-Target+2-D+DOA+Estimation%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/ws-27-ieee-globecom-third-workshop-next-evolution-waveform-new-6g-network-and-beyond#:~:text=CCQ-SubFormer%3A%20Cross-Subarray%20Covariance%20Relation%20Modeling%20for%20Multi-Target%202-D%20DOA%20Estimation"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/1af7b85545a07eb6/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "dbc7bd4592510228",
+      "date": "2026-12-24",
+      "title": "Multi-Slot Cross-Domain Iterative Detection for Coded MIMO-IFDM in High-Mobility Channels",
+      "sheet": "每日论文推荐",
+      "row": 888,
+      "fields": {
+        "日期": "2026-12-24",
+        "标题": "Multi-Slot Cross-Domain Iterative Detection for Coded MIMO-IFDM in High-Mobility Channels",
+        "内容": "Zhikai Liu, Yuhao Chi, Jiaqi Liang, Jie Guo。在编码 MIMO-IFDM 长帧中，MS-CD-OAMP 和低复杂度 MS-CD-MAMP 为各时隙分别传播检测误差方差，跨域交换软信息，目标是恢复发送符号和比特。 图 5 的编码多载波仿真中，作者在 BER 为十万分之一或百万分之一的工作点报告相对基线约 0.5–2.3 dB 的信噪比节省。",
+        "契合方向": "多时隙共用误差方差会掩盖局部失配吗？",
+        "推荐理由": "可作误差建模参考。相比给所有位置共用残差方差，固定局部邻居和先验均值，只将整批方差换成覆盖分组方差，比较未测方向误差和校准程度。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-09。已接受待刊。会议论文集 2026007895.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-p1-channel-estimation-detection-and-learning-wireless-systems-interactive#:~:text=Multi-Slot%20Cross-Domain%20Iterative%20Detection%20for%20Coded%20MIMO-IFDM%20in%20High-Mobility%20Channels\n主办方议程。原文见会议论文集 2026007895.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-p1-channel-estimation-detection-and-learning-wireless-systems-interactive",
+        "筛选备注": "这是检测器的 BER 结果。接收机还改变了迭代结构，不能把整段差距都归给方差拆分，更不能直接折算为信道 NMSE。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Multi-Slot+Cross-Domain+Iterative+Detection+for+Coded+MIMO-IFDM+in+High-Mobility+Channels%22+in%3Areadme&type=repositories",
+        "反馈匹配": "多时隙共用误差方差会掩盖局部失配吗？",
+        "反馈权重说明": "可作误差建模参考。相比给所有位置共用残差方差，固定局部邻居和先验均值，只将整批方差换成覆盖分组方差，比较未测方向误差和校准程度。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-p1-channel-estimation-detection-and-learning-wireless-systems-interactive#:~:text=Multi-Slot%20Cross-Domain%20Iterative%20Detection%20for%20Coded%20MIMO-IFDM%20in%20High-Mobility%20Channels",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-p1-channel-estimation-detection-and-learning-wireless-systems-interactive",
+        "代码/数据状态": "https://github.com/search?q=%22Multi-Slot+Cross-Domain+Iterative+Detection+for+Coded+MIMO-IFDM+in+High-Mobility+Channels%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-24/",
+      "report_section": "## 7. Multi-Slot Cross-Domain Iterative Detection for Coded MIMO-IFDM in High-Mobility Channels\n\nZhikai Liu, Yuhao Chi, Jiaqi Liang, Jie Guo。IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-09。多时隙共用误差方差会掩盖局部失配吗？\n\n在编码 MIMO-IFDM 长帧中，MS-CD-OAMP 和低复杂度 MS-CD-MAMP 为各时隙分别传播检测误差方差，跨域交换软信息，目标是恢复发送符号和比特。\n\n图 5 的编码多载波仿真中，作者在 BER 为十万分之一或百万分之一的工作点报告相对基线约 0.5–2.3 dB 的信噪比节省。\n\n**适用条件** 这是检测器的 BER 结果。接收机还改变了迭代结构，不能把整段差距都归给方差拆分，更不能直接折算为信道 NMSE。\n\n**迁移对照** 可作误差建模参考。相比给所有位置共用残差方差，固定局部邻居和先验均值，只将整批方差换成覆盖分组方差，比较未测方向误差和校准程度。\n\n**发表核验** 已接受待刊。会议论文集 2026007895.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/wc-p1-channel-estimation-detection-and-learning-wireless-systems-interactive#:~:text=Multi-Slot%20Cross-Domain%20Iterative%20Detection%20for%20Coded%20MIMO-IFDM%20in%20High-Mobility%20Channels)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Multi-Slot+Cross-Domain+Iterative+Detection+for+Coded+MIMO-IFDM+in+High-Mobility+Channels%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-24/#paper-dbc7bd4592510228",
+      "paper_url": "/papers/items/dbc7bd4592510228/",
+      "paper_report_url": "/papers/items/dbc7bd4592510228/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/wc-p1-channel-estimation-detection-and-learning-wireless-systems-interactive#:~:text=Multi-Slot%20Cross-Domain%20Iterative%20Detection%20for%20Coded%20MIMO-IFDM%20in%20High-Mobility%20Channels",
+        "https://globecom2026.ieee-globecom.org/events/wc-p1-channel-estimation-detection-and-learning-wireless-systems-interactive",
+        "https://github.com/search?q=%22Multi-Slot+Cross-Domain+Iterative+Detection+for+Coded+MIMO-IFDM+in+High-Mobility+Channels%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/wc-p1-channel-estimation-detection-and-learning-wireless-systems-interactive#:~:text=Multi-Slot%20Cross-Domain%20Iterative%20Detection%20for%20Coded%20MIMO-IFDM%20in%20High-Mobility%20Channels"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/dbc7bd4592510228/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "62da7ca97a2498e1",
+      "date": "2026-12-24",
+      "title": "Neural Netwok-Enhanced Kalman Filtering for Channel Estimation in High-Mobility Satellite Networks",
+      "sheet": "每日论文推荐",
+      "row": 887,
+      "fields": {
+        "日期": "2026-12-24",
+        "标题": "Neural Netwok-Enhanced Kalman Filtering for Channel Estimation in High-Mobility Satellite Networks",
+        "内容": "Prerna Chaudhary, Manav R. Bhatnagar。NN-UKF 用卫星 OFDM 接收观测跟踪信道，神经网络调节协方差并修正新息。在线训练目标在导频子帧取 LS 估计，在数据期取判决导向估计，每十个 OFDM 符号更新一次。 作者在式 (33) 附近报告，按七个信噪比点分别计算再平均，相对标准 UKF 的频谱效率增幅为 32.4%。",
+        "契合方向": "非平稳链路上怎样判断滤波器应该相信哪类观测？",
+        "推荐理由": "需改造。区别于固定信噪比回退，可在同帧留出少量导频估计新息能量，验证它能否识别局部先验失配。训练期确定阈值，测试期禁用真实信道调参。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-09。已接受待刊。会议论文集 2026008396.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ssc-p1-topics-ssc-interactive#:~:text=Neural%20Netwok-Enhanced%20Kalman%20Filtering%20for%20Channel%20Estimation%20in%20High-Mobility%20Satellite%20Networks\n主办方议程。原文见会议论文集 2026008396.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ssc-p1-topics-ssc-interactive",
+        "筛选备注": "协方差修正、残差修正和在线适配同时存在。结果来自仿真，不能从平均值推断特定时距下的预测增益。题名 Netwok 沿用会议原件。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Neural+Netwok-Enhanced+Kalman+Filtering+for+Channel+Estimation+in+High-Mobility+Satellite+Networks%22+in%3Areadme&type=repositories",
+        "反馈匹配": "非平稳链路上怎样判断滤波器应该相信哪类观测？",
+        "反馈权重说明": "需改造。区别于固定信噪比回退，可在同帧留出少量导频估计新息能量，验证它能否识别局部先验失配。训练期确定阈值，测试期禁用真实信道调参。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ssc-p1-topics-ssc-interactive#:~:text=Neural%20Netwok-Enhanced%20Kalman%20Filtering%20for%20Channel%20Estimation%20in%20High-Mobility%20Satellite%20Networks",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ssc-p1-topics-ssc-interactive",
+        "代码/数据状态": "https://github.com/search?q=%22Neural+Netwok-Enhanced+Kalman+Filtering+for+Channel+Estimation+in+High-Mobility+Satellite+Networks%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-24/",
+      "report_section": "## 6. Neural Netwok-Enhanced Kalman Filtering for Channel Estimation in High-Mobility Satellite Networks\n\nPrerna Chaudhary, Manav R. Bhatnagar。IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-09。非平稳链路上怎样判断滤波器应该相信哪类观测？\n\nNN-UKF 用卫星 OFDM 接收观测跟踪信道，神经网络调节协方差并修正新息。在线训练目标在导频子帧取 LS 估计，在数据期取判决导向估计，每十个 OFDM 符号更新一次。\n\n作者在式 (33) 附近报告，按七个信噪比点分别计算再平均，相对标准 UKF 的频谱效率增幅为 32.4%。\n\n**适用条件** 协方差修正、残差修正和在线适配同时存在。结果来自仿真，不能从平均值推断特定时距下的预测增益。题名 Netwok 沿用会议原件。\n\n**迁移对照** 需改造。区别于固定信噪比回退，可在同帧留出少量导频估计新息能量，验证它能否识别局部先验失配。训练期确定阈值，测试期禁用真实信道调参。\n\n**发表核验** 已接受待刊。会议论文集 2026008396.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/ssc-p1-topics-ssc-interactive#:~:text=Neural%20Netwok-Enhanced%20Kalman%20Filtering%20for%20Channel%20Estimation%20in%20High-Mobility%20Satellite%20Networks)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Neural+Netwok-Enhanced+Kalman+Filtering+for+Channel+Estimation+in+High-Mobility+Satellite+Networks%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-24/#paper-62da7ca97a2498e1",
+      "paper_url": "/papers/items/62da7ca97a2498e1/",
+      "paper_report_url": "/papers/items/62da7ca97a2498e1/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/ssc-p1-topics-ssc-interactive#:~:text=Neural%20Netwok-Enhanced%20Kalman%20Filtering%20for%20Channel%20Estimation%20in%20High-Mobility%20Satellite%20Networks",
+        "https://globecom2026.ieee-globecom.org/events/ssc-p1-topics-ssc-interactive",
+        "https://github.com/search?q=%22Neural+Netwok-Enhanced+Kalman+Filtering+for+Channel+Estimation+in+High-Mobility+Satellite+Networks%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/ssc-p1-topics-ssc-interactive#:~:text=Neural%20Netwok-Enhanced%20Kalman%20Filtering%20for%20Channel%20Estimation%20in%20High-Mobility%20Satellite%20Networks"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/62da7ca97a2498e1/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "d61eecdae9be4f3e",
+      "date": "2026-12-24",
+      "title": "Message-Space Delay-Domain Denoising for Joint Channel and CFO Estimation in MU-MIMO-OFDM",
+      "sheet": "每日论文推荐",
+      "row": 886,
+      "fields": {
+        "日期": "2026-12-24",
+        "标题": "Message-Space Delay-Domain Denoising for Joint Channel and CFO Estimation in MU-MIMO-OFDM",
+        "内容": "Takuto Ikebayashi, Shoma Hara, Takumi Takahashi, Kenta Ito, Koji Ishibashi, Hideki Ochiai。上行多用户 OFDM 中，作者只把导频子载波上的高斯信道消息变到等效时延域，压掉循环前缀外抽头，在前缀内用伯努利–高斯模型与 EM 去噪，再回到频域联合更新信道和载波频偏。 图 3 中频域 FD-GD 的频偏均方根误差在高信噪比区反升，两种时延域方案继续下降。图 4 的 DD-BGD 误码率优于仅做支撑投影的 DD-SD。",
+        "契合方向": "频偏破坏导频正交性时，先验应作用在哪一步？",
+        "推荐理由": "可作同帧基线。与整个信道统一去噪相比，固定频偏估计和支撑投影，只切换支撑内收缩，分开看已测与未测方向误差及 BER。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-10。已接受待刊。会议论文集 2026006754.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive#:~:text=Message-Space%20Delay-Domain%20Denoising%20for%20Joint%20Channel%20and%20CFO%20Estimation%20in%20MU-MIMO-OFDM\n主办方议程。原文见会议论文集 2026006754.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive",
+        "筛选备注": "依赖有效时延支撑和稀疏性。图中误码率体现联合接收机表现，无法单独证明地图能改善未测方向。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Message-Space+Delay-Domain+Denoising+for+Joint+Channel+and+CFO+Estimation+in+MU-MIMO-OFDM%22+in%3Areadme&type=repositories",
+        "反馈匹配": "频偏破坏导频正交性时，先验应作用在哪一步？",
+        "反馈权重说明": "可作同帧基线。与整个信道统一去噪相比，固定频偏估计和支撑投影，只切换支撑内收缩，分开看已测与未测方向误差及 BER。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive#:~:text=Message-Space%20Delay-Domain%20Denoising%20for%20Joint%20Channel%20and%20CFO%20Estimation%20in%20MU-MIMO-OFDM",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive",
+        "代码/数据状态": "https://github.com/search?q=%22Message-Space+Delay-Domain+Denoising+for+Joint+Channel+and+CFO+Estimation+in+MU-MIMO-OFDM%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-24/",
+      "report_section": "## 5. Message-Space Delay-Domain Denoising for Joint Channel and CFO Estimation in MU-MIMO-OFDM\n\nTakuto Ikebayashi, Shoma Hara, Takumi Takahashi, Kenta Ito, Koji Ishibashi, Hideki Ochiai。IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-10。频偏破坏导频正交性时，先验应作用在哪一步？\n\n上行多用户 OFDM 中，作者只把导频子载波上的高斯信道消息变到等效时延域，压掉循环前缀外抽头，在前缀内用伯努利–高斯模型与 EM 去噪，再回到频域联合更新信道和载波频偏。\n\n图 3 中频域 FD-GD 的频偏均方根误差在高信噪比区反升，两种时延域方案继续下降。图 4 的 DD-BGD 误码率优于仅做支撑投影的 DD-SD。\n\n**适用条件** 依赖有效时延支撑和稀疏性。图中误码率体现联合接收机表现，无法单独证明地图能改善未测方向。\n\n**迁移对照** 可作同帧基线。与整个信道统一去噪相比，固定频偏估计和支撑投影，只切换支撑内收缩，分开看已测与未测方向误差及 BER。\n\n**发表核验** 已接受待刊。会议论文集 2026006754.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive#:~:text=Message-Space%20Delay-Domain%20Denoising%20for%20Joint%20Channel%20and%20CFO%20Estimation%20in%20MU-MIMO-OFDM)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Message-Space+Delay-Domain+Denoising+for+Joint+Channel+and+CFO+Estimation+in+MU-MIMO-OFDM%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-24/#paper-d61eecdae9be4f3e",
+      "paper_url": "/papers/items/d61eecdae9be4f3e/",
+      "paper_report_url": "/papers/items/d61eecdae9be4f3e/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive#:~:text=Message-Space%20Delay-Domain%20Denoising%20for%20Joint%20Channel%20and%20CFO%20Estimation%20in%20MU-MIMO-OFDM",
+        "https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive",
+        "https://github.com/search?q=%22Message-Space+Delay-Domain+Denoising+for+Joint+Channel+and+CFO+Estimation+in+MU-MIMO-OFDM%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/spc-p2-topics-spc-interactive#:~:text=Message-Space%20Delay-Domain%20Denoising%20for%20Joint%20Channel%20and%20CFO%20Estimation%20in%20MU-MIMO-OFDM"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/d61eecdae9be4f3e/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "dd162758f6ff3f7e",
+      "date": "2026-12-24",
+      "title": "A Novel Delay-Doppler Domain Aided OFDM System for High-Mobility Communications",
+      "sheet": "每日论文推荐",
+      "row": 885,
+      "fields": {
+        "日期": "2026-12-24",
+        "标题": "A Novel Delay-Doppler Domain Aided OFDM System for High-Mobility Communications",
+        "内容": "Rongrong Xin, Zhiqiang Wei, Zai Yang。DD-a-OFDM 将时延–多普勒域的冲激导频实现为时域周期脉冲串。CD-IED 交替使用时频域检测结果消除数据干扰、重估当前帧路径，再把信道送回均衡器。 图 5 的 300 km/h、30 dB 仿真中，单抽头和全矩阵 MMSE 均衡的符号错误率均在三轮内趋稳。",
+        "契合方向": "高速 OFDM 中，判决反馈需要几轮才能帮助估计弱径？",
+        "推荐理由": "需改造。相较只改变预测模型，先固定波形与导频能量，逐轮报告当前帧 NMSE、符号错误率和耗时，检验检测改善来自哪一轮干扰抵消。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-08。已接受待刊。会议论文集 2026006566.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication#:~:text=A%20Novel%20Delay-Doppler%20Domain%20Aided%20OFDM%20System%20for%20High-Mobility%20Communications\n主办方议程。原文见会议论文集 2026006566.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication",
+        "筛选备注": "发送导频结构也改变了。迭代用到当前数据，理想消扰曲线使用额外信息。该轮数只在给定配置下得到。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22A+Novel+Delay-Doppler+Domain+Aided+OFDM+System+for+High-Mobility+Communications%22+in%3Areadme&type=repositories",
+        "反馈匹配": "高速 OFDM 中，判决反馈需要几轮才能帮助估计弱径？",
+        "反馈权重说明": "需改造。相较只改变预测模型，先固定波形与导频能量，逐轮报告当前帧 NMSE、符号错误率和耗时，检验检测改善来自哪一轮干扰抵消。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication#:~:text=A%20Novel%20Delay-Doppler%20Domain%20Aided%20OFDM%20System%20for%20High-Mobility%20Communications",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication",
+        "代码/数据状态": "https://github.com/search?q=%22A+Novel+Delay-Doppler+Domain+Aided+OFDM+System+for+High-Mobility+Communications%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-24/",
+      "report_section": "## 4. A Novel Delay-Doppler Domain Aided OFDM System for High-Mobility Communications\n\nRongrong Xin, Zhiqiang Wei, Zai Yang。IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-08。高速 OFDM 中，判决反馈需要几轮才能帮助估计弱径？\n\nDD-a-OFDM 将时延–多普勒域的冲激导频实现为时域周期脉冲串。CD-IED 交替使用时频域检测结果消除数据干扰、重估当前帧路径，再把信道送回均衡器。\n\n图 5 的 300 km/h、30 dB 仿真中，单抽头和全矩阵 MMSE 均衡的符号错误率均在三轮内趋稳。\n\n**适用条件** 发送导频结构也改变了。迭代用到当前数据，理想消扰曲线使用额外信息。该轮数只在给定配置下得到。\n\n**迁移对照** 需改造。相较只改变预测模型，先固定波形与导频能量，逐轮报告当前帧 NMSE、符号错误率和耗时，检验检测改善来自哪一轮干扰抵消。\n\n**发表核验** 已接受待刊。会议论文集 2026006566.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication#:~:text=A%20Novel%20Delay-Doppler%20Domain%20Aided%20OFDM%20System%20for%20High-Mobility%20Communications)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22A+Novel+Delay-Doppler+Domain+Aided+OFDM+System+for+High-Mobility+Communications%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-24/#paper-dd162758f6ff3f7e",
+      "paper_url": "/papers/items/dd162758f6ff3f7e/",
+      "paper_report_url": "/papers/items/dd162758f6ff3f7e/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication#:~:text=A%20Novel%20Delay-Doppler%20Domain%20Aided%20OFDM%20System%20for%20High-Mobility%20Communications",
+        "https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication",
+        "https://github.com/search?q=%22A+Novel+Delay-Doppler+Domain+Aided+OFDM+System+for+High-Mobility+Communications%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/spc-1-delay-doppler-domain-communication#:~:text=A%20Novel%20Delay-Doppler%20Domain%20Aided%20OFDM%20System%20for%20High-Mobility%20Communications"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/dd162758f6ff3f7e/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "43ee6badf579eece",
+      "date": "2026-12-24",
+      "title": "Pilot Decontamination via Data-aided Channel Tracking in Cell-free Massive MIMO",
+      "sheet": "每日论文推荐",
+      "row": 884,
+      "fields": {
+        "日期": "2026-12-24",
+        "标题": "Pilot Decontamination via Data-aided Channel Tracking in Cell-free Massive MIMO",
+        "内容": "Varad Deshpande, Ribhu Chopra, Kumar Appaiah。接入点从复用导频初始化信道，用上行数据的符号估计作虚拟导频更新当前信道。卡尔曼更新把符号误差与信道误差的耦合计入新息协方差。Level II 集中判决符号、各接入点本地跟踪。 图 3 中 16 用户、相邻相关系数 0.999 时，Level II 经过 50 次更新后，导频长度 1 和 4 的信道 MSE 都接近 0.4，接近长度 16 的无污染情形。",
+        "契合方向": "借判决数据消除导频污染时，怎样计入符号不确定性？",
+        "推荐理由": "可作反馈跟踪基线。相较纯历史导频预测，单列可用判决数据的因果分支，固定译码延时并记录错误判决传播。只在同一分支内比较是否建模符号不确定性。",
+        "顶刊顶会/机构依据": "arXiv，2026 年。所读版本 2026-10-31。预印本/状态未确认。预印本 arXiv 2610.29883v2。arXiv 版本记录见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2610.29883",
+        "检索来源": "https://arxiv.org/abs/2610.29883",
+        "筛选备注": "每步引入新接收数据，横轴为更新次数。高时间相关性和判决可靠度限制适用范围，不能把 50 次更新视为无观测外推 50 步。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Pilot+Decontamination+via+Data-aided+Channel+Tracking+in+Cell-free+Massive+MIMO%22+in%3Areadme&type=repositories",
+        "反馈匹配": "借判决数据消除导频污染时，怎样计入符号不确定性？",
+        "反馈权重说明": "可作反馈跟踪基线。相较纯历史导频预测，单列可用判决数据的因果分支，固定译码延时并记录错误判决传播。只在同一分支内比较是否建模符号不确定性。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2610.29883",
+        "检索来源": "https://arxiv.org/abs/2610.29883",
+        "代码/数据状态": "https://github.com/search?q=%22Pilot+Decontamination+via+Data-aided+Channel+Tracking+in+Cell-free+Massive+MIMO%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-24/",
+      "report_section": "## 3. Pilot Decontamination via Data-aided Channel Tracking in Cell-free Massive MIMO\n\nVarad Deshpande, Ribhu Chopra, Kumar Appaiah。arXiv，2026 年。所读版本 2026-10-31。借判决数据消除导频污染时，怎样计入符号不确定性？\n\n接入点从复用导频初始化信道，用上行数据的符号估计作虚拟导频更新当前信道。卡尔曼更新把符号误差与信道误差的耦合计入新息协方差。Level II 集中判决符号、各接入点本地跟踪。\n\n图 3 中 16 用户、相邻相关系数 0.999 时，Level II 经过 50 次更新后，导频长度 1 和 4 的信道 MSE 都接近 0.4，接近长度 16 的无污染情形。\n\n**适用条件** 每步引入新接收数据，横轴为更新次数。高时间相关性和判决可靠度限制适用范围，不能把 50 次更新视为无观测外推 50 步。\n\n**迁移对照** 可作反馈跟踪基线。相较纯历史导频预测，单列可用判决数据的因果分支，固定译码延时并记录错误判决传播。只在同一分支内比较是否建模符号不确定性。\n\n**发表核验** 预印本/状态未确认。预印本 arXiv 2610.29883v2。[arXiv 版本记录](https://arxiv.org/abs/2610.29883)。[相关预印本 PDF](https://arxiv.org/pdf/2610.29883)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Pilot+Decontamination+via+Data-aided+Channel+Tracking+in+Cell-free+Massive+MIMO%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-24/#paper-43ee6badf579eece",
+      "paper_url": "/papers/items/43ee6badf579eece/",
+      "paper_report_url": "/papers/items/43ee6badf579eece/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2610.29883",
+        "https://arxiv.org/abs/2610.29883",
+        "https://github.com/search?q=%22Pilot+Decontamination+via+Data-aided+Channel+Tracking+in+Cell-free+Massive+MIMO%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2610.29883"
+      ],
+      "hosted_pdfs": [],
+      "status": "预印本/状态未确认",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/43ee6badf579eece/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "8deebe33f918242a",
+      "date": "2026-12-24",
+      "title": "Lightweight Length-Adaptive Prediction for Underwater Acoustic Channels",
+      "sheet": "每日论文推荐",
+      "row": 883,
+      "fields": {
+        "日期": "2026-12-24",
+        "标题": "Lightweight Length-Adaptive Prediction for Underwater Acoustic Channels",
+        "内容": "Yinghui He, Yezhou Wu, Guanding Yu, Fengzhong Qu。作者用海试 OFDM 波形估计的复抽头序列，取连续 64 次历史估计预测下一次。每个抽头对应一个标记，沿时延轴限制注意力范围，用同一组权重联合训练五种长度。 第 IV 节消融中，32 抽头组由联合训练改为分开训练，按抽头数再缩放的 NMSE 从 0.00916 增至 0.0225。",
+        "契合方向": "不同冲激响应长度能否共用一个单步预测器？",
+        "推荐理由": "需改造。区别于按固定阵列尺寸单独训练，按有效时延长度分组，共用预测器，并在相同历史导频和最后导频相位下比较。保留普通 NMSE，另列低信噪比组。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-10。已接受待刊。会议论文集 2026006948.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive#:~:text=Lightweight%20Length-Adaptive%20Prediction%20for%20Underwater%20Acoustic%20Channels\n主办方议程。原文见会议论文集 2026006948.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive",
+        "筛选备注": "剔除了低于 15 dB 的样本。组内按 8∶2 划分，不能据此确认航线隔离。一步指相邻估计时刻，未建立跨系统的毫秒时距或相位标定关系。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Lightweight+Length-Adaptive+Prediction+for+Underwater+Acoustic+Channels%22+in%3Areadme&type=repositories",
+        "反馈匹配": "不同冲激响应长度能否共用一个单步预测器？",
+        "反馈权重说明": "需改造。区别于按固定阵列尺寸单独训练，按有效时延长度分组，共用预测器，并在相同历史导频和最后导频相位下比较。保留普通 NMSE，另列低信噪比组。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive#:~:text=Lightweight%20Length-Adaptive%20Prediction%20for%20Underwater%20Acoustic%20Channels",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive",
+        "代码/数据状态": "https://github.com/search?q=%22Lightweight+Length-Adaptive+Prediction+for+Underwater+Acoustic+Channels%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-24/",
+      "report_section": "## 2. Lightweight Length-Adaptive Prediction for Underwater Acoustic Channels\n\nYinghui He, Yezhou Wu, Guanding Yu, Fengzhong Qu。IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-10。不同冲激响应长度能否共用一个单步预测器？\n\n作者用海试 OFDM 波形估计的复抽头序列，取连续 64 次历史估计预测下一次。每个抽头对应一个标记，沿时延轴限制注意力范围，用同一组权重联合训练五种长度。\n\n第 IV 节消融中，32 抽头组由联合训练改为分开训练，按抽头数再缩放的 NMSE 从 0.00916 增至 0.0225。\n\n**适用条件** 剔除了低于 15 dB 的样本。组内按 8∶2 划分，不能据此确认航线隔离。一步指相邻估计时刻，未建立跨系统的毫秒时距或相位标定关系。\n\n**迁移对照** 需改造。区别于按固定阵列尺寸单独训练，按有效时延长度分组，共用预测器，并在相同历史导频和最后导频相位下比较。保留普通 NMSE，另列低信噪比组。\n\n**发表核验** 已接受待刊。会议论文集 2026006948.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive#:~:text=Lightweight%20Length-Adaptive%20Prediction%20for%20Underwater%20Acoustic%20Channels)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Lightweight+Length-Adaptive+Prediction+for+Underwater+Acoustic+Channels%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-24/#paper-8deebe33f918242a",
+      "paper_url": "/papers/items/8deebe33f918242a/",
+      "paper_report_url": "/papers/items/8deebe33f918242a/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive#:~:text=Lightweight%20Length-Adaptive%20Prediction%20for%20Underwater%20Acoustic%20Channels",
+        "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive",
+        "https://github.com/search?q=%22Lightweight+Length-Adaptive+Prediction+for+Underwater+Acoustic+Channels%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive#:~:text=Lightweight%20Length-Adaptive%20Prediction%20for%20Underwater%20Acoustic%20Channels"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/8deebe33f918242a/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "76e91370f0885a59",
+      "date": "2026-12-24",
+      "title": "MambaCSP: Hybrid-Attention State Space Models for Hardware-Efficient Channel State Prediction",
+      "sheet": "每日论文推荐",
+      "row": 882,
+      "fields": {
+        "日期": "2026-12-24",
+        "标题": "MambaCSP: Hybrid-Attention State Space Models for Hardware-Efficient Channel State Prediction",
+        "内容": "Aladin Djuhera, Haris Gacanin, Holger Boche。MambaCSP 在状态空间层之间插入稀疏的块间注意力，用过去 16 个时隙中可见的上行 DMRS 信道估计，预测后 4 个时隙的下行复信道。论文按 1 ms 时隙、每隔两个时间步采样建模。 表 II 中，给普通 Mamba 每四层加一次双头注意力，TDD 的 NMSE 从 0.0374 降至 0.0346，FDD 从 0.4222 降至 0.3750。",
+        "契合方向": "含噪上行导频能预测多远的下行复信道？",
+        "推荐理由": "可复用训练与测试入口。相较按窗口末端计时，改从最后一枚可见导频计时，固定相位参考，以未遮挡的干净信道逐时距复算 NMSE 和速率。先检查评分目标，再比较骨干。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-10。已接受待刊。会议论文集 2026007341.pdf。议程确认录用，尚未核实 Xplore 出版。预印本 arXiv 2604.21957。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2604.21957",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive",
+        "筛选备注": "作者公开生成脚本按 0.5 ms 快照采样，还给未来标签加掩码。测试脚本对输入和标签分别加噪。论文时隙与脚本快照不可直接等同，未见实测跨频相位校准验证。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/aladinD/MambaCSP",
+        "代码/数据状态": "完整开源实现。已查数据生成、模型、训练与测试入口。未见明确开源许可证，未运行。https://github.com/aladinD/MambaCSP",
+        "反馈匹配": "含噪上行导频能预测多远的下行复信道？",
+        "反馈权重说明": "可复用训练与测试入口。相较按窗口末端计时，改从最后一枚可见导频计时，固定相位参考，以未遮挡的干净信道逐时距复算 NMSE 和速率。先检查评分目标，再比较骨干。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2604.21957",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive",
+        "代码链接": "https://github.com/aladinD/MambaCSP",
+        "代码/数据状态": "https://github.com/aladinD/MambaCSP"
+      },
+      "report_url": "/papers/reports/2026-12-24/",
+      "report_section": "## 1. MambaCSP: Hybrid-Attention State Space Models for Hardware-Efficient Channel State Prediction\n\nAladin Djuhera, Haris Gacanin, Holger Boche。IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-10。含噪上行导频能预测多远的下行复信道？\n\nMambaCSP 在状态空间层之间插入稀疏的块间注意力，用过去 16 个时隙中可见的上行 DMRS 信道估计，预测后 4 个时隙的下行复信道。论文按 1 ms 时隙、每隔两个时间步采样建模。\n\n表 II 中，给普通 Mamba 每四层加一次双头注意力，TDD 的 NMSE 从 0.0374 降至 0.0346，FDD 从 0.4222 降至 0.3750。\n\n**适用条件** 作者公开生成脚本按 0.5 ms 快照采样，还给未来标签加掩码。测试脚本对输入和标签分别加噪。论文时隙与脚本快照不可直接等同，未见实测跨频相位校准验证。\n\n**迁移对照** 可复用训练与测试入口。相较按窗口末端计时，改从最后一枚可见导频计时，固定相位参考，以未遮挡的干净信道逐时距复算 NMSE 和速率。先检查评分目标，再比较骨干。\n\n**发表核验** 已接受待刊。会议论文集 2026007341.pdf。议程确认录用，尚未核实 Xplore 出版。预印本 arXiv 2604.21957。[会议议程](https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive#:~:text=MambaCSP%3A%20Hybrid-Attention%20State%20Space%20Models%20for%20Hardware-Efficient%20Channel%20State%20Prediction)。[相关预印本 PDF](https://arxiv.org/pdf/2604.21957)。\n\n**代码** 完整开源实现。已查数据生成、模型、训练与测试入口。未见明确开源许可证，未运行。[作者仓库](https://github.com/aladinD/MambaCSP)。[精确题名检索](https://github.com/search?q=%22MambaCSP%3A+Hybrid-Attention+State+Space+Models+for+Hardware-Efficient+Channel+State+Prediction%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-24/#paper-76e91370f0885a59",
+      "paper_url": "/papers/items/76e91370f0885a59/",
+      "paper_report_url": "/papers/items/76e91370f0885a59/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2604.21957",
+        "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive",
+        "https://github.com/aladinD/MambaCSP",
+        "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive#:~:text=MambaCSP%3A%20Hybrid-Attention%20State%20Space%20Models%20for%20Hardware-Efficient%20Channel%20State%20Prediction",
+        "https://github.com/search?q=%22MambaCSP%3A+Hybrid-Attention+State+Space+Models+for+Hardware-Efficient+Channel+State+Prediction%22+in%3Areadme&type=repositories"
+      ],
+      "github": [
+        "https://github.com/aladinD/MambaCSP"
+      ],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2604.21957"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "running",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/76e91370f0885a59/#paper-translation",
+      "full_translation_label": "全文翻译（进行中）"
+    },
     {
       "id": "74e42c3e3703db9c",
       "date": "2026-12-23",
@@ -58983,6 +59514,17 @@
   ],
   "reports": [
     {
+      "date": "2026-12-24",
+      "url": "/papers/reports/2026-12-24/",
+      "source_file": "2026-12-24_每日前沿论文推荐.md",
+      "slug": "2026-12-24",
+      "covered_dates": [
+        "2026-12-24"
+      ],
+      "title": "2026 年 12 月 24 日 · 每日前沿论文推荐",
+      "download": "/assets/papers/reports/2026-12-24.md"
+    },
+    {
       "date": "2026-12-23",
       "url": "/papers/reports/2026-12-23/",
       "source_file": "2026-12-23_每日前沿论文推荐.md",
@@ -72177,9 +72719,9 @@
   "pdf_mode": "links_only",
   "workbook_table": {
     "url": "/papers/table/",
-    "source_sha256": "0b58cfe483e838080424e386e4354ada9b465f757c2c905ff898ed4df3c0ec33",
+    "source_sha256": "d5d66d997ed791421a5374153482d25f3562b355c37798e08221ab5fd5a41172",
     "sheet": "每日论文推荐",
-    "row_count": 880,
+    "row_count": 890,
     "headers": [
       "日期",
       "标题",
