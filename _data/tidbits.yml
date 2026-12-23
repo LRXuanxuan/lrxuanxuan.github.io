@@ -1,3 +1,30 @@
+- slug: "blade-runner-title-from-two-books"
+  added_at: "2026-12-23T18:21:58+08:00"
+  title: "《银翼杀手》的故事和片名，来自不同的小说"
+  english: "Blade Runner: A Story and a Title from Different Books"
+  teaser: "菲利普·迪克提供了复制人的故事，却不是 Blade Runner 这个名字的来历。片尾字幕还感谢了另外两位作家。"
+  tags:
+    - "科幻文学"
+    - "电影史"
+    - "日签彩蛋"
+  body: |
+    1982 年的《银翼杀手》（Blade Runner）改编自菲利普·迪克的《仿生人会梦见电子羊吗？》（Do Androids Dream of Electric Sheep?）。但如果去找片名的出处，还得另外翻开两本书。
+
+    第一本是艾伦·E·诺斯（Alan E. Nourse）于 1974 年出版的《The Bladerunner》。小说的故事发生在 2014 年，主角比利替地下行医的医生弄来违禁医疗器材，帮助那些没有资格获得合法医疗服务的病人。最初的 bladerunner 干的是运送医疗用品的活，连 blade 都和外科手术刀有关。
+
+    1979 年，威廉·S·巴勒斯（William S. Burroughs）据此写了《Blade Runner (a movie)》。这本书把诺斯的故事重新构想为一份向电影业兜售点子的文字。后来，正在为雷德利·斯科特的电影寻找片名的编剧汉普顿·范彻（Hampton Fancher）想起了巴勒斯的书，制片人迈克尔·迪利选定了这个名字。
+
+    电影片尾特意感谢了巴勒斯和诺斯提供片名，随后又将影片献给菲利普·迪克。于是，今天日签里的罗伊·巴蒂有了一个颇为曲折的文学出处：故事走一条路，片名走另一条路，最后在同一部电影里会合。
+  sources:
+    - label: "美国电影学会 AFI：影片片尾字幕及片名选定经过"
+      url: "https://catalog.afi.com/Film/68260-BLADE-RUNNER"
+    - label: "佛罗里达州立大学图书馆：巴勒斯手稿档案及其与诺斯原著的关系"
+      url: "https://www.lib.fsu.edu/burroughs-archive"
+    - label: "WorldCat：诺斯 1974 年的《The Bladerunner》馆藏与情节简介"
+      url: "https://search.worldcat.org/title/1168656"
+    - label: "BMJ：Blade Runner 片名中的医学联系"
+      url: "https://blogs.bmj.com/bmj/2017/10/27/jeffrey-aronson-when-i-use-a-word-automata-androids-replicants-and-robots/"
+
 - slug: "norwegian-wood-two-openings"
   added_at: "2026-12-22T17:51:45+08:00"
   title: "《挪威的森林》原来有两个开头"
