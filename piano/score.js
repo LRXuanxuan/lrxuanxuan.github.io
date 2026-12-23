@@ -1,6 +1,6 @@
 import { Piano,scoreClock } from './audio.js?v=6';
-import { createLyrics } from './lyrics.js?v=12';
-import { createPedals } from './pedal.js?v=3';
+import { createLyrics } from './lyrics.js?v=13';
+import { createPedals } from './pedal.js?v=4';
 
 const $ = id => document.getElementById(id);
 const stage = $('stage'), paper = $('paper');
@@ -54,8 +54,8 @@ function node(tag, text, cls) {
   if (cls) el.className = cls;
   return el;
 }
-async function read(key) {
-  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=12' : ''));
+async function read(key,revision) {
+  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' || revision ? '?v=13' : ''));
   if (!res.ok) throw Error('Cannot load ' + key);
   return res.json();
 }
@@ -195,7 +195,7 @@ async function openScore(item, version) {
   $('stage').setAttribute('aria-busy','true');
   $('play').disabled = true;
   let song;
-  try { song = await read(item.id+'-'+(version.asset || version.key)); }
+  try { song = await read(item.id+'-'+(version.asset || version.key),version.download); }
   catch {
     if (request === serial) {
       $('stage').removeAttribute('aria-busy');
@@ -453,13 +453,13 @@ function modal(downloads) {
   $('downloads').hidden = !downloads;
   $('help').hidden = downloads;
   if (downloads) {
-    const base = release(edition.key)+track.id+'-'+(edition.asset || edition.key);
+    const base = release(edition.key)+track.id+'-'+(edition.download || edition.asset || edition.key);
     $('single').replaceChildren(link(base+'-a4.pdf','A4 竖版 PDF'),link(base+'-y700.pdf','Y700 横版 PDF'),
       link(base+'.mp3','钢琴 MP3'),link(base+'.mid','双手 MIDI'));
     $('books').replaceChildren();
     for (const [key,title] of Object.entries(labels)) {
       const row = node('div');
-      const book = release(key) + (key === 'fifth' ? 'fifth-v5' : key === 'plus' ? 'plus-v2' : key);
+      const book = release(key) + ({plus:'plus-v2', third:'third-vocal', fourth:'fourth-vocal', fifth:'fifth-v6'}[key] || key);
       row.append(node('span',title),link(book+'-a4.pdf','A4'),link(book+'-y700.pdf','Y700'));
       $('books').append(row);
     }
