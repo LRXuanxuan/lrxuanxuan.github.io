@@ -54,7 +54,7 @@ export function createPedals({layout,jump,position}) {
     const {key,score,boxes}=current;
     toggle.setAttribute('aria-busy','true');
     try {
-      source ??= fetch('./pedals.json?v=2').then(r=>{
+      source ??= fetch('./pedals.json?v=3').then(r=>{
         if (!r.ok) throw Error('Pedal cues unavailable');
         return r.json();
       }).catch(e=>{source=null;throw e;});

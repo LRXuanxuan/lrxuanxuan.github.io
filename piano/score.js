@@ -1,13 +1,13 @@
 import { Piano,scoreClock } from './audio.js?v=6';
-import { createLyrics } from './lyrics.js?v=11';
-import { createPedals } from './pedal.js?v=2';
+import { createLyrics } from './lyrics.js?v=12';
+import { createPedals } from './pedal.js?v=3';
 
 const $ = id => document.getElementById(id);
 const stage = $('stage'), paper = $('paper');
-const labels = {plus:'第一辑 · 提升版', main:'第二辑', third:'第三辑', fourth:'第四辑', fifth:'第五辑',
+const labels = {plus:'第一辑 · 提升版', main:'第二辑', third:'第三辑', fourth:'第四辑', fifth:'第五辑', byrds:'第五辑 · The Byrds 附册',
   sixth:'第六辑',seventh:'第七辑'};
 const buttons = {plus:'提升',main:'原版',fifth:'挑战'};
-const collections = {plus:'1',main:'2',third:'3',fourth:'4',fifth:'5',love:'5',sixth:'6',seventh:'7'};
+const collections = {plus:'1',main:'2',third:'3',fourth:'4',fifth:'5',byrds:'5',love:'5',sixth:'6',seventh:'7'};
 const headings = {'1':'第一辑  /  提升版','2':'第二辑  /  进阶','3':'第三辑  /  乔尼与滚石',
   '4':'第四辑  /  旋律与和声','5':'第五辑  /  独奏挑战',
   '6':'第六辑  /  双人和声与西蒙独唱','7':'第七辑  /  披头士'};
@@ -55,7 +55,7 @@ function node(tag, text, cls) {
   return el;
 }
 async function read(key) {
-  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=11' : ''));
+  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=12' : ''));
   if (!res.ok) throw Error('Cannot load ' + key);
   return res.json();
 }
@@ -101,6 +101,7 @@ aliases.push('我愿意 我会','我爱她','挪威的森林 挪威森林','米�
   '黑鸟 乌鸫','埃莉诺里格比 艾莉诺里格比','章鱼花园 章鱼的花园','太阳出来了 太阳来了',
   '便士巷 潘尼巷','永远的草莓地 草莓园 草莓田','你从不给我你的钱 你从来不给我钱','嘿裘德 嘿朱德 嘿裘迪 嗨裘德');
 const artistAliases = {
+  'The Byrds':'飞鸟乐队 飞鸟合唱团 伯兹 鸟乐队',
   'Simon & Garfunkel':'西蒙和加芬克尔 西蒙与加芬克尔 西蒙加芬克尔',
   'Paul Simon':'保罗西蒙',
   'The Beatles':'披头士 甲壳虫 披头四'
@@ -118,7 +119,11 @@ function list() {
     const versions = item.versions.filter(inFilter);
     if (!versions.length) continue;
     const set = collections[versions[0].key];
-    if (!normalize([item.id,item.title,item.artist,aliases[+item.id-1],artistAliases[item.artist]].join(' ')).includes(q)) continue;
+    const artistMatch = q && versions.find(v => {
+      const artist = v.artist || item.artist;
+      return normalize([artist,artistAliases[artist]].join(' ')).includes(q);
+    });
+    if (!artistMatch && !normalize([item.id,item.title,aliases[+item.id-1]].join(' ')).includes(q)) continue;
     if (set !== volume) {
       result.append(node('h3',headings[set]));
       volume = set;
@@ -129,7 +134,8 @@ function list() {
     text.append(node('b',item.title));
     if (versions.length > 1) {
       const levels = versions.map(v => (v.short || buttons[v.key] || labels[v.key]) + ' ' + grade(v));
-      text.append(node('small',item.artist),node('small',levels.join(' · ')));
+      const artists = [...new Set(versions.map(v => v.artist || item.artist))];
+      text.append(node('small',artists.join(' / ')),node('small',levels.join(' · ')));
     } else {
       text.append(node('small',[item.artist,grade(versions[0])].filter(Boolean).join(' · ')));
     }
@@ -137,7 +143,7 @@ function list() {
     button.setAttribute('aria-current',String(track === item && inFilter(edition)));
     button.onclick = () => {
       if ($('drawer').open) $('drawer').close();
-      const selected = versions.find(v=>v.key===edition?.key) || versions[0];
+      const selected = artistMatch || versions.find(v=>v.key===edition?.key) || versions[0];
       if (track !== item || selected !== edition) openScore(item,selected);
     };
     result.append(button);
@@ -212,10 +218,10 @@ async function openScore(item, version) {
   $('notice').hidden = true;
   $('paper').hidden = false;
   $('stage').removeAttribute('aria-busy');
-  document.title = item.title + ' · ' + editionName(version) + ' | 日签里的钢琴曲';
+  document.title = item.title + ' · ' + (version.artist ? version.artist + ' · ' : '') + editionName(version) + ' | 日签里的钢琴曲';
   history.replaceState(null,'','#' + key);
   $('title').textContent = item.title;
-  $('byline').textContent = item.id + '　/　' + item.artist;
+  $('byline').textContent = item.id + '　/　' + (version.artist || item.artist);
   $('title').title = item.title;
   $('rating').textContent = '★'.repeat(version.stars);
   if (version.grade) $('rating').append(node('span',grade(version)));
@@ -240,7 +246,7 @@ async function openScore(item, version) {
   layout();
   paint(tick,true);
   // Different recordings can have different verses, cue times and saved offsets.
-  const lyricTrack = version.lyricId ? {...item, id:version.lyricId, title:song.title} : item;
+  const lyricTrack = version.lyricId ? {...item, id:version.lyricId, title:song.title, artist:song.artist} : item;
   lyrics.connect(lyricTrack,score,lines);
   if (same && wasPlaying) start(false);
 }
@@ -443,7 +449,7 @@ function modal(downloads) {
   if (!track) return;
   player.stop();
   $('heading').textContent = track.title;
-  $('details').textContent = [track.artist,editionName(edition),edition.bars+' 小节',grade(edition)].filter(Boolean).join('　·　');
+  $('details').textContent = [edition.artist || track.artist,editionName(edition),edition.bars+' 小节',grade(edition)].filter(Boolean).join('　·　');
   $('downloads').hidden = !downloads;
   $('help').hidden = downloads;
   if (downloads) {
