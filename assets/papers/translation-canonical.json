@@ -6902,5 +6902,85 @@
   "full": true,
   "public": true,
   "label": "阅读全文翻译"
+ },
+ "a5042c62168944f8": {
+  "url": "/papers/translations/2026-12-25-058152561b29603b7bfd18fb/",
+  "title": "信道推演：利用过时样本与粗估计获取信道的新学习框架｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 15 页全节；编号公式 11 式；表格 35 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "edc00f683c7b09ee": {
+  "url": "/papers/translations/2026-12-25-c3b5ee411dd724792a3e6e10/",
+  "title": "大规模多输入多输出（Multiple-Input Multiple-Output，MIMO）系统中采用非正交导频的协方差辅助信道状态信息（Channel State Information，CSI）获取：大系统性能分析｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 43 页全节；编号公式 242 式；表格 4 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "29bc871f0ea27ad8": {
+  "url": "/papers/translations/2026-12-25-c273be487a05722ca48a4f0a/",
+  "title": "用于编码多输入多输出（Multiple-Input Multiple-Output，MIMO）Turbo 接收机的学习型扩散信道先验｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 12 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "5b271d92093b541d": {
+  "url": "/papers/translations/2026-12-25-d0e69db9965a5b8f89cd5a65/",
+  "title": "增强第六代移动通信（Sixth Generation，6G）无线智能：大语言模型（Large Language Models，LLMs）能否用于信道状态信息（Channel State Information，CSI）预测？｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 4 式；表格 21 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "6261ffcfd70f0cfd": {
+  "url": "/papers/translations/2026-12-25-6f221348c6a952e17387827d/",
+  "title": "信道老化下大规模多输入多输出（Multiple-Input Multiple-Output，MIMO）系统的和速率与功率缩放｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 33 页全节；编号公式 95 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "d63d9bde9c258708": {
+  "url": "/papers/translations/2026-12-25-a324e7cef1d26f754fe3b4e0/",
+  "title": "开放无线接入网（Open Radio Access Network，Open RAN）非地面网络（Non-Terrestrial Network，NTN）中考虑信道状态信息（Channel State Information，CSI）老化的功能拆分优化与 Kolmogorov–Arnold 网络（Kolmogorov–Arnold Network，KAN）和长短期记忆（Long Short-Term Memory，LSTM）联合预测｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 15 式；表格 2 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "bbe0d0a427ee1ef7": {
+  "url": "/papers/translations/2026-12-25-71c91cdbd936abca6416ff70/",
+  "title": "Map2APS：基于城市几何直接预测角度功率谱（Angle Power Spectrum，APS）的物理基准｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 17 式；表格 14 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "c5d028a34b923d44": {
+  "url": "/papers/translations/2026-12-25-6c98e2d094185f1d94818102/",
+  "title": "面向六维可移动天线（Six-Dimensional Movable Antenna，6DMA）系统的双分支 Transformer 信道估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 20 式；表格 10 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "c0b37206f6707674": {
+  "url": "/papers/translations/2026-12-25-ce1e9fac2d7f924149763ef4/",
+  "title": "存在互耦的可重构智能表面（Reconfigurable Intelligent Surface，RIS）辅助毫米波（Millimeter Wave，mmWave）系统两阶段信道估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 17 式；表格 3 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "31f0a1421212d28f": {
+  "url": "/papers/translations/2026-12-25-d5acbcb9f0d73a8296e482aa/",
+  "title": "角域偏移下的格雷映射波束训练：局部纠错与多阶段扩展｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 22 式；表格 8 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
  }
 }

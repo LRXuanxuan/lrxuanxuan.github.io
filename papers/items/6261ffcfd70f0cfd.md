@@ -9,7 +9,7 @@ toc: true
 {% raw %}
 [← 返回论文库](/papers/?paper=6261ffcfd70f0cfd)
 
-[本篇日报说明](/papers/items/6261ffcfd70f0cfd/#paper-report) · [全文翻译（待补齐）](/papers/items/6261ffcfd70f0cfd/#paper-translation)
+[本篇日报说明](/papers/items/6261ffcfd70f0cfd/#paper-report) · [阅读全文翻译](/papers/translations/2026-12-25-6f221348c6a952e17387827d/)
 
 **推荐日期：** 2026-12-25 · **发表状态：** 正式发表
 
