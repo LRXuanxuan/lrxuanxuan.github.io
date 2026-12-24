@@ -55,7 +55,7 @@ function node(tag, text, cls) {
   return el;
 }
 async function read(key,revision) {
-  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' || revision ? '?v=13' : ''));
+  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=14' : revision ? '?v=13' : ''));
   if (!res.ok) throw Error('Cannot load ' + key);
   return res.json();
 }
@@ -109,12 +109,41 @@ const artistAliases = {
 const normalize = s => s.normalize('NFD').toLowerCase().replace(/[\u0300-\u036f\s’'.,·…→-]/g,'');
 // Follow the printed volume order without changing old song IDs or bookmarks.
 const fifthOrder = item => item.versions.find(v => collections[v.key] === '5')?.order ?? Infinity;
-const inFilter = version => filter==='all' || collections[version?.key]===filter;
+// A five-octave C-to-C keyboard, counting both end keys. Middle C is MIDI 60.
+const lowKey = 36, highKey = 96;
+const outside = p => p < lowKey || p > highKey;
+const exceeds = v => v.pitchRange?.some(outside);
+const nameOf = v => v.short || buttons[v.key] || labels[v.key];
+let keyFilter = 'all';
+const inFilter = version => (filter==='all' || collections[version.key]===filter) &&
+  (keyFilter==='all' || (keyFilter==='outside') === exceeds(version));
+function pitchName(n) {
+  return ['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'][n%12] + (Math.floor(n/12)-1);
+}
+function rangeDescription(v) {
+  const [low,high] = v.pitchRange;
+  return '本谱 ' + pitchName(low) + '–' + pitchName(high) + '，61 键默认音域 C2–C7（中央 C 为 C4）。';
+}
+function levelLine(text, version) {
+  const line = node('small',text);
+  if (exceeds(version)) {
+    const tag = node('span','超出 61 键','range-tag');
+    tag.title = rangeDescription(version);
+    line.append(tag);
+  }
+  return line;
+}
 function list() {
   const q = normalize($('search').value);
   const result = document.createDocumentFragment();
-  let volume;
-  const entries = filter==='5' ? [...catalog].sort((a,b)=>fifthOrder(a)-fifthOrder(b)) : catalog;
+  let volume, songs = 0, scores = 0;
+  let entries = catalog;
+  if (filter==='5') entries = [...catalog].sort((a,b)=>fifthOrder(a)-fifthOrder(b));
+  else if (filter==='all' && keyFilter!=='all') {
+    // A song's first matching edition may be in a later volume than its original.
+    const volumeOf = item => collections[item.versions.find(inFilter)?.key] ?? 8;
+    entries = [...catalog].sort((a,b)=>volumeOf(a)-volumeOf(b));
+  }
   for (const item of entries) {
     const versions = item.versions.filter(inFilter);
     if (!versions.length) continue;
@@ -124,6 +153,8 @@ function list() {
       return normalize([artist,artistAliases[artist]].join(' ')).includes(q);
     });
     if (!artistMatch && !normalize([item.id,item.title,aliases[+item.id-1]].join(' ')).includes(q)) continue;
+    songs++;
+    scores += versions.length;
     if (set !== volume) {
       result.append(node('h3',headings[set]));
       volume = set;
@@ -132,12 +163,14 @@ function list() {
     button.dataset.id = item.id;
     const text = node('span');
     text.append(node('b',item.title));
-    if (versions.length > 1) {
-      const levels = versions.map(v => (v.short || buttons[v.key] || labels[v.key]) + ' ' + grade(v));
+    if (item.versions.length > 1) {
+      const levels = versions.map(v => nameOf(v) + ' ' + grade(v));
       const artists = [...new Set(versions.map(v => v.artist || item.artist))];
-      text.append(node('small',artists.join(' / ')),node('small',levels.join(' · ')));
+      text.append(node('small',artists.join(' / ')));
+      if (versions.some(exceeds)) versions.forEach((v,i) => text.append(levelLine(levels[i],v)));
+      else text.append(node('small',levels.join(' · ')));
     } else {
-      text.append(node('small',[item.artist,grade(versions[0])].filter(Boolean).join(' · ')));
+      text.append(levelLine([item.artist,grade(versions[0])].filter(Boolean).join(' · '),versions[0]));
     }
     button.append(node('span',item.id,'seq'),text);
     button.setAttribute('aria-current',String(track === item && inFilter(edition)));
@@ -148,11 +181,18 @@ function list() {
     };
     result.append(button);
   }
-  if (!result.childElementCount) result.append(node('p','没有找到，试试歌手名或编号。'));
+  $('totals').textContent = songs+' 首曲子　·　'+scores+' 个版本';
+  if (!songs) result.append(node('p',keyFilter==='all' ? '没有找到，试试歌手名或编号。' : '没有符合条件的谱子，试试「不限键数」。'));
   $('tracks').replaceChildren(result);
   $('tracks').scrollTop = 0;
 }
 $('search').oninput = list;
+$('keyFilter').onclick = e => {
+  if (!e.target.dataset.fit) return;
+  keyFilter = e.target.dataset.fit;
+  for (const b of $('keyFilter').children) b.setAttribute('aria-pressed',String(b === e.target));
+  list();
+};
 $('filters').onclick = e => {
   if (!e.target.dataset.set) return;
   filter = e.target.dataset.set;
@@ -212,6 +252,12 @@ async function openScore(item, version) {
   track = item;
   edition = version;
   score = song;
+  if (!version.pitchRange) {
+    // Older catalogs don't include the per-edition index. Check the opened score.
+    const pitches = score.events.flatMap(e => e[3]);
+    version.pitchRange = [Math.min(...pitches),Math.max(...pitches)];
+    list();
+  }
   if (!same) {tick = 0; looping = false;}
   manualBar = null;
   $('play').disabled = false;
@@ -222,6 +268,8 @@ async function openScore(item, version) {
   history.replaceState(null,'','#' + key);
   $('title').textContent = item.title;
   $('byline').textContent = item.id + '　/　' + (version.artist || item.artist);
+  $('keyWarning').hidden = !exceeds(version);
+  $('keyWarning').title = rangeDescription(version) + '点击查看超出范围的小节。';
   $('title').title = item.title;
   $('rating').textContent = '★'.repeat(version.stars);
   if (version.grade) $('rating').append(node('span',grade(version)));
@@ -229,8 +277,9 @@ async function openScore(item, version) {
   $('versions').replaceChildren();
   if (item.versions.length > 1) {
     for (const v of item.versions) {
-      const button = node('button',v.short || buttons[v.key] || labels[v.key]);
-      button.title = [editionName(v),grade(v)].filter(Boolean).join(' · ');
+      const button = node('button',nameOf(v));
+      button.title = [editionName(v),grade(v),v.pitchRange && (exceeds(v) ? '超出 61 键' : '61 键可弹')].filter(Boolean).join(' · ');
+      button.setAttribute('aria-label',button.title);
       button.setAttribute('aria-pressed',String(version===v));
       button.onclick = () => { if (v !== edition) openScore(item,v); };
       $('versions').append(button);
@@ -445,6 +494,42 @@ function link(url,text) {
   a.rel = 'noopener noreferrer';
   return a;
 }
+function showRange() {
+  const [low,high] = edition.pitchRange;
+  const limited = exceeds(edition);
+  $('keyRange').classList.toggle('limited',limited);
+  $('rangeTitle').textContent = limited ? '超出 61 键' : '61 键可弹';
+  $('rangeInfo').textContent = rangeDescription(edition);
+  $('rangeJump').hidden = $('octaveTip').hidden = !limited;
+  if (!limited) return;
+  // Count a chord once in the measure where its keys are struck, even across ties.
+  const bars = [];
+  let i = 0;
+  for (const [start,,,pitches] of score.events) {
+    if (!pitches.some(outside)) continue;
+    while (score.starts[i+1] <= start) i++;
+    if (bars.at(-1) !== i) bars.push(i);
+  }
+  const gaps = [];
+  if (low < lowKey) gaps.push('最低音比 C2 低 '+(lowKey-low)+' 个半音');
+  if (high > highKey) gaps.push('最高音比 C7 高 '+(high-highKey)+' 个半音');
+  $('rangeInfo').append(gaps.join('，')+'，共涉及 '+bars.length+' 个小节。');
+  if (bars.length>1) $('rangeInfo').append('第一处在第 '+(bars[0]+1)+' 小节。');
+  let tip = '';
+  if (high-low > highKey-lowKey) tip = '全曲跨度超过五个八度，固定移调也无法覆盖所有音。';
+  else if (low >= lowKey-12 && high <= highKey-12)
+    tip = '若琴支持八度移位，可设为 −1 八度，双手向右移一个八度弹，实际音高不变。';
+  else if (low < lowKey) tip = '键盘整体降一个八度后，最高音会超出右端。';
+  $('octaveTip').textContent = tip;
+  $('octaveTip').hidden = !tip;
+  const next = bars.find(b => b > bar) ?? bars[0];
+  $('rangeJump').hidden = next == null;
+  $('rangeJump').textContent = (bars.length>1 ? '下一处 · 第 ' : '定位第 ')+(next+1)+' 小节';
+  $('rangeJump').onclick = () => {
+    $('sheet').close();
+    jump(next);
+  };
+}
 function modal(downloads) {
   if (!track) return;
   player.stop();
@@ -452,6 +537,7 @@ function modal(downloads) {
   $('details').textContent = [edition.artist || track.artist,editionName(edition),edition.bars+' 小节',grade(edition)].filter(Boolean).join('　·　');
   $('downloads').hidden = !downloads;
   $('help').hidden = downloads;
+  showRange();
   if (downloads) {
     const base = release(edition.key)+track.id+'-'+(edition.download || edition.asset || edition.key);
     $('single').replaceChildren(link(base+'-a4.pdf','A4 竖版 PDF'),link(base+'-y700.pdf','Y700 横版 PDF'),
@@ -477,13 +563,11 @@ function modal(downloads) {
   $('sheet').showModal();
   $('sheet').scrollTop = 0;
 }
-$('guide').onclick = () => modal(false);
+$('keyWarning').onclick = $('guide').onclick = () => modal(false);
 $('save').onclick = () => modal(true);
 async function init() {
   try { catalog = await read('catalog'); }
   catch { showError(init); return; }
-  const count = catalog.reduce((n,s)=>n+s.versions.length,0);
-  $('totals').textContent = catalog.length+' 首曲子　·　'+count+' 个版本';
   list();
   await route();
   window.addEventListener('hashchange',route);

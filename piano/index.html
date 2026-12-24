@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#faf8f2">
   <title>日签里的钢琴曲 · Ruixuan's Corner</title>
   <meta name="description" content="日签里听过的歌，编成无踏板也能弹的双手简谱。选一首，放慢速度，跟着小节练习。">
-  <link rel="stylesheet" href="./score.css?v=10">
-  <script type="module" src="./score.js?v=13"></script>
+  <link rel="stylesheet" href="./score.css?v=11">
+  <script type="module" src="./score.js?v=14"></script>
 </head>
 <body>
   <aside id="shelf" aria-label="曲库">
@@ -20,6 +20,11 @@
         <h1>日签里的钢琴曲</h1>
         <div class="count"><span id="totals"></span><span class="pianokeys" aria-hidden="true"></span></div>
         <label class="search"><i data-icon="search"></i><input type="search" id="search" placeholder="曲名、歌手或编号" aria-label="搜索曲目"></label>
+        <div id="keyFilter" role="group" aria-label="按 61 键默认音域 C2 至 C7 筛选版本">
+          <button data-fit="all" aria-pressed="true">不限键数</button>
+          <button data-fit="fits" aria-pressed="false">61 键可弹</button>
+          <button data-fit="outside" aria-pressed="false">超出 61 键</button>
+        </div>
         <nav id="filters" aria-label="按辑筛选">
           <button data-set="all" aria-pressed="true">全部</button>
           <button data-set="1" aria-pressed="false">第一辑</button>
@@ -39,7 +44,10 @@
       <div class="headline">
         <button id="browse" aria-label="选曲" aria-haspopup="dialog"><i data-icon="list"></i><span>选曲</span></button>
         <div class="identity">
-          <div id="byline"></div>
+          <div class="credit">
+            <div id="byline"></div>
+            <button id="keyWarning" class="range-tag" aria-haspopup="dialog" hidden>超出 61 键</button>
+          </div>
           <h2 id="title">日签里的钢琴曲</h2>
         </div>
         <div class="tools">
@@ -123,6 +131,12 @@
     <form method="dialog"><button class="icon" aria-label="关闭"><i data-icon="close"></i></button></form>
     <h2 id="heading"></h2>
     <p id="details"></p>
+    <section id="keyRange" aria-label="61 键适用情况">
+      <strong id="rangeTitle"></strong>
+      <p id="rangeInfo"></p>
+      <p id="octaveTip"></p>
+      <button id="rangeJump" hidden></button>
+    </section>
     <section id="downloads">
       <h3>当前版本</h3>
       <div id="single" class="files"></div>
