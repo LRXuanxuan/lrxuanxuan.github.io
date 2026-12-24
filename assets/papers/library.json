@@ -196,7 +196,13 @@
       "report_entry_url": "/papers/reports/2026-12-25/#paper-31f0a1421212d28f",
       "paper_url": "/papers/items/31f0a1421212d28f/",
       "paper_report_url": "/papers/items/31f0a1421212d28f/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-25-d5acbcb9f0d73a8296e482aa/#paper-31f0a1421212d28f",
+          "scope": "全文中文译文",
+          "title": "Gray-Mapped Beam Training under Angular-Domain Offset: Local Correction and Multistage Extension"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-12-wavefront-engineering-and-shaping-6g-wireless-systems-wave6g-2026-0#:~:text=Gray-Mapped%20Beam%20Training%20under%20Angular-Domain%20Offset%3A%20Local%20Correction%20and%20Multistage%20Extension",
         "https://globecom2026.ieee-globecom.org/events/ws-12-wavefront-engineering-and-shaping-6g-wireless-systems-wave6g-2026-0",
@@ -208,10 +214,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/31f0a1421212d28f/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-25-d5acbcb9f0d73a8296e482aa/#paper-31f0a1421212d28f",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "c0b37206f6707674",
@@ -248,7 +254,13 @@
       "report_entry_url": "/papers/reports/2026-12-25/#paper-c0b37206f6707674",
       "paper_url": "/papers/items/c0b37206f6707674/",
       "paper_report_url": "/papers/items/c0b37206f6707674/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-25-ce1e9fac2d7f924149763ef4/#paper-c0b37206f6707674",
+          "scope": "全文中文译文",
+          "title": "Two-Phase Channel Estimation for RIS-Aided mmWave Systems with Mutual Coupling"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/spc-p1-topics-spc-interactive#:~:text=Two-Phase%20Channel%20Estimation%20for%20RIS-Aided%20mmWave%20Systems%20with%20Mutual%20Coupling",
         "https://globecom2026.ieee-globecom.org/events/spc-p1-topics-spc-interactive",
@@ -260,10 +272,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/c0b37206f6707674/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-25-ce1e9fac2d7f924149763ef4/#paper-c0b37206f6707674",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "c5d028a34b923d44",
@@ -301,7 +313,13 @@
       "report_entry_url": "/papers/reports/2026-12-25/#paper-c5d028a34b923d44",
       "paper_url": "/papers/items/c5d028a34b923d44/",
       "paper_report_url": "/papers/items/c5d028a34b923d44/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-25-6c98e2d094185f1d94818102/#paper-c5d028a34b923d44",
+          "scope": "全文中文译文",
+          "title": "Dual-Branch Transformer-Based Channel Estimation for 6DMA Systems"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems#:~:text=Dual-Branch%20Transformer-Based%20Channel%20Estimation%20for%206DMA%20Systems",
         "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems",
@@ -316,10 +334,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/c5d028a34b923d44/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-25-6c98e2d094185f1d94818102/#paper-c5d028a34b923d44",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "bbe0d0a427ee1ef7",
@@ -357,7 +375,13 @@
       "report_entry_url": "/papers/reports/2026-12-25/#paper-bbe0d0a427ee1ef7",
       "paper_url": "/papers/items/bbe0d0a427ee1ef7/",
       "paper_report_url": "/papers/items/bbe0d0a427ee1ef7/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-25-71c91cdbd936abca6416ff70/#paper-bbe0d0a427ee1ef7",
+          "scope": "全文中文译文",
+          "title": "Map2APS: A Physically Grounded Benchmark for Direct Angle Power Spectrum Prediction from Urban Geometry"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2605.14989",
         "https://globecom2026.ieee-globecom.org/events/sac-bd-5-distributed-learning-and-network-intelligence",
@@ -373,10 +397,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/bbe0d0a427ee1ef7/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-25-71c91cdbd936abca6416ff70/#paper-bbe0d0a427ee1ef7",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "d63d9bde9c258708",
@@ -413,7 +437,13 @@
       "report_entry_url": "/papers/reports/2026-12-25/#paper-d63d9bde9c258708",
       "paper_url": "/papers/items/d63d9bde9c258708/",
       "paper_report_url": "/papers/items/d63d9bde9c258708/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-25-a324e7cef1d26f754fe3b4e0/#paper-d63d9bde9c258708",
+          "scope": "全文中文译文",
+          "title": "CSI-Aging-Aware Functional Split Optimization and KAN-LSTM Prediction for Open-RAN NTN"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2610.15178",
         "https://globecom2026.ieee-globecom.org/events/ws-04-ieee-workshop-ai-driven-integration-terrestrial-and-non-terrestrial-networks-0",
@@ -426,10 +456,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/d63d9bde9c258708/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-25-a324e7cef1d26f754fe3b4e0/#paper-d63d9bde9c258708",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "6261ffcfd70f0cfd",
@@ -466,7 +496,13 @@
       "report_entry_url": "/papers/reports/2026-12-25/#paper-6261ffcfd70f0cfd",
       "paper_url": "/papers/items/6261ffcfd70f0cfd/",
       "paper_report_url": "/papers/items/6261ffcfd70f0cfd/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-25-6f221348c6a952e17387827d/#paper-6261ffcfd70f0cfd",
+          "scope": "全文中文译文",
+          "title": "Sum-Rate and Power Scaling of Massive MIMO Systems with Channel Aging"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1510.06827",
         "https://arxiv.org/abs/1510.06827",
@@ -480,10 +516,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/6261ffcfd70f0cfd/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-25-6f221348c6a952e17387827d/#paper-6261ffcfd70f0cfd",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "5b271d92093b541d",
@@ -520,7 +556,13 @@
       "report_entry_url": "/papers/reports/2026-12-25/#paper-5b271d92093b541d",
       "paper_url": "/papers/items/5b271d92093b541d/",
       "paper_report_url": "/papers/items/5b271d92093b541d/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-25-d0e69db9965a5b8f89cd5a65/#paper-5b271d92093b541d",
+          "scope": "全文中文译文",
+          "title": "Enhancing 6G Wireless Intelligence: Do LLMs Work for CSI Prediction?"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2604.04028",
         "https://arxiv.org/abs/2604.04028",
@@ -532,10 +574,10 @@
       ],
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/5b271d92093b541d/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-25-d0e69db9965a5b8f89cd5a65/#paper-5b271d92093b541d",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "29bc871f0ea27ad8",
@@ -573,7 +615,13 @@
       "report_entry_url": "/papers/reports/2026-12-25/#paper-29bc871f0ea27ad8",
       "paper_url": "/papers/items/29bc871f0ea27ad8/",
       "paper_report_url": "/papers/items/29bc871f0ea27ad8/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-25-c273be487a05722ca48a4f0a/#paper-29bc871f0ea27ad8",
+          "scope": "全文中文译文",
+          "title": "Learned Diffusion Channel Priors for Coded MIMO Turbo Receivers"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2611.02486",
         "https://arxiv.org/abs/2611.02486",
@@ -588,10 +636,10 @@
       ],
       "hosted_pdfs": [],
       "status": "在投",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/29bc871f0ea27ad8/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-25-c273be487a05722ca48a4f0a/#paper-29bc871f0ea27ad8",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "edc00f683c7b09ee",
@@ -628,7 +676,13 @@
       "report_entry_url": "/papers/reports/2026-12-25/#paper-edc00f683c7b09ee",
       "paper_url": "/papers/items/edc00f683c7b09ee/",
       "paper_report_url": "/papers/items/edc00f683c7b09ee/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-25-c3b5ee411dd724792a3e6e10/#paper-edc00f683c7b09ee",
+          "scope": "全文中文译文",
+          "title": "Covariance-Aided CSI Acquisition with Non-Orthogonal Pilots in Massive MIMO: A Large-System Performance Analysis"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1903.00269",
         "https://arxiv.org/abs/1903.00269",
@@ -642,10 +696,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/edc00f683c7b09ee/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-25-c3b5ee411dd724792a3e6e10/#paper-edc00f683c7b09ee",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "a5042c62168944f8",
@@ -683,7 +737,13 @@
       "report_entry_url": "/papers/reports/2026-12-25/#paper-a5042c62168944f8",
       "paper_url": "/papers/items/a5042c62168944f8/",
       "paper_report_url": "/papers/items/a5042c62168944f8/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-25-058152561b29603b7bfd18fb/#paper-a5042c62168944f8",
+          "scope": "全文中文译文",
+          "title": "Channel Deduction: A New Learning Framework to Acquire Channel from Outdated Samples and Coarse Estimate"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2403.19409",
         "https://arxiv.org/abs/2403.19409",
@@ -700,10 +760,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "running",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/a5042c62168944f8/#paper-translation",
-      "full_translation_label": "全文翻译（进行中）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-25-058152561b29603b7bfd18fb/#paper-a5042c62168944f8",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "6ddaf0d28eb7b840",
@@ -61300,6 +61360,116 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-25",
+      "url": "/papers/translations/2026-12-25-d5acbcb9f0d73a8296e482aa/",
+      "slug": "2026-12-25-d5acbcb9f0d73a8296e482aa",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Gray-Mapped Beam Training under Angular-Domain Offset: Local Correction and Multistage Extension",
+      "paper_id": "gc26-2026009175",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-25-d5acbcb9f0d73a8296e482aa.md"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "/papers/translations/2026-12-25-d0e69db9965a5b8f89cd5a65/",
+      "slug": "2026-12-25-d0e69db9965a5b8f89cd5a65",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Enhancing 6G Wireless Intelligence: Do LLMs Work for CSI Prediction?",
+      "paper_id": "arxiv-2604.04028",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-25-d0e69db9965a5b8f89cd5a65.md"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "/papers/translations/2026-12-25-ce1e9fac2d7f924149763ef4/",
+      "slug": "2026-12-25-ce1e9fac2d7f924149763ef4",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Two-Phase Channel Estimation for RIS-Aided mmWave Systems with Mutual Coupling",
+      "paper_id": "gc26-2026007059",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-25-ce1e9fac2d7f924149763ef4.md"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "/papers/translations/2026-12-25-c3b5ee411dd724792a3e6e10/",
+      "slug": "2026-12-25-c3b5ee411dd724792a3e6e10",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Covariance-Aided CSI Acquisition with Non-Orthogonal Pilots in Massive MIMO: A Large-System Performance Analysis",
+      "paper_id": "arxiv-1903.00269",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-25-c3b5ee411dd724792a3e6e10.md"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "/papers/translations/2026-12-25-c273be487a05722ca48a4f0a/",
+      "slug": "2026-12-25-c273be487a05722ca48a4f0a",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Learned Diffusion Channel Priors for Coded MIMO Turbo Receivers",
+      "paper_id": "arxiv-2611.02486",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-25-c273be487a05722ca48a4f0a.md"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "/papers/translations/2026-12-25-a324e7cef1d26f754fe3b4e0/",
+      "slug": "2026-12-25-a324e7cef1d26f754fe3b4e0",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "CSI-Aging-Aware Functional Split Optimization and KAN-LSTM Prediction for Open-RAN NTN",
+      "paper_id": "gc26-2026009178",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-25-a324e7cef1d26f754fe3b4e0.md"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "/papers/translations/2026-12-25-71c91cdbd936abca6416ff70/",
+      "slug": "2026-12-25-71c91cdbd936abca6416ff70",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Map2APS: A Physically Grounded Benchmark for Direct Angle Power Spectrum Prediction from Urban Geometry",
+      "paper_id": "gc26-2026007367",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-25-71c91cdbd936abca6416ff70.md"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "/papers/translations/2026-12-25-6f221348c6a952e17387827d/",
+      "slug": "2026-12-25-6f221348c6a952e17387827d",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Sum-Rate and Power Scaling of Massive MIMO Systems with Channel Aging",
+      "paper_id": "arxiv-1510.06827",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-25-6f221348c6a952e17387827d.md"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "/papers/translations/2026-12-25-6c98e2d094185f1d94818102/",
+      "slug": "2026-12-25-6c98e2d094185f1d94818102",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Dual-Branch Transformer-Based Channel Estimation for 6DMA Systems",
+      "paper_id": "gc26-2026006926",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-25-6c98e2d094185f1d94818102.md"
+    },
+    {
+      "date": "2026-12-25",
+      "url": "/papers/translations/2026-12-25-058152561b29603b7bfd18fb/",
+      "slug": "2026-12-25-058152561b29603b7bfd18fb",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Channel Deduction: A New Learning Framework to Acquire Channel from Outdated Samples and Coarse Estimate",
+      "paper_id": "arxiv-2403.19409",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-25-058152561b29603b7bfd18fb.md"
+    },
     {
       "date": "2026-12-24",
       "url": "/papers/translations/2026-12-24-fa4c0122f4e2b30c477a8a0f/",

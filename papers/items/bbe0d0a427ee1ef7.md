@@ -9,7 +9,7 @@ toc: true
 {% raw %}
 [← 返回论文库](/papers/?paper=bbe0d0a427ee1ef7)
 
-[本篇日报说明](/papers/items/bbe0d0a427ee1ef7/#paper-report) · [全文翻译（待补齐）](/papers/items/bbe0d0a427ee1ef7/#paper-translation)
+[本篇日报说明](/papers/items/bbe0d0a427ee1ef7/#paper-report) · [阅读全文翻译](/papers/translations/2026-12-25-71c91cdbd936abca6416ff70/)
 
 **推荐日期：** 2026-12-25 · **发表状态：** 已接受待刊
 
