@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "每日论文推荐.xlsx",
-  "source_sha256": "d5d66d997ed791421a5374153482d25f3562b355c37798e08221ab5fd5a41172",
+  "source_sha256": "21faaa5b730fb2ce7df480ed34c122632d97e0710c20465be2614b9095d59f28",
   "translation_progress": {
     "target": 315,
     "completed": 281,
@@ -23,7 +23,7 @@
   "sheets": [
     {
       "name": "每日论文推荐",
-      "count": 890,
+      "count": 900,
       "headers": [
         "日期",
         "标题",
@@ -45,8 +45,9 @@
       ]
     }
   ],
-  "total": 1066,
+  "total": 1076,
   "dates": [
+    "2026-12-25",
     "2026-12-24",
     "2026-12-23",
     "2026-12-22",
@@ -158,8 +159,552 @@
     "2026-07-12",
     "2026-07-11"
   ],
-  "latest_date": "2026-12-24",
+  "latest_date": "2026-12-25",
   "papers": [
+    {
+      "id": "31f0a1421212d28f",
+      "date": "2026-12-25",
+      "title": "Gray-Mapped Beam Training under Angular-Domain Offset: Local Correction and Multistage Extension",
+      "sheet": "每日论文推荐",
+      "row": 901,
+      "fields": {
+        "日期": "2026-12-25",
+        "标题": "Gray-Mapped Beam Training under Angular-Domain Offset: Local Correction and Multistage Extension",
+        "内容": "Lingfeng Guo, Weixia Zou, Mingyang Cui。作者比较互补宽波束的功率交点与最终 DFT 码本的扇区边界。Gray 标记减少脆弱边界，GEC 改用局部窄波束核对，MultiStage GEC 分级缩小候选范围。 图 3(b) 在 256 天线、0 dB 下给出严格命中率 65.1% 和 28.3%，前者最多多用两次探测。多阶段方法的 10,000 次试验中，首级保留正确波束 6,513 次，最终命中 6,512 次。",
+        "契合方向": "局部修正在哪些样本上已无机会奏效？",
+        "推荐理由": "作为覆盖诊断。与仅比较修正前后均值不同，先报告候选集覆盖率，再报告覆盖条件下的修正成功率。迁移到位置候选时只允许离线用真值分层。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 Workshop，2026 年。场次日期 2026-12-11。已接受待刊。会议论文集 2026009175.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-12-wavefront-engineering-and-shaping-6g-wireless-systems-wave6g-2026-0#:~:text=Gray-Mapped%20Beam%20Training%20under%20Angular-Domain%20Offset%3A%20Local%20Correction%20and%20Multistage%20Extension\n主办方议程。原文见会议论文集 2026009175.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-12-wavefront-engineering-and-shaping-6g-wireless-systems-wave6g-2026-0",
+        "筛选备注": "仿真采用视距模型，目标为无噪最佳波束索引。角度边界偏移和有限信噪比误判需分开，额外探测也要计费。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Gray-Mapped+Beam+Training+under+Angular-Domain+Offset%3A+Local+Correction+and+Multistage+Extension%22+in%3Areadme&type=repositories",
+        "反馈匹配": "局部修正在哪些样本上已无机会奏效？",
+        "反馈权重说明": "作为覆盖诊断。与仅比较修正前后均值不同，先报告候选集覆盖率，再报告覆盖条件下的修正成功率。迁移到位置候选时只允许离线用真值分层。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-12-wavefront-engineering-and-shaping-6g-wireless-systems-wave6g-2026-0#:~:text=Gray-Mapped%20Beam%20Training%20under%20Angular-Domain%20Offset%3A%20Local%20Correction%20and%20Multistage%20Extension",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-12-wavefront-engineering-and-shaping-6g-wireless-systems-wave6g-2026-0",
+        "代码/数据状态": "https://github.com/search?q=%22Gray-Mapped+Beam+Training+under+Angular-Domain+Offset%3A+Local+Correction+and+Multistage+Extension%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-25/",
+      "report_section": "## 10. Gray-Mapped Beam Training under Angular-Domain Offset: Local Correction and Multistage Extension\n\nLingfeng Guo, Weixia Zou, Mingyang Cui。IEEE GLOBECOM 2026 Workshop，2026 年。场次日期 2026-12-11。局部修正在哪些样本上已无机会奏效？\n\n作者比较互补宽波束的功率交点与最终 DFT 码本的扇区边界。Gray 标记减少脆弱边界，GEC 改用局部窄波束核对，MultiStage GEC 分级缩小候选范围。\n\n图 3(b) 在 256 天线、0 dB 下给出严格命中率 65.1% 和 28.3%，前者最多多用两次探测。多阶段方法的 10,000 次试验中，首级保留正确波束 6,513 次，最终命中 6,512 次。\n\n**适用条件** 仿真采用视距模型，目标为无噪最佳波束索引。角度边界偏移和有限信噪比误判需分开，额外探测也要计费。\n\n**迁移对照** 作为覆盖诊断。与仅比较修正前后均值不同，先报告候选集覆盖率，再报告覆盖条件下的修正成功率。迁移到位置候选时只允许离线用真值分层。\n\n**发表核验** 已接受待刊。会议论文集 2026009175.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/ws-12-wavefront-engineering-and-shaping-6g-wireless-systems-wave6g-2026-0#:~:text=Gray-Mapped%20Beam%20Training%20under%20Angular-Domain%20Offset%3A%20Local%20Correction%20and%20Multistage%20Extension)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Gray-Mapped+Beam+Training+under+Angular-Domain+Offset%3A+Local+Correction+and+Multistage+Extension%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-25/#paper-31f0a1421212d28f",
+      "paper_url": "/papers/items/31f0a1421212d28f/",
+      "paper_report_url": "/papers/items/31f0a1421212d28f/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/ws-12-wavefront-engineering-and-shaping-6g-wireless-systems-wave6g-2026-0#:~:text=Gray-Mapped%20Beam%20Training%20under%20Angular-Domain%20Offset%3A%20Local%20Correction%20and%20Multistage%20Extension",
+        "https://globecom2026.ieee-globecom.org/events/ws-12-wavefront-engineering-and-shaping-6g-wireless-systems-wave6g-2026-0",
+        "https://github.com/search?q=%22Gray-Mapped+Beam+Training+under+Angular-Domain+Offset%3A+Local+Correction+and+Multistage+Extension%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/ws-12-wavefront-engineering-and-shaping-6g-wireless-systems-wave6g-2026-0#:~:text=Gray-Mapped%20Beam%20Training%20under%20Angular-Domain%20Offset%3A%20Local%20Correction%20and%20Multistage%20Extension"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/31f0a1421212d28f/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "c0b37206f6707674",
+      "date": "2026-12-25",
+      "title": "Two-Phase Channel Estimation for RIS-Aided mmWave Systems with Mutual Coupling",
+      "sheet": "每日论文推荐",
+      "row": 900,
+      "fields": {
+        "日期": "2026-12-25",
+        "标题": "Two-Phase Channel Estimation for RIS-Aided mmWave Systems with Mutual Coupling",
+        "内容": "Tian Qiu, Taihao Zhang, Cunhua Pan, Hong Ren。RIS 辅助上行用散射参数描述互耦。第一阶段用降维子空间方法估计基站到达角，第二阶段用正交匹配追踪估计剩余级联参数，并在流形上优化训练相移矩阵。 图 2 比较 12 和 24 两种训练开销，采用 Root-MUSIC 的 Proposed 1 略优于 Proposed 2。图 3 中固定 25 dBm 时，两阶段方法比 Direct-OMP 误差低。",
+        "契合方向": "阵列互耦引起的观测失配能否通过训练设计缓解？",
+        "推荐理由": "作为失配对照。与更换协方差图不同，先固定实际发射序列和互耦生成的接收数据，仅更换估计器内部的前向矩阵，分别测观测残差与信道 NMSE。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-09。已接受待刊。会议论文集 2026007059.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/spc-p1-topics-spc-interactive#:~:text=Two-Phase%20Channel%20Estimation%20for%20RIS-Aided%20mmWave%20Systems%20with%20Mutual%20Coupling\n主办方议程。原文见会议论文集 2026007059.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/spc-p1-topics-spc-interactive",
+        "筛选备注": "文中 MC-unaware 还使用随机相移。该差距包含训练矩阵设计影响，无法直接归为互耦建模收益。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Two-Phase+Channel+Estimation+for+RIS-Aided+mmWave+Systems+with+Mutual+Coupling%22+in%3Areadme&type=repositories",
+        "反馈匹配": "阵列互耦引起的观测失配能否通过训练设计缓解？",
+        "反馈权重说明": "作为失配对照。与更换协方差图不同，先固定实际发射序列和互耦生成的接收数据，仅更换估计器内部的前向矩阵，分别测观测残差与信道 NMSE。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/spc-p1-topics-spc-interactive#:~:text=Two-Phase%20Channel%20Estimation%20for%20RIS-Aided%20mmWave%20Systems%20with%20Mutual%20Coupling",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/spc-p1-topics-spc-interactive",
+        "代码/数据状态": "https://github.com/search?q=%22Two-Phase+Channel+Estimation+for+RIS-Aided+mmWave+Systems+with+Mutual+Coupling%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-25/",
+      "report_section": "## 9. Two-Phase Channel Estimation for RIS-Aided mmWave Systems with Mutual Coupling\n\nTian Qiu, Taihao Zhang, Cunhua Pan, Hong Ren。IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-09。阵列互耦引起的观测失配能否通过训练设计缓解？\n\nRIS 辅助上行用散射参数描述互耦。第一阶段用降维子空间方法估计基站到达角，第二阶段用正交匹配追踪估计剩余级联参数，并在流形上优化训练相移矩阵。\n\n图 2 比较 12 和 24 两种训练开销，采用 Root-MUSIC 的 Proposed 1 略优于 Proposed 2。图 3 中固定 25 dBm 时，两阶段方法比 Direct-OMP 误差低。\n\n**适用条件** 文中 MC-unaware 还使用随机相移。该差距包含训练矩阵设计影响，无法直接归为互耦建模收益。\n\n**迁移对照** 作为失配对照。与更换协方差图不同，先固定实际发射序列和互耦生成的接收数据，仅更换估计器内部的前向矩阵，分别测观测残差与信道 NMSE。\n\n**发表核验** 已接受待刊。会议论文集 2026007059.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/spc-p1-topics-spc-interactive#:~:text=Two-Phase%20Channel%20Estimation%20for%20RIS-Aided%20mmWave%20Systems%20with%20Mutual%20Coupling)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Two-Phase+Channel+Estimation+for+RIS-Aided+mmWave+Systems+with+Mutual+Coupling%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-25/#paper-c0b37206f6707674",
+      "paper_url": "/papers/items/c0b37206f6707674/",
+      "paper_report_url": "/papers/items/c0b37206f6707674/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/spc-p1-topics-spc-interactive#:~:text=Two-Phase%20Channel%20Estimation%20for%20RIS-Aided%20mmWave%20Systems%20with%20Mutual%20Coupling",
+        "https://globecom2026.ieee-globecom.org/events/spc-p1-topics-spc-interactive",
+        "https://github.com/search?q=%22Two-Phase+Channel+Estimation+for+RIS-Aided+mmWave+Systems+with+Mutual+Coupling%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/spc-p1-topics-spc-interactive#:~:text=Two-Phase%20Channel%20Estimation%20for%20RIS-Aided%20mmWave%20Systems%20with%20Mutual%20Coupling"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/c0b37206f6707674/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "c5d028a34b923d44",
+      "date": "2026-12-25",
+      "title": "Dual-Branch Transformer-Based Channel Estimation for 6DMA Systems",
+      "sheet": "每日论文推荐",
+      "row": 899,
+      "fields": {
+        "日期": "2026-12-25",
+        "标题": "Dual-Branch Transformer-Based Channel Estimation for 6DMA Systems",
+        "内容": "Jing Jiang, Bin Zhang, Sujie Liu, Hongyun Chu, Beixiong Zheng, Xiaodan Shao。6DMA 上行中，方法分别编码同一帧的接收矩阵和导频矩阵，共享导频域编码器，再沿天线和用户两轴提取特征，输出多用户瞬时信道矩阵。 图 3–5 对比 LS、MMSE 和传统 Transformer。图 5 固定 64 根接收天线、30 用户、导频长度 25 和 10 dB，作者在所测试的阵面数量下均报告更低 NMSE。",
+        "契合方向": "把导频矩阵显式提供给估计器有什么价值？",
+        "推荐理由": "需补训练和测试流程。与仅输入粗估计的接收机比较时，两臂均给出相同掩码和噪声方差，只改变是否提供导频复值，并在未见导频矩阵上验证。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-08。已接受待刊。会议论文集 2026006926.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems#:~:text=Dual-Branch%20Transformer-Based%20Channel%20Estimation%20for%206DMA%20Systems\n主办方议程。原文见会议论文集 2026006926.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems",
+        "筛选备注": "整体网络同时改变导频输入和特征混合方式，单凭整网比较无法分离二者贡献。阵面变化也不能替代跨场地验证。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/lyf255/Dual-Branch-Transformer-Based-Channel-Estimation-for-6DMA-Systems",
+        "代码/数据状态": "作者预告/部分代码。同题仓库文档自述为官方实现，压缩包仅含 models.py，未见独立训练和测试入口，作者身份未经独立确认。未见明确开源许可证，未运行。https://github.com/lyf255/Dual-Branch-Transformer-Based-Channel-Estimation-for-6DMA-Systems",
+        "反馈匹配": "把导频矩阵显式提供给估计器有什么价值？",
+        "反馈权重说明": "需补训练和测试流程。与仅输入粗估计的接收机比较时，两臂均给出相同掩码和噪声方差，只改变是否提供导频复值，并在未见导频矩阵上验证。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems#:~:text=Dual-Branch%20Transformer-Based%20Channel%20Estimation%20for%206DMA%20Systems",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems",
+        "代码链接": "https://github.com/lyf255/Dual-Branch-Transformer-Based-Channel-Estimation-for-6DMA-Systems",
+        "代码/数据状态": "https://github.com/lyf255/Dual-Branch-Transformer-Based-Channel-Estimation-for-6DMA-Systems"
+      },
+      "report_url": "/papers/reports/2026-12-25/",
+      "report_section": "## 8. Dual-Branch Transformer-Based Channel Estimation for 6DMA Systems\n\nJing Jiang, Bin Zhang, Sujie Liu, Hongyun Chu, Beixiong Zheng, Xiaodan Shao。IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-08。把导频矩阵显式提供给估计器有什么价值？\n\n6DMA 上行中，方法分别编码同一帧的接收矩阵和导频矩阵，共享导频域编码器，再沿天线和用户两轴提取特征，输出多用户瞬时信道矩阵。\n\n图 3–5 对比 LS、MMSE 和传统 Transformer。图 5 固定 64 根接收天线、30 用户、导频长度 25 和 10 dB，作者在所测试的阵面数量下均报告更低 NMSE。\n\n**适用条件** 整体网络同时改变导频输入和特征混合方式，单凭整网比较无法分离二者贡献。阵面变化也不能替代跨场地验证。\n\n**迁移对照** 需补训练和测试流程。与仅输入粗估计的接收机比较时，两臂均给出相同掩码和噪声方差，只改变是否提供导频复值，并在未见导频矩阵上验证。\n\n**发表核验** 已接受待刊。会议论文集 2026006926.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems#:~:text=Dual-Branch%20Transformer-Based%20Channel%20Estimation%20for%206DMA%20Systems)。\n\n**代码** 作者预告/部分代码。同题仓库文档自述为官方实现，压缩包仅含 models.py，未见独立训练和测试入口，作者身份未经独立确认。未见明确开源许可证，未运行。[源码仓库](https://github.com/lyf255/Dual-Branch-Transformer-Based-Channel-Estimation-for-6DMA-Systems)。[精确题名检索](https://github.com/search?q=%22Dual-Branch+Transformer-Based+Channel+Estimation+for+6DMA+Systems%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-25/#paper-c5d028a34b923d44",
+      "paper_url": "/papers/items/c5d028a34b923d44/",
+      "paper_report_url": "/papers/items/c5d028a34b923d44/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems#:~:text=Dual-Branch%20Transformer-Based%20Channel%20Estimation%20for%206DMA%20Systems",
+        "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems",
+        "https://github.com/lyf255/Dual-Branch-Transformer-Based-Channel-Estimation-for-6DMA-Systems",
+        "https://github.com/search?q=%22Dual-Branch+Transformer-Based+Channel+Estimation+for+6DMA+Systems%22+in%3Areadme&type=repositories"
+      ],
+      "github": [
+        "https://github.com/lyf255/Dual-Branch-Transformer-Based-Channel-Estimation-for-6DMA-Systems"
+      ],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/wc-4-channel-estimation-and-csi-acquisition-advanced-wireless-systems#:~:text=Dual-Branch%20Transformer-Based%20Channel%20Estimation%20for%206DMA%20Systems"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/c5d028a34b923d44/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "bbe0d0a427ee1ef7",
+      "date": "2026-12-25",
+      "title": "Map2APS: A Physically Grounded Benchmark for Direct Angle Power Spectrum Prediction from Urban Geometry",
+      "sheet": "每日论文推荐",
+      "row": 898,
+      "fields": {
+        "日期": "2026-12-25",
+        "标题": "Map2APS: A Physically Grounded Benchmark for Direct Angle Power Spectrum Prediction from Urban Geometry",
+        "内容": "Junxi Huang, Xiucheng Wang, Nan Cheng, Kailong Wang, Ruijin Sun, Zhisheng Yin。Map2APS 以城市场景几何和收发位置预测角功率谱。MS-AReg 联合多尺度特征与正则化，使用射线追踪路径生成标签。51 张地图中 46 张训练，5 张留出。 表 I–II 覆盖 249,993 个留出样本。MS-AReg 的谱余弦相似度为 0.948，峰位误差为 1.20°。4° 容差下，它的多峰召回率为 0.951，高于 RadioUNet 的 0.893，但单峰命中率 0.541 低于后者的 0.558。",
+        "契合方向": "跨地图角功率谱预测准确，是否就能选对最强波束？",
+        "推荐理由": "可改造公开基准。与仅比较地图像素误差不同，单独留验证地图选权重，再把角谱变成空间协方差，固定当前导频比较未测方向误差、首选波束和候选覆盖率。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-10。已接受待刊。会议论文集 2026007367.pdf。议程确认录用，尚未核实 Xplore 出版。预印本 arXiv 2605.14989。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2605.14989",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/sac-bd-5-distributed-learning-and-network-intelligence",
+        "筛选备注": "功率谱不含瞬时复相位。公开训练代码按验证误差保存最佳权重，默认验证和评估均取地图 46–50。原文选用哪个检查点尚未确认。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/UNIC-Lab/aps-data",
+        "代码/数据状态": "完整开源实现。论文指向的仓库含数据预处理、七种模型训练和评估，数据另链，未下载。默认验证图与最终评估图相同。未见明确开源许可证，未运行。https://github.com/UNIC-Lab/aps-data",
+        "反馈匹配": "跨地图角功率谱预测准确，是否就能选对最强波束？",
+        "反馈权重说明": "可改造公开基准。与仅比较地图像素误差不同，单独留验证地图选权重，再把角谱变成空间协方差，固定当前导频比较未测方向误差、首选波束和候选覆盖率。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2605.14989",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/sac-bd-5-distributed-learning-and-network-intelligence",
+        "代码链接": "https://github.com/UNIC-Lab/aps-data",
+        "代码/数据状态": "https://github.com/UNIC-Lab/aps-data"
+      },
+      "report_url": "/papers/reports/2026-12-25/",
+      "report_section": "## 7. Map2APS: A Physically Grounded Benchmark for Direct Angle Power Spectrum Prediction from Urban Geometry\n\nJunxi Huang, Xiucheng Wang, Nan Cheng, Kailong Wang, Ruijin Sun, Zhisheng Yin。IEEE GLOBECOM 2026 主会，2026 年。场次日期 2026-12-10。跨地图角功率谱预测准确，是否就能选对最强波束？\n\nMap2APS 以城市场景几何和收发位置预测角功率谱。MS-AReg 联合多尺度特征与正则化，使用射线追踪路径生成标签。51 张地图中 46 张训练，5 张留出。\n\n表 I–II 覆盖 249,993 个留出样本。MS-AReg 的谱余弦相似度为 0.948，峰位误差为 1.20°。4° 容差下，它的多峰召回率为 0.951，高于 RadioUNet 的 0.893，但单峰命中率 0.541 低于后者的 0.558。\n\n**适用条件** 功率谱不含瞬时复相位。公开训练代码按验证误差保存最佳权重，默认验证和评估均取地图 46–50。原文选用哪个检查点尚未确认。\n\n**迁移对照** 可改造公开基准。与仅比较地图像素误差不同，单独留验证地图选权重，再把角谱变成空间协方差，固定当前导频比较未测方向误差、首选波束和候选覆盖率。\n\n**发表核验** 已接受待刊。会议论文集 2026007367.pdf。议程确认录用，尚未核实 Xplore 出版。预印本 arXiv 2605.14989。[会议议程](https://globecom2026.ieee-globecom.org/events/sac-bd-5-distributed-learning-and-network-intelligence#:~:text=Map2APS%3A%20A%20Physically%20Grounded%20Benchmark%20for%20Direct%20Angle%20Power%20Spectrum%20Prediction%20from%20Urban%20Geometry)。[相关预印本 PDF](https://arxiv.org/pdf/2605.14989)。\n\n**代码** 完整开源实现。论文指向的仓库含数据预处理、七种模型训练和评估，数据另链，未下载。默认验证图与最终评估图相同。未见明确开源许可证，未运行。[源码仓库](https://github.com/UNIC-Lab/aps-data)。[精确题名检索](https://github.com/search?q=%22Map2APS%3A+A+Physically+Grounded+Benchmark+for+Direct+Angle+Power+Spectrum+Prediction+from+Urban+Geometry%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-25/#paper-bbe0d0a427ee1ef7",
+      "paper_url": "/papers/items/bbe0d0a427ee1ef7/",
+      "paper_report_url": "/papers/items/bbe0d0a427ee1ef7/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2605.14989",
+        "https://globecom2026.ieee-globecom.org/events/sac-bd-5-distributed-learning-and-network-intelligence",
+        "https://github.com/UNIC-Lab/aps-data",
+        "https://globecom2026.ieee-globecom.org/events/sac-bd-5-distributed-learning-and-network-intelligence#:~:text=Map2APS%3A%20A%20Physically%20Grounded%20Benchmark%20for%20Direct%20Angle%20Power%20Spectrum%20Prediction%20from%20Urban%20Geometry",
+        "https://github.com/search?q=%22Map2APS%3A+A+Physically+Grounded+Benchmark+for+Direct+Angle+Power+Spectrum+Prediction+from+Urban+Geometry%22+in%3Areadme&type=repositories"
+      ],
+      "github": [
+        "https://github.com/UNIC-Lab/aps-data"
+      ],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2605.14989"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/bbe0d0a427ee1ef7/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "d63d9bde9c258708",
+      "date": "2026-12-25",
+      "title": "CSI-Aging-Aware Functional Split Optimization and KAN-LSTM Prediction for Open-RAN NTN",
+      "sheet": "每日论文推荐",
+      "row": 897,
+      "fields": {
+        "日期": "2026-12-25",
+        "标题": "CSI-Aging-Aware Functional Split Optimization and KAN-LSTM Prediction for Open-RAN NTN",
+        "内容": "Alexandar Tsvetanov Dimitrov, Yosefine Triwidyastuti, Eray Guven, Tri Nhu Do, Gunes Karabulut Kurt。KAN-LSTM 每秒读取信道幅度、信噪比、带宽、仰角、传播时延和多普勒，预测 10 秒后的无线接入网功能切分。监督标签由约束优化规则生成，训练、验证和测试按卫星过境序列划分。 表 I 中沿用当前切分的准确率为 90.75%，KAN-LSTM 为 96.81%。对应的未编码 BER 越限比例由 2.02% 降至 0.99%。",
+        "契合方向": "链路老化时，预测未来决策能否减少误码越限？",
+        "推荐理由": "借用决策评价。与平均速率比较互补，固定同一组预测及调制规则，按离切换边界的距离统计提前或滞后以及 BER 越限率。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 Workshop，2026 年。场次日期 2026-12-07。已接受待刊。会议论文集 2026009178.pdf。议程确认录用，尚未核实 Xplore 出版。预印本 arXiv 2610.15178。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2610.15178",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-04-ieee-workshop-ai-driven-integration-terrestrial-and-non-terrestrial-networks-0",
+        "筛选备注": "越限比例统计超过门限的时刻。它与平均 BER、复信道预测误差含义不同。10 秒是调度提前量，输入还包含轨道几何。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22CSI-Aging-Aware+Functional+Split+Optimization+and+KAN-LSTM+Prediction+for+Open-RAN+NTN%22+in%3Areadme&type=repositories",
+        "反馈匹配": "链路老化时，预测未来决策能否减少误码越限？",
+        "反馈权重说明": "借用决策评价。与平均速率比较互补，固定同一组预测及调制规则，按离切换边界的距离统计提前或滞后以及 BER 越限率。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2610.15178",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-04-ieee-workshop-ai-driven-integration-terrestrial-and-non-terrestrial-networks-0",
+        "代码/数据状态": "https://github.com/search?q=%22CSI-Aging-Aware+Functional+Split+Optimization+and+KAN-LSTM+Prediction+for+Open-RAN+NTN%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-25/",
+      "report_section": "## 6. CSI-Aging-Aware Functional Split Optimization and KAN-LSTM Prediction for Open-RAN NTN\n\nAlexandar Tsvetanov Dimitrov, Yosefine Triwidyastuti, Eray Guven, Tri Nhu Do, Gunes Karabulut Kurt。IEEE GLOBECOM 2026 Workshop，2026 年。场次日期 2026-12-07。链路老化时，预测未来决策能否减少误码越限？\n\nKAN-LSTM 每秒读取信道幅度、信噪比、带宽、仰角、传播时延和多普勒，预测 10 秒后的无线接入网功能切分。监督标签由约束优化规则生成，训练、验证和测试按卫星过境序列划分。\n\n表 I 中沿用当前切分的准确率为 90.75%，KAN-LSTM 为 96.81%。对应的未编码 BER 越限比例由 2.02% 降至 0.99%。\n\n**适用条件** 越限比例统计超过门限的时刻。它与平均 BER、复信道预测误差含义不同。10 秒是调度提前量，输入还包含轨道几何。\n\n**迁移对照** 借用决策评价。与平均速率比较互补，固定同一组预测及调制规则，按离切换边界的距离统计提前或滞后以及 BER 越限率。\n\n**发表核验** 已接受待刊。会议论文集 2026009178.pdf。议程确认录用，尚未核实 Xplore 出版。预印本 arXiv 2610.15178。[会议议程](https://globecom2026.ieee-globecom.org/events/ws-04-ieee-workshop-ai-driven-integration-terrestrial-and-non-terrestrial-networks-0#:~:text=CSI-Aging-Aware%20Functional%20Split%20Optimization%20and%20KAN-LSTM%20Prediction%20for%20Open-RAN%20NTN)。[相关预印本 PDF](https://arxiv.org/pdf/2610.15178)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22CSI-Aging-Aware+Functional+Split+Optimization+and+KAN-LSTM+Prediction+for+Open-RAN+NTN%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-25/#paper-d63d9bde9c258708",
+      "paper_url": "/papers/items/d63d9bde9c258708/",
+      "paper_report_url": "/papers/items/d63d9bde9c258708/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2610.15178",
+        "https://globecom2026.ieee-globecom.org/events/ws-04-ieee-workshop-ai-driven-integration-terrestrial-and-non-terrestrial-networks-0",
+        "https://github.com/search?q=%22CSI-Aging-Aware+Functional+Split+Optimization+and+KAN-LSTM+Prediction+for+Open-RAN+NTN%22+in%3Areadme&type=repositories",
+        "https://globecom2026.ieee-globecom.org/events/ws-04-ieee-workshop-ai-driven-integration-terrestrial-and-non-terrestrial-networks-0#:~:text=CSI-Aging-Aware%20Functional%20Split%20Optimization%20and%20KAN-LSTM%20Prediction%20for%20Open-RAN%20NTN"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2610.15178"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/d63d9bde9c258708/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "6261ffcfd70f0cfd",
+      "date": "2026-12-25",
+      "title": "Sum-Rate and Power Scaling of Massive MIMO Systems with Channel Aging",
+      "sheet": "每日论文推荐",
+      "row": 896,
+      "fields": {
+        "日期": "2026-12-25",
+        "标题": "Sum-Rate and Power Scaling of Massive MIMO Systems with Channel Aging",
+        "内容": "Chuili Kong, Caijun Zhong, Anastasios K. Papazafeiropoulos, Michail Matthaiou, Zhaoyang Zhang。在一阶时间相关信道下，用时刻 n 至 n−p 的含噪训练观测做 p 阶 Wiener 预测，目标是 n+1 的复信道。作者推导最大比合并及迫零接收的上行和速率下界。 图 3 的功率缩放设置下，从一阶增到二阶的收益小于从零阶增到一阶。老化和预测改变有效信干噪比，未改变单用户功率按天线数平方根倒数缩放的规律。",
+        "契合方向": "增加历史长度能否持续提升上行和速率？",
+        "推荐理由": "可直接实现线性基线。区别于只画误差曲线，在相同噪声与最后导频上给 Wiener 和学习模型同样长的历史，固定合并器规则并同时测 NMSE 和和速率。",
+        "顶刊顶会/机构依据": "IEEE TCOM 63(12), 4879–4893，2015 年。所读版本 2015-10-23。正式发表。预印本 arXiv 1510.06827v1。DOI 10.1109/TCOMM.2015.2493998。arXiv 版本记录见检索来源。",
+        "发表年份": "2015",
+        "论文下载链接": "https://arxiv.org/pdf/1510.06827",
+        "检索来源": "https://arxiv.org/abs/1510.06827",
+        "筛选备注": "阶数改变历史长度，预测时距始终为一步。下界依赖相关模型和阵列假设，未覆盖实测跨帧相位漂移。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Sum-Rate+and+Power+Scaling+of+Massive+MIMO+Systems+with+Channel+Aging%22+in%3Areadme&type=repositories",
+        "反馈匹配": "增加历史长度能否持续提升上行和速率？",
+        "反馈权重说明": "可直接实现线性基线。区别于只画误差曲线，在相同噪声与最后导频上给 Wiener 和学习模型同样长的历史，固定合并器规则并同时测 NMSE 和和速率。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1510.06827",
+        "检索来源": "https://arxiv.org/abs/1510.06827",
+        "代码/数据状态": "https://github.com/search?q=%22Sum-Rate+and+Power+Scaling+of+Massive+MIMO+Systems+with+Channel+Aging%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-25/",
+      "report_section": "## 5. Sum-Rate and Power Scaling of Massive MIMO Systems with Channel Aging\n\nChuili Kong, Caijun Zhong, Anastasios K. Papazafeiropoulos, Michail Matthaiou, Zhaoyang Zhang。IEEE TCOM 63(12), 4879–4893，2015 年。所读版本 2015-10-23。增加历史长度能否持续提升上行和速率？\n\n在一阶时间相关信道下，用时刻 n 至 n−p 的含噪训练观测做 p 阶 Wiener 预测，目标是 n+1 的复信道。作者推导最大比合并及迫零接收的上行和速率下界。\n\n图 3 的功率缩放设置下，从一阶增到二阶的收益小于从零阶增到一阶。老化和预测改变有效信干噪比，未改变单用户功率按天线数平方根倒数缩放的规律。\n\n**适用条件** 阶数改变历史长度，预测时距始终为一步。下界依赖相关模型和阵列假设，未覆盖实测跨帧相位漂移。\n\n**迁移对照** 可直接实现线性基线。区别于只画误差曲线，在相同噪声与最后导频上给 Wiener 和学习模型同样长的历史，固定合并器规则并同时测 NMSE 和和速率。\n\n**发表核验** 正式发表。预印本 arXiv 1510.06827v1。DOI 10.1109/TCOMM.2015.2493998。[arXiv 版本记录](https://arxiv.org/abs/1510.06827)。[期刊 DOI](https://doi.org/10.1109/TCOMM.2015.2493998) · [卷期依据](https://uhra.herts.ac.uk/id/eprint/6936/)。[相关预印本 PDF](https://arxiv.org/pdf/1510.06827)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Sum-Rate+and+Power+Scaling+of+Massive+MIMO+Systems+with+Channel+Aging%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-25/#paper-6261ffcfd70f0cfd",
+      "paper_url": "/papers/items/6261ffcfd70f0cfd/",
+      "paper_report_url": "/papers/items/6261ffcfd70f0cfd/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/1510.06827",
+        "https://arxiv.org/abs/1510.06827",
+        "https://github.com/search?q=%22Sum-Rate+and+Power+Scaling+of+Massive+MIMO+Systems+with+Channel+Aging%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1109/TCOMM.2015.2493998",
+        "https://uhra.herts.ac.uk/id/eprint/6936/"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1510.06827"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/6261ffcfd70f0cfd/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "5b271d92093b541d",
+      "date": "2026-12-25",
+      "title": "Enhancing 6G Wireless Intelligence: Do LLMs Work for CSI Prediction?",
+      "sheet": "每日论文推荐",
+      "row": 895,
+      "fields": {
+        "日期": "2026-12-25",
+        "标题": "Enhancing 6G Wireless Intelligence: Do LLMs Work for CSI Prediction?",
+        "内容": "Mohsen Kazemian, Jürgen Jasperneite。模型用历史 OTFS 帧的复系数和最大多普勒描述量预测未来系数，另做去掉物理描述量及换成信噪比的比较。默认历史 16 帧，输出未来 4 帧。 作者在 100–500 km/h 仿真中比较多种速度。图 2 的 10 帧预测窗口下，正文报告带多普勒的 NMSE 约为 0.003，消融模型约为 0.03。",
+        "契合方向": "多普勒信息能否改善远期复系数预测？",
+        "推荐理由": "作为条件消融基线。固定模型和历史末端，用历史导频估得的多普勒替换仿真参数，逐时距报告复数 NMSE 与速率，单列估计开销。",
+        "顶刊顶会/机构依据": "arXiv，2026 年。所读版本 2026-04-05。预印本/状态未确认。预印本 arXiv 2604.04028v1。arXiv 版本记录见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2604.04028",
+        "检索来源": "https://arxiv.org/abs/2604.04028",
+        "筛选备注": "历史系数不等于原始含噪导频。图中窗口长度不能直接解释为第 10 帧单点误差。实际接收机如何因果取得最大多普勒及相位参考仍需核实。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Enhancing+6G+Wireless+Intelligence%3A+Do+LLMs+Work+for+CSI+Prediction%3F%22+in%3Areadme&type=repositories",
+        "反馈匹配": "多普勒信息能否改善远期复系数预测？",
+        "反馈权重说明": "作为条件消融基线。固定模型和历史末端，用历史导频估得的多普勒替换仿真参数，逐时距报告复数 NMSE 与速率，单列估计开销。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2604.04028",
+        "检索来源": "https://arxiv.org/abs/2604.04028",
+        "代码/数据状态": "https://github.com/search?q=%22Enhancing+6G+Wireless+Intelligence%3A+Do+LLMs+Work+for+CSI+Prediction%3F%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-25/",
+      "report_section": "## 4. Enhancing 6G Wireless Intelligence: Do LLMs Work for CSI Prediction?\n\nMohsen Kazemian, Jürgen Jasperneite。arXiv，2026 年。所读版本 2026-04-05。多普勒信息能否改善远期复系数预测？\n\n模型用历史 OTFS 帧的复系数和最大多普勒描述量预测未来系数，另做去掉物理描述量及换成信噪比的比较。默认历史 16 帧，输出未来 4 帧。\n\n作者在 100–500 km/h 仿真中比较多种速度。图 2 的 10 帧预测窗口下，正文报告带多普勒的 NMSE 约为 0.003，消融模型约为 0.03。\n\n**适用条件** 历史系数不等于原始含噪导频。图中窗口长度不能直接解释为第 10 帧单点误差。实际接收机如何因果取得最大多普勒及相位参考仍需核实。\n\n**迁移对照** 作为条件消融基线。固定模型和历史末端，用历史导频估得的多普勒替换仿真参数，逐时距报告复数 NMSE 与速率，单列估计开销。\n\n**发表核验** 预印本/状态未确认。预印本 arXiv 2604.04028v1。[arXiv 版本记录](https://arxiv.org/abs/2604.04028)。[相关预印本 PDF](https://arxiv.org/pdf/2604.04028)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Enhancing+6G+Wireless+Intelligence%3A+Do+LLMs+Work+for+CSI+Prediction%3F%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-25/#paper-5b271d92093b541d",
+      "paper_url": "/papers/items/5b271d92093b541d/",
+      "paper_report_url": "/papers/items/5b271d92093b541d/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2604.04028",
+        "https://arxiv.org/abs/2604.04028",
+        "https://github.com/search?q=%22Enhancing+6G+Wireless+Intelligence%3A+Do+LLMs+Work+for+CSI+Prediction%3F%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2604.04028"
+      ],
+      "hosted_pdfs": [],
+      "status": "预印本/状态未确认",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/5b271d92093b541d/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "29bc871f0ea27ad8",
+      "date": "2026-12-25",
+      "title": "Learned Diffusion Channel Priors for Coded MIMO Turbo Receivers",
+      "sheet": "每日论文推荐",
+      "row": 894,
+      "fields": {
+        "日期": "2026-12-25",
+        "标题": "Learned Diffusion Channel Priors for Coded MIMO Turbo Receivers",
+        "内容": "Taejun Ha, Hyeji Kim, Jeonghun Park。在编码 MIMO 短包中，导频和译码器软信息共同参与同帧估计。扩散去噪器在各向同性查询上给出均值，由雅可比构造协方差并给特征值设下限，向期望传播接收机传回高斯消息。 第 IV-C 节在稀疏镜面 8×4 模型中把扩散消息简化为标量方差。达到 BLER 0.1 时，它比矩阵消息的 GMM 先验少需 1.27 dB，原文 90% 区间为 1.08–1.50 dB。",
+        "契合方向": "迭代接收机的收益来自先验，还是矩阵形式的置信度？",
+        "推荐理由": "可改造作者接收机。与只比较生成器 NMSE 不同，固定先验权重、码字、噪声和迭代次数，仅改变消息协方差形式，记录 BLER、发散比例和每块时延。",
+        "顶刊顶会/机构依据": "IEEE ICC 2027 投稿稿，2026 年。所读版本 2026-11-02。在投。预印本 arXiv 2611.02486v1。作者在 arXiv Comments 明示已投 ICC 2027。arXiv 版本记录见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2611.02486",
+        "检索来源": "https://arxiv.org/abs/2611.02486",
+        "筛选备注": "该对照表明简化后仍有收益，不能推出矩阵形式普遍无用。完整版本还要计算向量与雅可比的乘积和特征分解。译码反馈改变了可用信息。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/TaeJun1999/diffusion-ep-site",
+        "代码/数据状态": "完整开源实现。论文指向的仓库含信道生成、先验训练、接收机和统计脚本。未附权重、逐次试验结果与单元测试。未见明确开源许可证，未运行。https://github.com/TaeJun1999/diffusion-ep-site",
+        "反馈匹配": "迭代接收机的收益来自先验，还是矩阵形式的置信度？",
+        "反馈权重说明": "可改造作者接收机。与只比较生成器 NMSE 不同，固定先验权重、码字、噪声和迭代次数，仅改变消息协方差形式，记录 BLER、发散比例和每块时延。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2611.02486",
+        "检索来源": "https://arxiv.org/abs/2611.02486",
+        "代码链接": "https://github.com/TaeJun1999/diffusion-ep-site",
+        "代码/数据状态": "https://github.com/TaeJun1999/diffusion-ep-site"
+      },
+      "report_url": "/papers/reports/2026-12-25/",
+      "report_section": "## 3. Learned Diffusion Channel Priors for Coded MIMO Turbo Receivers\n\nTaejun Ha, Hyeji Kim, Jeonghun Park。IEEE ICC 2027 投稿稿，2026 年。所读版本 2026-11-02。迭代接收机的收益来自先验，还是矩阵形式的置信度？\n\n在编码 MIMO 短包中，导频和译码器软信息共同参与同帧估计。扩散去噪器在各向同性查询上给出均值，由雅可比构造协方差并给特征值设下限，向期望传播接收机传回高斯消息。\n\n第 IV-C 节在稀疏镜面 8×4 模型中把扩散消息简化为标量方差。达到 BLER 0.1 时，它比矩阵消息的 GMM 先验少需 1.27 dB，原文 90% 区间为 1.08–1.50 dB。\n\n**适用条件** 该对照表明简化后仍有收益，不能推出矩阵形式普遍无用。完整版本还要计算向量与雅可比的乘积和特征分解。译码反馈改变了可用信息。\n\n**迁移对照** 可改造作者接收机。与只比较生成器 NMSE 不同，固定先验权重、码字、噪声和迭代次数，仅改变消息协方差形式，记录 BLER、发散比例和每块时延。\n\n**发表核验** 在投。预印本 arXiv 2611.02486v1。作者在 arXiv Comments 明示已投 ICC 2027。[arXiv 版本记录](https://arxiv.org/abs/2611.02486)。[相关预印本 PDF](https://arxiv.org/pdf/2611.02486)。\n\n**代码** 完整开源实现。论文指向的仓库含信道生成、先验训练、接收机和统计脚本。未附权重、逐次试验结果与单元测试。未见明确开源许可证，未运行。[源码仓库](https://github.com/TaeJun1999/diffusion-ep-site)。[精确题名检索](https://github.com/search?q=%22Learned+Diffusion+Channel+Priors+for+Coded+MIMO+Turbo+Receivers%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-25/#paper-29bc871f0ea27ad8",
+      "paper_url": "/papers/items/29bc871f0ea27ad8/",
+      "paper_report_url": "/papers/items/29bc871f0ea27ad8/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2611.02486",
+        "https://arxiv.org/abs/2611.02486",
+        "https://github.com/TaeJun1999/diffusion-ep-site",
+        "https://github.com/search?q=%22Learned+Diffusion+Channel+Priors+for+Coded+MIMO+Turbo+Receivers%22+in%3Areadme&type=repositories"
+      ],
+      "github": [
+        "https://github.com/TaeJun1999/diffusion-ep-site"
+      ],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2611.02486"
+      ],
+      "hosted_pdfs": [],
+      "status": "在投",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/29bc871f0ea27ad8/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "edc00f683c7b09ee",
+      "date": "2026-12-25",
+      "title": "Covariance-Aided CSI Acquisition with Non-Orthogonal Pilots in Massive MIMO: A Large-System Performance Analysis",
+      "sheet": "每日论文推荐",
+      "row": 893,
+      "fields": {
+        "日期": "2026-12-25",
+        "标题": "Covariance-Aided CSI Acquisition with Non-Orthogonal Pilots in Massive MIMO: A Large-System Performance Analysis",
+        "内容": "Alexis Decurninge, Luis G. Ordóñez, Maxime Guillaud。基站从多用户叠加的上行训练信号估计目标用户信道。作者将已知各用户协方差的非正交训练与无此先验的正交训练按相同均方误差对齐，用大系统确定性等价分析可缩短的训练长度。 式 (61)–(62) 给出近似判据。目标用户归一化秩与其余用户平均归一化秩之和小于 1 时，非正交训练才可能节省导频。前一项体现投影降噪，后一项体现用户间干扰。图 4–5 检查不同协方差模型。",
+        "契合方向": "低秩统计何时能抵消非正交导频的干扰？",
+        "推荐理由": "理论参照。区别于只看协方差谱衰减，固定谱和导频，单独改变已测与未测方向的对应关系，检验相同秩是否仍有相同恢复收益。",
+        "顶刊顶会/机构依据": "IEEE TIT 66(7), 4489–4512，2020 年。所读版本 2020-02-20。正式发表。预印本 arXiv 1903.00269v2。DOI 10.1109/TIT.2020.2977068。arXiv 版本记录见检索来源。",
+        "发表年份": "2020",
+        "论文下载链接": "https://arxiv.org/pdf/1903.00269",
+        "检索来源": "https://arxiv.org/abs/1903.00269",
+        "筛选备注": "判据来自大系统近似和上界，假设协方差可用。有限邻域样本估出来的低秩可能源于样本不足，不能直接用作刷新阈值。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。https://github.com/search?q=%22Covariance-Aided+CSI+Acquisition+with+Non-Orthogonal+Pilots+in+Massive+MIMO%3A+A+Large-System+Performance+Analysis%22+in%3Areadme&type=repositories",
+        "反馈匹配": "低秩统计何时能抵消非正交导频的干扰？",
+        "反馈权重说明": "理论参照。区别于只看协方差谱衰减，固定谱和导频，单独改变已测与未测方向的对应关系，检验相同秩是否仍有相同恢复收益。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1903.00269",
+        "检索来源": "https://arxiv.org/abs/1903.00269",
+        "代码/数据状态": "https://github.com/search?q=%22Covariance-Aided+CSI+Acquisition+with+Non-Orthogonal+Pilots+in+Massive+MIMO%3A+A+Large-System+Performance+Analysis%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-25/",
+      "report_section": "## 2. Covariance-Aided CSI Acquisition with Non-Orthogonal Pilots in Massive MIMO: A Large-System Performance Analysis\n\nAlexis Decurninge, Luis G. Ordóñez, Maxime Guillaud。IEEE TIT 66(7), 4489–4512，2020 年。所读版本 2020-02-20。低秩统计何时能抵消非正交导频的干扰？\n\n基站从多用户叠加的上行训练信号估计目标用户信道。作者将已知各用户协方差的非正交训练与无此先验的正交训练按相同均方误差对齐，用大系统确定性等价分析可缩短的训练长度。\n\n式 (61)–(62) 给出近似判据。目标用户归一化秩与其余用户平均归一化秩之和小于 1 时，非正交训练才可能节省导频。前一项体现投影降噪，后一项体现用户间干扰。图 4–5 检查不同协方差模型。\n\n**适用条件** 判据来自大系统近似和上界，假设协方差可用。有限邻域样本估出来的低秩可能源于样本不足，不能直接用作刷新阈值。\n\n**迁移对照** 理论参照。区别于只看协方差谱衰减，固定谱和导频，单独改变已测与未测方向的对应关系，检验相同秩是否仍有相同恢复收益。\n\n**发表核验** 正式发表。预印本 arXiv 1903.00269v2。DOI 10.1109/TIT.2020.2977068。[arXiv 版本记录](https://arxiv.org/abs/1903.00269)。[期刊 DOI](https://doi.org/10.1109/TIT.2020.2977068) · [卷期依据](https://maximeguillaud.github.io/)。[相关预印本 PDF](https://arxiv.org/pdf/1903.00269)。\n\n**代码** 未发现公开代码。[精确题名检索](https://github.com/search?q=%22Covariance-Aided+CSI+Acquisition+with+Non-Orthogonal+Pilots+in+Massive+MIMO%3A+A+Large-System+Performance+Analysis%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-25/#paper-edc00f683c7b09ee",
+      "paper_url": "/papers/items/edc00f683c7b09ee/",
+      "paper_report_url": "/papers/items/edc00f683c7b09ee/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/1903.00269",
+        "https://arxiv.org/abs/1903.00269",
+        "https://github.com/search?q=%22Covariance-Aided+CSI+Acquisition+with+Non-Orthogonal+Pilots+in+Massive+MIMO%3A+A+Large-System+Performance+Analysis%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1109/TIT.2020.2977068",
+        "https://maximeguillaud.github.io/"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1903.00269"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/edc00f683c7b09ee/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "a5042c62168944f8",
+      "date": "2026-12-25",
+      "title": "Channel Deduction: A New Learning Framework to Acquire Channel from Outdated Samples and Coarse Estimate",
+      "sheet": "每日论文推荐",
+      "row": 892,
+      "fields": {
+        "日期": "2026-12-25",
+        "标题": "Channel Deduction: A New Learning Framework to Acquire Channel from Outdated Samples and Coarse Estimate",
+        "内容": "Zirui Chen, Zhaoyang Zhang, Zhaohui Yang, Chongwen Huang, Mérouane Debbah。Channel Deduction 从过去若干帧的信道和当前时隙的局部粗估计恢复当前完整复信道。复数 MLP-Mixer 处理空频结构，RCDNet 递归融合历史，ACDNet 用注意力交互。 图 14 在 DeepMIMO 轨迹上先用 8 个时隙的密导频初始化，此后 2024 个时隙逐次输入当帧 4 根天线 × 4 个子载波的粗估计并回填历史。相对理想历史，两种网络的误差仅小幅恶化。",
+        "契合方向": "历史信道和当帧稀疏观测如何互补？",
+        "推荐理由": "可复用轨迹测试脚本。与历史窗口预测相比，先固定当帧掩码和噪声，仅把理想历史改成递归估计，量化误差累积。历史独立预测另按最后导频计时。",
+        "顶刊顶会/机构依据": "IEEE JSAC 43(3), 944–958，2025 年。所读版本 2024-11-09。正式发表。预印本 arXiv 2403.19409v2。DOI 10.1109/JSAC.2025.3531576。arXiv 版本记录见检索来源。",
+        "发表年份": "2025",
+        "论文下载链接": "https://arxiv.org/pdf/2403.19409",
+        "检索来源": "https://arxiv.org/abs/2403.19409",
+        "筛选备注": "末次可用导频就在目标帧，时间外推间隔为零。回填的是信道估计，不能视作仅凭历史导频预测，也不能等同于判决数据反馈。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/Jenniferwli/Channel-Deduction",
+        "代码/数据状态": "完整开源实现。仓库自述为官方实现，含 O1 数据处理、两种网络的训练、权重与轨迹测试。需另备原始数据并改路径。未见明确开源许可证，未运行。https://github.com/Jenniferwli/Channel-Deduction",
+        "反馈匹配": "历史信道和当帧稀疏观测如何互补？",
+        "反馈权重说明": "可复用轨迹测试脚本。与历史窗口预测相比，先固定当帧掩码和噪声，仅把理想历史改成递归估计，量化误差累积。历史独立预测另按最后导频计时。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2403.19409",
+        "检索来源": "https://arxiv.org/abs/2403.19409",
+        "代码链接": "https://github.com/Jenniferwli/Channel-Deduction",
+        "代码/数据状态": "https://github.com/Jenniferwli/Channel-Deduction"
+      },
+      "report_url": "/papers/reports/2026-12-25/",
+      "report_section": "## 1. Channel Deduction: A New Learning Framework to Acquire Channel from Outdated Samples and Coarse Estimate\n\nZirui Chen, Zhaoyang Zhang, Zhaohui Yang, Chongwen Huang, Mérouane Debbah。IEEE JSAC 43(3), 944–958，2025 年。所读版本 2024-11-09。历史信道和当帧稀疏观测如何互补？\n\nChannel Deduction 从过去若干帧的信道和当前时隙的局部粗估计恢复当前完整复信道。复数 MLP-Mixer 处理空频结构，RCDNet 递归融合历史，ACDNet 用注意力交互。\n\n图 14 在 DeepMIMO 轨迹上先用 8 个时隙的密导频初始化，此后 2024 个时隙逐次输入当帧 4 根天线 × 4 个子载波的粗估计并回填历史。相对理想历史，两种网络的误差仅小幅恶化。\n\n**适用条件** 末次可用导频就在目标帧，时间外推间隔为零。回填的是信道估计，不能视作仅凭历史导频预测，也不能等同于判决数据反馈。\n\n**迁移对照** 可复用轨迹测试脚本。与历史窗口预测相比，先固定当帧掩码和噪声，仅把理想历史改成递归估计，量化误差累积。历史独立预测另按最后导频计时。\n\n**发表核验** 正式发表。预印本 arXiv 2403.19409v2。DOI 10.1109/JSAC.2025.3531576。[arXiv 版本记录](https://arxiv.org/abs/2403.19409)。[期刊 DOI](https://doi.org/10.1109/JSAC.2025.3531576) · [卷期依据](https://khazna.ku.ac.ae/en/publications/channel-deduction-a-new-learning-framework-to-acquire-channel-fro/)。[相关预印本 PDF](https://arxiv.org/pdf/2403.19409)。\n\n**代码** 完整开源实现。仓库自述为官方实现，含 O1 数据处理、两种网络的训练、权重与轨迹测试。需另备原始数据并改路径。未见明确开源许可证，未运行。[源码仓库](https://github.com/Jenniferwli/Channel-Deduction)。[精确题名检索](https://github.com/search?q=%22Channel+Deduction%3A+A+New+Learning+Framework+to+Acquire+Channel+from+Outdated+Samples+and+Coarse+Estimate%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-25/#paper-a5042c62168944f8",
+      "paper_url": "/papers/items/a5042c62168944f8/",
+      "paper_report_url": "/papers/items/a5042c62168944f8/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2403.19409",
+        "https://arxiv.org/abs/2403.19409",
+        "https://github.com/Jenniferwli/Channel-Deduction",
+        "https://doi.org/10.1109/JSAC.2025.3531576",
+        "https://khazna.ku.ac.ae/en/publications/channel-deduction-a-new-learning-framework-to-acquire-channel-fro/",
+        "https://github.com/search?q=%22Channel+Deduction%3A+A+New+Learning+Framework+to+Acquire+Channel+from+Outdated+Samples+and+Coarse+Estimate%22+in%3Areadme&type=repositories"
+      ],
+      "github": [
+        "https://github.com/Jenniferwli/Channel-Deduction"
+      ],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2403.19409"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "running",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/a5042c62168944f8/#paper-translation",
+      "full_translation_label": "全文翻译（进行中）"
+    },
     {
       "id": "6ddaf0d28eb7b840",
       "date": "2026-12-24",
@@ -59574,6 +60119,17 @@
   ],
   "reports": [
     {
+      "date": "2026-12-25",
+      "url": "/papers/reports/2026-12-25/",
+      "source_file": "2026-12-25_每日前沿论文推荐.md",
+      "slug": "2026-12-25",
+      "covered_dates": [
+        "2026-12-25"
+      ],
+      "title": "2026 年 12 月 25 日 · 每日前沿论文推荐",
+      "download": "/assets/papers/reports/2026-12-25.md"
+    },
+    {
       "date": "2026-12-24",
       "url": "/papers/reports/2026-12-24/",
       "source_file": "2026-12-24_每日前沿论文推荐.md",
@@ -72889,9 +73445,9 @@
   "pdf_mode": "links_only",
   "workbook_table": {
     "url": "/papers/table/",
-    "source_sha256": "d5d66d997ed791421a5374153482d25f3562b355c37798e08221ab5fd5a41172",
+    "source_sha256": "21faaa5b730fb2ce7df480ed34c122632d97e0710c20465be2614b9095d59f28",
     "sheet": "每日论文推荐",
-    "row_count": 890,
+    "row_count": 900,
     "headers": [
       "日期",
       "标题",
