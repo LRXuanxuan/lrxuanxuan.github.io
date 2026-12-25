@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "每日论文推荐.xlsx",
-  "source_sha256": "21faaa5b730fb2ce7df480ed34c122632d97e0710c20465be2614b9095d59f28",
+  "source_sha256": "79d9635b621c3bc9bae3654ba24c667b35840cf5cb5d19a60a877248ba824f8b",
   "translation_progress": {
     "target": 315,
     "completed": 281,
@@ -23,7 +23,7 @@
   "sheets": [
     {
       "name": "每日论文推荐",
-      "count": 900,
+      "count": 910,
       "headers": [
         "日期",
         "标题",
@@ -45,8 +45,9 @@
       ]
     }
   ],
-  "total": 1076,
+  "total": 1086,
   "dates": [
+    "2026-12-26",
     "2026-12-25",
     "2026-12-24",
     "2026-12-23",
@@ -159,8 +160,531 @@
     "2026-07-12",
     "2026-07-11"
   ],
-  "latest_date": "2026-12-25",
+  "latest_date": "2026-12-26",
   "papers": [
+    {
+      "id": "7ab3603fac0d8d19",
+      "date": "2026-12-26",
+      "title": "Attention-Enhanced Low-Complexity Neural Receiver for Superimposed Pilot Transmission",
+      "sheet": "每日论文推荐",
+      "row": 911,
+      "fields": {
+        "日期": "2026-12-26",
+        "标题": "Attention-Enhanced Low-Complexity Neural Receiver for Superimposed Pilot Transmission",
+        "内容": "Xinjie Li, Xingyu Zhou, Jing Zhang, Chao-Kai Wen, Hengtao He, Xiao Li, Kai-Kit Wong, Shi Jin。估计误差出现平台后，接收吞吐是否仍有优势？作者从同一时频资源上的导频和数据混合观测估计信道，用注意力提取相关性，再由卷积检测器解映射，无需多轮译码反馈。 图 4–5 在 CDL-C 仿真中显示，高信噪比下仍有误块率差距，但每流吞吐比正交导频方案高 16.4%。表 II 中运行时间为 7.011 ms，四轮 JCDD 为 15.526 ms。",
+        "契合方向": "叠加导频与端到端接收",
+        "推荐理由": "可作同帧链路评价参考。相较使用迭代数据反馈的迭代接收机，保留相同叠加功率、编码、信道与噪声，按轮次报告 NMSE、误块率、有效比特数和耗时。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 Workshop WS-35，2026 年。场次日期 2026-12-07。已接受待刊。会议论文集 2026009145.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-35-edge-intelligence-meets-ai-native-ran-theory-algorithm-and-implementation-0#:~:text=Attention-Enhanced%20Low-Complexity%20Neural%20Receiver%20for%20Superimposed%20Pilot%20Transmission\n主办方议程。原文见会议论文集 2026009145.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-35-edge-intelligence-meets-ai-native-ran-theory-algorithm-and-implementation-0",
+        "筛选备注": "吞吐增加包含释放专用导频资源的作用。延迟依赖实现与平台，本文数字不能直接当作预测必须满足的时限。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。原文与来源页未给实现链接。GitHub 精确题名未命中作者实现。https://github.com/search?q=%22Attention-Enhanced+Low-Complexity+Neural+Receiver+for+Superimposed+Pilot+Transmission%22+in%3Areadme&type=repositories",
+        "反馈匹配": "叠加导频与端到端接收",
+        "反馈权重说明": "可作同帧链路评价参考。相较使用迭代数据反馈的迭代接收机，保留相同叠加功率、编码、信道与噪声，按轮次报告 NMSE、误块率、有效比特数和耗时。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-35-edge-intelligence-meets-ai-native-ran-theory-algorithm-and-implementation-0#:~:text=Attention-Enhanced%20Low-Complexity%20Neural%20Receiver%20for%20Superimposed%20Pilot%20Transmission",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-35-edge-intelligence-meets-ai-native-ran-theory-algorithm-and-implementation-0",
+        "代码/数据状态": "https://github.com/search?q=%22Attention-Enhanced+Low-Complexity+Neural+Receiver+for+Superimposed+Pilot+Transmission%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-26/",
+      "report_section": "## 10. Attention-Enhanced Low-Complexity Neural Receiver for Superimposed Pilot Transmission\n\nXinjie Li, Xingyu Zhou, Jing Zhang, Chao-Kai Wen, Hengtao He, Xiao Li, Kai-Kit Wong, Shi Jin。IEEE GLOBECOM 2026 Workshop WS-35，2026 年。场次日期 2026-12-07。叠加导频与端到端接收\n\n估计误差出现平台后，接收吞吐是否仍有优势？作者从同一时频资源上的导频和数据混合观测估计信道，用注意力提取相关性，再由卷积检测器解映射，无需多轮译码反馈。\n\n图 4–5 在 CDL-C 仿真中显示，高信噪比下仍有误块率差距，但每流吞吐比正交导频方案高 16.4%。表 II 中运行时间为 7.011 ms，四轮 JCDD 为 15.526 ms。\n\n**适用条件** 吞吐增加包含释放专用导频资源的作用。延迟依赖实现与平台，本文数字不能直接当作预测必须满足的时限。\n\n**迁移对照** 可作同帧链路评价参考。相较使用迭代数据反馈的迭代接收机，保留相同叠加功率、编码、信道与噪声，按轮次报告 NMSE、误块率、有效比特数和耗时。\n\n**发表核验** 已接受待刊。会议论文集 2026009145.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/ws-35-edge-intelligence-meets-ai-native-ran-theory-algorithm-and-implementation-0#:~:text=Attention-Enhanced%20Low-Complexity%20Neural%20Receiver%20for%20Superimposed%20Pilot%20Transmission)。\n\n**代码** 未发现公开代码。原文与来源页未给实现链接。GitHub 精确题名未命中作者实现。[精确题名检索](https://github.com/search?q=%22Attention-Enhanced+Low-Complexity+Neural+Receiver+for+Superimposed+Pilot+Transmission%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-26/#paper-7ab3603fac0d8d19",
+      "paper_url": "/papers/items/7ab3603fac0d8d19/",
+      "paper_report_url": "/papers/items/7ab3603fac0d8d19/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/ws-35-edge-intelligence-meets-ai-native-ran-theory-algorithm-and-implementation-0#:~:text=Attention-Enhanced%20Low-Complexity%20Neural%20Receiver%20for%20Superimposed%20Pilot%20Transmission",
+        "https://globecom2026.ieee-globecom.org/events/ws-35-edge-intelligence-meets-ai-native-ran-theory-algorithm-and-implementation-0",
+        "https://github.com/search?q=%22Attention-Enhanced+Low-Complexity+Neural+Receiver+for+Superimposed+Pilot+Transmission%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/ws-35-edge-intelligence-meets-ai-native-ran-theory-algorithm-and-implementation-0#:~:text=Attention-Enhanced%20Low-Complexity%20Neural%20Receiver%20for%20Superimposed%20Pilot%20Transmission"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/7ab3603fac0d8d19/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "17f163fb07493b6b",
+      "date": "2026-12-26",
+      "title": "Error-Compensated Channel Estimation for RIS-Aided MU-MIMO mmWave Systems",
+      "sheet": "每日论文推荐",
+      "row": 910,
+      "fields": {
+        "日期": "2026-12-26",
+        "标题": "Error-Compensated Channel Estimation for RIS-Aided MU-MIMO mmWave Systems",
+        "内容": "Zhendong Peng, Gui Zhou, Cunhua Pan, Maged Elkashlan, Cyril Leung。为何多给导频仍会退化？第一阶段以多用户观测恢复含因子分解歧义的公共反射面至基站链路，第二阶段在用户链路拟合中加入有界公共扰动，利用多个用户的导频联合修正。 图 1 在 10 dB 下显示，部分对照从总预算 168 增至 182 时 NMSE 反升。文中例子里第一阶段时隙从 8 减至 6。补偿方案在所绘预算点保持下降，图 2 固定预算 188 扫描信噪比。",
+        "契合方向": "两阶段估计的共享误差传播",
+        "推荐理由": "需改造为地图失配实验。与完全冻结旧统计量相比，固定邻域、导频和噪声，仅允许估计一个跨位置共享的小扰动。测试帧不得参与扰动拟合，单列未测方向的收益。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 Workshop WS-18，2026 年。场次日期 2026-12-07。已接受待刊。会议论文集 2026008937.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-18-reconfigurable-multi-functional-intelligent-and-holographic-surfaces-6g-0#:~:text=Error-Compensated%20Channel%20Estimation%20for%20RIS-Aided%20MU-MIMO%20mmWave%20Systems\n主办方议程。原文见会议论文集 2026008937.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-18-reconfigurable-multi-functional-intelligent-and-holographic-surfaces-6g-0",
+        "筛选备注": "式 (14) 对共享参数扰动设上界。若误差来自独立用户路径突变，共享补偿的依据会减弱。预算变化同时改变两阶段分配。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。原文与来源页未给实现链接。GitHub 精确题名未命中作者实现。https://github.com/search?q=%22Error-Compensated+Channel+Estimation+for+RIS-Aided+MU-MIMO+mmWave+Systems%22+in%3Areadme&type=repositories",
+        "反馈匹配": "两阶段估计的共享误差传播",
+        "反馈权重说明": "需改造为地图失配实验。与完全冻结旧统计量相比，固定邻域、导频和噪声，仅允许估计一个跨位置共享的小扰动。测试帧不得参与扰动拟合，单列未测方向的收益。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-18-reconfigurable-multi-functional-intelligent-and-holographic-surfaces-6g-0#:~:text=Error-Compensated%20Channel%20Estimation%20for%20RIS-Aided%20MU-MIMO%20mmWave%20Systems",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-18-reconfigurable-multi-functional-intelligent-and-holographic-surfaces-6g-0",
+        "代码/数据状态": "https://github.com/search?q=%22Error-Compensated+Channel+Estimation+for+RIS-Aided+MU-MIMO+mmWave+Systems%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-26/",
+      "report_section": "## 9. Error-Compensated Channel Estimation for RIS-Aided MU-MIMO mmWave Systems\n\nZhendong Peng, Gui Zhou, Cunhua Pan, Maged Elkashlan, Cyril Leung。IEEE GLOBECOM 2026 Workshop WS-18，2026 年。场次日期 2026-12-07。两阶段估计的共享误差传播\n\n为何多给导频仍会退化？第一阶段以多用户观测恢复含因子分解歧义的公共反射面至基站链路，第二阶段在用户链路拟合中加入有界公共扰动，利用多个用户的导频联合修正。\n\n图 1 在 10 dB 下显示，部分对照从总预算 168 增至 182 时 NMSE 反升。文中例子里第一阶段时隙从 8 减至 6。补偿方案在所绘预算点保持下降，图 2 固定预算 188 扫描信噪比。\n\n**适用条件** 式 (14) 对共享参数扰动设上界。若误差来自独立用户路径突变，共享补偿的依据会减弱。预算变化同时改变两阶段分配。\n\n**迁移对照** 需改造为地图失配实验。与完全冻结旧统计量相比，固定邻域、导频和噪声，仅允许估计一个跨位置共享的小扰动。测试帧不得参与扰动拟合，单列未测方向的收益。\n\n**发表核验** 已接受待刊。会议论文集 2026008937.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/ws-18-reconfigurable-multi-functional-intelligent-and-holographic-surfaces-6g-0#:~:text=Error-Compensated%20Channel%20Estimation%20for%20RIS-Aided%20MU-MIMO%20mmWave%20Systems)。\n\n**代码** 未发现公开代码。原文与来源页未给实现链接。GitHub 精确题名未命中作者实现。[精确题名检索](https://github.com/search?q=%22Error-Compensated+Channel+Estimation+for+RIS-Aided+MU-MIMO+mmWave+Systems%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-26/#paper-17f163fb07493b6b",
+      "paper_url": "/papers/items/17f163fb07493b6b/",
+      "paper_report_url": "/papers/items/17f163fb07493b6b/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/ws-18-reconfigurable-multi-functional-intelligent-and-holographic-surfaces-6g-0#:~:text=Error-Compensated%20Channel%20Estimation%20for%20RIS-Aided%20MU-MIMO%20mmWave%20Systems",
+        "https://globecom2026.ieee-globecom.org/events/ws-18-reconfigurable-multi-functional-intelligent-and-holographic-surfaces-6g-0",
+        "https://github.com/search?q=%22Error-Compensated+Channel+Estimation+for+RIS-Aided+MU-MIMO+mmWave+Systems%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/ws-18-reconfigurable-multi-functional-intelligent-and-holographic-surfaces-6g-0#:~:text=Error-Compensated%20Channel%20Estimation%20for%20RIS-Aided%20MU-MIMO%20mmWave%20Systems"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/17f163fb07493b6b/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "f96bbe7dfa5136f9",
+      "date": "2026-12-26",
+      "title": "Budget-Aware Federated Dual-Side Channel Estimation for Hybrid mmWave Massive MIMO",
+      "sheet": "每日论文推荐",
+      "row": 909,
+      "fields": {
+        "日期": "2026-12-26",
+        "标题": "Budget-Aware Federated Dual-Side Channel Estimation for Hybrid mmWave Massive MIMO",
+        "内容": "Jiawei Chen, Ruining Fan, Mouli Chakraborty, Avishek Nag, Anshu Mukherjee。更新一次共享估计器要传多少比特？BARRNet 从混合阵列上下行压缩测量生成结构化含噪输入，在 FedAvg 下用紧凑残差网络和逐通道重标定细化两侧 CSI。 表 I 及正文给出 4 用户、5 dB、全精度交换的结果。达到下行 −13 dB NMSE 所需累计通信量由仅骨干网络的 2.716 Gbit 降至 1.931 Gbit，减少 28.9%。",
+        "契合方向": "压缩观测与联邦估计开销",
+        "推荐理由": "借用达标成本指标。相较只排最终 NMSE，固定测试帧、导频与目标误差，分别记录更新局部统计和更新权重所需的采样数、传输量及未达标比例。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会 CRAEN-P，2026 年。场次日期 2026-12-08。已接受待刊。会议论文集 2026007261.pdf。议程确认录用，尚未核实 Xplore 出版。预印本 arXiv 2608.14182。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2608.14182",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/craen-p-topics-craen-interactive",
+        "筛选备注": "参数量也增加约 2.7%。上下行预处理不同，同一标称信噪比下的有效噪声并不相同。该开销衡量联邦模型交换，不能当成一次地图刷新的成本。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。原文与来源页未给实现链接。题名仅命中文献聚合库，编号未命中。https://github.com/search?q=%22Budget-Aware+Federated+Dual-Side+Channel+Estimation+for+Hybrid+mmWave+Massive+MIMO%22+in%3Areadme&type=repositories",
+        "反馈匹配": "压缩观测与联邦估计开销",
+        "反馈权重说明": "借用达标成本指标。相较只排最终 NMSE，固定测试帧、导频与目标误差，分别记录更新局部统计和更新权重所需的采样数、传输量及未达标比例。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2608.14182",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/craen-p-topics-craen-interactive",
+        "代码/数据状态": "https://github.com/search?q=%22Budget-Aware+Federated+Dual-Side+Channel+Estimation+for+Hybrid+mmWave+Massive+MIMO%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-26/",
+      "report_section": "## 8. Budget-Aware Federated Dual-Side Channel Estimation for Hybrid mmWave Massive MIMO\n\nJiawei Chen, Ruining Fan, Mouli Chakraborty, Avishek Nag, Anshu Mukherjee。IEEE GLOBECOM 2026 主会 CRAEN-P，2026 年。场次日期 2026-12-08。压缩观测与联邦估计开销\n\n更新一次共享估计器要传多少比特？BARRNet 从混合阵列上下行压缩测量生成结构化含噪输入，在 FedAvg 下用紧凑残差网络和逐通道重标定细化两侧 CSI。\n\n表 I 及正文给出 4 用户、5 dB、全精度交换的结果。达到下行 −13 dB NMSE 所需累计通信量由仅骨干网络的 2.716 Gbit 降至 1.931 Gbit，减少 28.9%。\n\n**适用条件** 参数量也增加约 2.7%。上下行预处理不同，同一标称信噪比下的有效噪声并不相同。该开销衡量联邦模型交换，不能当成一次地图刷新的成本。\n\n**迁移对照** 借用达标成本指标。相较只排最终 NMSE，固定测试帧、导频与目标误差，分别记录更新局部统计和更新权重所需的采样数、传输量及未达标比例。\n\n**发表核验** 已接受待刊。会议论文集 2026007261.pdf。议程确认录用，尚未核实 Xplore 出版。预印本 arXiv 2608.14182。[会议议程](https://globecom2026.ieee-globecom.org/events/craen-p-topics-craen-interactive#:~:text=Budget-Aware%20Federated%20Dual-Side%20Channel%20Estimation%20for%20Hybrid%20mmWave%20Massive%20MIMO)。[相关预印本 PDF](https://arxiv.org/pdf/2608.14182)。\n\n**代码** 未发现公开代码。原文与来源页未给实现链接。题名仅命中文献聚合库，编号未命中。[精确题名检索](https://github.com/search?q=%22Budget-Aware+Federated+Dual-Side+Channel+Estimation+for+Hybrid+mmWave+Massive+MIMO%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-26/#paper-f96bbe7dfa5136f9",
+      "paper_url": "/papers/items/f96bbe7dfa5136f9/",
+      "paper_report_url": "/papers/items/f96bbe7dfa5136f9/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2608.14182",
+        "https://globecom2026.ieee-globecom.org/events/craen-p-topics-craen-interactive",
+        "https://github.com/search?q=%22Budget-Aware+Federated+Dual-Side+Channel+Estimation+for+Hybrid+mmWave+Massive+MIMO%22+in%3Areadme&type=repositories",
+        "https://globecom2026.ieee-globecom.org/events/craen-p-topics-craen-interactive#:~:text=Budget-Aware%20Federated%20Dual-Side%20Channel%20Estimation%20for%20Hybrid%20mmWave%20Massive%20MIMO"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2608.14182"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/f96bbe7dfa5136f9/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "172a87ef8f657ea1",
+      "date": "2026-12-26",
+      "title": "Two-Stage DFRFT-Based Channel Estimation for Multi-User Near-Field XL-MIMO Systems under Limited Pilot Overhead",
+      "sheet": "每日论文推荐",
+      "row": 908,
+      "fields": {
+        "日期": "2026-12-26",
+        "标题": "Two-Stage DFRFT-Based Channel Estimation for Multi-User Near-Field XL-MIMO Systems under Limited Pilot Overhead",
+        "内容": "Ruisong Weng, Cunhua Pan, Hong Ren, Ruizhe Wang, Wang Liu, Yongchao He, Jiangzhou Wang。近场能量泄漏如何改变复用干扰？先由统计 CSI 搜索离散分数阶傅里叶变换的阶数，按双向干扰构图并用 DSATUR 分组，再对复用导频用 D-OMP 恢复信道。 图 2 在主束能量占比阈值 0.9 和 0.99 下比较分组数。相同阈值下分数阶方案所需组数更少。图 3 中其 NMSE 优于 DFT 分组，仍落后于理想 No Group。",
+        "契合方向": "有限导频下的近场用户分组",
+        "推荐理由": "可作为字典基线。相较固定 DFT，先锁定用户分组、导频和稀疏度，仅切换恢复字典。再冻结字典改分组，单独量化复用收益。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会 WC-1，2026 年。场次日期 2026-12-08。已接受待刊。会议论文集 2026007172.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo#:~:text=Two-Stage%20DFRFT-Based%20Channel%20Estimation%20for%20Multi-User%20Near-Field%20XL-MIMO%20Systems%20under%20Limited%20Pilot%20Overhead\n主办方议程。原文见会议论文集 2026007172.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo",
+        "筛选备注": "分组依赖历史统计 CSI，统计收集成本和陈旧程度影响实际可用性。组数、污染程度和恢复字典会同时改变。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。原文与来源页未给实现链接。GitHub 精确题名未命中作者实现。https://github.com/search?q=%22Two-Stage+DFRFT-Based+Channel+Estimation+for+Multi-User+Near-Field+XL-MIMO+Systems+under+Limited+Pilot+Overhead%22+in%3Areadme&type=repositories",
+        "反馈匹配": "有限导频下的近场用户分组",
+        "反馈权重说明": "可作为字典基线。相较固定 DFT，先锁定用户分组、导频和稀疏度，仅切换恢复字典。再冻结字典改分组，单独量化复用收益。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo#:~:text=Two-Stage%20DFRFT-Based%20Channel%20Estimation%20for%20Multi-User%20Near-Field%20XL-MIMO%20Systems%20under%20Limited%20Pilot%20Overhead",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo",
+        "代码/数据状态": "https://github.com/search?q=%22Two-Stage+DFRFT-Based+Channel+Estimation+for+Multi-User+Near-Field+XL-MIMO+Systems+under+Limited+Pilot+Overhead%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-26/",
+      "report_section": "## 7. Two-Stage DFRFT-Based Channel Estimation for Multi-User Near-Field XL-MIMO Systems under Limited Pilot Overhead\n\nRuisong Weng, Cunhua Pan, Hong Ren, Ruizhe Wang, Wang Liu, Yongchao He, Jiangzhou Wang。IEEE GLOBECOM 2026 主会 WC-1，2026 年。场次日期 2026-12-08。有限导频下的近场用户分组\n\n近场能量泄漏如何改变复用干扰？先由统计 CSI 搜索离散分数阶傅里叶变换的阶数，按双向干扰构图并用 DSATUR 分组，再对复用导频用 D-OMP 恢复信道。\n\n图 2 在主束能量占比阈值 0.9 和 0.99 下比较分组数。相同阈值下分数阶方案所需组数更少。图 3 中其 NMSE 优于 DFT 分组，仍落后于理想 No Group。\n\n**适用条件** 分组依赖历史统计 CSI，统计收集成本和陈旧程度影响实际可用性。组数、污染程度和恢复字典会同时改变。\n\n**迁移对照** 可作为字典基线。相较固定 DFT，先锁定用户分组、导频和稀疏度，仅切换恢复字典。再冻结字典改分组，单独量化复用收益。\n\n**发表核验** 已接受待刊。会议论文集 2026007172.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo#:~:text=Two-Stage%20DFRFT-Based%20Channel%20Estimation%20for%20Multi-User%20Near-Field%20XL-MIMO%20Systems%20under%20Limited%20Pilot%20Overhead)。\n\n**代码** 未发现公开代码。原文与来源页未给实现链接。GitHub 精确题名未命中作者实现。[精确题名检索](https://github.com/search?q=%22Two-Stage+DFRFT-Based+Channel+Estimation+for+Multi-User+Near-Field+XL-MIMO+Systems+under+Limited+Pilot+Overhead%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-26/#paper-172a87ef8f657ea1",
+      "paper_url": "/papers/items/172a87ef8f657ea1/",
+      "paper_report_url": "/papers/items/172a87ef8f657ea1/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo#:~:text=Two-Stage%20DFRFT-Based%20Channel%20Estimation%20for%20Multi-User%20Near-Field%20XL-MIMO%20Systems%20under%20Limited%20Pilot%20Overhead",
+        "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo",
+        "https://github.com/search?q=%22Two-Stage+DFRFT-Based+Channel+Estimation+for+Multi-User+Near-Field+XL-MIMO+Systems+under+Limited+Pilot+Overhead%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo#:~:text=Two-Stage%20DFRFT-Based%20Channel%20Estimation%20for%20Multi-User%20Near-Field%20XL-MIMO%20Systems%20under%20Limited%20Pilot%20Overhead"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/172a87ef8f657ea1/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "d9f22deabae5d219",
+      "date": "2026-12-26",
+      "title": "Non-Circular KF-Based RIS Channel Estimation and Localization with Performance Bound Analysis",
+      "sheet": "每日论文推荐",
+      "row": 907,
+      "fields": {
+        "日期": "2026-12-26",
+        "标题": "Non-Circular KF-Based RIS Channel Estimation and Localization with Performance Bound Analysis",
+        "内容": "Zhuoxuan Ju, Miloš Doroslovački。移动引起的过程噪声能否用圆对称模型描述？在直达链路受阻、基站到反射面信道已知时，作者把用户至反射面的复信道改写为实状态，从上行观测递推 NCNKF，再用离散空间傅里叶变换插值定位。 图 2 中位置相关 NCNKF 的信道均方误差接近文中 MMSE 参考。图 4 中插值定位优于仅作网格搜索的 DSFT。仿真步长为 50 μs。",
+        "契合方向": "非圆复过程与位置相关统计",
+        "推荐理由": "可改造成同帧统计基线。相较只用普通复协方差的局部线性估计，在同一组邻居、均值与公共相位下，只切换伪协方差块，分别测已测和未测方向误差。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会 RISSE-P，2026 年。场次日期 2026-12-10。已接受待刊。会议论文集 2026006797.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/risse-p-topics-risse-interactive#:~:text=Non-Circular%20KF-Based%20RIS%20Channel%20Estimation%20and%20Localization%20with%20Performance%20Bound%20Analysis\n主办方议程。原文见会议论文集 2026006797.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/risse-p-topics-risse-interactive",
+        "筛选备注": "固定且已知的反射面至基站链路降低了问题难度。位置变化模型与非圆噪声处理同时参与，曲线无法单独证明伪协方差带来的增益。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。原文与来源页未给实现链接。GitHub 精确题名未命中作者实现。https://github.com/search?q=%22Non-Circular+KF-Based+RIS+Channel+Estimation+and+Localization+with+Performance+Bound+Analysis%22+in%3Areadme&type=repositories",
+        "反馈匹配": "非圆复过程与位置相关统计",
+        "反馈权重说明": "可改造成同帧统计基线。相较只用普通复协方差的局部线性估计，在同一组邻居、均值与公共相位下，只切换伪协方差块，分别测已测和未测方向误差。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/risse-p-topics-risse-interactive#:~:text=Non-Circular%20KF-Based%20RIS%20Channel%20Estimation%20and%20Localization%20with%20Performance%20Bound%20Analysis",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/risse-p-topics-risse-interactive",
+        "代码/数据状态": "https://github.com/search?q=%22Non-Circular+KF-Based+RIS+Channel+Estimation+and+Localization+with+Performance+Bound+Analysis%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-26/",
+      "report_section": "## 6. Non-Circular KF-Based RIS Channel Estimation and Localization with Performance Bound Analysis\n\nZhuoxuan Ju, Miloš Doroslovački。IEEE GLOBECOM 2026 主会 RISSE-P，2026 年。场次日期 2026-12-10。非圆复过程与位置相关统计\n\n移动引起的过程噪声能否用圆对称模型描述？在直达链路受阻、基站到反射面信道已知时，作者把用户至反射面的复信道改写为实状态，从上行观测递推 NCNKF，再用离散空间傅里叶变换插值定位。\n\n图 2 中位置相关 NCNKF 的信道均方误差接近文中 MMSE 参考。图 4 中插值定位优于仅作网格搜索的 DSFT。仿真步长为 50 μs。\n\n**适用条件** 固定且已知的反射面至基站链路降低了问题难度。位置变化模型与非圆噪声处理同时参与，曲线无法单独证明伪协方差带来的增益。\n\n**迁移对照** 可改造成同帧统计基线。相较只用普通复协方差的局部线性估计，在同一组邻居、均值与公共相位下，只切换伪协方差块，分别测已测和未测方向误差。\n\n**发表核验** 已接受待刊。会议论文集 2026006797.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/risse-p-topics-risse-interactive#:~:text=Non-Circular%20KF-Based%20RIS%20Channel%20Estimation%20and%20Localization%20with%20Performance%20Bound%20Analysis)。\n\n**代码** 未发现公开代码。原文与来源页未给实现链接。GitHub 精确题名未命中作者实现。[精确题名检索](https://github.com/search?q=%22Non-Circular+KF-Based+RIS+Channel+Estimation+and+Localization+with+Performance+Bound+Analysis%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-26/#paper-d9f22deabae5d219",
+      "paper_url": "/papers/items/d9f22deabae5d219/",
+      "paper_report_url": "/papers/items/d9f22deabae5d219/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/risse-p-topics-risse-interactive#:~:text=Non-Circular%20KF-Based%20RIS%20Channel%20Estimation%20and%20Localization%20with%20Performance%20Bound%20Analysis",
+        "https://globecom2026.ieee-globecom.org/events/risse-p-topics-risse-interactive",
+        "https://github.com/search?q=%22Non-Circular+KF-Based+RIS+Channel+Estimation+and+Localization+with+Performance+Bound+Analysis%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/risse-p-topics-risse-interactive#:~:text=Non-Circular%20KF-Based%20RIS%20Channel%20Estimation%20and%20Localization%20with%20Performance%20Bound%20Analysis"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/d9f22deabae5d219/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "e71a4010418f3bf3",
+      "date": "2026-12-26",
+      "title": "Joint Scheduling and Beamforming for Mixed Near- and Far-Field Communications via Channel Knowledge Map",
+      "sheet": "每日论文推荐",
+      "row": 906,
+      "fields": {
+        "日期": "2026-12-26",
+        "标题": "Joint Scheduling and Beamforming for Mixed Near- and Far-Field Communications via Channel Knowledge Map",
+        "内容": "Mianyi Zhang, Yunlong Cai, Changsheng You, Guanding Yu。缺少用户精确坐标时，怎样用上行 CSI 推断下行？WiRARE 在角度和距离网格上编码上行实虚部，加入从上行信道提取的连续近远场指示量，重建下行信道并联合优化调度与波束。 图 3 显示近场用户即使角度错开仍可能受到较强干扰。图 4–5 中，联合方案在所测用户规模下优于分开训练的方案，候选用户增多时差距更明显。",
+        "契合方向": "混合近远场的下行信道推断",
+        "推荐理由": "可借用连续条件做消融。区别于按位置查图，固定用户集合、上行观测和调度规则，仅移除该指示量。分距离区间比较下行 NMSE 与干扰功率。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会 WC-1，2026 年。场次日期 2026-12-08。已接受待刊。会议论文集 2026006936.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo#:~:text=Joint%20Scheduling%20and%20Beamforming%20for%20Mixed%20Near-%20and%20Far-Field%20Communications%20via%20Channel%20Knowledge%20Map\n主办方议程。原文见会议论文集 2026006936.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo",
+        "筛选备注": "上下行映射没有给出以末次导频为起点的未来时距。模型同时改变传播表示、损失和调度，和速率差不能单独归因于地图或近远场指示量。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。原文与来源页未给实现链接。GitHub 精确题名未命中作者实现。https://github.com/search?q=%22Joint+Scheduling+and+Beamforming+for+Mixed+Near-+and+Far-Field+Communications+via+Channel+Knowledge+Map%22+in%3Areadme&type=repositories",
+        "反馈匹配": "混合近远场的下行信道推断",
+        "反馈权重说明": "可借用连续条件做消融。区别于按位置查图，固定用户集合、上行观测和调度规则，仅移除该指示量。分距离区间比较下行 NMSE 与干扰功率。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo#:~:text=Joint%20Scheduling%20and%20Beamforming%20for%20Mixed%20Near-%20and%20Far-Field%20Communications%20via%20Channel%20Knowledge%20Map",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo",
+        "代码/数据状态": "https://github.com/search?q=%22Joint+Scheduling+and+Beamforming+for+Mixed+Near-+and+Far-Field+Communications+via+Channel+Knowledge+Map%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-26/",
+      "report_section": "## 5. Joint Scheduling and Beamforming for Mixed Near- and Far-Field Communications via Channel Knowledge Map\n\nMianyi Zhang, Yunlong Cai, Changsheng You, Guanding Yu。IEEE GLOBECOM 2026 主会 WC-1，2026 年。场次日期 2026-12-08。混合近远场的下行信道推断\n\n缺少用户精确坐标时，怎样用上行 CSI 推断下行？WiRARE 在角度和距离网格上编码上行实虚部，加入从上行信道提取的连续近远场指示量，重建下行信道并联合优化调度与波束。\n\n图 3 显示近场用户即使角度错开仍可能受到较强干扰。图 4–5 中，联合方案在所测用户规模下优于分开训练的方案，候选用户增多时差距更明显。\n\n**适用条件** 上下行映射没有给出以末次导频为起点的未来时距。模型同时改变传播表示、损失和调度，和速率差不能单独归因于地图或近远场指示量。\n\n**迁移对照** 可借用连续条件做消融。区别于按位置查图，固定用户集合、上行观测和调度规则，仅移除该指示量。分距离区间比较下行 NMSE 与干扰功率。\n\n**发表核验** 已接受待刊。会议论文集 2026006936.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo#:~:text=Joint%20Scheduling%20and%20Beamforming%20for%20Mixed%20Near-%20and%20Far-Field%20Communications%20via%20Channel%20Knowledge%20Map)。\n\n**代码** 未发现公开代码。原文与来源页未给实现链接。GitHub 精确题名未命中作者实现。[精确题名检索](https://github.com/search?q=%22Joint+Scheduling+and+Beamforming+for+Mixed+Near-+and+Far-Field+Communications+via+Channel+Knowledge+Map%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-26/#paper-e71a4010418f3bf3",
+      "paper_url": "/papers/items/e71a4010418f3bf3/",
+      "paper_report_url": "/papers/items/e71a4010418f3bf3/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo#:~:text=Joint%20Scheduling%20and%20Beamforming%20for%20Mixed%20Near-%20and%20Far-Field%20Communications%20via%20Channel%20Knowledge%20Map",
+        "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo",
+        "https://github.com/search?q=%22Joint+Scheduling+and+Beamforming+for+Mixed+Near-+and+Far-Field+Communications+via+Channel+Knowledge+Map%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo#:~:text=Joint%20Scheduling%20and%20Beamforming%20for%20Mixed%20Near-%20and%20Far-Field%20Communications%20via%20Channel%20Knowledge%20Map"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/e71a4010418f3bf3/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "a84810ac7117671f",
+      "date": "2026-12-26",
+      "title": "Information-Rich Predictive Beamforming in Multi-RSU Systems via Joint Monostatic and Bistatic Sensing",
+      "sheet": "每日论文推荐",
+      "row": 905,
+      "fields": {
+        "日期": "2026-12-26",
+        "标题": "Information-Rich Predictive Beamforming in Multi-RSU Systems via Joint Monostatic and Bistatic Sensing",
+        "内容": "Hung-Jui Chen, Chih-Yu Lin, Hung-Yeh Chen, Wanjiun Liao。增加视角能否缓解单站径向速度歧义？MR-CLNet 用卷积融合单站和双站 OFDM 回波，再由长短期记忆网络处理历史。式 (5) 从截至第 l 帧的观测预测各站第 l+1 帧离开角。 图 4 单独比较瞬时运动状态估计，图 5 给出未来角度误差与平均可达速率。在 20–40 m/s 的弯道仿真中，多视角方案比文中两种学习基线更能维持速率。",
+        "契合方向": "多站观测与波束可预测性",
+        "推荐理由": "需改造成同资源对照。与单纯加长单站历史相比，固定总感知子载波数、观测截止帧、网络及道路划分，仅重分配视角，再看角误差与速率。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会 SAC-ISAC-P1，2026 年。场次日期 2026-12-08。已接受待刊。会议论文集 2026007887.pdf。议程确认录用，尚未核实 Xplore 出版。网页题名截短，完整题名及署名以编号原文为准。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Information-Rich%20Predictive%20Beamforming%20in%20Multi-RSU%20Systems%20vi\n主办方议程。原文见会议论文集 2026007887.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive",
+        "筛选备注": "目标为下一帧角度。14 个 OFDM 符号的帧结构不能单独确定物理时距。多站回波、同步和交换资源属于额外信息，角度精度不保证复相位准确。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。原文与来源页未给实现链接。GitHub 精确题名未命中作者实现。https://github.com/search?q=%22Information-Rich+Predictive+Beamforming+in+Multi-RSU+Systems+via+Joint+Monostatic+and+Bistatic+Sensing%22+in%3Areadme&type=repositories",
+        "反馈匹配": "多站观测与波束可预测性",
+        "反馈权重说明": "需改造成同资源对照。与单纯加长单站历史相比，固定总感知子载波数、观测截止帧、网络及道路划分，仅重分配视角，再看角误差与速率。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Information-Rich%20Predictive%20Beamforming%20in%20Multi-RSU%20Systems%20vi",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive",
+        "代码/数据状态": "https://github.com/search?q=%22Information-Rich+Predictive+Beamforming+in+Multi-RSU+Systems+via+Joint+Monostatic+and+Bistatic+Sensing%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-26/",
+      "report_section": "## 4. Information-Rich Predictive Beamforming in Multi-RSU Systems via Joint Monostatic and Bistatic Sensing\n\nHung-Jui Chen, Chih-Yu Lin, Hung-Yeh Chen, Wanjiun Liao。IEEE GLOBECOM 2026 主会 SAC-ISAC-P1，2026 年。场次日期 2026-12-08。多站观测与波束可预测性\n\n增加视角能否缓解单站径向速度歧义？MR-CLNet 用卷积融合单站和双站 OFDM 回波，再由长短期记忆网络处理历史。式 (5) 从截至第 l 帧的观测预测各站第 l+1 帧离开角。\n\n图 4 单独比较瞬时运动状态估计，图 5 给出未来角度误差与平均可达速率。在 20–40 m/s 的弯道仿真中，多视角方案比文中两种学习基线更能维持速率。\n\n**适用条件** 目标为下一帧角度。14 个 OFDM 符号的帧结构不能单独确定物理时距。多站回波、同步和交换资源属于额外信息，角度精度不保证复相位准确。\n\n**迁移对照** 需改造成同资源对照。与单纯加长单站历史相比，固定总感知子载波数、观测截止帧、网络及道路划分，仅重分配视角，再看角误差与速率。\n\n**发表核验** 已接受待刊。会议论文集 2026007887.pdf。议程确认录用，尚未核实 Xplore 出版。网页题名截短，完整题名及署名以编号原文为准。[会议议程](https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Information-Rich%20Predictive%20Beamforming%20in%20Multi-RSU%20Systems%20vi)。\n\n**代码** 未发现公开代码。原文与来源页未给实现链接。GitHub 精确题名未命中作者实现。[精确题名检索](https://github.com/search?q=%22Information-Rich+Predictive+Beamforming+in+Multi-RSU+Systems+via+Joint+Monostatic+and+Bistatic+Sensing%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-26/#paper-a84810ac7117671f",
+      "paper_url": "/papers/items/a84810ac7117671f/",
+      "paper_report_url": "/papers/items/a84810ac7117671f/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Information-Rich%20Predictive%20Beamforming%20in%20Multi-RSU%20Systems%20vi",
+        "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive",
+        "https://github.com/search?q=%22Information-Rich+Predictive+Beamforming+in+Multi-RSU+Systems+via+Joint+Monostatic+and+Bistatic+Sensing%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Information-Rich%20Predictive%20Beamforming%20in%20Multi-RSU%20Systems%20vi"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/a84810ac7117671f/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "2f27debdd4885cec",
+      "date": "2026-12-26",
+      "title": "Learning-Aided IMM Filtering for Robust Predictive Beamforming in ISAC-Enabled V2X Networks",
+      "sheet": "每日论文推荐",
+      "row": 904,
+      "fields": {
+        "日期": "2026-12-26",
+        "标题": "Learning-Aided IMM Filtering for Robust Predictive Beamforming in ISAC-Enabled V2X Networks",
+        "内容": "Chen Shang, Dinh Thai Hoang, Diep N. Nguyen, Carlos Kuhn, Yibeltal F. Alem, Mohammad Abu Alsheikh。车辆转弯时，滤波器能否识别运动模型变化？IMM-KNet 从感知回波提取时延、多普勒和到达角，在匀速与协调转弯模型之间混合预测，学习卡尔曼增益，利用更新后的状态辅助波束指向。 第 IV 节用 0.25 s 采样，生成轨迹的过程噪声协方差为标称值的 100 倍。图 3、5 中，进入训练窗口外路段后其速率优于普通循环网络，转弯时位置和速度误差仍会抬升。",
+        "契合方向": "运动切换与噪声失配",
+        "推荐理由": "可作失配诊断基线。相较固定状态转移，用相同历史创新量驱动模型切换，分别记录更新前、更新后误差，并分直行段与转弯段统计速率尾部。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会 MWN-5，2026 年。场次日期 2026-12-08。已接受待刊。会议论文集 2026008346.pdf。议程确认录用，尚未核实 Xplore 出版。网页题名截短，完整题名及署名以编号原文为准。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/mwn-5-isac-systems-and-networks#:~:text=Learning-Aided%20IMM%20Filtering%20for%20Robust%20Predictive%20Beamforming%20\n主办方议程。原文见会议论文集 2026008346.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/mwn-5-isac-systems-and-networks",
+        "筛选备注": "式中有一步状态先验，也有当步感知更新。图中速率不能据此视为无新观测的提前 0.25 s 复信道预测。仿真沿环岛模板生成，跨路段结论限于该设置。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。原文与来源页未给实现链接。GitHub 精确题名未命中作者实现。https://github.com/search?q=%22Learning-Aided+IMM+Filtering+for+Robust+Predictive+Beamforming+in+ISAC-Enabled+V2X+Networks%22+in%3Areadme&type=repositories",
+        "反馈匹配": "运动切换与噪声失配",
+        "反馈权重说明": "可作失配诊断基线。相较固定状态转移，用相同历史创新量驱动模型切换，分别记录更新前、更新后误差，并分直行段与转弯段统计速率尾部。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/mwn-5-isac-systems-and-networks#:~:text=Learning-Aided%20IMM%20Filtering%20for%20Robust%20Predictive%20Beamforming%20",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/mwn-5-isac-systems-and-networks",
+        "代码/数据状态": "https://github.com/search?q=%22Learning-Aided+IMM+Filtering+for+Robust+Predictive+Beamforming+in+ISAC-Enabled+V2X+Networks%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-26/",
+      "report_section": "## 3. Learning-Aided IMM Filtering for Robust Predictive Beamforming in ISAC-Enabled V2X Networks\n\nChen Shang, Dinh Thai Hoang, Diep N. Nguyen, Carlos Kuhn, Yibeltal F. Alem, Mohammad Abu Alsheikh。IEEE GLOBECOM 2026 主会 MWN-5，2026 年。场次日期 2026-12-08。运动切换与噪声失配\n\n车辆转弯时，滤波器能否识别运动模型变化？IMM-KNet 从感知回波提取时延、多普勒和到达角，在匀速与协调转弯模型之间混合预测，学习卡尔曼增益，利用更新后的状态辅助波束指向。\n\n第 IV 节用 0.25 s 采样，生成轨迹的过程噪声协方差为标称值的 100 倍。图 3、5 中，进入训练窗口外路段后其速率优于普通循环网络，转弯时位置和速度误差仍会抬升。\n\n**适用条件** 式中有一步状态先验，也有当步感知更新。图中速率不能据此视为无新观测的提前 0.25 s 复信道预测。仿真沿环岛模板生成，跨路段结论限于该设置。\n\n**迁移对照** 可作失配诊断基线。相较固定状态转移，用相同历史创新量驱动模型切换，分别记录更新前、更新后误差，并分直行段与转弯段统计速率尾部。\n\n**发表核验** 已接受待刊。会议论文集 2026008346.pdf。议程确认录用，尚未核实 Xplore 出版。网页题名截短，完整题名及署名以编号原文为准。[会议议程](https://globecom2026.ieee-globecom.org/events/mwn-5-isac-systems-and-networks#:~:text=Learning-Aided%20IMM%20Filtering%20for%20Robust%20Predictive%20Beamforming%20)。\n\n**代码** 未发现公开代码。原文与来源页未给实现链接。GitHub 精确题名未命中作者实现。[精确题名检索](https://github.com/search?q=%22Learning-Aided+IMM+Filtering+for+Robust+Predictive+Beamforming+in+ISAC-Enabled+V2X+Networks%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-26/#paper-2f27debdd4885cec",
+      "paper_url": "/papers/items/2f27debdd4885cec/",
+      "paper_report_url": "/papers/items/2f27debdd4885cec/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/mwn-5-isac-systems-and-networks#:~:text=Learning-Aided%20IMM%20Filtering%20for%20Robust%20Predictive%20Beamforming%20",
+        "https://globecom2026.ieee-globecom.org/events/mwn-5-isac-systems-and-networks",
+        "https://github.com/search?q=%22Learning-Aided+IMM+Filtering+for+Robust+Predictive+Beamforming+in+ISAC-Enabled+V2X+Networks%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/mwn-5-isac-systems-and-networks#:~:text=Learning-Aided%20IMM%20Filtering%20for%20Robust%20Predictive%20Beamforming%20"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/2f27debdd4885cec/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "5deafd083719bc45",
+      "date": "2026-12-26",
+      "title": "End-to-End Predictive Beamforming for High-Speed Railway Coordinated Multi-Point Systems via Spatiotemporal Graph Transformer",
+      "sheet": "每日论文推荐",
+      "row": 903,
+      "fields": {
+        "日期": "2026-12-26",
+        "标题": "End-to-End Predictive Beamforming for High-Speed Railway Coordinated Multi-Point Systems via Spatiotemporal Graph Transformer",
+        "内容": "Zening Wang, Xuhui Zhang, Zheng Xing, Yanyan Shen。历史信道误差能否预示未来吞吐？ST-Graph Transformer 以截至时刻 t 的复信道序列为输入，图分支提取幅度与解缠相位统计，因果注意力跟踪时间变化。预测信道经可微 MMSE 预编码和功率归一化后计算和速率。 表 I 给出 350 km/h、50 μs 采样、前推 20 步即 1 ms。图 2 中联合训练、仅均方误差训练和过期 CSI 联合 MMSE 分别为 16.5、12.9 和 15.4 bit/s/Hz。",
+        "契合方向": "高速铁路的未来信道与预编码",
+        "推荐理由": "需改造输入。区别于仅报告预测误差的基线，先让两组共用带噪导频估计历史、相位参考和预编码器，只切换速率损失。同步报告复信道 NMSE 与和速率。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会 WC-9，2026 年。场次日期 2026-12-09。已接受待刊。会议论文集 2026008344.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems#:~:text=End-to-End%20Predictive%20Beamforming%20for%20High-Speed%20Railway%20Coordinated%20Multi-Point%20Systems%20via%20Spatiotemporal%20Graph%20Transformer\n主办方议程。原文见会议论文集 2026008344.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems",
+        "筛选备注": "连续仿真序列按 70%、10%、20% 顺序划分。以末个 CSI 样本计时。历史 CSI 的获取误差及跨站相位校准仍需匹配，不能直接换算为末次稀疏导频后 1 ms 的结果。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。原文与来源页未给实现链接。GitHub 精确题名未命中作者实现。https://github.com/search?q=%22End-to-End+Predictive+Beamforming+for+High-Speed+Railway+Coordinated+Multi-Point+Systems+via+Spatiotemporal+Graph+Transformer%22+in%3Areadme&type=repositories",
+        "反馈匹配": "高速铁路的未来信道与预编码",
+        "反馈权重说明": "需改造输入。区别于仅报告预测误差的基线，先让两组共用带噪导频估计历史、相位参考和预编码器，只切换速率损失。同步报告复信道 NMSE 与和速率。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems#:~:text=End-to-End%20Predictive%20Beamforming%20for%20High-Speed%20Railway%20Coordinated%20Multi-Point%20Systems%20via%20Spatiotemporal%20Graph%20Transformer",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems",
+        "代码/数据状态": "https://github.com/search?q=%22End-to-End+Predictive+Beamforming+for+High-Speed+Railway+Coordinated+Multi-Point+Systems+via+Spatiotemporal+Graph+Transformer%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-26/",
+      "report_section": "## 2. End-to-End Predictive Beamforming for High-Speed Railway Coordinated Multi-Point Systems via Spatiotemporal Graph Transformer\n\nZening Wang, Xuhui Zhang, Zheng Xing, Yanyan Shen。IEEE GLOBECOM 2026 主会 WC-9，2026 年。场次日期 2026-12-09。高速铁路的未来信道与预编码\n\n历史信道误差能否预示未来吞吐？ST-Graph Transformer 以截至时刻 t 的复信道序列为输入，图分支提取幅度与解缠相位统计，因果注意力跟踪时间变化。预测信道经可微 MMSE 预编码和功率归一化后计算和速率。\n\n表 I 给出 350 km/h、50 μs 采样、前推 20 步即 1 ms。图 2 中联合训练、仅均方误差训练和过期 CSI 联合 MMSE 分别为 16.5、12.9 和 15.4 bit/s/Hz。\n\n**适用条件** 连续仿真序列按 70%、10%、20% 顺序划分。以末个 CSI 样本计时。历史 CSI 的获取误差及跨站相位校准仍需匹配，不能直接换算为末次稀疏导频后 1 ms 的结果。\n\n**迁移对照** 需改造输入。区别于仅报告预测误差的基线，先让两组共用带噪导频估计历史、相位参考和预编码器，只切换速率损失。同步报告复信道 NMSE 与和速率。\n\n**发表核验** 已接受待刊。会议论文集 2026008344.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems#:~:text=End-to-End%20Predictive%20Beamforming%20for%20High-Speed%20Railway%20Coordinated%20Multi-Point%20Systems%20via%20Spatiotemporal%20Graph%20Transformer)。\n\n**代码** 未发现公开代码。原文与来源页未给实现链接。GitHub 精确题名未命中作者实现。[精确题名检索](https://github.com/search?q=%22End-to-End+Predictive+Beamforming+for+High-Speed+Railway+Coordinated+Multi-Point+Systems+via+Spatiotemporal+Graph+Transformer%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-26/#paper-5deafd083719bc45",
+      "paper_url": "/papers/items/5deafd083719bc45/",
+      "paper_report_url": "/papers/items/5deafd083719bc45/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems#:~:text=End-to-End%20Predictive%20Beamforming%20for%20High-Speed%20Railway%20Coordinated%20Multi-Point%20Systems%20via%20Spatiotemporal%20Graph%20Transformer",
+        "https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems",
+        "https://github.com/search?q=%22End-to-End+Predictive+Beamforming+for+High-Speed+Railway+Coordinated+Multi-Point+Systems+via+Spatiotemporal+Graph+Transformer%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems#:~:text=End-to-End%20Predictive%20Beamforming%20for%20High-Speed%20Railway%20Coordinated%20Multi-Point%20Systems%20via%20Spatiotemporal%20Graph%20Transformer"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/5deafd083719bc45/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "49f10226d9a835ba",
+      "date": "2026-12-26",
+      "title": "Optimizing Pilot Spacing in MU-MIMO Systems Operating Over Aging Channels",
+      "sheet": "每日论文推荐",
+      "row": 902,
+      "fields": {
+        "日期": "2026-12-26",
+        "标题": "Optimizing Pilot Spacing in MU-MIMO Systems Operating Over Aging Channels",
+        "内容": "Sebastian Fodor, Gábor Fodor, Doğa Gürgünoğlu, Miklós Telek。接收机要等多久才能利用下一枚导频？作者用指数相关的一阶自回归过程描述多用户上行信道，由多个含噪导频做线性最小均方误差估计，再分析数据检测的信干噪比与扣除导频开销后的频谱效率。 所读版本图 8 比较 500 和 1500 Hz。前后各一枚导频的 1b,1a 优于只用两枚历史导频的 2b，再多加一枚历史导频的边际收益较小。最优间隔随多普勒变化。",
+        "契合方向": "导频时序与信道老化",
+        "推荐理由": "可按图 8 重建统计基线。相较当帧粗估计辅助恢复，2b 只取当前帧起点与前一帧起点导频。以当前帧起点为零，逐时距报告误差与频谱效率，另列插值所需等待时间。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Communications 71(6)，2023 年。所读版本 2022-04-01。正式发表。预印本 arXiv 2204.00213v1。DOI 10.1109/TCOMM.2023.3261384。卷期见作者存档 https://dogagurgun.github.io/files/papers/sampling.pdf",
+        "发表年份": "2023",
+        "论文下载链接": "https://arxiv.org/pdf/2204.00213",
+        "检索来源": "https://arxiv.org/abs/2204.00213",
+        "筛选备注": "2b 在当前帧起点之后做外推。1b,1a 与 2b,1a 缓存数据直至下一帧导频到达，属于插值。分析假定相关函数已知，实测相位漂移需另校准。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。原文与来源页未给实现链接。GitHub 精确题名和编号未命中作者实现。https://github.com/search?q=%22Optimizing+Pilot+Spacing+in+MU-MIMO+Systems+Operating+Over+Aging+Channels%22+in%3Areadme&type=repositories",
+        "反馈匹配": "导频时序与信道老化",
+        "反馈权重说明": "可按图 8 重建统计基线。相较当帧粗估计辅助恢复，2b 只取当前帧起点与前一帧起点导频。以当前帧起点为零，逐时距报告误差与频谱效率，另列插值所需等待时间。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2204.00213",
+        "检索来源": "https://arxiv.org/abs/2204.00213",
+        "代码/数据状态": "https://github.com/search?q=%22Optimizing+Pilot+Spacing+in+MU-MIMO+Systems+Operating+Over+Aging+Channels%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-26/",
+      "report_section": "## 1. Optimizing Pilot Spacing in MU-MIMO Systems Operating Over Aging Channels\n\nSebastian Fodor, Gábor Fodor, Doğa Gürgünoğlu, Miklós Telek。IEEE Transactions on Communications 71(6)，2023 年。所读版本 2022-04-01。导频时序与信道老化\n\n接收机要等多久才能利用下一枚导频？作者用指数相关的一阶自回归过程描述多用户上行信道，由多个含噪导频做线性最小均方误差估计，再分析数据检测的信干噪比与扣除导频开销后的频谱效率。\n\n所读版本图 8 比较 500 和 1500 Hz。前后各一枚导频的 1b,1a 优于只用两枚历史导频的 2b，再多加一枚历史导频的边际收益较小。最优间隔随多普勒变化。\n\n**适用条件** 2b 在当前帧起点之后做外推。1b,1a 与 2b,1a 缓存数据直至下一帧导频到达，属于插值。分析假定相关函数已知，实测相位漂移需另校准。\n\n**迁移对照** 可按图 8 重建统计基线。相较当帧粗估计辅助恢复，2b 只取当前帧起点与前一帧起点导频。以当前帧起点为零，逐时距报告误差与频谱效率，另列插值所需等待时间。\n\n**发表核验** 正式发表。预印本 arXiv 2204.00213v1。DOI 10.1109/TCOMM.2023.3261384。[arXiv 版本记录](https://arxiv.org/abs/2204.00213)。[期刊 DOI](https://doi.org/10.1109/TCOMM.2023.3261384) · [卷期依据](https://dogagurgun.github.io/files/papers/sampling.pdf)。[相关预印本 PDF](https://arxiv.org/pdf/2204.00213)。\n\n**代码** 未发现公开代码。原文与来源页未给实现链接。GitHub 精确题名和编号未命中作者实现。[精确题名检索](https://github.com/search?q=%22Optimizing+Pilot+Spacing+in+MU-MIMO+Systems+Operating+Over+Aging+Channels%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-26/#paper-49f10226d9a835ba",
+      "paper_url": "/papers/items/49f10226d9a835ba/",
+      "paper_report_url": "/papers/items/49f10226d9a835ba/#paper-report",
+      "translations": [],
+      "links": [
+        "https://dogagurgun.github.io/files/papers/sampling.pdf",
+        "https://arxiv.org/pdf/2204.00213",
+        "https://arxiv.org/abs/2204.00213",
+        "https://github.com/search?q=%22Optimizing+Pilot+Spacing+in+MU-MIMO+Systems+Operating+Over+Aging+Channels%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1109/TCOMM.2023.3261384"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2204.00213"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "running",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/49f10226d9a835ba/#paper-translation",
+      "full_translation_label": "全文翻译（进行中）"
+    },
     {
       "id": "31f0a1421212d28f",
       "date": "2026-12-25",
@@ -60179,6 +60703,17 @@
   ],
   "reports": [
     {
+      "date": "2026-12-26",
+      "url": "/papers/reports/2026-12-26/",
+      "source_file": "2026-12-26_每日前沿论文推荐.md",
+      "slug": "2026-12-26",
+      "covered_dates": [
+        "2026-12-26"
+      ],
+      "title": "2026 年 12 月 26 日每日前沿论文推荐",
+      "download": "/assets/papers/reports/2026-12-26.md"
+    },
+    {
       "date": "2026-12-25",
       "url": "/papers/reports/2026-12-25/",
       "source_file": "2026-12-25_每日前沿论文推荐.md",
@@ -73615,9 +74150,9 @@
   "pdf_mode": "links_only",
   "workbook_table": {
     "url": "/papers/table/",
-    "source_sha256": "21faaa5b730fb2ce7df480ed34c122632d97e0710c20465be2614b9095d59f28",
+    "source_sha256": "79d9635b621c3bc9bae3654ba24c667b35840cf5cb5d19a60a877248ba824f8b",
     "sheet": "每日论文推荐",
-    "row_count": 900,
+    "row_count": 910,
     "headers": [
       "日期",
       "标题",
