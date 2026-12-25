@@ -6982,5 +6982,85 @@
   "full": true,
   "public": true,
   "label": "阅读全文翻译"
+ },
+ "49f10226d9a835ba": {
+  "url": "/papers/translations/2026-12-26-d68465ccc6929a0899262069/",
+  "title": "老化信道下多用户多输入多输出（Multiuser Multiple Input Multiple Output，MU-MIMO）系统的导频间隔优化｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 15 页全节；编号公式 83 式；表格 33 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "5deafd083719bc45": {
+  "url": "/papers/translations/2026-12-26-24b94d2dd2b61aa94c1defd6/",
+  "title": "基于时空图 Transformer 的高速铁路协作多点（Coordinated Multi-Point，CoMP）系统端到端预测波束赋形｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 17 式；表格 10 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "2f27debdd4885cec": {
+  "url": "/papers/translations/2026-12-26-6f3ca15c919491627ac912a9/",
+  "title": "通感一体化（Integrated Sensing and Communication，ISAC）车联网（Vehicle-to-Everything，V2X）中面向鲁棒预测波束赋形的学习辅助交互多模型（Interacting Multiple Model，IMM）滤波｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 37 式；无表格；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "a84810ac7117671f": {
+  "url": "/papers/translations/2026-12-26-b21b90274f3b7648ab031da4/",
+  "title": "多路侧单元（Roadside Unit，RSU）系统中联合单站与双站感知的信息丰富型预测波束赋形｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 13 式；无表格；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "e71a4010418f3bf3": {
+  "url": "/papers/translations/2026-12-26-f69992c9b07e891732fa3261/",
+  "title": "基于信道知识地图（Channel Knowledge Map，CKM）的混合近远场通信联合调度与波束赋形｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 18 式；无表格；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "d9f22deabae5d219": {
+  "url": "/papers/translations/2026-12-26-0e0b37ee7d8cd82a6e9fa643/",
+  "title": "基于非圆噪声卡尔曼滤波器（Kalman Filter，KF）的可重构智能表面（Reconfigurable Intelligent Surface，RIS）信道估计与定位及性能界分析｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 53 式；无表格；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "172a87ef8f657ea1": {
+  "url": "/papers/translations/2026-12-26-3c070b2d785deb3b17e5112b/",
+  "title": "有限导频开销下多用户近场超大规模多输入多输出（Extremely Large-Scale Multiple-Input Multiple-Output，XL-MIMO）系统的两阶段离散分数阶傅里叶变换（Discrete Fractional Fourier Transform，DFRFT）信道估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 30 式；无表格；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "f96bbe7dfa5136f9": {
+  "url": "/papers/translations/2026-12-26-cc37af9c5d2818e15a4f7089/",
+  "title": "混合毫米波（Millimeter Wave，mmWave）大规模多输入多输出（Multiple-Input Multiple-Output，MIMO）系统的预算感知联邦双侧信道估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 19 式；表格 14 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "17f163fb07493b6b": {
+  "url": "/papers/translations/2026-12-26-fd42491368b2a016fec0e44c/",
+  "title": "可重构智能表面（Reconfigurable Intelligent Surface，RIS）辅助多用户（Multi-User，MU）多输入多输出（Multiple-Input Multiple-Output，MIMO）毫米波（Millimeter Wave，mmWave）系统的误差补偿信道估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 15 式；无表格；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "7ab3603fac0d8d19": {
+  "url": "/papers/translations/2026-12-26-6af0e175c8dfbba24f3034ab/",
+  "title": "用于叠加导频传输的注意力增强低复杂度神经接收机｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 19 式；表格 13 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
  }
 }
