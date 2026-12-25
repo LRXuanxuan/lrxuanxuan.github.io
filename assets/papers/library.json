@@ -197,7 +197,13 @@
       "report_entry_url": "/papers/reports/2026-12-26/#paper-7ab3603fac0d8d19",
       "paper_url": "/papers/items/7ab3603fac0d8d19/",
       "paper_report_url": "/papers/items/7ab3603fac0d8d19/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-26-6af0e175c8dfbba24f3034ab/#paper-7ab3603fac0d8d19",
+          "scope": "全文中文译文",
+          "title": "Attention-Enhanced Low-Complexity Neural Receiver for Superimposed Pilot Transmission"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-35-edge-intelligence-meets-ai-native-ran-theory-algorithm-and-implementation-0#:~:text=Attention-Enhanced%20Low-Complexity%20Neural%20Receiver%20for%20Superimposed%20Pilot%20Transmission",
         "https://globecom2026.ieee-globecom.org/events/ws-35-edge-intelligence-meets-ai-native-ran-theory-algorithm-and-implementation-0",
@@ -209,10 +215,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/7ab3603fac0d8d19/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-26-6af0e175c8dfbba24f3034ab/#paper-7ab3603fac0d8d19",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "17f163fb07493b6b",
@@ -249,7 +255,13 @@
       "report_entry_url": "/papers/reports/2026-12-26/#paper-17f163fb07493b6b",
       "paper_url": "/papers/items/17f163fb07493b6b/",
       "paper_report_url": "/papers/items/17f163fb07493b6b/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-26-fd42491368b2a016fec0e44c/#paper-17f163fb07493b6b",
+          "scope": "全文中文译文",
+          "title": "Error-Compensated Channel Estimation for RIS-Aided MU-MIMO mmWave Systems"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-18-reconfigurable-multi-functional-intelligent-and-holographic-surfaces-6g-0#:~:text=Error-Compensated%20Channel%20Estimation%20for%20RIS-Aided%20MU-MIMO%20mmWave%20Systems",
         "https://globecom2026.ieee-globecom.org/events/ws-18-reconfigurable-multi-functional-intelligent-and-holographic-surfaces-6g-0",
@@ -261,10 +273,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/17f163fb07493b6b/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-26-fd42491368b2a016fec0e44c/#paper-17f163fb07493b6b",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "f96bbe7dfa5136f9",
@@ -301,7 +313,13 @@
       "report_entry_url": "/papers/reports/2026-12-26/#paper-f96bbe7dfa5136f9",
       "paper_url": "/papers/items/f96bbe7dfa5136f9/",
       "paper_report_url": "/papers/items/f96bbe7dfa5136f9/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-26-cc37af9c5d2818e15a4f7089/#paper-f96bbe7dfa5136f9",
+          "scope": "全文中文译文",
+          "title": "Budget-Aware Federated Dual-Side Channel Estimation for Hybrid mmWave Massive MIMO"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2608.14182",
         "https://globecom2026.ieee-globecom.org/events/craen-p-topics-craen-interactive",
@@ -314,10 +332,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/f96bbe7dfa5136f9/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-26-cc37af9c5d2818e15a4f7089/#paper-f96bbe7dfa5136f9",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "172a87ef8f657ea1",
@@ -354,7 +372,13 @@
       "report_entry_url": "/papers/reports/2026-12-26/#paper-172a87ef8f657ea1",
       "paper_url": "/papers/items/172a87ef8f657ea1/",
       "paper_report_url": "/papers/items/172a87ef8f657ea1/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-26-3c070b2d785deb3b17e5112b/#paper-172a87ef8f657ea1",
+          "scope": "全文中文译文",
+          "title": "Two-Stage DFRFT-Based Channel Estimation for Multi-User Near-Field XL-MIMO Systems under Limited Pilot Overhead"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo#:~:text=Two-Stage%20DFRFT-Based%20Channel%20Estimation%20for%20Multi-User%20Near-Field%20XL-MIMO%20Systems%20under%20Limited%20Pilot%20Overhead",
         "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo",
@@ -366,10 +390,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/172a87ef8f657ea1/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-26-3c070b2d785deb3b17e5112b/#paper-172a87ef8f657ea1",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "d9f22deabae5d219",
@@ -406,7 +430,13 @@
       "report_entry_url": "/papers/reports/2026-12-26/#paper-d9f22deabae5d219",
       "paper_url": "/papers/items/d9f22deabae5d219/",
       "paper_report_url": "/papers/items/d9f22deabae5d219/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-26-0e0b37ee7d8cd82a6e9fa643/#paper-d9f22deabae5d219",
+          "scope": "全文中文译文",
+          "title": "Non-Circular KF-Based RIS Channel Estimation and Localization with Performance Bound Analysis"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/risse-p-topics-risse-interactive#:~:text=Non-Circular%20KF-Based%20RIS%20Channel%20Estimation%20and%20Localization%20with%20Performance%20Bound%20Analysis",
         "https://globecom2026.ieee-globecom.org/events/risse-p-topics-risse-interactive",
@@ -418,10 +448,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/d9f22deabae5d219/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-26-0e0b37ee7d8cd82a6e9fa643/#paper-d9f22deabae5d219",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "e71a4010418f3bf3",
@@ -458,7 +488,13 @@
       "report_entry_url": "/papers/reports/2026-12-26/#paper-e71a4010418f3bf3",
       "paper_url": "/papers/items/e71a4010418f3bf3/",
       "paper_report_url": "/papers/items/e71a4010418f3bf3/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-26-f69992c9b07e891732fa3261/#paper-e71a4010418f3bf3",
+          "scope": "全文中文译文",
+          "title": "Joint Scheduling and Beamforming for Mixed Near- and Far-Field Communications via Channel Knowledge Map"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo#:~:text=Joint%20Scheduling%20and%20Beamforming%20for%20Mixed%20Near-%20and%20Far-Field%20Communications%20via%20Channel%20Knowledge%20Map",
         "https://globecom2026.ieee-globecom.org/events/wc-1-near-field-and-xl-mimo",
@@ -470,10 +506,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/e71a4010418f3bf3/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-26-f69992c9b07e891732fa3261/#paper-e71a4010418f3bf3",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "a84810ac7117671f",
@@ -510,7 +546,13 @@
       "report_entry_url": "/papers/reports/2026-12-26/#paper-a84810ac7117671f",
       "paper_url": "/papers/items/a84810ac7117671f/",
       "paper_report_url": "/papers/items/a84810ac7117671f/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-26-b21b90274f3b7648ab031da4/#paper-a84810ac7117671f",
+          "scope": "全文中文译文",
+          "title": "Information-Rich Predictive Beamforming in Multi-RSU Systems via Joint Monostatic and Bistatic Sensing"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Information-Rich%20Predictive%20Beamforming%20in%20Multi-RSU%20Systems%20vi",
         "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive",
@@ -522,10 +564,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/a84810ac7117671f/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-26-b21b90274f3b7648ab031da4/#paper-a84810ac7117671f",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "2f27debdd4885cec",
@@ -562,7 +604,13 @@
       "report_entry_url": "/papers/reports/2026-12-26/#paper-2f27debdd4885cec",
       "paper_url": "/papers/items/2f27debdd4885cec/",
       "paper_report_url": "/papers/items/2f27debdd4885cec/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-26-6f3ca15c919491627ac912a9/#paper-2f27debdd4885cec",
+          "scope": "全文中文译文",
+          "title": "Learning-Aided IMM Filtering for Robust Predictive Beamforming in ISAC-Enabled V2X Networks"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/mwn-5-isac-systems-and-networks#:~:text=Learning-Aided%20IMM%20Filtering%20for%20Robust%20Predictive%20Beamforming%20",
         "https://globecom2026.ieee-globecom.org/events/mwn-5-isac-systems-and-networks",
@@ -574,10 +622,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/2f27debdd4885cec/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-26-6f3ca15c919491627ac912a9/#paper-2f27debdd4885cec",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "5deafd083719bc45",
@@ -614,7 +662,13 @@
       "report_entry_url": "/papers/reports/2026-12-26/#paper-5deafd083719bc45",
       "paper_url": "/papers/items/5deafd083719bc45/",
       "paper_report_url": "/papers/items/5deafd083719bc45/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-26-24b94d2dd2b61aa94c1defd6/#paper-5deafd083719bc45",
+          "scope": "全文中文译文",
+          "title": "End-to-End Predictive Beamforming for High-Speed Railway Coordinated Multi-Point Systems via Spatiotemporal Graph Transformer"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems#:~:text=End-to-End%20Predictive%20Beamforming%20for%20High-Speed%20Railway%20Coordinated%20Multi-Point%20Systems%20via%20Spatiotemporal%20Graph%20Transformer",
         "https://globecom2026.ieee-globecom.org/events/wc-9-csi-feedback-prediction-and-beamforming-advanced-wireless-systems",
@@ -626,10 +680,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/5deafd083719bc45/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-26-24b94d2dd2b61aa94c1defd6/#paper-5deafd083719bc45",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "49f10226d9a835ba",
@@ -666,7 +720,13 @@
       "report_entry_url": "/papers/reports/2026-12-26/#paper-49f10226d9a835ba",
       "paper_url": "/papers/items/49f10226d9a835ba/",
       "paper_report_url": "/papers/items/49f10226d9a835ba/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-26-d68465ccc6929a0899262069/#paper-49f10226d9a835ba",
+          "scope": "全文中文译文",
+          "title": "Optimizing Pilot Spacing in MU-MIMO Systems Operating Over Aging Channels"
+        }
+      ],
       "links": [
         "https://dogagurgun.github.io/files/papers/sampling.pdf",
         "https://arxiv.org/pdf/2204.00213",
@@ -680,10 +740,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "running",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/49f10226d9a835ba/#paper-translation",
-      "full_translation_label": "全文翻译（进行中）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-26-d68465ccc6929a0899262069/#paper-49f10226d9a835ba",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "31f0a1421212d28f",
@@ -61895,6 +61955,116 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-26",
+      "url": "/papers/translations/2026-12-26-fd42491368b2a016fec0e44c/",
+      "slug": "2026-12-26-fd42491368b2a016fec0e44c",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Error-Compensated Channel Estimation for RIS-Aided MU-MIMO mmWave Systems",
+      "paper_id": "gc26-2026008937",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-26-fd42491368b2a016fec0e44c.md"
+    },
+    {
+      "date": "2026-12-26",
+      "url": "/papers/translations/2026-12-26-f69992c9b07e891732fa3261/",
+      "slug": "2026-12-26-f69992c9b07e891732fa3261",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Joint Scheduling and Beamforming for Mixed Near- and Far-Field Communications via Channel Knowledge Map",
+      "paper_id": "gc26-2026006936",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-26-f69992c9b07e891732fa3261.md"
+    },
+    {
+      "date": "2026-12-26",
+      "url": "/papers/translations/2026-12-26-d68465ccc6929a0899262069/",
+      "slug": "2026-12-26-d68465ccc6929a0899262069",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Optimizing Pilot Spacing in MU-MIMO Systems Operating Over Aging Channels",
+      "paper_id": "arxiv-2204.00213",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-26-d68465ccc6929a0899262069.md"
+    },
+    {
+      "date": "2026-12-26",
+      "url": "/papers/translations/2026-12-26-cc37af9c5d2818e15a4f7089/",
+      "slug": "2026-12-26-cc37af9c5d2818e15a4f7089",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Budget-Aware Federated Dual-Side Channel Estimation for Hybrid mmWave Massive MIMO",
+      "paper_id": "gc26-2026007261",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-26-cc37af9c5d2818e15a4f7089.md"
+    },
+    {
+      "date": "2026-12-26",
+      "url": "/papers/translations/2026-12-26-b21b90274f3b7648ab031da4/",
+      "slug": "2026-12-26-b21b90274f3b7648ab031da4",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Information-Rich Predictive Beamforming in Multi-RSU Systems via Joint Monostatic and Bistatic Sensing",
+      "paper_id": "gc26-2026007887",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-26-b21b90274f3b7648ab031da4.md"
+    },
+    {
+      "date": "2026-12-26",
+      "url": "/papers/translations/2026-12-26-6f3ca15c919491627ac912a9/",
+      "slug": "2026-12-26-6f3ca15c919491627ac912a9",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Learning-Aided IMM Filtering for Robust Predictive Beamforming in ISAC-Enabled V2X Networks",
+      "paper_id": "gc26-2026008346",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-26-6f3ca15c919491627ac912a9.md"
+    },
+    {
+      "date": "2026-12-26",
+      "url": "/papers/translations/2026-12-26-6af0e175c8dfbba24f3034ab/",
+      "slug": "2026-12-26-6af0e175c8dfbba24f3034ab",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Attention-Enhanced Low-Complexity Neural Receiver for Superimposed Pilot Transmission",
+      "paper_id": "gc26-2026009145",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-26-6af0e175c8dfbba24f3034ab.md"
+    },
+    {
+      "date": "2026-12-26",
+      "url": "/papers/translations/2026-12-26-3c070b2d785deb3b17e5112b/",
+      "slug": "2026-12-26-3c070b2d785deb3b17e5112b",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Two-Stage DFRFT-Based Channel Estimation for Multi-User Near-Field XL-MIMO Systems under Limited Pilot Overhead",
+      "paper_id": "gc26-2026007172",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-26-3c070b2d785deb3b17e5112b.md"
+    },
+    {
+      "date": "2026-12-26",
+      "url": "/papers/translations/2026-12-26-24b94d2dd2b61aa94c1defd6/",
+      "slug": "2026-12-26-24b94d2dd2b61aa94c1defd6",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "End-to-End Predictive Beamforming for High-Speed Railway Coordinated Multi-Point Systems via Spatiotemporal Graph Transformer",
+      "paper_id": "gc26-2026008344",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-26-24b94d2dd2b61aa94c1defd6.md"
+    },
+    {
+      "date": "2026-12-26",
+      "url": "/papers/translations/2026-12-26-0e0b37ee7d8cd82a6e9fa643/",
+      "slug": "2026-12-26-0e0b37ee7d8cd82a6e9fa643",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Non-Circular KF-Based RIS Channel Estimation and Localization with Performance Bound Analysis",
+      "paper_id": "gc26-2026006797",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-26-0e0b37ee7d8cd82a6e9fa643.md"
+    },
     {
       "date": "2026-12-25",
       "url": "/papers/translations/2026-12-25-d5acbcb9f0d73a8296e482aa/",
