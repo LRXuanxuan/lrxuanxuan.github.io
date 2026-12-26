@@ -9,7 +9,7 @@ toc: true
 {% raw %}
 [← 返回论文库](/papers/?paper=33c8d5ec835bdeed)
 
-[本篇日报说明](/papers/items/33c8d5ec835bdeed/#paper-report) · [全文翻译（待补齐）](/papers/items/33c8d5ec835bdeed/#paper-translation)
+[本篇日报说明](/papers/items/33c8d5ec835bdeed/#paper-report) · [阅读全文翻译](/papers/translations/2026-12-27-73b9a308c9b55533455850fb/)
 
 **推荐日期：** 2026-12-27 · **发表状态：** 正式发表
 

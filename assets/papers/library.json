@@ -198,7 +198,13 @@
       "report_entry_url": "/papers/reports/2026-12-27/#paper-447b7b59c336515b",
       "paper_url": "/papers/items/447b7b59c336515b/",
       "paper_report_url": "/papers/items/447b7b59c336515b/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-27-73f9b029d7167bb3013beae3/#paper-447b7b59c336515b",
+          "scope": "全文中文译文",
+          "title": "LADDER: Learning-Based Link Adaptation with Dataset Aggregation against Distribution Shift"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/mlcn-p3-topics-mlcn-interactive#:~:text=LADDER%3A%20Learning-Based%20Link%20Adaptation%20with%20Dataset%20Aggregation%20against%20Distribution%20Shift",
         "https://globecom2026.ieee-globecom.org/events/mlcn-p3-topics-mlcn-interactive",
@@ -210,10 +216,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/447b7b59c336515b/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-27-73f9b029d7167bb3013beae3/#paper-447b7b59c336515b",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "e81968bd81ab4b22",
@@ -251,7 +257,13 @@
       "report_entry_url": "/papers/reports/2026-12-27/#paper-e81968bd81ab4b22",
       "paper_url": "/papers/items/e81968bd81ab4b22/",
       "paper_report_url": "/papers/items/e81968bd81ab4b22/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-27-6ca94b7607b9d96acca498af/#paper-e81968bd81ab4b22",
+          "scope": "全文中文译文",
+          "title": "Model-Driven Deep Learning for MIMO Detection"
+        }
+      ],
       "links": [
         "https://github.com/hehengtao/OAMP-Net",
         "https://arxiv.org/pdf/1907.09439v2",
@@ -267,10 +279,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/e81968bd81ab4b22/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-27-6ca94b7607b9d96acca498af/#paper-e81968bd81ab4b22",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "46dcd39c8171cd28",
@@ -307,7 +319,13 @@
       "report_entry_url": "/papers/reports/2026-12-27/#paper-46dcd39c8171cd28",
       "paper_url": "/papers/items/46dcd39c8171cd28/",
       "paper_report_url": "/papers/items/46dcd39c8171cd28/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-27-a0344b33f475d5b650463cf1/#paper-46dcd39c8171cd28",
+          "scope": "全文中文译文",
+          "title": "Soft-Decision-Driven Channel Estimation for Pipelined Turbo Receivers"
+        }
+      ],
       "links": [
         "https://pure.kaist.ac.kr/en/publications/soft-decision-driven-channel-estimation-for-pipelined-turbo-recei/",
         "https://arxiv.org/pdf/1104.0419v2",
@@ -321,10 +339,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/46dcd39c8171cd28/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-27-a0344b33f475d5b650463cf1/#paper-46dcd39c8171cd28",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "e492a86640cf9e33",
@@ -361,7 +379,13 @@
       "report_entry_url": "/papers/reports/2026-12-27/#paper-e492a86640cf9e33",
       "paper_url": "/papers/items/e492a86640cf9e33/",
       "paper_report_url": "/papers/items/e492a86640cf9e33/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-27-df56be6e27332a94df5734f7/#paper-e492a86640cf9e33",
+          "scope": "全文中文译文",
+          "title": "Transformer-assisted Parametric CSI Feedback for mmWave Massive MIMO Systems"
+        }
+      ],
       "links": [
         "https://snu.elsevierpure.com/en/publications/transformer-assisted-parametric-csi-feedback-for-mmwave-massive-m/",
         "https://arxiv.org/pdf/2410.06504v1",
@@ -375,10 +399,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/e492a86640cf9e33/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-27-df56be6e27332a94df5734f7/#paper-e492a86640cf9e33",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "88f43ddbcb8b7799",
@@ -415,7 +439,13 @@
       "report_entry_url": "/papers/reports/2026-12-27/#paper-88f43ddbcb8b7799",
       "paper_url": "/papers/items/88f43ddbcb8b7799/",
       "paper_report_url": "/papers/items/88f43ddbcb8b7799/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-27-1c35af154cbd46aa2e88e4fb/#paper-88f43ddbcb8b7799",
+          "scope": "全文中文译文",
+          "title": "Can Wireless Environmental Information Decrease Pilot Overhead: A CSI Prediction Example"
+        }
+      ],
       "links": [
         "https://api.crossref.org/works/10.1109/LWC.2025.3526271",
         "https://arxiv.org/pdf/2408.06558v1",
@@ -429,10 +459,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/88f43ddbcb8b7799/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-27-1c35af154cbd46aa2e88e4fb/#paper-88f43ddbcb8b7799",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "fc3fc13b8989553e",
@@ -469,7 +499,13 @@
       "report_entry_url": "/papers/reports/2026-12-27/#paper-fc3fc13b8989553e",
       "paper_url": "/papers/items/fc3fc13b8989553e/",
       "paper_report_url": "/papers/items/fc3fc13b8989553e/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-27-3c9ec69bc34b479a4f53ac51/#paper-fc3fc13b8989553e",
+          "scope": "全文中文译文",
+          "title": "On the Spectral Efficiency of Massive MIMO Systems with Imperfect Spatial Covariance Information"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1903.11807v2",
         "https://arxiv.org/abs/1903.11807",
@@ -481,10 +517,10 @@
       ],
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/fc3fc13b8989553e/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-27-3c9ec69bc34b479a4f53ac51/#paper-fc3fc13b8989553e",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "2a5977463152efdf",
@@ -521,7 +557,13 @@
       "report_entry_url": "/papers/reports/2026-12-27/#paper-2a5977463152efdf",
       "paper_url": "/papers/items/2a5977463152efdf/",
       "paper_report_url": "/papers/items/2a5977463152efdf/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-27-95d00c0fcad1c84844d39e1f/#paper-2a5977463152efdf",
+          "scope": "全文中文译文",
+          "title": "Doppler-Resilient OFDM Transmission for Low-Altitude Wireless Networks Leveraging Affine-Frequency-Domain Pilot"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2611.37082v1",
         "https://arxiv.org/abs/2611.37082",
@@ -533,10 +575,10 @@
       ],
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/2a5977463152efdf/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-27-95d00c0fcad1c84844d39e1f/#paper-2a5977463152efdf",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "d0340752c803454e",
@@ -573,7 +615,13 @@
       "report_entry_url": "/papers/reports/2026-12-27/#paper-d0340752c803454e",
       "paper_url": "/papers/items/d0340752c803454e/",
       "paper_report_url": "/papers/items/d0340752c803454e/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-27-28fd7bffb4acacfb81a99943/#paper-d0340752c803454e",
+          "scope": "全文中文译文",
+          "title": "Machine Learning Prediction of Time-Varying Rayleigh Channels"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2103.06131v1",
         "https://arxiv.org/abs/2103.06131",
@@ -585,10 +633,10 @@
       ],
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/d0340752c803454e/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-27-28fd7bffb4acacfb81a99943/#paper-d0340752c803454e",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "33c8d5ec835bdeed",
@@ -626,7 +674,13 @@
       "report_entry_url": "/papers/reports/2026-12-27/#paper-33c8d5ec835bdeed",
       "paper_url": "/papers/items/33c8d5ec835bdeed/",
       "paper_report_url": "/papers/items/33c8d5ec835bdeed/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-27-73b9a308c9b55533455850fb/#paper-33c8d5ec835bdeed",
+          "scope": "全文中文译文",
+          "title": "CSI-4CAST: A Hybrid Deep Learning Model for CSI Prediction with Comprehensive Robustness and Generalization Testing"
+        }
+      ],
       "links": [
         "https://github.com/AI4OPT/CSI-4CAST",
         "https://arxiv.org/pdf/2510.12996v2",
@@ -642,10 +696,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/33c8d5ec835bdeed/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-27-73b9a308c9b55533455850fb/#paper-33c8d5ec835bdeed",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "426d7803856bec03",
@@ -682,7 +736,13 @@
       "report_entry_url": "/papers/reports/2026-12-27/#paper-426d7803856bec03",
       "paper_url": "/papers/items/426d7803856bec03/",
       "paper_report_url": "/papers/items/426d7803856bec03/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-27-517e6c84641295c525357b47/#paper-426d7803856bec03",
+          "scope": "全文中文译文",
+          "title": "Phases Shift, Geometry Persists: Learning Multipath Priors for High-Mobility Channel Recovery"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2612.09693v1",
         "https://arxiv.org/abs/2612.09693",
@@ -694,10 +754,10 @@
       ],
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
-      "translation_status": "running",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/426d7803856bec03/#paper-translation",
-      "full_translation_label": "全文翻译（进行中）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-27-517e6c84641295c525357b47/#paper-426d7803856bec03",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "7ab3603fac0d8d19",
@@ -62503,6 +62563,116 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-27",
+      "url": "/papers/translations/2026-12-27-df56be6e27332a94df5734f7/",
+      "slug": "2026-12-27-df56be6e27332a94df5734f7",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Transformer-assisted Parametric CSI Feedback for mmWave Massive MIMO Systems",
+      "paper_id": "arxiv-2410.06504",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-27-df56be6e27332a94df5734f7.md"
+    },
+    {
+      "date": "2026-12-27",
+      "url": "/papers/translations/2026-12-27-a0344b33f475d5b650463cf1/",
+      "slug": "2026-12-27-a0344b33f475d5b650463cf1",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Soft-Decision-Driven Channel Estimation for Pipelined Turbo Receivers",
+      "paper_id": "arxiv-1104.0419",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-27-a0344b33f475d5b650463cf1.md"
+    },
+    {
+      "date": "2026-12-27",
+      "url": "/papers/translations/2026-12-27-95d00c0fcad1c84844d39e1f/",
+      "slug": "2026-12-27-95d00c0fcad1c84844d39e1f",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Doppler-Resilient OFDM Transmission for Low-Altitude Wireless Networks Leveraging Affine-Frequency-Domain Pilot",
+      "paper_id": "arxiv-2611.37082",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-27-95d00c0fcad1c84844d39e1f.md"
+    },
+    {
+      "date": "2026-12-27",
+      "url": "/papers/translations/2026-12-27-73f9b029d7167bb3013beae3/",
+      "slug": "2026-12-27-73f9b029d7167bb3013beae3",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "LADDER: Learning-Based Link Adaptation with Dataset Aggregation against Distribution Shift",
+      "paper_id": "gc26-2026007435",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-27-73f9b029d7167bb3013beae3.md"
+    },
+    {
+      "date": "2026-12-27",
+      "url": "/papers/translations/2026-12-27-73b9a308c9b55533455850fb/",
+      "slug": "2026-12-27-73b9a308c9b55533455850fb",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "CSI-4CAST: A Hybrid Deep Learning Model for CSI Prediction with Comprehensive Robustness and Generalization Testing",
+      "paper_id": "arxiv-2510.12996",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-27-73b9a308c9b55533455850fb.md"
+    },
+    {
+      "date": "2026-12-27",
+      "url": "/papers/translations/2026-12-27-6ca94b7607b9d96acca498af/",
+      "slug": "2026-12-27-6ca94b7607b9d96acca498af",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Model-Driven Deep Learning for MIMO Detection",
+      "paper_id": "arxiv-1907.09439",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-27-6ca94b7607b9d96acca498af.md"
+    },
+    {
+      "date": "2026-12-27",
+      "url": "/papers/translations/2026-12-27-517e6c84641295c525357b47/",
+      "slug": "2026-12-27-517e6c84641295c525357b47",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Phases Shift, Geometry Persists: Learning Multipath Priors for High-Mobility Channel Recovery",
+      "paper_id": "arxiv-2612.09693",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-27-517e6c84641295c525357b47.md"
+    },
+    {
+      "date": "2026-12-27",
+      "url": "/papers/translations/2026-12-27-3c9ec69bc34b479a4f53ac51/",
+      "slug": "2026-12-27-3c9ec69bc34b479a4f53ac51",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "On the Spectral Efficiency of Massive MIMO Systems with Imperfect Spatial Covariance Information",
+      "paper_id": "arxiv-1903.11807",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-27-3c9ec69bc34b479a4f53ac51.md"
+    },
+    {
+      "date": "2026-12-27",
+      "url": "/papers/translations/2026-12-27-28fd7bffb4acacfb81a99943/",
+      "slug": "2026-12-27-28fd7bffb4acacfb81a99943",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Machine Learning Prediction of Time-Varying Rayleigh Channels",
+      "paper_id": "arxiv-2103.06131",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-27-28fd7bffb4acacfb81a99943.md"
+    },
+    {
+      "date": "2026-12-27",
+      "url": "/papers/translations/2026-12-27-1c35af154cbd46aa2e88e4fb/",
+      "slug": "2026-12-27-1c35af154cbd46aa2e88e4fb",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Can Wireless Environmental Information Decrease Pilot Overhead: A CSI Prediction Example",
+      "paper_id": "arxiv-2408.06558",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-27-1c35af154cbd46aa2e88e4fb.md"
+    },
     {
       "date": "2026-12-26",
       "url": "/papers/translations/2026-12-26-fd42491368b2a016fec0e44c/",

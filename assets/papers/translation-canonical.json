@@ -7062,5 +7062,85 @@
   "full": true,
   "public": true,
   "label": "阅读全文翻译"
+ },
+ "426d7803856bec03": {
+  "url": "/papers/translations/2026-12-27-517e6c84641295c525357b47/",
+  "title": "相位变化，几何延续：面向高速移动信道恢复的多径先验学习｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 13 页全节；编号公式 41 式；表格 14 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "33c8d5ec835bdeed": {
+  "url": "/papers/translations/2026-12-27-73b9a308c9b55533455850fb/",
+  "title": "CSI-4CAST：面向信道状态信息（Channel State Information，CSI）预测的混合深度学习模型及综合鲁棒性与泛化测试｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 29 页全节；编号公式 50 式；表格 176 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "d0340752c803454e": {
+  "url": "/papers/translations/2026-12-27-28fd7bffb4acacfb81a99943/",
+  "title": "时变瑞利信道的机器学习预测｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 5 页全节；编号公式 15 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "2a5977463152efdf": {
+  "url": "/papers/translations/2026-12-27-95d00c0fcad1c84844d39e1f/",
+  "title": "低空无线网络中的抗多普勒正交频分复用（Orthogonal Frequency Division Multiplexing，OFDM）传输：利用仿射频率域导频｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 14 页全节；编号公式 50 式；表格 20 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "88f43ddbcb8b7799": {
+  "url": "/papers/translations/2026-12-27-1c35af154cbd46aa2e88e4fb/",
+  "title": "无线环境信息能否降低导频开销？以信道状态信息（Channel State Information，CSI）预测为例｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 5 页全节；编号公式 9 式；表格 15 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "e492a86640cf9e33": {
+  "url": "/papers/translations/2026-12-27-df56be6e27332a94df5734f7/",
+  "title": "面向毫米波（Millimeter Wave，mmWave）大规模多输入多输出（Multiple-Input Multiple-Output，MIMO）系统的 Transformer 辅助参数化信道状态信息（Channel State Information，CSI）反馈｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 14 页全节；编号公式 97 式；表格 13 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "46dcd39c8171cd28": {
+  "url": "/papers/translations/2026-12-27-a0344b33f475d5b650463cf1/",
+  "title": "面向流水线式 Turbo 接收机的软判决驱动信道估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 11 页全节；编号公式 46 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "e81968bd81ab4b22": {
+  "url": "/papers/translations/2026-12-27-6ca94b7607b9d96acca498af/",
+  "title": "面向多输入多输出（Multiple-Input Multiple-Output，MIMO）检测的模型驱动深度学习｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 13 页全节；编号公式 46 式；表格 2 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "447b7b59c336515b": {
+  "url": "/papers/translations/2026-12-27-73f9b029d7167bb3013beae3/",
+  "title": "LADDER（Learning-Based Link Adaptation with Dataset Aggregation against Distribution Shift）——通过数据集聚合应对分布偏移的学习型链路自适应｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 22 式；表格 6 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "fc3fc13b8989553e": {
+  "url": "/papers/translations/2026-12-27-3c9ec69bc34b479a4f53ac51/",
+  "title": "空间协方差信息不完美时大规模多输入多输出（Multiple-Input Multiple-Output，MIMO）系统的频谱效率｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 30 页全节；编号公式 59 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
  }
 }
