@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "每日论文推荐.xlsx",
-  "source_sha256": "79d9635b621c3bc9bae3654ba24c667b35840cf5cb5d19a60a877248ba824f8b",
+  "source_sha256": "a4e80b850e8ac95700a5dd4e89080f6d20bfb61eebdf03a72764d6d4df1423cd",
   "translation_progress": {
     "target": 315,
     "completed": 281,
@@ -23,7 +23,7 @@
   "sheets": [
     {
       "name": "每日论文推荐",
-      "count": 910,
+      "count": 920,
       "headers": [
         "日期",
         "标题",
@@ -45,8 +45,9 @@
       ]
     }
   ],
-  "total": 1086,
+  "total": 1096,
   "dates": [
+    "2026-12-27",
     "2026-12-26",
     "2026-12-25",
     "2026-12-24",
@@ -160,8 +161,544 @@
     "2026-07-12",
     "2026-07-11"
   ],
-  "latest_date": "2026-12-26",
+  "latest_date": "2026-12-27",
   "papers": [
+    {
+      "id": "447b7b59c336515b",
+      "date": "2026-12-27",
+      "title": "LADDER: Learning-Based Link Adaptation with Dataset Aggregation against Distribution Shift",
+      "sheet": "每日论文推荐",
+      "row": 921,
+      "fields": {
+        "日期": "2026-12-27",
+        "标题": "LADDER: Learning-Based Link Adaptation with Dataset Aggregation against Distribution Shift",
+        "内容": "Feihang Xu, Ruihan Li, Weicao Deng, Min Li。预测更准能否带来有效吞吐？LADDER 从最近信道质量指示、信息年龄、历史调制编码和确认反馈估计各候选速率的解码成功概率，以 GRU 配合 DAgger 汇集策略运行时访问的样本。 表 I、图 3 在 CDL-C、0.5 ms 时隙和 0.5 ms 反馈延迟、禁用重传的设置下，30 km/h 扫信噪比时，作者报告在 BLER 低于 0.10 下，相对 OLLA 有效吞吐量最多提高 13.2%。",
+        "契合方向": "闭环链路自适应与反馈延迟",
+        "推荐理由": "用作下游验收。相较只报 NMSE，在同一批衰落和噪声轨迹上固定速率选择规则，只更换预测器并各自重算反馈，比较 BLER 约束下的有效吞吐。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会 MLCN-P3，2026 年。场次日期 2026-12-10。已接受待刊。会议论文集 2026007435.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/mlcn-p3-topics-mlcn-interactive#:~:text=LADDER%3A%20Learning-Based%20Link%20Adaptation%20with%20Dataset%20Aggregation%20against%20Distribution%20Shift\n主办方议程。原文见会议论文集 2026007435.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/mlcn-p3-topics-mlcn-interactive",
+        "筛选备注": "决策目标是调制编码而非未来复信道。确认历史受过去动作影响，固定策略日志无法直接给出新策略的闭环表现。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。原文及来源页未提供实现，GitHub 精确题名检索未找到作者实现。https://github.com/search?q=%22LADDER%3A+Learning-Based+Link+Adaptation+with+Dataset+Aggregation+against+Distribution+Shift%22+in%3Areadme&type=repositories",
+        "反馈匹配": "闭环链路自适应与反馈延迟",
+        "反馈权重说明": "用作下游验收。相较只报 NMSE，在同一批衰落和噪声轨迹上固定速率选择规则，只更换预测器并各自重算反馈，比较 BLER 约束下的有效吞吐。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/mlcn-p3-topics-mlcn-interactive#:~:text=LADDER%3A%20Learning-Based%20Link%20Adaptation%20with%20Dataset%20Aggregation%20against%20Distribution%20Shift",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/mlcn-p3-topics-mlcn-interactive",
+        "代码/数据状态": "https://github.com/search?q=%22LADDER%3A+Learning-Based+Link+Adaptation+with+Dataset+Aggregation+against+Distribution+Shift%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-27/",
+      "report_section": "## 10. LADDER: Learning-Based Link Adaptation with Dataset Aggregation against Distribution Shift\n\nFeihang Xu, Ruihan Li, Weicao Deng, Min Li。IEEE GLOBECOM 2026 主会 MLCN-P3，2026 年。场次日期 2026-12-10。闭环链路自适应与反馈延迟\n\n预测更准能否带来有效吞吐？LADDER 从最近信道质量指示、信息年龄、历史调制编码和确认反馈估计各候选速率的解码成功概率，以 GRU 配合 DAgger 汇集策略运行时访问的样本。\n\n表 I、图 3 在 CDL-C、0.5 ms 时隙和 0.5 ms 反馈延迟、禁用重传的设置下，30 km/h 扫信噪比时，作者报告在 BLER 低于 0.10 下，相对 OLLA 有效吞吐量最多提高 13.2%。\n\n**适用条件** 决策目标是调制编码而非未来复信道。确认历史受过去动作影响，固定策略日志无法直接给出新策略的闭环表现。\n\n**迁移对照** 用作下游验收。相较只报 NMSE，在同一批衰落和噪声轨迹上固定速率选择规则，只更换预测器并各自重算反馈，比较 BLER 约束下的有效吞吐。\n\n**发表核验** 已接受待刊。会议论文集 2026007435.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/mlcn-p3-topics-mlcn-interactive#:~:text=LADDER%3A%20Learning-Based%20Link%20Adaptation%20with%20Dataset%20Aggregation%20against%20Distribution%20Shift)。\n\n**代码** 未发现公开代码。原文及来源页未提供实现，GitHub 精确题名检索未找到作者实现。[精确题名检索](https://github.com/search?q=%22LADDER%3A+Learning-Based+Link+Adaptation+with+Dataset+Aggregation+against+Distribution+Shift%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-27/#paper-447b7b59c336515b",
+      "paper_url": "/papers/items/447b7b59c336515b/",
+      "paper_report_url": "/papers/items/447b7b59c336515b/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/mlcn-p3-topics-mlcn-interactive#:~:text=LADDER%3A%20Learning-Based%20Link%20Adaptation%20with%20Dataset%20Aggregation%20against%20Distribution%20Shift",
+        "https://globecom2026.ieee-globecom.org/events/mlcn-p3-topics-mlcn-interactive",
+        "https://github.com/search?q=%22LADDER%3A+Learning-Based+Link+Adaptation+with+Dataset+Aggregation+against+Distribution+Shift%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/mlcn-p3-topics-mlcn-interactive#:~:text=LADDER%3A%20Learning-Based%20Link%20Adaptation%20with%20Dataset%20Aggregation%20against%20Distribution%20Shift"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/447b7b59c336515b/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "e81968bd81ab4b22",
+      "date": "2026-12-27",
+      "title": "Model-Driven Deep Learning for MIMO Detection",
+      "sheet": "每日论文推荐",
+      "row": 920,
+      "fields": {
+        "日期": "2026-12-27",
+        "标题": "Model-Driven Deep Learning for MIMO Detection",
+        "内容": "Hengtao He, Chao-Kai Wen, Shi Jin, Geoffrey Ye Li。检测器知道信道估计有误时应怎样更新？作者展开正交近似消息传递，构造 OAMP-Net2。联合接收时从导频估计开始，检测器考虑估计误差，信道更新又纳入已检数据及其误差。 图 8 用 4 个导频、块长 16。16-QAM、BER 为 0.01 时，作者报告相对同轮数 OAMP 的信噪比优势在 L=1 时约 2.1 dB，在 L=3 时约 2.9 dB。后者含两次数据反馈。",
+        "契合方向": "联合估计检测与误差传递",
+        "推荐理由": "可从作者联合接收脚本起步。相较跨检测器比较，先冻结同一检测器和导频估计，切换零次或两次反馈，分别记录信道误差、BER 与计算量。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Signal Processing 68, 1702–1715，2020 年。所读版本 2021-03-19。正式发表。预印本 arXiv 1907.09439v2。DOI 10.1109/TSP.2020.2976585。发表依据 https://github.com/hehengtao/OAMP-Net",
+        "发表年份": "2020",
+        "论文下载链接": "https://arxiv.org/pdf/1907.09439v2",
+        "检索来源": "https://arxiv.org/abs/1907.09439",
+        "筛选备注": "两个差值都更换了检测器，不能把两者之差直接算作反馈收益。作者代码依赖具体训练配置和权重保存路径。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/hehengtao/OAMP-Net",
+        "代码/数据状态": "完整开源实现。作者仓库含检测及联合接收脚本、训练和测试函数。需修改权重路径，未见明确许可证，未运行，复用需核权。https://github.com/hehengtao/OAMP-Net",
+        "反馈匹配": "联合估计检测与误差传递",
+        "反馈权重说明": "可从作者联合接收脚本起步。相较跨检测器比较，先冻结同一检测器和导频估计，切换零次或两次反馈，分别记录信道误差、BER 与计算量。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1907.09439v2",
+        "检索来源": "https://arxiv.org/abs/1907.09439",
+        "代码链接": "https://github.com/hehengtao/OAMP-Net",
+        "代码/数据状态": "https://github.com/hehengtao/OAMP-Net"
+      },
+      "report_url": "/papers/reports/2026-12-27/",
+      "report_section": "## 9. Model-Driven Deep Learning for MIMO Detection\n\nHengtao He, Chao-Kai Wen, Shi Jin, Geoffrey Ye Li。IEEE Transactions on Signal Processing 68, 1702–1715，2020 年。所读版本 2021-03-19。联合估计检测与误差传递\n\n检测器知道信道估计有误时应怎样更新？作者展开正交近似消息传递，构造 OAMP-Net2。联合接收时从导频估计开始，检测器考虑估计误差，信道更新又纳入已检数据及其误差。\n\n图 8 用 4 个导频、块长 16。16-QAM、BER 为 0.01 时，作者报告相对同轮数 OAMP 的信噪比优势在 L=1 时约 2.1 dB，在 L=3 时约 2.9 dB。后者含两次数据反馈。\n\n**适用条件** 两个差值都更换了检测器，不能把两者之差直接算作反馈收益。作者代码依赖具体训练配置和权重保存路径。\n\n**迁移对照** 可从作者联合接收脚本起步。相较跨检测器比较，先冻结同一检测器和导频估计，切换零次或两次反馈，分别记录信道误差、BER 与计算量。\n\n**发表核验** 正式发表。预印本 arXiv 1907.09439v2。DOI 10.1109/TSP.2020.2976585。[arXiv 版本记录](https://arxiv.org/abs/1907.09439)。[期刊 DOI](https://doi.org/10.1109/TSP.2020.2976585) · [发表依据](https://github.com/hehengtao/OAMP-Net)。[所读版本 PDF](https://arxiv.org/pdf/1907.09439v2)。\n\n**代码** 完整开源实现。作者仓库含检测及联合接收脚本、训练和测试函数。需修改权重路径，未见明确许可证，未运行，复用需核权。[源码仓库](https://github.com/hehengtao/OAMP-Net)。[精确题名检索](https://github.com/search?q=%22Model-Driven+Deep+Learning+for+MIMO+Detection%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-27/#paper-e81968bd81ab4b22",
+      "paper_url": "/papers/items/e81968bd81ab4b22/",
+      "paper_report_url": "/papers/items/e81968bd81ab4b22/#paper-report",
+      "translations": [],
+      "links": [
+        "https://github.com/hehengtao/OAMP-Net",
+        "https://arxiv.org/pdf/1907.09439v2",
+        "https://arxiv.org/abs/1907.09439",
+        "https://doi.org/10.1109/TSP.2020.2976585",
+        "https://github.com/search?q=%22Model-Driven+Deep+Learning+for+MIMO+Detection%22+in%3Areadme&type=repositories"
+      ],
+      "github": [
+        "https://github.com/hehengtao/OAMP-Net"
+      ],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1907.09439v2"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/e81968bd81ab4b22/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "46dcd39c8171cd28",
+      "date": "2026-12-27",
+      "title": "Soft-Decision-Driven Channel Estimation for Pipelined Turbo Receivers",
+      "sheet": "每日论文推荐",
+      "row": 919,
+      "fields": {
+        "日期": "2026-12-27",
+        "标题": "Soft-Decision-Driven Channel Estimation for Pipelined Turbo Receivers",
+        "内容": "Daejung Yoon, Jaekyun Moon。多个译码阶段对同一符号的软判决能否重复使用？作者从前导估计起步，按可靠性筛选流水线中不同阶段的软输出，再做顺序 Kalman 更新，降低重复信息带来的相关误差。 第 9–10 页低分组错误率区间，仅前导估计与完美 CSI 约差 3 dB。文中阈值 c=2.5 时追回大部分差距，低信噪比下较大阈值保留更多样本，也有利于平均噪声。",
+        "契合方向": "流水线软判决与相关误差",
+        "推荐理由": "改造成反馈对照。相较无条件复用全部软判决，固定可用时刻与译码轮次，只切换相关样本筛选，记录每包使用次数、PER 与额外时延。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Communications 59(8), 2141–2151，2011 年。所读版本 2011-04-13。正式发表。预印本 arXiv 1104.0419v2。DOI 10.1109/TCOMM.2011.061511.100238。发表依据 https://pure.kaist.ac.kr/en/publications/soft-decision-driven-channel-estimation-for-pipelined-turbo-recei/",
+        "发表年份": "2011",
+        "论文下载链接": "https://arxiv.org/pdf/1104.0419v2",
+        "检索来源": "https://arxiv.org/abs/1104.0419",
+        "筛选备注": "反馈产生时刻由均衡和译码流水线决定。此处估计器读到数据符号的软信息，不能按纯历史导频计费，合适阈值也会随误差相关性改变。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。原文及来源页未提供实现，GitHub 精确题名与编号检索未找到作者实现。https://github.com/search?q=%22Soft-Decision-Driven+Channel+Estimation+for+Pipelined+Turbo+Receivers%22+in%3Areadme&type=repositories",
+        "反馈匹配": "流水线软判决与相关误差",
+        "反馈权重说明": "改造成反馈对照。相较无条件复用全部软判决，固定可用时刻与译码轮次，只切换相关样本筛选，记录每包使用次数、PER 与额外时延。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1104.0419v2",
+        "检索来源": "https://arxiv.org/abs/1104.0419",
+        "代码/数据状态": "https://github.com/search?q=%22Soft-Decision-Driven+Channel+Estimation+for+Pipelined+Turbo+Receivers%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-27/",
+      "report_section": "## 8. Soft-Decision-Driven Channel Estimation for Pipelined Turbo Receivers\n\nDaejung Yoon, Jaekyun Moon。IEEE Transactions on Communications 59(8), 2141–2151，2011 年。所读版本 2011-04-13。流水线软判决与相关误差\n\n多个译码阶段对同一符号的软判决能否重复使用？作者从前导估计起步，按可靠性筛选流水线中不同阶段的软输出，再做顺序 Kalman 更新，降低重复信息带来的相关误差。\n\n第 9–10 页低分组错误率区间，仅前导估计与完美 CSI 约差 3 dB。文中阈值 c=2.5 时追回大部分差距，低信噪比下较大阈值保留更多样本，也有利于平均噪声。\n\n**适用条件** 反馈产生时刻由均衡和译码流水线决定。此处估计器读到数据符号的软信息，不能按纯历史导频计费，合适阈值也会随误差相关性改变。\n\n**迁移对照** 改造成反馈对照。相较无条件复用全部软判决，固定可用时刻与译码轮次，只切换相关样本筛选，记录每包使用次数、PER 与额外时延。\n\n**发表核验** 正式发表。预印本 arXiv 1104.0419v2。DOI 10.1109/TCOMM.2011.061511.100238。[arXiv 版本记录](https://arxiv.org/abs/1104.0419)。[期刊 DOI](https://doi.org/10.1109/TCOMM.2011.061511.100238) · [发表依据](https://pure.kaist.ac.kr/en/publications/soft-decision-driven-channel-estimation-for-pipelined-turbo-recei/)。[所读版本 PDF](https://arxiv.org/pdf/1104.0419v2)。\n\n**代码** 未发现公开代码。原文及来源页未提供实现，GitHub 精确题名与编号检索未找到作者实现。[精确题名检索](https://github.com/search?q=%22Soft-Decision-Driven+Channel+Estimation+for+Pipelined+Turbo+Receivers%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-27/#paper-46dcd39c8171cd28",
+      "paper_url": "/papers/items/46dcd39c8171cd28/",
+      "paper_report_url": "/papers/items/46dcd39c8171cd28/#paper-report",
+      "translations": [],
+      "links": [
+        "https://pure.kaist.ac.kr/en/publications/soft-decision-driven-channel-estimation-for-pipelined-turbo-recei/",
+        "https://arxiv.org/pdf/1104.0419v2",
+        "https://arxiv.org/abs/1104.0419",
+        "https://github.com/search?q=%22Soft-Decision-Driven+Channel+Estimation+for+Pipelined+Turbo+Receivers%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1109/TCOMM.2011.061511.100238"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1104.0419v2"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/46dcd39c8171cd28/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "e492a86640cf9e33",
+      "date": "2026-12-27",
+      "title": "Transformer-assisted Parametric CSI Feedback for mmWave Massive MIMO Systems",
+      "sheet": "每日论文推荐",
+      "row": 918,
+      "fields": {
+        "日期": "2026-12-27",
+        "标题": "Transformer-assisted Parametric CSI Feedback for mmWave Massive MIMO Systems",
+        "内容": "Hyungyu Ju, Seokhyun Jeong, Seungnyun Kim, Byungju Lee, Byonghyo Shim。有限反馈下哪些参数值得保留？COMPaCT 用多个时隙的下行信道观测提取角度、时延和复增益，分配量化位数，经反馈后在基站重建信道，再用于预编码。 图 7 在 3 km/h、20 dB、96 比特下，作者报告相对 CsiNet 和 TransNet 的 NMSE 分别低约 7 和 5.5 dB。图 10 另用 112 比特、3 km/h 与 QPSK，达到 BER 0.05 时 COMPaCT 和 DLRec 分别约需 10 和 20 dB。",
+        "契合方向": "参数反馈、量化与误码率",
+        "推荐理由": "作参数误差基线。固定总比特与同一批观测，分别扰动时延和增益相位，联合观察复 NMSE、波束余弦相似度与 BER，查找相位敏感区间。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Wireless Communications 23(12), 18774–18787，2024 年。所读版本 2024-10-09。正式发表。预印本 arXiv 2410.06504v1。DOI 10.1109/TWC.2024.3476474。发表依据 https://snu.elsevierpure.com/en/publications/transformer-assisted-parametric-csi-feedback-for-mmwave-massive-m/",
+        "发表年份": "2024",
+        "论文下载链接": "https://arxiv.org/pdf/2410.06504v1",
+        "检索来源": "https://arxiv.org/abs/2410.06504",
+        "筛选备注": "两幅图的反馈预算不同。这里重建的是压缩反馈所描述的信道，不能把多时隙输入直接解释为给定时距的外推。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。原文及来源页未提供实现，GitHub 精确题名与编号检索未找到作者实现。https://github.com/search?q=%22Transformer-assisted+Parametric+CSI+Feedback+for+mmWave+Massive+MIMO+Systems%22+in%3Areadme&type=repositories",
+        "反馈匹配": "参数反馈、量化与误码率",
+        "反馈权重说明": "作参数误差基线。固定总比特与同一批观测，分别扰动时延和增益相位，联合观察复 NMSE、波束余弦相似度与 BER，查找相位敏感区间。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2410.06504v1",
+        "检索来源": "https://arxiv.org/abs/2410.06504",
+        "代码/数据状态": "https://github.com/search?q=%22Transformer-assisted+Parametric+CSI+Feedback+for+mmWave+Massive+MIMO+Systems%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-27/",
+      "report_section": "## 7. Transformer-assisted Parametric CSI Feedback for mmWave Massive MIMO Systems\n\nHyungyu Ju, Seokhyun Jeong, Seungnyun Kim, Byungju Lee, Byonghyo Shim。IEEE Transactions on Wireless Communications 23(12), 18774–18787，2024 年。所读版本 2024-10-09。参数反馈、量化与误码率\n\n有限反馈下哪些参数值得保留？COMPaCT 用多个时隙的下行信道观测提取角度、时延和复增益，分配量化位数，经反馈后在基站重建信道，再用于预编码。\n\n图 7 在 3 km/h、20 dB、96 比特下，作者报告相对 CsiNet 和 TransNet 的 NMSE 分别低约 7 和 5.5 dB。图 10 另用 112 比特、3 km/h 与 QPSK，达到 BER 0.05 时 COMPaCT 和 DLRec 分别约需 10 和 20 dB。\n\n**适用条件** 两幅图的反馈预算不同。这里重建的是压缩反馈所描述的信道，不能把多时隙输入直接解释为给定时距的外推。\n\n**迁移对照** 作参数误差基线。固定总比特与同一批观测，分别扰动时延和增益相位，联合观察复 NMSE、波束余弦相似度与 BER，查找相位敏感区间。\n\n**发表核验** 正式发表。预印本 arXiv 2410.06504v1。DOI 10.1109/TWC.2024.3476474。[arXiv 版本记录](https://arxiv.org/abs/2410.06504)。[期刊 DOI](https://doi.org/10.1109/TWC.2024.3476474) · [发表依据](https://snu.elsevierpure.com/en/publications/transformer-assisted-parametric-csi-feedback-for-mmwave-massive-m/)。[所读版本 PDF](https://arxiv.org/pdf/2410.06504v1)。\n\n**代码** 未发现公开代码。原文及来源页未提供实现，GitHub 精确题名与编号检索未找到作者实现。[精确题名检索](https://github.com/search?q=%22Transformer-assisted+Parametric+CSI+Feedback+for+mmWave+Massive+MIMO+Systems%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-27/#paper-e492a86640cf9e33",
+      "paper_url": "/papers/items/e492a86640cf9e33/",
+      "paper_report_url": "/papers/items/e492a86640cf9e33/#paper-report",
+      "translations": [],
+      "links": [
+        "https://snu.elsevierpure.com/en/publications/transformer-assisted-parametric-csi-feedback-for-mmwave-massive-m/",
+        "https://arxiv.org/pdf/2410.06504v1",
+        "https://arxiv.org/abs/2410.06504",
+        "https://github.com/search?q=%22Transformer-assisted+Parametric+CSI+Feedback+for+mmWave+Massive+MIMO+Systems%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1109/TWC.2024.3476474"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2410.06504v1"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/e492a86640cf9e33/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "88f43ddbcb8b7799",
+      "date": "2026-12-27",
+      "title": "Can Wireless Environmental Information Decrease Pilot Overhead: A CSI Prediction Example",
+      "sheet": "每日论文推荐",
+      "row": 917,
+      "fields": {
+        "日期": "2026-12-27",
+        "标题": "Can Wireless Environmental Information Decrease Pilot Overhead: A CSI Prediction Example",
+        "内容": "Lianzheng Shi, Jianhua Zhang, Li Yu, Yuxiang Zhang, Zhen Zhang, Yichen Cai, Guangyi Liu。环境信息与导频位置各贡献多少？WEI-CSIP 用多视角图像提取散射环境特征，学习固定导频图样，再由部分 CSI 恢复完整时频信道。仿真网格为 69 个子载波、3 个符号，选 26 个位置。 表 II 中，学习采样但不使用环境信息的 DWOEI 在原场景和新场景的线性 NMSE 为 0.0211、0.0328，WEI-CSIP 为 0.0113、0.0171。新场景修改了建筑和车辆布局。",
+        "契合方向": "环境信息与同帧导频布置",
+        "推荐理由": "相较直接比较随机与学习采样，复用同一份采样索引和噪声，固定接收机后置乱环境特征，检查未测方向的收益是否依赖场景对应关系。",
+        "顶刊顶会/机构依据": "IEEE Wireless Communications Letters 14(3), 861–865，2025 年。所读版本 2024-08-13。正式发表。预印本 arXiv 2408.06558v1。期刊题名为 Can Wireless Environment Information Decrease Pilot Overhead: A Channel Prediction Example。已核对七位作者、IEEE 登记卷期和页码，数值引自预印本。DOI 10.1109/LWC.2025.3526271。发表依据 https://api.crossref.org/works/10.1109/LWC.2025.3526271",
+        "发表年份": "2025",
+        "论文下载链接": "https://arxiv.org/pdf/2408.06558v1",
+        "检索来源": "https://arxiv.org/abs/2408.06558",
+        "筛选备注": "这是网格补全。两套学习方案的最终导频索引未必相同，原表差值仍可能含采样选择效应。实测跨场地和未来复相位均需另验。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。已查预印本及期刊题名与预印本编号，未见作者实现。https://github.com/search?q=%22Can+Wireless+Environmental+Information+Decrease+Pilot+Overhead%3A+A+CSI+Prediction+Example%22+in%3Areadme&type=repositories",
+        "反馈匹配": "环境信息与同帧导频布置",
+        "反馈权重说明": "相较直接比较随机与学习采样，复用同一份采样索引和噪声，固定接收机后置乱环境特征，检查未测方向的收益是否依赖场景对应关系。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2408.06558v1",
+        "检索来源": "https://arxiv.org/abs/2408.06558",
+        "代码/数据状态": "https://github.com/search?q=%22Can+Wireless+Environmental+Information+Decrease+Pilot+Overhead%3A+A+CSI+Prediction+Example%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-27/",
+      "report_section": "## 6. Can Wireless Environmental Information Decrease Pilot Overhead: A CSI Prediction Example\n\nLianzheng Shi, Jianhua Zhang, Li Yu, Yuxiang Zhang, Zhen Zhang, Yichen Cai, Guangyi Liu。IEEE Wireless Communications Letters 14(3), 861–865，2025 年。所读版本 2024-08-13。环境信息与同帧导频布置\n\n环境信息与导频位置各贡献多少？WEI-CSIP 用多视角图像提取散射环境特征，学习固定导频图样，再由部分 CSI 恢复完整时频信道。仿真网格为 69 个子载波、3 个符号，选 26 个位置。\n\n表 II 中，学习采样但不使用环境信息的 DWOEI 在原场景和新场景的线性 NMSE 为 0.0211、0.0328，WEI-CSIP 为 0.0113、0.0171。新场景修改了建筑和车辆布局。\n\n**适用条件** 这是网格补全。两套学习方案的最终导频索引未必相同，原表差值仍可能含采样选择效应。实测跨场地和未来复相位均需另验。\n\n**迁移对照** 相较直接比较随机与学习采样，复用同一份采样索引和噪声，固定接收机后置乱环境特征，检查未测方向的收益是否依赖场景对应关系。\n\n**发表核验** 正式发表。预印本 arXiv 2408.06558v1。期刊题名为 Can Wireless Environment Information Decrease Pilot Overhead: A Channel Prediction Example。已核对七位作者、IEEE 登记卷期和页码，数值引自预印本。DOI 10.1109/LWC.2025.3526271。[arXiv 版本记录](https://arxiv.org/abs/2408.06558)。[期刊 DOI](https://doi.org/10.1109/LWC.2025.3526271) · [发表依据](https://api.crossref.org/works/10.1109/LWC.2025.3526271)。[所读版本 PDF](https://arxiv.org/pdf/2408.06558v1)。\n\n**代码** 未发现公开代码。已查预印本及期刊题名与预印本编号，未见作者实现。[精确题名检索](https://github.com/search?q=%22Can+Wireless+Environmental+Information+Decrease+Pilot+Overhead%3A+A+CSI+Prediction+Example%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-27/#paper-88f43ddbcb8b7799",
+      "paper_url": "/papers/items/88f43ddbcb8b7799/",
+      "paper_report_url": "/papers/items/88f43ddbcb8b7799/#paper-report",
+      "translations": [],
+      "links": [
+        "https://api.crossref.org/works/10.1109/LWC.2025.3526271",
+        "https://arxiv.org/pdf/2408.06558v1",
+        "https://arxiv.org/abs/2408.06558",
+        "https://github.com/search?q=%22Can+Wireless+Environmental+Information+Decrease+Pilot+Overhead%3A+A+CSI+Prediction+Example%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1109/LWC.2025.3526271"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2408.06558v1"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/88f43ddbcb8b7799/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "fc3fc13b8989553e",
+      "date": "2026-12-27",
+      "title": "On the Spectral Efficiency of Massive MIMO Systems with Imperfect Spatial Covariance Information",
+      "sheet": "每日论文推荐",
+      "row": 916,
+      "fields": {
+        "日期": "2026-12-27",
+        "标题": "On the Spectral Efficiency of Massive MIMO Systems with Imperfect Spatial Covariance Information",
+        "内容": "Atchutaram K. Kocharlakota, Karthik Upadhya, Sergiy A. Vorobyov。样本少时是否值得估完整空间协方差？作者用 NQ 个常规最小二乘观测估计受污染信道协方差，在 NR 个相干块中另发协方差导频估计目标统计量，推导完整矩阵与逐元素 LMMSE 型估计对应的上下行频谱效率。 图 2–3 及第 24–25 页给出特定配置下的数值分界。NQ 小于 299 时上行逐元素法更优，下行对应界为 300。增大 NR 会占用上行资源，估计更准时净频谱效率仍可能下降。",
+        "契合方向": "协方差更新开销与回退",
+        "推荐理由": "优先作理论参照。相较直接替换整张图，固定同一组近邻和对角功率，仅缩放非对角项。按覆盖程度检验何时应回退到对角模型，并单列采集成本。",
+        "顶刊顶会/机构依据": "arXiv，2019 年。所读版本 2019-09-12。预印本/状态未确认。预印本 arXiv 1903.11807v2。索引题名与 PDF 不同。作者备注 2019 年 3 月投 TWC，当前状态未确认。以预印本记录为据。",
+        "发表年份": "2019",
+        "论文下载链接": "https://arxiv.org/pdf/1903.11807v2",
+        "检索来源": "https://arxiv.org/abs/1903.11807",
+        "筛选备注": "分界依赖阵列、相干块和导频污染模型。NQ 计的是统计观测，不等同于地图库中近邻数。arXiv 索引题名含 Spacial，本文按 v2 首页著录。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。按原文与索引两种题名和编号检索，未找到作者实现。https://github.com/search?q=%22On+the+Spectral+Efficiency+for+Massive+MIMO+Systems+With+Imperfect+Spacial+Covariance+Information%22+in%3Areadme&type=repositories",
+        "反馈匹配": "协方差更新开销与回退",
+        "反馈权重说明": "优先作理论参照。相较直接替换整张图，固定同一组近邻和对角功率，仅缩放非对角项。按覆盖程度检验何时应回退到对角模型，并单列采集成本。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1903.11807v2",
+        "检索来源": "https://arxiv.org/abs/1903.11807",
+        "代码/数据状态": "https://github.com/search?q=%22On+the+Spectral+Efficiency+for+Massive+MIMO+Systems+With+Imperfect+Spacial+Covariance+Information%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-27/",
+      "report_section": "## 5. On the Spectral Efficiency of Massive MIMO Systems with Imperfect Spatial Covariance Information\n\nAtchutaram K. Kocharlakota, Karthik Upadhya, Sergiy A. Vorobyov。arXiv，2019 年。所读版本 2019-09-12。协方差更新开销与回退\n\n样本少时是否值得估完整空间协方差？作者用 NQ 个常规最小二乘观测估计受污染信道协方差，在 NR 个相干块中另发协方差导频估计目标统计量，推导完整矩阵与逐元素 LMMSE 型估计对应的上下行频谱效率。\n\n图 2–3 及第 24–25 页给出特定配置下的数值分界。NQ 小于 299 时上行逐元素法更优，下行对应界为 300。增大 NR 会占用上行资源，估计更准时净频谱效率仍可能下降。\n\n**适用条件** 分界依赖阵列、相干块和导频污染模型。NQ 计的是统计观测，不等同于地图库中近邻数。arXiv 索引题名含 Spacial，本文按 v2 首页著录。\n\n**迁移对照** 优先作理论参照。相较直接替换整张图，固定同一组近邻和对角功率，仅缩放非对角项。按覆盖程度检验何时应回退到对角模型，并单列采集成本。\n\n**发表核验** 预印本/状态未确认。预印本 arXiv 1903.11807v2。索引题名与 PDF 不同。作者备注 2019 年 3 月投 TWC，当前状态未确认。[arXiv 版本记录](https://arxiv.org/abs/1903.11807)。[所读版本 PDF](https://arxiv.org/pdf/1903.11807v2)。\n\n**代码** 未发现公开代码。按原文与索引两种题名和编号检索，未找到作者实现。[精确题名检索](https://github.com/search?q=%22On+the+Spectral+Efficiency+for+Massive+MIMO+Systems+With+Imperfect+Spacial+Covariance+Information%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-27/#paper-fc3fc13b8989553e",
+      "paper_url": "/papers/items/fc3fc13b8989553e/",
+      "paper_report_url": "/papers/items/fc3fc13b8989553e/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/1903.11807v2",
+        "https://arxiv.org/abs/1903.11807",
+        "https://github.com/search?q=%22On+the+Spectral+Efficiency+for+Massive+MIMO+Systems+With+Imperfect+Spacial+Covariance+Information%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1903.11807v2"
+      ],
+      "hosted_pdfs": [],
+      "status": "预印本/状态未确认",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/fc3fc13b8989553e/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "2a5977463152efdf",
+      "date": "2026-12-27",
+      "title": "Doppler-Resilient OFDM Transmission for Low-Altitude Wireless Networks Leveraging Affine-Frequency-Domain Pilot",
+      "sheet": "每日论文推荐",
+      "row": 915,
+      "fields": {
+        "日期": "2026-12-27",
+        "标题": "Doppler-Resilient OFDM Transmission for Low-Altitude Wireless Networks Leveraging Affine-Frequency-Domain Pilot",
+        "内容": "Shuntian Tang, Zesong Fei, Xinyi Wang, Le Zhao, Yuanhan Ni, Zilong Liu。高速下怎样填补缺失的接收导频？作者优化仿射频域导频以降低字典互相干性，再把整块已收导频的实部、虚部和掩码送入膨胀时间卷积网络。输出保留已观测值，推断缺失导频后恢复信道并均衡。 第 8–9 页明确使用对称填充。图 7 的速度分组实验中，作者报告使用两个导频的时间卷积网络达到与四个导频的 LSTM 相近的误码率。",
+        "契合方向": "高多普勒与双向导频重建",
+        "推荐理由": "适合作为离线重建参照。相较调整导频间隔，先固定输入掩码，依次截断目标以后的导频并改用因果卷积，按最后可见导频重算时距与 BER。",
+        "顶刊顶会/机构依据": "arXiv，2026 年。所读版本 2026-11-27。预印本/状态未确认。预印本 arXiv 2611.37082v1。以预印本记录为据。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2611.37082v1",
+        "检索来源": "https://arxiv.org/abs/2611.37082",
+        "筛选备注": "块内缺口可以使用后到的观测。文中自回归推导与实际网络的信息范围有差异，图 7 不能证明仅凭过去两个导频即可外推。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。原文及来源页未提供实现，GitHub 精确题名与编号检索未找到作者实现。https://github.com/search?q=%22Doppler-Resilient+OFDM+Transmission+for+Low-Altitude+Wireless+Networks+Leveraging+Affine-Frequency-Domain+Pilot%22+in%3Areadme&type=repositories",
+        "反馈匹配": "高多普勒与双向导频重建",
+        "反馈权重说明": "适合作为离线重建参照。相较调整导频间隔，先固定输入掩码，依次截断目标以后的导频并改用因果卷积，按最后可见导频重算时距与 BER。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2611.37082v1",
+        "检索来源": "https://arxiv.org/abs/2611.37082",
+        "代码/数据状态": "https://github.com/search?q=%22Doppler-Resilient+OFDM+Transmission+for+Low-Altitude+Wireless+Networks+Leveraging+Affine-Frequency-Domain+Pilot%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-27/",
+      "report_section": "## 4. Doppler-Resilient OFDM Transmission for Low-Altitude Wireless Networks Leveraging Affine-Frequency-Domain Pilot\n\nShuntian Tang, Zesong Fei, Xinyi Wang, Le Zhao, Yuanhan Ni, Zilong Liu。arXiv，2026 年。所读版本 2026-11-27。高多普勒与双向导频重建\n\n高速下怎样填补缺失的接收导频？作者优化仿射频域导频以降低字典互相干性，再把整块已收导频的实部、虚部和掩码送入膨胀时间卷积网络。输出保留已观测值，推断缺失导频后恢复信道并均衡。\n\n第 8–9 页明确使用对称填充。图 7 的速度分组实验中，作者报告使用两个导频的时间卷积网络达到与四个导频的 LSTM 相近的误码率。\n\n**适用条件** 块内缺口可以使用后到的观测。文中自回归推导与实际网络的信息范围有差异，图 7 不能证明仅凭过去两个导频即可外推。\n\n**迁移对照** 适合作为离线重建参照。相较调整导频间隔，先固定输入掩码，依次截断目标以后的导频并改用因果卷积，按最后可见导频重算时距与 BER。\n\n**发表核验** 预印本/状态未确认。预印本 arXiv 2611.37082v1。[arXiv 版本记录](https://arxiv.org/abs/2611.37082)。[所读版本 PDF](https://arxiv.org/pdf/2611.37082v1)。\n\n**代码** 未发现公开代码。原文及来源页未提供实现，GitHub 精确题名与编号检索未找到作者实现。[精确题名检索](https://github.com/search?q=%22Doppler-Resilient+OFDM+Transmission+for+Low-Altitude+Wireless+Networks+Leveraging+Affine-Frequency-Domain+Pilot%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-27/#paper-2a5977463152efdf",
+      "paper_url": "/papers/items/2a5977463152efdf/",
+      "paper_report_url": "/papers/items/2a5977463152efdf/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2611.37082v1",
+        "https://arxiv.org/abs/2611.37082",
+        "https://github.com/search?q=%22Doppler-Resilient+OFDM+Transmission+for+Low-Altitude+Wireless+Networks+Leveraging+Affine-Frequency-Domain+Pilot%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2611.37082v1"
+      ],
+      "hosted_pdfs": [],
+      "status": "预印本/状态未确认",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/2a5977463152efdf/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "d0340752c803454e",
+      "date": "2026-12-27",
+      "title": "Machine Learning Prediction of Time-Varying Rayleigh Channels",
+      "sheet": "每日论文推荐",
+      "row": 914,
+      "fields": {
+        "日期": "2026-12-27",
+        "标题": "Machine Learning Prediction of Time-Varying Rayleigh Channels",
+        "内容": "Joseph Kibugi, Lucas N. Ribeiro, Martin Haardt。短窗口是否足以支持非线性预测？作者在平坦瑞利衰落中用 N 个含噪最小二乘复信道样本预测末次样本后第 ℓ 步，实虚部分开输入循环网络，与用训练段统计量构造的 Wiener 预测器比较。 式 (9)、图 4(a) 的 1,000 个估计样本中，前 75% 用于训练及统计估计。信噪比 10 dB、前推 1 ms 且 N 小于 5 时，作者报告 RNN 相对 Wiener 的均方误差优势约 1 dB。",
+        "契合方向": "短历史预测与线性基线",
+        "推荐理由": "作低成本时间基线。在相同历史和相位原点下，分别提供解析相关与训练段估计相关，判断短窗口差距中有多少来自协方差估计。",
+        "顶刊顶会/机构依据": "arXiv，2021 年。所读版本 2021-03-10。预印本/状态未确认。预印本 arXiv 2103.06131v1。以预印本记录为据。",
+        "发表年份": "2021",
+        "论文下载链接": "https://arxiv.org/pdf/2103.06131v1",
+        "检索来源": "https://arxiv.org/abs/2103.06131",
+        "筛选备注": "同一实现的时间分段不能检验跨路线迁移。有限样本拟合的 Wiener 与已知真实相关函数的理论最优线性预测器有别，文中也未给出该差距对应的误码收益。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。编号仅命中文献汇编，原文及精确题名检索未找到作者实现。https://github.com/search?q=%22Machine+Learning+Prediction+of+Time-Varying+Rayleigh+Channels%22+in%3Areadme&type=repositories",
+        "反馈匹配": "短历史预测与线性基线",
+        "反馈权重说明": "作低成本时间基线。在相同历史和相位原点下，分别提供解析相关与训练段估计相关，判断短窗口差距中有多少来自协方差估计。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2103.06131v1",
+        "检索来源": "https://arxiv.org/abs/2103.06131",
+        "代码/数据状态": "https://github.com/search?q=%22Machine+Learning+Prediction+of+Time-Varying+Rayleigh+Channels%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-27/",
+      "report_section": "## 3. Machine Learning Prediction of Time-Varying Rayleigh Channels\n\nJoseph Kibugi, Lucas N. Ribeiro, Martin Haardt。arXiv，2021 年。所读版本 2021-03-10。短历史预测与线性基线\n\n短窗口是否足以支持非线性预测？作者在平坦瑞利衰落中用 N 个含噪最小二乘复信道样本预测末次样本后第 ℓ 步，实虚部分开输入循环网络，与用训练段统计量构造的 Wiener 预测器比较。\n\n式 (9)、图 4(a) 的 1,000 个估计样本中，前 75% 用于训练及统计估计。信噪比 10 dB、前推 1 ms 且 N 小于 5 时，作者报告 RNN 相对 Wiener 的均方误差优势约 1 dB。\n\n**适用条件** 同一实现的时间分段不能检验跨路线迁移。有限样本拟合的 Wiener 与已知真实相关函数的理论最优线性预测器有别，文中也未给出该差距对应的误码收益。\n\n**迁移对照** 作低成本时间基线。在相同历史和相位原点下，分别提供解析相关与训练段估计相关，判断短窗口差距中有多少来自协方差估计。\n\n**发表核验** 预印本/状态未确认。预印本 arXiv 2103.06131v1。[arXiv 版本记录](https://arxiv.org/abs/2103.06131)。[所读版本 PDF](https://arxiv.org/pdf/2103.06131v1)。\n\n**代码** 未发现公开代码。编号仅命中文献汇编，原文及精确题名检索未找到作者实现。[精确题名检索](https://github.com/search?q=%22Machine+Learning+Prediction+of+Time-Varying+Rayleigh+Channels%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-27/#paper-d0340752c803454e",
+      "paper_url": "/papers/items/d0340752c803454e/",
+      "paper_report_url": "/papers/items/d0340752c803454e/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2103.06131v1",
+        "https://arxiv.org/abs/2103.06131",
+        "https://github.com/search?q=%22Machine+Learning+Prediction+of+Time-Varying+Rayleigh+Channels%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2103.06131v1"
+      ],
+      "hosted_pdfs": [],
+      "status": "预印本/状态未确认",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/d0340752c803454e/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "33c8d5ec835bdeed",
+      "date": "2026-12-27",
+      "title": "CSI-4CAST: A Hybrid Deep Learning Model for CSI Prediction with Comprehensive Robustness and Generalization Testing",
+      "sheet": "每日论文推荐",
+      "row": 913,
+      "fields": {
+        "日期": "2026-12-27",
+        "标题": "CSI-4CAST: A Hybrid Deep Learning Model for CSI Prediction with Comprehensive Robustness and Generalization Testing",
+        "内容": "Sikai Cheng, Reza Zandehshahvar, Haoruo Zhao, Daniel A. Garcia-Ulloa, Alejandro Villena-Rodriguez, Carles Navarro Manchón, Pascal Van Hentenryck。历史观测失真后模型排名是否稳定？CSI-4CAST 用 16 次含噪上行 CSI 报告预测随后 4 次干净下行 CSI。报告间隔 2.5 ms，按末次报告计为 2.5、5、7.5、10 ms。网络融合残差卷积、校正、通道混洗和 Transformer，分别处理同频和跨频。 第 7–10 页、图 5–6 将常规、噪声扰动和未见配置分开。常规测试按 NMSE 排第一的场景比例为 TDD 81.5%、FDD 44.4%，噪声扰动下变为 53.7%、38.7%。样本为独立生成的定长序列。",
+        "契合方向": "多步预测与噪声泛化",
+        "推荐理由": "可用公开代码复跑评测。相较只扫高斯噪声，固定轨迹和末次导频相位参考，在相同噪声能量下替换为突发噪声，逐时距比较 NMSE 与速率。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Machine Learning in Communications and Networking 4, 882–912，2026 年。所读版本 2026-03-23。正式发表。预印本 arXiv 2510.12996v2。作者仓库列明期刊，卷页见 IEEE 登记。DOI 10.1109/TMLCN.2026.3694830。发表依据 https://github.com/AI4OPT/CSI-4CAST",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2510.12996v2",
+        "检索来源": "https://arxiv.org/abs/2510.12996",
+        "筛选备注": "作者给历史 CSI 加噪，不含原始导频到 CSI 的全部前端。报告时距不含额外处理延迟，FDD 还需跨频映射。排名比例不表征平均降幅或真实跨站收益。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "https://github.com/AI4OPT/CSI-4CAST",
+        "代码/数据状态": "完整开源实现。作者仓库含数据生成、双工模型、训练、Wiener 基线及测试入口，Apache 2.0，静态核验，未运行。https://github.com/AI4OPT/CSI-4CAST",
+        "反馈匹配": "多步预测与噪声泛化",
+        "反馈权重说明": "可用公开代码复跑评测。相较只扫高斯噪声，固定轨迹和末次导频相位参考，在相同噪声能量下替换为突发噪声，逐时距比较 NMSE 与速率。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2510.12996v2",
+        "检索来源": "https://arxiv.org/abs/2510.12996",
+        "代码链接": "https://github.com/AI4OPT/CSI-4CAST",
+        "代码/数据状态": "https://github.com/AI4OPT/CSI-4CAST"
+      },
+      "report_url": "/papers/reports/2026-12-27/",
+      "report_section": "## 2. CSI-4CAST: A Hybrid Deep Learning Model for CSI Prediction with Comprehensive Robustness and Generalization Testing\n\nSikai Cheng, Reza Zandehshahvar, Haoruo Zhao, Daniel A. Garcia-Ulloa, Alejandro Villena-Rodriguez, Carles Navarro Manchón, Pascal Van Hentenryck。IEEE Transactions on Machine Learning in Communications and Networking 4, 882–912，2026 年。所读版本 2026-03-23。多步预测与噪声泛化\n\n历史观测失真后模型排名是否稳定？CSI-4CAST 用 16 次含噪上行 CSI 报告预测随后 4 次干净下行 CSI。报告间隔 2.5 ms，按末次报告计为 2.5、5、7.5、10 ms。网络融合残差卷积、校正、通道混洗和 Transformer，分别处理同频和跨频。\n\n第 7–10 页、图 5–6 将常规、噪声扰动和未见配置分开。常规测试按 NMSE 排第一的场景比例为 TDD 81.5%、FDD 44.4%，噪声扰动下变为 53.7%、38.7%。样本为独立生成的定长序列。\n\n**适用条件** 作者给历史 CSI 加噪，不含原始导频到 CSI 的全部前端。报告时距不含额外处理延迟，FDD 还需跨频映射。排名比例不表征平均降幅或真实跨站收益。\n\n**迁移对照** 可用公开代码复跑评测。相较只扫高斯噪声，固定轨迹和末次导频相位参考，在相同噪声能量下替换为突发噪声，逐时距比较 NMSE 与速率。\n\n**发表核验** 正式发表。预印本 arXiv 2510.12996v2。作者仓库列明期刊，卷页见 IEEE 登记。DOI 10.1109/TMLCN.2026.3694830。[arXiv 版本记录](https://arxiv.org/abs/2510.12996)。[期刊 DOI](https://doi.org/10.1109/TMLCN.2026.3694830) · [发表依据](https://github.com/AI4OPT/CSI-4CAST)。[所读版本 PDF](https://arxiv.org/pdf/2510.12996v2)。\n\n**代码** 完整开源实现。作者仓库含数据生成、双工模型、训练、Wiener 基线及测试入口，Apache 2.0，静态核验，未运行。[源码仓库](https://github.com/AI4OPT/CSI-4CAST)。[精确题名检索](https://github.com/search?q=%22CSI-4CAST%3A+A+Hybrid+Deep+Learning+Model+for+CSI+Prediction+with+Comprehensive+Robustness+and+Generalization+Testing%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-27/#paper-33c8d5ec835bdeed",
+      "paper_url": "/papers/items/33c8d5ec835bdeed/",
+      "paper_report_url": "/papers/items/33c8d5ec835bdeed/#paper-report",
+      "translations": [],
+      "links": [
+        "https://github.com/AI4OPT/CSI-4CAST",
+        "https://arxiv.org/pdf/2510.12996v2",
+        "https://arxiv.org/abs/2510.12996",
+        "https://doi.org/10.1109/TMLCN.2026.3694830",
+        "https://github.com/search?q=%22CSI-4CAST%3A+A+Hybrid+Deep+Learning+Model+for+CSI+Prediction+with+Comprehensive+Robustness+and+Generalization+Testing%22+in%3Areadme&type=repositories"
+      ],
+      "github": [
+        "https://github.com/AI4OPT/CSI-4CAST"
+      ],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2510.12996v2"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/33c8d5ec835bdeed/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "426d7803856bec03",
+      "date": "2026-12-27",
+      "title": "Phases Shift, Geometry Persists: Learning Multipath Priors for High-Mobility Channel Recovery",
+      "sheet": "每日论文推荐",
+      "row": 912,
+      "fields": {
+        "日期": "2026-12-27",
+        "标题": "Phases Shift, Geometry Persists: Learning Multipath Priors for High-Mobility Channel Recovery",
+        "内容": "Yumeng Zhang, Jiajia Guo, Wangqian Chen, Lunjie Zhu, Shi Jin, Jun Zhang。同一套几何信息如何同时服务当前估计和未来预测？GeoBayes-CR 从位置渲染时延–波束功率，利用当前稀疏导频更新视距概率和逐波束尺度。预测时再用速度和 −T、0 两包导频校正路径多普勒，以 0 为最近导频时刻，对第 1 至 T−1 个符号直接计算复信道，不用判决反馈。 表 I、图 6 中，高铁与 Denver 分别每 14、28 个符号更新，仿真导频信噪比为 10 dB。图 10 扫描 1–5 个时隙间隔，作者报告 Denver 的预测优势从 0.5 增至 3.7 dB。表 II(a) 则是同帧估计，冻结网络后仅把尺度权重退回先验，Denver 线性 NMSE 从 0.08630 升至 0.33687。",
+        "契合方向": "几何先验与未来复信道预测",
+        "推荐理由": "优先复现表 II(a) 的干预逻辑。相较仅渲染几何功率图，新增问题是当前导频改变了哪些尺度。固定地图和直达径权重，只切换尺度更新，分开看已测与未测误差。",
+        "顶刊顶会/机构依据": "arXiv，2026 年。所读版本 2026-12-06。预印本/状态未确认。预印本 arXiv 2612.09693v1。以预印本记录为据。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2612.09693v1",
+        "检索来源": "https://arxiv.org/abs/2612.09693",
+        "筛选备注": "实测 dc01 未另加噪声，只评估同帧估计。五个时间基线共享导频时刻估计值，几何、速度和不确定性输入仍有差别。跨包相位漂移需要另测。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。原文及来源页未提供实现，GitHub 精确题名与编号检索未找到作者实现。https://github.com/search?q=%22Phases+Shift%2C+Geometry+Persists%3A+Learning+Multipath+Priors+for+High-Mobility+Channel+Recovery%22+in%3Areadme&type=repositories",
+        "反馈匹配": "几何先验与未来复信道预测",
+        "反馈权重说明": "优先复现表 II(a) 的干预逻辑。相较仅渲染几何功率图，新增问题是当前导频改变了哪些尺度。固定地图和直达径权重，只切换尺度更新，分开看已测与未测误差。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2612.09693v1",
+        "检索来源": "https://arxiv.org/abs/2612.09693",
+        "代码/数据状态": "https://github.com/search?q=%22Phases+Shift%2C+Geometry+Persists%3A+Learning+Multipath+Priors+for+High-Mobility+Channel+Recovery%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-27/",
+      "report_section": "## 1. Phases Shift, Geometry Persists: Learning Multipath Priors for High-Mobility Channel Recovery\n\nYumeng Zhang, Jiajia Guo, Wangqian Chen, Lunjie Zhu, Shi Jin, Jun Zhang。arXiv，2026 年。所读版本 2026-12-06。几何先验与未来复信道预测\n\n同一套几何信息如何同时服务当前估计和未来预测？GeoBayes-CR 从位置渲染时延–波束功率，利用当前稀疏导频更新视距概率和逐波束尺度。预测时再用速度和 −T、0 两包导频校正路径多普勒，以 0 为最近导频时刻，对第 1 至 T−1 个符号直接计算复信道，不用判决反馈。\n\n表 I、图 6 中，高铁与 Denver 分别每 14、28 个符号更新，仿真导频信噪比为 10 dB。图 10 扫描 1–5 个时隙间隔，作者报告 Denver 的预测优势从 0.5 增至 3.7 dB。表 II(a) 则是同帧估计，冻结网络后仅把尺度权重退回先验，Denver 线性 NMSE 从 0.08630 升至 0.33687。\n\n**适用条件** 实测 dc01 未另加噪声，只评估同帧估计。五个时间基线共享导频时刻估计值，几何、速度和不确定性输入仍有差别。跨包相位漂移需要另测。\n\n**迁移对照** 优先复现表 II(a) 的干预逻辑。相较仅渲染几何功率图，新增问题是当前导频改变了哪些尺度。固定地图和直达径权重，只切换尺度更新，分开看已测与未测误差。\n\n**发表核验** 预印本/状态未确认。预印本 arXiv 2612.09693v1。[arXiv 版本记录](https://arxiv.org/abs/2612.09693)。[所读版本 PDF](https://arxiv.org/pdf/2612.09693v1)。\n\n**代码** 未发现公开代码。原文及来源页未提供实现，GitHub 精确题名与编号检索未找到作者实现。[精确题名检索](https://github.com/search?q=%22Phases+Shift%2C+Geometry+Persists%3A+Learning+Multipath+Priors+for+High-Mobility+Channel+Recovery%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-27/#paper-426d7803856bec03",
+      "paper_url": "/papers/items/426d7803856bec03/",
+      "paper_report_url": "/papers/items/426d7803856bec03/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2612.09693v1",
+        "https://arxiv.org/abs/2612.09693",
+        "https://github.com/search?q=%22Phases+Shift%2C+Geometry+Persists%3A+Learning+Multipath+Priors+for+High-Mobility+Channel+Recovery%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2612.09693v1"
+      ],
+      "hosted_pdfs": [],
+      "status": "预印本/状态未确认",
+      "translation_status": "running",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/426d7803856bec03/#paper-translation",
+      "full_translation_label": "全文翻译（进行中）"
+    },
     {
       "id": "7ab3603fac0d8d19",
       "date": "2026-12-26",
@@ -60763,6 +61300,17 @@
   ],
   "reports": [
     {
+      "date": "2026-12-27",
+      "url": "/papers/reports/2026-12-27/",
+      "source_file": "2026-12-27_每日前沿论文推荐.md",
+      "slug": "2026-12-27",
+      "covered_dates": [
+        "2026-12-27"
+      ],
+      "title": "2026 年 12 月 27 日每日前沿论文推荐",
+      "download": "/assets/papers/reports/2026-12-27.md"
+    },
+    {
       "date": "2026-12-26",
       "url": "/papers/reports/2026-12-26/",
       "source_file": "2026-12-26_每日前沿论文推荐.md",
@@ -74320,9 +74868,9 @@
   "pdf_mode": "links_only",
   "workbook_table": {
     "url": "/papers/table/",
-    "source_sha256": "79d9635b621c3bc9bae3654ba24c667b35840cf5cb5d19a60a877248ba824f8b",
+    "source_sha256": "a4e80b850e8ac95700a5dd4e89080f6d20bfb61eebdf03a72764d6d4df1423cd",
     "sheet": "每日论文推荐",
-    "row_count": 910,
+    "row_count": 920,
     "headers": [
       "日期",
       "标题",
