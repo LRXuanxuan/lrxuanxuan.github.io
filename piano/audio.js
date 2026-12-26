@@ -15,7 +15,8 @@ export function scoreClock(song) {
     factor(t) {return part(t)[2];}
   };
 }
-// Positions are sixteenth notes. Only the count-in depends on the current meter.
+// Positions are sixteenths. In 6/8 we count two dotted quarters, as on the score.
+export const beatTicks = meter => meter === '6/8' ? 6 : meter.endsWith('/8') ? 2 : 4;
 const dynamics = { p: 0.114, mp: 0.136, mf: 0.153, f: 0.169 };
 const sampleKey = pitch => Math.max(39, Math.min(84, 3 * Math.round(pitch / 3)));
 const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
@@ -104,7 +105,7 @@ export class Piano {
     const from = tick >= lo && tick < hi ? tick : lo;
     const bar = song.starts.findIndex(t => t > from) - 1;
     const prep = count ? song.starts[bar + 1] - song.starts[bar] : 0;
-    const beat = song.sigs[bar] === '6/8' ? 6 : 4;
+    const beat = beatTicks(song.sigs[bar]);
     const grid = scoreClock(song);
     const rate = 15 / (song.bpm * speed);
     const notes = hand === 3 ? [] : song.events.filter(([t, d, h]) =>

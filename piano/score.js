@@ -1,4 +1,4 @@
-import { Piano,scoreClock } from './audio.js?v=6';
+import { Piano,scoreClock,beatTicks } from './audio.js?v=7';
 import { createLyrics } from './lyrics.js?v=13';
 import { createPedals } from './pedal.js?v=4';
 
@@ -304,6 +304,60 @@ async function route() {
   const item = catalog.find(s => s.id===id) || catalog[0];
   if (item) await openScore(item,item.versions.find(v=>v.key===key) || item.versions[0]);
 }
+// The engraving spaces dense beats more generously. Read its columns once,
+// including rests and prolongation dashes, which have no playback events.
+function rhythmColumns(el) {
+  const columns = [];
+  let column;
+  // In the exported SVG a chord is a stack of digits, followed by its underlines.
+  // 3.7 = dash, 2.5 = duration line, 2.1 / 2 = sharp / flat, r=2.9 = dot.
+  const symbols = 'text[text-anchor="middle"], circle[r="2.9"], path[stroke-width="3.7"], ' +
+    'path[stroke-width="2.5"], path[stroke-width="2.1"], path[stroke-width="2"]';
+  for (const glyph of el.querySelectorAll(symbols)) {
+    const stroke = glyph.getAttribute('stroke-width');
+    if (glyph.localName === 'circle') { if (column) column.dotted = true; continue; }
+    if (stroke === '2.5') { if (column) column.duration /= 2; continue; }
+    if (stroke === '2.1' || stroke === '2') { if (column) column.accidental = true; continue; }
+    if (!stroke && !/^[0-7]$/.test(glyph.textContent)) continue;
+    // A dash starts 10.4 units before the column centre.
+    const x = stroke ? parseFloat(glyph.getAttribute('d').slice(1)) + 10.4 : +glyph.getAttribute('x');
+    const hand = glyph.getAttribute(stroke ? 'stroke' : 'fill');
+    if (column && column.x === x && column.hand === hand) continue;
+    column = {x,hand,duration:4};
+    columns.push(column);
+  }
+  return columns;
+}
+function beatEdges(index,x,width,columns) {
+  const length = score.starts[index+1] - score.starts[index];
+  const step = beatTicks(score.sigs[index]);
+  const count = length / step;
+  const ends = new Map();
+  const left = Array(count).fill(Infinity), right = Array(count).fill(-Infinity);
+  for (const c of columns) {
+    if (c.x < x || c.x >= x+width) continue;
+    const t = ends.get(c.hand) || 0;
+    ends.set(c.hand,t + c.duration * (c.dotted ? 1.5 : 1));
+    const i = Math.floor(t / step);
+    left[i] = Math.min(left[i],c.x - (c.accidental ? 12 : 0));
+    right[i] = Math.max(right[i],c.x + (c.dotted ? 6 : 0));
+  }
+  // If a future exporter changes its symbols, still show the timed beats.
+  if (ends.size !== 2 || [...ends.values()].some(t=>t!==length)) {
+    return Array.from({length:count+1},(_,i)=>x+width*i/count);
+  }
+  const edges = [x];
+  for (let i=1; i<count; i++) {
+    // A held note can span a full beat without another printed symbol.
+    let a=i-1, b=i;
+    while (a>0 && !Number.isFinite(right[a])) a--;
+    while (b<count && !Number.isFinite(left[b])) b++;
+    const stop = b<count ? left[b] : x+width;
+    edges.push(right[a] + (stop-right[a])*(i-a)/(b-a+1));
+  }
+  edges.push(x+width);
+  return edges;
+}
 function buildLines() {
   const group = document.createDocumentFragment();
   lines = [];
@@ -314,6 +368,7 @@ function buildLines() {
     el.setAttribute('class','line');
     // The local score exporter allow-lists the SVG elements and attributes.
     el.innerHTML = svg;
+    const columns = rhythmColumns(el);
     const line = {el, first:loc[0][0], end:loc[loc.length-1][0]+1, index:lines.length};
     lines.push(line);
     for (const [index,x,w] of loc) {
@@ -321,7 +376,7 @@ function buildLines() {
       for (const [attr,value] of Object.entries({x,y:0,width:w,height:173,class:'target',
         'data-bar':index,role:'button','aria-label':'第 '+(index+1)+' 小节'})) hit.setAttribute(attr,value);
       el.append(hit);
-      boxes[index] = {line,hit};
+      boxes[index] = {line,hit,edges:beatEdges(index,x,w,columns)};
     }
     group.append(el);
   }
@@ -336,11 +391,32 @@ mark.setAttribute('class','mark');
 mark.setAttribute('y',1);
 mark.setAttribute('height',171);
 mark.setAttribute('rx',10);
+const beat = document.createElementNS(svgNS,'rect');
+beat.setAttribute('class','beat');
+beat.setAttribute('aria-hidden','true');
+beat.setAttribute('y',27);
+beat.setAttribute('height',142);
+beat.setAttribute('rx',7);
+function beatAt(pos) {
+  return Math.floor((pos-score.starts[bar])/beatTicks(score.sigs[bar]));
+}
+function followBeat(pos) {
+  const {edges,line} = boxes[bar];
+  const i = beatAt(pos);
+  if (beat.parentNode===line.el && beat.dataset.index===String(bar) && beat.dataset.beat===String(i+1)) return;
+  beat.dataset.index = bar;
+  beat.dataset.beat = i+1;
+  beat.setAttribute('x',edges[i]+1);
+  beat.setAttribute('width',edges[i+1]-edges[i]-2);
+  if (beat.parentNode!==line.el) mark.after(beat);
+  if (i>0 && line.end===line.first+1 && stage.scrollWidth>stage.clientWidth) reveal(bar,false);
+}
 function metadata() {
   if (!score) return;
   const meter = score.sigs[bar];
-  const speed = Math.round(score.bpm / scoreClock(score).factor(score.starts[bar]) * (meter==='6/8' ? 2/3 : 1) * +$('speed').value);
-  $('meta').textContent = '1=C　' + meter + '　' + (meter==='6/8' ? '♩. ' : '♩ ') + speed;
+  const step = beatTicks(meter);
+  const speed = Math.round(score.bpm / scoreClock(score).factor(score.starts[bar]) * 4 / step * +$('speed').value);
+  $('meta').textContent = '1=C　' + meter + '　' + (step===6 ? '♩. ' : step===2 ? '♪ ' : '♩ ') + speed;
 }
 function paint(pos, force=false) {
   tick = pos;
@@ -349,10 +425,14 @@ function paint(pos, force=false) {
   const unchanged=pos>=score.starts[bar] && pos<score.starts[bar+1];
   if (!unchanged) bar = Math.max(0,score.starts.findIndex(t=>t>Math.min(tick,score.starts[boxes.length]-.001))-1);
   pedals.follow(playingNotes ? pos : -1,bar);
-  if (!force && unchanged) return;
   const {line,hit} = boxes[bar];
-  line.el.prepend(mark);
-  for (const k of ['x','width']) mark.setAttribute(k,hit.getAttribute(k));
+  if (force || !unchanged) {
+    line.el.prepend(mark);
+    for (const k of ['x','width']) mark.setAttribute(k,hit.getAttribute(k));
+  }
+  if (playingNotes) followBeat(pos);
+  else beat.remove();
+  if (!force && unchanged) return;
   if (prev) prev.el.classList.remove('loop');
   line.el.classList.toggle('loop',looping);
   $('repeat').setAttribute('aria-pressed',String(looping));
@@ -378,7 +458,18 @@ function reveal(index, force=true) {
   const previous = Math.max(0,Math.min(Math.floor(room/rect.height),Math.round(room*.32/rect.height)));
   const top = rect.top-parent.top+stage.scrollTop-previous*rect.height-3;
   let left = 0;
-  if (stage.scrollWidth>stage.clientWidth) left = (hit.left+hit.right-parent.left-parent.right)/2+stage.scrollLeft;
+  if (hit.width>stage.clientWidth) {
+    // At large print sizes a one-measure line can be wider than the phone.
+    // Keep the next beat visible too, without panning on every beat.
+    const {edges} = box;
+    const i = index===bar ? Math.min(beatAt(tick),edges.length-2) : 0;
+    const scale = hit.width/(edges.at(-1)-edges[0]);
+    const at = j => hit.left-parent.left+stage.scrollLeft+(edges[j]-edges[0])*scale;
+    const ahead = at(Math.min(i+2,edges.length-1));
+    if (ahead>stage.clientWidth-8) left = Math.min(at(i)-8,stage.scrollWidth-stage.clientWidth);
+  } else if (stage.scrollWidth>stage.clientWidth) {
+    left = (hit.left+hit.right-parent.left-parent.right)/2+stage.scrollLeft;
+  }
   const smooth = !force && !matchMedia('(prefers-reduced-motion: reduce)').matches;
   stage.scrollTo({top:Math.max(0,top),left:Math.max(0,left),behavior:smooth?'smooth':'auto'});
 }

@@ -99,7 +99,8 @@ button.range-tag::after {content:' ›'}
 .line {width:100%;display:block;border-bottom:1px solid var(--rule);cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:manipulation}
 .line text {pointer-events:none}
 #paper[data-cols="2"] .line:nth-child(even) {border-left:1px solid var(--rule)}
-.line .mark {fill:#ffedc9;stroke:#d4a865;stroke-width:1.6}
+.line .mark {fill:#fff2d9;stroke:#d4a865;stroke-width:1.6}
+.line .beat {fill:#ffce69;stroke:#d68a26;stroke-width:2;pointer-events:none}
 .line .target {fill:transparent;outline:none}
 .line .target:focus-visible {stroke:var(--jade);stroke-width:3}
 .line.loop {background:#ebf4ec}
