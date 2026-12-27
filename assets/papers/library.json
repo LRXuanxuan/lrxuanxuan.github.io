@@ -199,7 +199,13 @@
       "report_entry_url": "/papers/reports/2026-12-28/#paper-d719cd337e2ff53e",
       "paper_url": "/papers/items/d719cd337e2ff53e/",
       "paper_report_url": "/papers/items/d719cd337e2ff53e/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-28-f2c26ff6d0e7625df7775829/#paper-d719cd337e2ff53e",
+          "scope": "全文中文译文",
+          "title": "Cross-Validated Tuning of Shrinkage Factors for MVDR Beamforming Based on Regularized Covariance Matrix Estimation"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2104.01909v1",
         "https://arxiv.org/abs/2104.01909",
@@ -211,10 +217,10 @@
       ],
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/d719cd337e2ff53e/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-28-f2c26ff6d0e7625df7775829/#paper-d719cd337e2ff53e",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "775a69311474e596",
@@ -252,7 +258,13 @@
       "report_entry_url": "/papers/reports/2026-12-28/#paper-775a69311474e596",
       "paper_url": "/papers/items/775a69311474e596/",
       "paper_report_url": "/papers/items/775a69311474e596/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-28-a6cf1ee61d8cee8e5008a968/#paper-775a69311474e596",
+          "scope": "全文中文译文",
+          "title": "Shrinkage Algorithms for MMSE Covariance Estimation"
+        }
+      ],
       "links": [
         "https://weizmann.elsevierpure.com/en/publications/shrinkage-algorithms-for-mmse-covariance-estimation/",
         "https://arxiv.org/pdf/0907.4698v1",
@@ -269,10 +281,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/775a69311474e596/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-28-a6cf1ee61d8cee8e5008a968/#paper-775a69311474e596",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "5c6b4b08b297a253",
@@ -309,7 +321,13 @@
       "report_entry_url": "/papers/reports/2026-12-28/#paper-5c6b4b08b297a253",
       "paper_url": "/papers/items/5c6b4b08b297a253/",
       "paper_report_url": "/papers/items/5c6b4b08b297a253/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-28-29d9f0a42bcbba7905ac8d24/#paper-5c6b4b08b297a253",
+          "scope": "全文中文译文",
+          "title": "A Coordinated Approach to Channel Estimation in Large-scale Multiple-antenna Systems"
+        }
+      ],
       "links": [
         "https://www.eurecom.fr/fr/publication/3665",
         "https://arxiv.org/pdf/1203.5924v2",
@@ -323,10 +341,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/5c6b4b08b297a253/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-28-29d9f0a42bcbba7905ac8d24/#paper-5c6b4b08b297a253",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "704045446195e220",
@@ -364,7 +382,13 @@
       "report_entry_url": "/papers/reports/2026-12-28/#paper-704045446195e220",
       "paper_url": "/papers/items/704045446195e220/",
       "paper_report_url": "/papers/items/704045446195e220/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-28-97394b5f8f5c62f89e7f4e0c/#paper-704045446195e220",
+          "scope": "全文中文译文",
+          "title": "Downlink Channel Covariance Matrix Reconstruction for FDD Massive MIMO Systems with Limited Feedback"
+        }
+      ],
       "links": [
         "https://www.slai.edu.cn/en/teacher/138",
         "https://arxiv.org/pdf/2204.00779v2",
@@ -381,10 +405,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/704045446195e220/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-28-97394b5f8f5c62f89e7f4e0c/#paper-704045446195e220",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "fb3111a6946e713a",
@@ -421,7 +445,13 @@
       "report_entry_url": "/papers/reports/2026-12-28/#paper-fb3111a6946e713a",
       "paper_url": "/papers/items/fb3111a6946e713a/",
       "paper_report_url": "/papers/items/fb3111a6946e713a/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-28-777dee0bac8f242755fc2e37/#paper-fb3111a6946e713a",
+          "scope": "全文中文译文",
+          "title": "Data-Efficient Multimodal Beam Prediction in ISAC-Enabled MIMO Systems"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive#:~:text=Data-Efficient%20Multimodal%20Beam%20Prediction%20in%20ISAC-Enabled%20MIMO%20Systems",
         "https://globecom2026.ieee-globecom.org/events/sac-isac-p1-topics-isac-interactive",
@@ -433,10 +463,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/fb3111a6946e713a/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-28-777dee0bac8f242755fc2e37/#paper-fb3111a6946e713a",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "2a6e672bf46b57a3",
@@ -473,7 +503,13 @@
       "report_entry_url": "/papers/reports/2026-12-28/#paper-2a6e672bf46b57a3",
       "paper_url": "/papers/items/2a6e672bf46b57a3/",
       "paper_report_url": "/papers/items/2a6e672bf46b57a3/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-28-8e203b801da5bf832cf47293/#paper-2a6e672bf46b57a3",
+          "scope": "全文中文译文",
+          "title": "Dual-Iteration Denoising Diffusion Probabilistic Models for Joint Channel Estimation and Symbol Recovery in OFDM Systems"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive#:~:text=Dual-Iteration%20Denoising%20Diffusion%20Probabilistic%20Models%20for%20Joint%20Channel%20Estimation%20and%20Symbol%20Recovery%20in%20OFDM%20Systems",
         "https://globecom2026.ieee-globecom.org/events/mlcn-p2-topics-mlcn-interactive",
@@ -485,10 +521,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/2a6e672bf46b57a3/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-28-8e203b801da5bf832cf47293/#paper-2a6e672bf46b57a3",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "2ebee8f623d094e2",
@@ -525,7 +561,13 @@
       "report_entry_url": "/papers/reports/2026-12-28/#paper-2ebee8f623d094e2",
       "paper_url": "/papers/items/2ebee8f623d094e2/",
       "paper_report_url": "/papers/items/2ebee8f623d094e2/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-28-87d11117cded3622ae9a1469/#paper-2ebee8f623d094e2",
+          "scope": "全文中文译文",
+          "title": "Pilot-Free Optimal Control over Wireless Networks: A Control-Aided Channel Prediction Approach"
+        }
+      ],
       "links": [
         "https://www.eurecom.fr/en/publication/8650",
         "https://arxiv.org/pdf/2602.21752v1",
@@ -538,10 +580,10 @@
       ],
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/2ebee8f623d094e2/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-28-87d11117cded3622ae9a1469/#paper-2ebee8f623d094e2",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "aa21467317f76e8a",
@@ -578,7 +620,13 @@
       "report_entry_url": "/papers/reports/2026-12-28/#paper-aa21467317f76e8a",
       "paper_url": "/papers/items/aa21467317f76e8a/",
       "paper_report_url": "/papers/items/aa21467317f76e8a/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-28-8c4b140a24efd618220de6e2/#paper-aa21467317f76e8a",
+          "scope": "全文中文译文",
+          "title": "Predicting Future CSI Feedback For Highly-Mobile Massive MIMO Systems"
+        }
+      ],
       "links": [
         "https://asu.elsevierpure.com/en/publications/predicting-future-csi-feedback-for-highly-mobile-massive-mimo-sys/",
         "https://arxiv.org/pdf/2202.02492v1",
@@ -592,10 +640,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/aa21467317f76e8a/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-28-8c4b140a24efd618220de6e2/#paper-aa21467317f76e8a",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "44afde2f9c415ea7",
@@ -632,7 +680,13 @@
       "report_entry_url": "/papers/reports/2026-12-28/#paper-44afde2f9c415ea7",
       "paper_url": "/papers/items/44afde2f9c415ea7/",
       "paper_report_url": "/papers/items/44afde2f9c415ea7/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-28-3f5d4168841eeb5b7f213b13/#paper-44afde2f9c415ea7",
+          "scope": "全文中文译文",
+          "title": "Deep Learning-Aided Delay-Tolerant Zero-Forcing Precoding in Cell-Free Massive MIMO"
+        }
+      ],
       "links": [
         "https://www.dfki.de/en/web/research/projects-and-publications/publication/12631",
         "https://arxiv.org/pdf/2210.05229v1",
@@ -646,10 +700,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/44afde2f9c415ea7/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-28-3f5d4168841eeb5b7f213b13/#paper-44afde2f9c415ea7",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "5600a9407a600001",
@@ -686,7 +740,13 @@
       "report_entry_url": "/papers/reports/2026-12-28/#paper-5600a9407a600001",
       "paper_url": "/papers/items/5600a9407a600001/",
       "paper_report_url": "/papers/items/5600a9407a600001/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-28-174a7012fb6f4ccb5342b90e/#paper-5600a9407a600001",
+          "scope": "全文中文译文",
+          "title": "Towards Optimal Pilot Spacing and Power Control in Multi-Antenna Systems Operating Over Non-Stationary Rician Aging Channels"
+        }
+      ],
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/10741213/",
         "https://arxiv.org/pdf/2401.13368v1",
@@ -700,10 +760,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "running",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/5600a9407a600001/#paper-translation",
-      "full_translation_label": "全文翻译（进行中）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-28-174a7012fb6f4ccb5342b90e/#paper-5600a9407a600001",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "447b7b59c336515b",
@@ -63116,6 +63176,116 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-28",
+      "url": "/papers/translations/2026-12-28-f2c26ff6d0e7625df7775829/",
+      "slug": "2026-12-28-f2c26ff6d0e7625df7775829",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Cross-Validated Tuning of Shrinkage Factors for MVDR Beamforming Based on Regularized Covariance Matrix Estimation",
+      "paper_id": "arxiv-2104.01909",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-28-f2c26ff6d0e7625df7775829.md"
+    },
+    {
+      "date": "2026-12-28",
+      "url": "/papers/translations/2026-12-28-a6cf1ee61d8cee8e5008a968/",
+      "slug": "2026-12-28-a6cf1ee61d8cee8e5008a968",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Shrinkage Algorithms for MMSE Covariance Estimation",
+      "paper_id": "arxiv-0907.4698",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-28-a6cf1ee61d8cee8e5008a968.md"
+    },
+    {
+      "date": "2026-12-28",
+      "url": "/papers/translations/2026-12-28-97394b5f8f5c62f89e7f4e0c/",
+      "slug": "2026-12-28-97394b5f8f5c62f89e7f4e0c",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Downlink Channel Covariance Matrix Reconstruction for FDD Massive MIMO Systems with Limited Feedback",
+      "paper_id": "arxiv-2204.00779",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-28-97394b5f8f5c62f89e7f4e0c.md"
+    },
+    {
+      "date": "2026-12-28",
+      "url": "/papers/translations/2026-12-28-8e203b801da5bf832cf47293/",
+      "slug": "2026-12-28-8e203b801da5bf832cf47293",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Dual-Iteration Denoising Diffusion Probabilistic Models for Joint Channel Estimation and Symbol Recovery in OFDM Systems",
+      "paper_id": "gc26-2026007638",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-28-8e203b801da5bf832cf47293.md"
+    },
+    {
+      "date": "2026-12-28",
+      "url": "/papers/translations/2026-12-28-8c4b140a24efd618220de6e2/",
+      "slug": "2026-12-28-8c4b140a24efd618220de6e2",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Predicting Future CSI Feedback For Highly-Mobile Massive MIMO Systems",
+      "paper_id": "arxiv-2202.02492",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-28-8c4b140a24efd618220de6e2.md"
+    },
+    {
+      "date": "2026-12-28",
+      "url": "/papers/translations/2026-12-28-87d11117cded3622ae9a1469/",
+      "slug": "2026-12-28-87d11117cded3622ae9a1469",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Pilot-Free Optimal Control over Wireless Networks: A Control-Aided Channel Prediction Approach",
+      "paper_id": "arxiv-2602.21752",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-28-87d11117cded3622ae9a1469.md"
+    },
+    {
+      "date": "2026-12-28",
+      "url": "/papers/translations/2026-12-28-777dee0bac8f242755fc2e37/",
+      "slug": "2026-12-28-777dee0bac8f242755fc2e37",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Data-Efficient Multimodal Beam Prediction in ISAC-Enabled MIMO Systems",
+      "paper_id": "gc26-2026008438",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-28-777dee0bac8f242755fc2e37.md"
+    },
+    {
+      "date": "2026-12-28",
+      "url": "/papers/translations/2026-12-28-3f5d4168841eeb5b7f213b13/",
+      "slug": "2026-12-28-3f5d4168841eeb5b7f213b13",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Deep Learning-Aided Delay-Tolerant Zero-Forcing Precoding in Cell-Free Massive MIMO",
+      "paper_id": "arxiv-2210.05229",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-28-3f5d4168841eeb5b7f213b13.md"
+    },
+    {
+      "date": "2026-12-28",
+      "url": "/papers/translations/2026-12-28-29d9f0a42bcbba7905ac8d24/",
+      "slug": "2026-12-28-29d9f0a42bcbba7905ac8d24",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "A Coordinated Approach to Channel Estimation in Large-scale Multiple-antenna Systems",
+      "paper_id": "arxiv-1203.5924",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-28-29d9f0a42bcbba7905ac8d24.md"
+    },
+    {
+      "date": "2026-12-28",
+      "url": "/papers/translations/2026-12-28-174a7012fb6f4ccb5342b90e/",
+      "slug": "2026-12-28-174a7012fb6f4ccb5342b90e",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Towards Optimal Pilot Spacing and Power Control in Multi-Antenna Systems Operating Over Non-Stationary Rician Aging Channels",
+      "paper_id": "arxiv-2401.13368",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-28-174a7012fb6f4ccb5342b90e.md"
+    },
     {
       "date": "2026-12-27",
       "url": "/papers/translations/2026-12-27-df56be6e27332a94df5734f7/",
