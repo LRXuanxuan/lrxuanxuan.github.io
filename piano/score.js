@@ -391,6 +391,13 @@ mark.setAttribute('class','mark');
 mark.setAttribute('y',1);
 mark.setAttribute('height',171);
 mark.setAttribute('rx',10);
+const barShading = $('barShading');
+try { barShading.checked = localStorage.getItem('piano-bar-shading')==='on'; } catch {}
+mark.classList.toggle('shaded',barShading.checked);
+barShading.onchange = () => {
+  mark.classList.toggle('shaded',barShading.checked);
+  try { localStorage.setItem('piano-bar-shading',barShading.checked ? 'on' : 'off'); } catch {}
+};
 const beat = document.createElementNS(svgNS,'rect');
 beat.setAttribute('class','beat');
 beat.setAttribute('aria-hidden','true');

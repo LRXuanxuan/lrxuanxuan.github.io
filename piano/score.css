@@ -99,7 +99,9 @@ button.range-tag::after {content:' ›'}
 .line {width:100%;display:block;border-bottom:1px solid var(--rule);cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:manipulation}
 .line text {pointer-events:none}
 #paper[data-cols="2"] .line:nth-child(even) {border-left:1px solid var(--rule)}
-.line .mark {fill:#fff2d9;stroke:#d4a865;stroke-width:1.6}
+.line .mark {fill:none;stroke:#93ada5;stroke-width:1.6;pointer-events:none}
+.line .mark:has(+ .beat) {stroke:none}
+.line .mark.shaded {fill:#fff2d9;stroke:#d4a865}
 .line .beat {fill:#ffce69;stroke:#d68a26;stroke-width:2;pointer-events:none}
 .line .target {fill:transparent;outline:none}
 .line .target:focus-visible {stroke:var(--jade);stroke-width:3}
@@ -133,6 +135,8 @@ footer select:disabled {color:white;opacity:.9}
 #sheet p {margin:6px 0}
 #sheet ul {padding-left:1.4em;overflow-wrap:anywhere}
 #sheet .note,#details {color:var(--dim);font-size:13px}
+.bar-shading {display:flex;align-items:center;gap:9px;min-height:44px;margin-top:12px;cursor:pointer}
+.bar-shading input {width:18px;height:18px;margin:0;accent-color:var(--jade);cursor:pointer}
 .files {display:grid; grid-template-columns:1fr 1fr;gap:8px}
 .files a,#books a {background:var(--wash);padding:10px;border-radius:8px;text-decoration:none;text-align:center;font-weight:550}
 #books div {display:flex; gap:8px; align-items:center; margin-bottom:9px}
