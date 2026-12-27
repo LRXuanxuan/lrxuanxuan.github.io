@@ -7142,5 +7142,85 @@
   "full": true,
   "public": true,
   "label": "阅读全文翻译"
+ },
+ "5600a9407a600001": {
+  "url": "/papers/translations/2026-12-28-174a7012fb6f4ccb5342b90e/",
+  "title": "非平稳 Rician 老化信道下多天线系统的最优导频间距与功率控制研究｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 13 页全节；编号公式 76 式；表格 28 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "44afde2f9c415ea7": {
+  "url": "/papers/translations/2026-12-28-3f5d4168841eeb5b7f213b13/",
+  "title": "深度学习辅助的无小区大规模多输入多输出（Multiple-Input Multiple-Output，MIMO）系统时延容忍迫零预编码｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 5 页全节；编号公式 15 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "aa21467317f76e8a": {
+  "url": "/papers/translations/2026-12-28-8c4b140a24efd618220de6e2/",
+  "title": "高移动性大规模多输入多输出（Multiple-Input Multiple-Output，MIMO）系统的未来信道状态信息（Channel State Information，CSI）反馈预测｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 16 式；表格 14 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "2ebee8f623d094e2": {
+  "url": "/papers/translations/2026-12-28-87d11117cded3622ae9a1469/",
+  "title": "无线网络上的无导频最优控制：一种控制辅助信道预测方法｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 16 页全节；编号公式 70 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "2a6e672bf46b57a3": {
+  "url": "/papers/translations/2026-12-28-8e203b801da5bf832cf47293/",
+  "title": "用于正交频分复用（Orthogonal Frequency Division Multiplexing，OFDM）系统联合信道估计与符号恢复的双迭代去噪扩散概率模型｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 12 式；表格 4 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "fb3111a6946e713a": {
+  "url": "/papers/translations/2026-12-28-777dee0bac8f242755fc2e37/",
+  "title": "通感一体化（Integrated Sensing and Communication，ISAC）多输入多输出（Multiple-Input Multiple-Output，MIMO）系统中的高数据效率多模态波束预测｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 24 式；表格 6 行；参考文献英文原条目；原文为 IEEE GLOBECOM 2026 录用论文（IEEE 版权）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "704045446195e220": {
+  "url": "/papers/translations/2026-12-28-97394b5f8f5c62f89e7f4e0c/",
+  "title": "有限反馈频分双工（Frequency Division Duplex，FDD）大规模多输入多输出（Multiple-Input and Multiple-Output，MIMO）系统的下行信道协方差矩阵重构｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 16 页全节；编号公式 139 式；表格 7 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "5c6b4b08b297a253": {
+  "url": "/papers/translations/2026-12-28-29d9f0a42bcbba7905ac8d24/",
+  "title": "大规模多天线系统中的协作信道估计方法｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 10 页全节；编号公式 38 式；表格 9 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "775a69311474e596": {
+  "url": "/papers/translations/2026-12-28-a6cf1ee61d8cee8e5008a968/",
+  "title": "用于最小均方误差（Minimum Mean-Squared Error，MMSE）协方差估计的收缩算法｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 28 页全节；编号公式 84 式；表格 4 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "d719cd337e2ff53e": {
+  "url": "/papers/translations/2026-12-28-f2c26ff6d0e7625df7775829/",
+  "title": "基于正则化协方差矩阵估计的最小方差无失真响应（Minimum Variance Distortionless Response，MVDR）波束成形收缩因子交叉验证调节｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 15 页全节；编号公式 66 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
  }
 }
