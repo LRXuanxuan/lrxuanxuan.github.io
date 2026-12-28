@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "每日论文推荐.xlsx",
-  "source_sha256": "af94827af72eb9fa05a655ffb32e74c1fee1ec156d30cc9aa9449c57e6721672",
+  "source_sha256": "07a6cc3ed2a766129052da38ec1277be504aa43f66e2ba0e81b917e726bc1b49",
   "translation_progress": {
     "target": 315,
     "completed": 281,
@@ -23,7 +23,7 @@
   "sheets": [
     {
       "name": "每日论文推荐",
-      "count": 930,
+      "count": 940,
       "headers": [
         "日期",
         "标题",
@@ -45,8 +45,9 @@
       ]
     }
   ],
-  "total": 1106,
+  "total": 1116,
   "dates": [
+    "2026-12-29",
     "2026-12-28",
     "2026-12-27",
     "2026-12-26",
@@ -162,8 +163,545 @@
     "2026-07-12",
     "2026-07-11"
   ],
-  "latest_date": "2026-12-28",
+  "latest_date": "2026-12-29",
   "papers": [
+    {
+      "id": "0e09b798c3e1066d",
+      "date": "2026-12-29",
+      "title": "Estimation for the Linear Model with Uncertain Covariance Matrices",
+      "sheet": "每日论文推荐",
+      "row": 941,
+      "fields": {
+        "日期": "2026-12-29",
+        "标题": "Estimation for the Linear Model with Uncertain Covariance Matrices",
+        "内容": "Dave Zachariah, Nafiseh Shariati, Mats Bengtsson, Magnus Jansson, Saikat Chatterjee。当先验协方差和噪声协方差都不可靠时，固定线性估计器会怎样失效？Zachariah 等对两者设逆 Wishart 先验，由多次线性观测联合估计信号和统计量，以固定点迭代求解 CMAP，并给出变分近似。 图 5、7 在 N=4 的设置中比较不同先验确定度。当主要依赖噪声统计时，低信噪比下 CMAP 平均误差可略高于 MAP，误差尾部却下降更快。图 13 比较一个典型实现的迭代收敛。",
+        "契合方向": "信号先验和观测噪声同时失配",
+        "推荐理由": "适合构造失配基线。区别于只调地图置信度，先在满秩小问题复核，再在欠定情形采用同一正则初始化。分别只扰动先验或噪声，报告均值、95% 分位误差、迭代数与失败率。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Signal Processing 62, 1525–1535，2014 年。所读版本 2014-01-28。正式发表。预印本 arXiv 1401.7195v1。DOI 10.1109/TSP.2014.2301973。发表依据 https://d3c-group.github.io/publications/",
+        "发表年份": "2014",
+        "论文下载链接": "https://arxiv.org/pdf/1401.7195v1",
+        "检索来源": "https://arxiv.org/abs/1401.7195",
+        "筛选备注": "原文观测矩阵满列秩，固定点目标非凸。稀疏导频通常存在零空间，直接照搬涉及无偏解的初始化可能失效。单个收敛轨迹也无法保证全局最优。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "作者预告/部分代码。论文第 10 页仅声明图 2、5、12 的代码。KTH 原地址返回 404，未找到可运行副本。证据见原文。https://arxiv.org/pdf/1401.7195v1#page=10",
+        "反馈匹配": "信号先验和观测噪声同时失配",
+        "反馈权重说明": "适合构造失配基线。区别于只调地图置信度，先在满秩小问题复核，再在欠定情形采用同一正则初始化。分别只扰动先验或噪声，报告均值、95% 分位误差、迭代数与失败率。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1401.7195v1",
+        "检索来源": "https://arxiv.org/abs/1401.7195",
+        "代码/数据状态": "https://arxiv.org/pdf/1401.7195v1#page=10"
+      },
+      "report_url": "/papers/reports/2026-12-29/",
+      "report_section": "## 10. Estimation for the Linear Model with Uncertain Covariance Matrices\n\nDave Zachariah, Nafiseh Shariati, Mats Bengtsson, Magnus Jansson, Saikat Chatterjee。IEEE Transactions on Signal Processing 62, 1525–1535，2014 年。所读版本 2014-01-28。信号先验和观测噪声同时失配\n\n当先验协方差和噪声协方差都不可靠时，固定线性估计器会怎样失效？Zachariah 等对两者设逆 Wishart 先验，由多次线性观测联合估计信号和统计量，以固定点迭代求解 CMAP，并给出变分近似。\n\n图 5、7 在 N=4 的设置中比较不同先验确定度。当主要依赖噪声统计时，低信噪比下 CMAP 平均误差可略高于 MAP，误差尾部却下降更快。图 13 比较一个典型实现的迭代收敛。\n\n**适用条件** 原文观测矩阵满列秩，固定点目标非凸。稀疏导频通常存在零空间，直接照搬涉及无偏解的初始化可能失效。单个收敛轨迹也无法保证全局最优。\n\n**迁移对照** 适合构造失配基线。区别于只调地图置信度，先在满秩小问题复核，再在欠定情形采用同一正则初始化。分别只扰动先验或噪声，报告均值、95% 分位误差、迭代数与失败率。\n\n**发表核验** 正式发表。预印本 arXiv 1401.7195v1。DOI 10.1109/TSP.2014.2301973。[arXiv 版本记录](https://arxiv.org/abs/1401.7195)。[出版 DOI](https://doi.org/10.1109/TSP.2014.2301973) · [发表依据](https://d3c-group.github.io/publications/)。[所读版本 PDF](https://arxiv.org/pdf/1401.7195v1)。\n\n**代码** 作者预告/部分代码。论文第 10 页仅声明图 2、5、12 的代码。KTH 原地址返回 404，未找到可运行副本。证据见原文。[原文代码声明](https://arxiv.org/pdf/1401.7195v1#page=10)。[精确题名检索](https://github.com/search?q=%22Estimation+for+the+Linear+Model+with+Uncertain+Covariance+Matrices%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-29/#paper-0e09b798c3e1066d",
+      "paper_url": "/papers/items/0e09b798c3e1066d/",
+      "paper_report_url": "/papers/items/0e09b798c3e1066d/#paper-report",
+      "translations": [],
+      "links": [
+        "https://d3c-group.github.io/publications/",
+        "https://arxiv.org/pdf/1401.7195v1",
+        "https://arxiv.org/abs/1401.7195",
+        "https://arxiv.org/pdf/1401.7195v1#page=10",
+        "https://doi.org/10.1109/TSP.2014.2301973",
+        "https://github.com/search?q=%22Estimation+for+the+Linear+Model+with+Uncertain+Covariance+Matrices%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1401.7195v1"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/0e09b798c3e1066d/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "318b4cd4b490bd84",
+      "date": "2026-12-29",
+      "title": "Covariance Estimation under Missing Observations and $L_4-L_2$ Moment Equivalence",
+      "sheet": "每日论文推荐",
+      "row": 940,
+      "fields": {
+        "日期": "2026-12-29",
+        "标题": "Covariance Estimation under Missing Observations and $L_4-L_2$ Moment Equivalence",
+        "内容": "Pedro Abdalla。少量大幅样本和缺失观测同时存在时，需要多少独立快照？Abdalla 在所有方向的四阶矩与二阶矩满足等价条件时，研究零均值实向量逐坐标独立保留后的协方差估计。 第 2 页定理 1 给出的相对算子范数误差上界为 C(κ)√[(r+log(1/δ))/N]/p，成功概率至少 1−δ，r 为有效秩。由该上界推算，在其余量固定时，保留率减半需四倍样本才能维持同一上界。",
+        "契合方向": "重尾样本与稀疏观测的代价",
+        "推荐理由": "只作样本量理论参照。与第 7 篇的非均匀掩码分开，先在独立快照上配对改变保留率与样本数，再换成连续轨迹。比较谱范数和未测风险，观察理论缩放何时偏离。",
+        "顶刊顶会/机构依据": "Electronic Journal of Statistics 18, 2665–2686，2024 年。所读版本 2024-06-14。正式发表。预印本 arXiv 2305.12981v2。DOI 10.1214/24-EJS2264。发表依据 https://projecteuclid.org/journals/electronic-journal-of-statistics/volume-18/issue-1/Covariance-estimation-under-missing-observations-and-L4L2-moment-equivalence/10.1214/24-EJS2264.pdf#page=1",
+        "发表年份": "2024",
+        "论文下载链接": "https://arxiv.org/pdf/2305.12981v2",
+        "检索来源": "https://arxiv.org/abs/2305.12981",
+        "筛选备注": "摘要称 p 为缺失概率，正文的伯努利乘子取 1 的概率为 p，这里按正文解释。第 3 页说明估计器计算上不可行。相邻轨迹帧和固定波束组不满足独立抽样设定。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。https://github.com/search?q=%22Covariance+Estimation+under+Missing+Observations+and+%24L_4-L_2%24+Moment+Equivalence%22+in%3Areadme&type=repositories",
+        "反馈匹配": "重尾样本与稀疏观测的代价",
+        "反馈权重说明": "只作样本量理论参照。与第 7 篇的非均匀掩码分开，先在独立快照上配对改变保留率与样本数，再换成连续轨迹。比较谱范数和未测风险，观察理论缩放何时偏离。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2305.12981v2",
+        "检索来源": "https://arxiv.org/abs/2305.12981",
+        "代码/数据状态": "https://github.com/search?q=%22Covariance+Estimation+under+Missing+Observations+and+%24L_4-L_2%24+Moment+Equivalence%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-29/",
+      "report_section": "## 9. Covariance Estimation under Missing Observations and $L_4-L_2$ Moment Equivalence\n\nPedro Abdalla。Electronic Journal of Statistics 18, 2665–2686，2024 年。所读版本 2024-06-14。重尾样本与稀疏观测的代价\n\n少量大幅样本和缺失观测同时存在时，需要多少独立快照？Abdalla 在所有方向的四阶矩与二阶矩满足等价条件时，研究零均值实向量逐坐标独立保留后的协方差估计。\n\n第 2 页定理 1 给出的相对算子范数误差上界为 C(κ)√[(r+log(1/δ))/N]/p，成功概率至少 1−δ，r 为有效秩。由该上界推算，在其余量固定时，保留率减半需四倍样本才能维持同一上界。\n\n**适用条件** 摘要称 p 为缺失概率，正文的伯努利乘子取 1 的概率为 p，这里按正文解释。第 3 页说明估计器计算上不可行。相邻轨迹帧和固定波束组不满足独立抽样设定。\n\n**迁移对照** 只作样本量理论参照。与第 7 篇的非均匀掩码分开，先在独立快照上配对改变保留率与样本数，再换成连续轨迹。比较谱范数和未测风险，观察理论缩放何时偏离。\n\n**发表核验** 正式发表。预印本 arXiv 2305.12981v2。DOI 10.1214/24-EJS2264。[arXiv 版本记录](https://arxiv.org/abs/2305.12981)。[出版 DOI](https://doi.org/10.1214/24-EJS2264) · [发表依据](https://projecteuclid.org/journals/electronic-journal-of-statistics/volume-18/issue-1/Covariance-estimation-under-missing-observations-and-L4L2-moment-equivalence/10.1214/24-EJS2264.pdf#page=1)。[所读版本 PDF](https://arxiv.org/pdf/2305.12981v2)。\n\n**代码** 未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。[精确题名检索](https://github.com/search?q=%22Covariance+Estimation+under+Missing+Observations+and+%24L_4-L_2%24+Moment+Equivalence%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-29/#paper-318b4cd4b490bd84",
+      "paper_url": "/papers/items/318b4cd4b490bd84/",
+      "paper_report_url": "/papers/items/318b4cd4b490bd84/#paper-report",
+      "translations": [],
+      "links": [
+        "https://projecteuclid.org/journals/electronic-journal-of-statistics/volume-18/issue-1/Covariance-estimation-under-missing-observations-and-L4L2-moment-equivalence/10.1214/24-EJS2264.pdf#page=1",
+        "https://arxiv.org/pdf/2305.12981v2",
+        "https://arxiv.org/abs/2305.12981",
+        "https://github.com/search?q=%22Covariance+Estimation+under+Missing+Observations+and+%24L_4-L_2%24+Moment+Equivalence%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1214/24-EJS2264"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2305.12981v2"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/318b4cd4b490bd84/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "1f4138438cdc503e",
+      "date": "2026-12-29",
+      "title": "Sensitivity Analysis for Inference with Partially Identifiable Covariance Matrices",
+      "sheet": "每日论文推荐",
+      "row": 939,
+      "fields": {
+        "日期": "2026-12-29",
+        "标题": "Sensitivity Analysis for Inference with Partially Identifiable Covariance Matrices",
+        "内容": "Max Grazier G'Sell, Shai S. Shen-Orr, Robert Tibshirani。若两组变量从未一起出现，给缺失变量一个点估计会隐藏多少风险？G'Sell 等固定观测似然能识别的协方差元素，在所有相容的半正定补全中，用半定规划求条件均值等量的取值范围。 图 6 的模拟中，10 次实现得到的补全范围覆盖相应真实条件均值。第 15 页也讨论区间可能保守的原因。缺失相关性带来的不确定性可以大于重复采样所反映的波动。",
+        "契合方向": "从未成对观测时的估计范围",
+        "推荐理由": "可作小维理论对照。接续第 7 篇，把同测次数为零的项保留为未知量。固定导频协方差块，对未测波束预测的实部、虚部分别求上下界，在独立验证集上检验区间宽度能否预警负增益。",
+        "顶刊顶会/机构依据": "Computational Statistics 29, 529–546，2014 年。所读版本 2013-08-10。正式发表。预印本 arXiv 1308.2329v1。DOI 10.1007/s00180-013-0451-4。发表依据 https://cris.technion.ac.il/en/publications/sensitivity-analysis-for-inference-with-partially-identifiable-co-2/",
+        "发表年份": "2014",
+        "论文下载链接": "https://arxiv.org/pdf/1308.2329v1",
+        "检索来源": "https://arxiv.org/abs/1308.2329",
+        "筛选备注": "区间表示给定可识别元素后的敏感性，没有标称覆盖概率。原文处理实值统计问题，应用到复信道时要改为 Hermitian 约束，并明确观测噪声和条件分布。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。https://github.com/search?q=%22Sensitivity+Analysis+for+Inference+with+Partially+Identifiable+Covariance+Matrices%22+in%3Areadme&type=repositories",
+        "反馈匹配": "从未成对观测时的估计范围",
+        "反馈权重说明": "可作小维理论对照。接续第 7 篇，把同测次数为零的项保留为未知量。固定导频协方差块，对未测波束预测的实部、虚部分别求上下界，在独立验证集上检验区间宽度能否预警负增益。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1308.2329v1",
+        "检索来源": "https://arxiv.org/abs/1308.2329",
+        "代码/数据状态": "https://github.com/search?q=%22Sensitivity+Analysis+for+Inference+with+Partially+Identifiable+Covariance+Matrices%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-29/",
+      "report_section": "## 8. Sensitivity Analysis for Inference with Partially Identifiable Covariance Matrices\n\nMax Grazier G'Sell, Shai S. Shen-Orr, Robert Tibshirani。Computational Statistics 29, 529–546，2014 年。所读版本 2013-08-10。从未成对观测时的估计范围\n\n若两组变量从未一起出现，给缺失变量一个点估计会隐藏多少风险？G'Sell 等固定观测似然能识别的协方差元素，在所有相容的半正定补全中，用半定规划求条件均值等量的取值范围。\n\n图 6 的模拟中，10 次实现得到的补全范围覆盖相应真实条件均值。第 15 页也讨论区间可能保守的原因。缺失相关性带来的不确定性可以大于重复采样所反映的波动。\n\n**适用条件** 区间表示给定可识别元素后的敏感性，没有标称覆盖概率。原文处理实值统计问题，应用到复信道时要改为 Hermitian 约束，并明确观测噪声和条件分布。\n\n**迁移对照** 可作小维理论对照。接续第 7 篇，把同测次数为零的项保留为未知量。固定导频协方差块，对未测波束预测的实部、虚部分别求上下界，在独立验证集上检验区间宽度能否预警负增益。\n\n**发表核验** 正式发表。预印本 arXiv 1308.2329v1。DOI 10.1007/s00180-013-0451-4。[arXiv 版本记录](https://arxiv.org/abs/1308.2329)。[出版 DOI](https://doi.org/10.1007/s00180-013-0451-4) · [发表依据](https://cris.technion.ac.il/en/publications/sensitivity-analysis-for-inference-with-partially-identifiable-co-2/)。[所读版本 PDF](https://arxiv.org/pdf/1308.2329v1)。\n\n**代码** 未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。[精确题名检索](https://github.com/search?q=%22Sensitivity+Analysis+for+Inference+with+Partially+Identifiable+Covariance+Matrices%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-29/#paper-1f4138438cdc503e",
+      "paper_url": "/papers/items/1f4138438cdc503e/",
+      "paper_report_url": "/papers/items/1f4138438cdc503e/#paper-report",
+      "translations": [],
+      "links": [
+        "https://cris.technion.ac.il/en/publications/sensitivity-analysis-for-inference-with-partially-identifiable-co-2/",
+        "https://arxiv.org/pdf/1308.2329v1",
+        "https://arxiv.org/abs/1308.2329",
+        "https://github.com/search?q=%22Sensitivity+Analysis+for+Inference+with+Partially+Identifiable+Covariance+Matrices%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1007/s00180-013-0451-4"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1308.2329v1"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/1f4138438cdc503e/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "9b7f525de039d057",
+      "date": "2026-12-29",
+      "title": "Covariance Matrix Estimation with Non Uniform and Data Dependent Missing Observations",
+      "sheet": "每日论文推荐",
+      "row": 938,
+      "fields": {
+        "日期": "2026-12-29",
+        "标题": "Covariance Matrix Estimation with Non Uniform and Data Dependent Missing Observations",
+        "内容": "Eduardo Pavez, Antonio Ortega。某个波束经常被测到，是否足以更新它与其他波束的相关性？Pavez 和 Ortega 从带缺失掩码的零均值样本估计协方差。式 (3) 用坐标对共同出现的概率校正样本外积，另处理概率未知和依历史调整采样的情形。 命题 1 在已知采样概率并满足独立性条件时给出无偏性。定理 1–3 用考虑缺失模式的有效秩等量控制算子范数误差。第 4 页明确区分从未同测的元素和已有样本的元素。",
+        "契合方向": "不均匀采样下的协方差刷新",
+        "推荐理由": "适合改造成刷新诊断。区别于整体收缩样本协方差，先记录每对方向的共同观测次数，仅在有支持的块上比较频率校正与原估计。复数版用共轭外积，另扣除已知噪声协方差，并检查半正定性。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Information Theory 67, 1201–1215，2021 年。所读版本 2021-06-16。正式发表。预印本 arXiv 1910.00667v3。DOI 10.1109/TIT.2020.3039118。发表依据 https://epavez.github.io/publications/",
+        "发表年份": "2021",
+        "论文下载链接": "https://arxiv.org/pdf/1910.00667v3",
+        "检索来源": "https://arxiv.org/abs/1910.00667",
+        "筛选备注": "自适应采样允许依据过去的信息改变概率，仍要求相应条件独立性。按当前瞬时信道强度挑波束会改变抽样机制。固定掩码下从不同帧拼出的边际观测不能恢复同帧互相关。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。https://github.com/search?q=%22Covariance+Matrix+Estimation+with+Non+Uniform+and+Data+Dependent+Missing+Observations%22+in%3Areadme&type=repositories",
+        "反馈匹配": "不均匀采样下的协方差刷新",
+        "反馈权重说明": "适合改造成刷新诊断。区别于整体收缩样本协方差，先记录每对方向的共同观测次数，仅在有支持的块上比较频率校正与原估计。复数版用共轭外积，另扣除已知噪声协方差，并检查半正定性。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1910.00667v3",
+        "检索来源": "https://arxiv.org/abs/1910.00667",
+        "代码/数据状态": "https://github.com/search?q=%22Covariance+Matrix+Estimation+with+Non+Uniform+and+Data+Dependent+Missing+Observations%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-29/",
+      "report_section": "## 7. Covariance Matrix Estimation with Non Uniform and Data Dependent Missing Observations\n\nEduardo Pavez, Antonio Ortega。IEEE Transactions on Information Theory 67, 1201–1215，2021 年。所读版本 2021-06-16。不均匀采样下的协方差刷新\n\n某个波束经常被测到，是否足以更新它与其他波束的相关性？Pavez 和 Ortega 从带缺失掩码的零均值样本估计协方差。式 (3) 用坐标对共同出现的概率校正样本外积，另处理概率未知和依历史调整采样的情形。\n\n命题 1 在已知采样概率并满足独立性条件时给出无偏性。定理 1–3 用考虑缺失模式的有效秩等量控制算子范数误差。第 4 页明确区分从未同测的元素和已有样本的元素。\n\n**适用条件** 自适应采样允许依据过去的信息改变概率，仍要求相应条件独立性。按当前瞬时信道强度挑波束会改变抽样机制。固定掩码下从不同帧拼出的边际观测不能恢复同帧互相关。\n\n**迁移对照** 适合改造成刷新诊断。区别于整体收缩样本协方差，先记录每对方向的共同观测次数，仅在有支持的块上比较频率校正与原估计。复数版用共轭外积，另扣除已知噪声协方差，并检查半正定性。\n\n**发表核验** 正式发表。预印本 arXiv 1910.00667v3。DOI 10.1109/TIT.2020.3039118。[arXiv 版本记录](https://arxiv.org/abs/1910.00667)。[出版 DOI](https://doi.org/10.1109/TIT.2020.3039118) · [发表依据](https://epavez.github.io/publications/)。[所读版本 PDF](https://arxiv.org/pdf/1910.00667v3)。\n\n**代码** 未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。[精确题名检索](https://github.com/search?q=%22Covariance+Matrix+Estimation+with+Non+Uniform+and+Data+Dependent+Missing+Observations%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-29/#paper-9b7f525de039d057",
+      "paper_url": "/papers/items/9b7f525de039d057/",
+      "paper_report_url": "/papers/items/9b7f525de039d057/#paper-report",
+      "translations": [],
+      "links": [
+        "https://epavez.github.io/publications/",
+        "https://arxiv.org/pdf/1910.00667v3",
+        "https://arxiv.org/abs/1910.00667",
+        "https://github.com/search?q=%22Covariance+Matrix+Estimation+with+Non+Uniform+and+Data+Dependent+Missing+Observations%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1109/TIT.2020.3039118"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1910.00667v3"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/9b7f525de039d057/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "9793485afc3c0d9a",
+      "date": "2026-12-29",
+      "title": "Foundation Model-Based Channel Charting with Affine Alignment for Wireless Localization",
+      "sheet": "每日论文推荐",
+      "row": 937,
+      "fields": {
+        "日期": "2026-12-29",
+        "标题": "Foundation Model-Based Channel Charting with Affine Alignment for Wireless Localization",
+        "内容": "Tingting Yang, Jiajie Xu, Zhanqi Jin, Yifan Guo, Yuxuan Shi, Yuwei Wang, Li Sun, Nan Cheng。坐标标签稀少时，哪些锚点能稳定邻域？Yang 等把带时间戳的 CSI、角时延剖面和预训练特征用于测地距离监督，再用少数已知位置做仿射对齐。DAG 兼顾锚点周围的样本密度和几何覆盖。 表 III 中锚点数为 3 时，随机策略 URA 的平均绝对误差为 2.451 ± 2.522，DAG 为 0.490 ± 0.084。锚点增至 20 时两者为 0.412 和 0.400。表中按均值和标准差报告，未另加单位。",
+        "契合方向": "少量定位锚点与局部邻域偏移",
+        "推荐理由": "可作位置误差来源的工具。区别于给所有位置统一加偏移，冻结训练图及接收机，仅改变等量锚点布置。对独立轨迹统计近邻重合率、回退频率和未测误差，检验定位改善是否真的改变邻居。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 Workshop WS-16 (PSoverWN)，2026 年。场次日期 2026-12-07。已接受待刊。会议论文集 2026009120.pdf。议程确认录用，尚未核实 Xplore 出版。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-16-3rd-ieee-globecom-workshop-positioning-and-sensing-over-wireless-networks-0#:~:text=Foundation%20Model-Based%20Channel%20Charting%20with%20Affine%20Alignment%20for%20Wireless%20Localization\n主办方议程。原文见会议论文集 2026009120.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-16-3rd-ieee-globecom-workshop-positioning-and-sensing-over-wireless-networks-0",
+        "筛选备注": "这是定位误差。原文没有给出同帧未测波束的恢复结果。构图若能访问整条测试轨迹，在线可用性还需单独核查。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。核对原文、来源页和 GitHub 精确题名，未找到对应的作者实现。https://github.com/search?q=%22Foundation+Model-Based+Channel+Charting+with+Affine+Alignment+for+Wireless+Localization%22+in%3Areadme&type=repositories",
+        "反馈匹配": "少量定位锚点与局部邻域偏移",
+        "反馈权重说明": "可作位置误差来源的工具。区别于给所有位置统一加偏移，冻结训练图及接收机，仅改变等量锚点布置。对独立轨迹统计近邻重合率、回退频率和未测误差，检验定位改善是否真的改变邻居。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/ws-16-3rd-ieee-globecom-workshop-positioning-and-sensing-over-wireless-networks-0#:~:text=Foundation%20Model-Based%20Channel%20Charting%20with%20Affine%20Alignment%20for%20Wireless%20Localization",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/ws-16-3rd-ieee-globecom-workshop-positioning-and-sensing-over-wireless-networks-0",
+        "代码/数据状态": "https://github.com/search?q=%22Foundation+Model-Based+Channel+Charting+with+Affine+Alignment+for+Wireless+Localization%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-29/",
+      "report_section": "## 6. Foundation Model-Based Channel Charting with Affine Alignment for Wireless Localization\n\nTingting Yang, Jiajie Xu, Zhanqi Jin, Yifan Guo, Yuxuan Shi, Yuwei Wang, Li Sun, Nan Cheng。IEEE GLOBECOM 2026 Workshop WS-16 (PSoverWN)，2026 年。场次日期 2026-12-07。少量定位锚点与局部邻域偏移\n\n坐标标签稀少时，哪些锚点能稳定邻域？Yang 等把带时间戳的 CSI、角时延剖面和预训练特征用于测地距离监督，再用少数已知位置做仿射对齐。DAG 兼顾锚点周围的样本密度和几何覆盖。\n\n表 III 中锚点数为 3 时，随机策略 URA 的平均绝对误差为 2.451 ± 2.522，DAG 为 0.490 ± 0.084。锚点增至 20 时两者为 0.412 和 0.400。表中按均值和标准差报告，未另加单位。\n\n**适用条件** 这是定位误差。原文没有给出同帧未测波束的恢复结果。构图若能访问整条测试轨迹，在线可用性还需单独核查。\n\n**迁移对照** 可作位置误差来源的工具。区别于给所有位置统一加偏移，冻结训练图及接收机，仅改变等量锚点布置。对独立轨迹统计近邻重合率、回退频率和未测误差，检验定位改善是否真的改变邻居。\n\n**发表核验** 已接受待刊。会议论文集 2026009120.pdf。议程确认录用，尚未核实 Xplore 出版。[会议议程](https://globecom2026.ieee-globecom.org/events/ws-16-3rd-ieee-globecom-workshop-positioning-and-sensing-over-wireless-networks-0#:~:text=Foundation%20Model-Based%20Channel%20Charting%20with%20Affine%20Alignment%20for%20Wireless%20Localization)。\n\n**代码** 未发现公开代码。核对原文、来源页和 GitHub 精确题名，未找到对应的作者实现。[精确题名检索](https://github.com/search?q=%22Foundation+Model-Based+Channel+Charting+with+Affine+Alignment+for+Wireless+Localization%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-29/#paper-9793485afc3c0d9a",
+      "paper_url": "/papers/items/9793485afc3c0d9a/",
+      "paper_report_url": "/papers/items/9793485afc3c0d9a/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/ws-16-3rd-ieee-globecom-workshop-positioning-and-sensing-over-wireless-networks-0#:~:text=Foundation%20Model-Based%20Channel%20Charting%20with%20Affine%20Alignment%20for%20Wireless%20Localization",
+        "https://globecom2026.ieee-globecom.org/events/ws-16-3rd-ieee-globecom-workshop-positioning-and-sensing-over-wireless-networks-0",
+        "https://github.com/search?q=%22Foundation+Model-Based+Channel+Charting+with+Affine+Alignment+for+Wireless+Localization%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/ws-16-3rd-ieee-globecom-workshop-positioning-and-sensing-over-wireless-networks-0#:~:text=Foundation%20Model-Based%20Channel%20Charting%20with%20Affine%20Alignment%20for%20Wireless%20Localization"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/9793485afc3c0d9a/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "b12ddc948b57f100",
+      "date": "2026-12-29",
+      "title": "Deep Learning-Based Channel Extrapolation for Dual-Band Massive MIMO Systems",
+      "sheet": "每日论文推荐",
+      "row": 936,
+      "fields": {
+        "日期": "2026-12-29",
+        "标题": "Deep Learning-Based Channel Extrapolation for Dual-Band Massive MIMO Systems",
+        "内容": "Qikai Xiao, Kehui Li, Binggui Zhou, Shaodan Ma。低频观测能替代多少毫米波训练？Xiao 等以 DeepMIMO O1 场景的 3.5 GHz 上行估计为条件，MDFCE 用多域特征、混合专家和多头注意力外推 28 GHz 下行信道。 图 3 中，两侧导频密度均设 1/4 时，作者按各自实际导频数计算，相对毫米波 LS 加线性插值，MDFCE 平均改善 4.44 dB，导频开销减少 50%。图 4、5 进一步比较 NMSE 和可达速率。",
+        "契合方向": "双频辅助观测与导频成本",
+        "推荐理由": "需改造为辅助信息对照。与第 4 篇参数外推配合，固定毫米波导频、逐链路噪声及目标用户，只置换低频输入的用户配对。另按两频实际资源总数比较等成本方案。",
+        "顶刊顶会/机构依据": "IEEE Wireless Communications Letters 15, 2994–2998，2026 年。所读版本 2026-05-18。正式发表。预印本 arXiv 2601.06858v2。DOI 10.1109/LWC.2026.3689267。发表依据 https://research.tudelft.nl/en/publications/deep-learning-based-channel-extrapolation-for-dual-band-massive-m/",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2601.06858v2",
+        "检索来源": "https://arxiv.org/abs/2601.06858",
+        "筛选备注": "原文按 7∶3 划分训练和验证。频段、阵列和观测噪声同时不同，4.44 dB 包含额外频段信息的价值，无法单独归因于网络。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。精确题名仅命中眼动研究资料库，编号检索无结果，未核实作者实现。https://github.com/search?q=%22Deep+Learning-Based+Channel+Extrapolation+for+Dual-Band+Massive+MIMO+Systems%22+in%3Areadme&type=repositories",
+        "反馈匹配": "双频辅助观测与导频成本",
+        "反馈权重说明": "需改造为辅助信息对照。与第 4 篇参数外推配合，固定毫米波导频、逐链路噪声及目标用户，只置换低频输入的用户配对。另按两频实际资源总数比较等成本方案。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2601.06858v2",
+        "检索来源": "https://arxiv.org/abs/2601.06858",
+        "代码/数据状态": "https://github.com/search?q=%22Deep+Learning-Based+Channel+Extrapolation+for+Dual-Band+Massive+MIMO+Systems%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-29/",
+      "report_section": "## 5. Deep Learning-Based Channel Extrapolation for Dual-Band Massive MIMO Systems\n\nQikai Xiao, Kehui Li, Binggui Zhou, Shaodan Ma。IEEE Wireless Communications Letters 15, 2994–2998，2026 年。所读版本 2026-05-18。双频辅助观测与导频成本\n\n低频观测能替代多少毫米波训练？Xiao 等以 DeepMIMO O1 场景的 3.5 GHz 上行估计为条件，MDFCE 用多域特征、混合专家和多头注意力外推 28 GHz 下行信道。\n\n图 3 中，两侧导频密度均设 1/4 时，作者按各自实际导频数计算，相对毫米波 LS 加线性插值，MDFCE 平均改善 4.44 dB，导频开销减少 50%。图 4、5 进一步比较 NMSE 和可达速率。\n\n**适用条件** 原文按 7∶3 划分训练和验证。频段、阵列和观测噪声同时不同，4.44 dB 包含额外频段信息的价值，无法单独归因于网络。\n\n**迁移对照** 需改造为辅助信息对照。与第 4 篇参数外推配合，固定毫米波导频、逐链路噪声及目标用户，只置换低频输入的用户配对。另按两频实际资源总数比较等成本方案。\n\n**发表核验** 正式发表。预印本 arXiv 2601.06858v2。DOI 10.1109/LWC.2026.3689267。[arXiv 版本记录](https://arxiv.org/abs/2601.06858)。[出版 DOI](https://doi.org/10.1109/LWC.2026.3689267) · [发表依据](https://research.tudelft.nl/en/publications/deep-learning-based-channel-extrapolation-for-dual-band-massive-m/)。[所读版本 PDF](https://arxiv.org/pdf/2601.06858v2)。\n\n**代码** 未发现公开代码。精确题名仅命中眼动研究资料库，编号检索无结果，未核实作者实现。[精确题名检索](https://github.com/search?q=%22Deep+Learning-Based+Channel+Extrapolation+for+Dual-Band+Massive+MIMO+Systems%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-29/#paper-b12ddc948b57f100",
+      "paper_url": "/papers/items/b12ddc948b57f100/",
+      "paper_report_url": "/papers/items/b12ddc948b57f100/#paper-report",
+      "translations": [],
+      "links": [
+        "https://research.tudelft.nl/en/publications/deep-learning-based-channel-extrapolation-for-dual-band-massive-m/",
+        "https://arxiv.org/pdf/2601.06858v2",
+        "https://arxiv.org/abs/2601.06858",
+        "https://github.com/search?q=%22Deep+Learning-Based+Channel+Extrapolation+for+Dual-Band+Massive+MIMO+Systems%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1109/LWC.2026.3689267"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2601.06858v2"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/b12ddc948b57f100/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "bff6657dcf989677",
+      "date": "2026-12-29",
+      "title": "Experimental Investigation of Frequency Domain Channel Extrapolation in Massive MIMO Systems for Zero-Feedback FDD",
+      "sheet": "每日论文推荐",
+      "row": 935,
+      "fields": {
+        "日期": "2026-12-29",
+        "标题": "Experimental Investigation of Frequency Domain Channel Extrapolation in Massive MIMO Systems for Zero-Feedback FDD",
+        "内容": "Thomas Choi, François Rottenberg, Jorge Gómez-Ponce, Akshay Ramesh, Peng Luo, Charlie Jianzhong Zhang, Andreas F. Molisch。复频响误差有多大程度会转化成波束损失？Choi 等从训练频带的实测阵列频响用 SAGE 拟合多径，比较向量空间特征模型 VSS 与到达方向模型 DOA，再外推到目标频带。 图 7b 的室外测试频点距训练带 105 MHz。VSS 取一条路径时，视距组的波束效率均高于 −1.5 dB。作者报告非视距组约六成高于 −3 dB。图 8 另评估单用户和多用户频谱效率。",
+        "契合方向": "跨频外推中的相位与波束效率",
+        "推荐理由": "适合作为相位诊断基线。区别于单一 NMSE，固定复预测输出，并列报告原始误差、离线消除一个公共相位后的误差和波束效率。对齐所用真值只参与评分，禁止回送接收机。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Wireless Communications 20, 710–725，2021 年。所读版本 2020-09-29。正式发表。预印本 arXiv 2003.10991v2。DOI 10.1109/TWC.2020.3028161。发表依据 https://www.comsoc.org/system/files/2021-01/Publications_Contents_Digest_2021_Jan.pdf#page=21",
+        "发表年份": "2021",
+        "论文下载链接": "https://arxiv.org/pdf/2003.10991v2",
+        "检索来源": "https://arxiv.org/abs/2003.10991",
+        "筛选备注": "这是频率外推。VSS 免去显式阵列流形标定，但单用户归一化波束增益对公共相位不敏感，无法据此推断相干解调质量。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。https://github.com/search?q=%22Experimental+Investigation+of+Frequency+Domain+Channel+Extrapolation+in+Massive+MIMO+Systems+for+Zero-Feedback+FDD%22+in%3Areadme&type=repositories",
+        "反馈匹配": "跨频外推中的相位与波束效率",
+        "反馈权重说明": "适合作为相位诊断基线。区别于单一 NMSE，固定复预测输出，并列报告原始误差、离线消除一个公共相位后的误差和波束效率。对齐所用真值只参与评分，禁止回送接收机。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2003.10991v2",
+        "检索来源": "https://arxiv.org/abs/2003.10991",
+        "代码/数据状态": "https://github.com/search?q=%22Experimental+Investigation+of+Frequency+Domain+Channel+Extrapolation+in+Massive+MIMO+Systems+for+Zero-Feedback+FDD%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-29/",
+      "report_section": "## 4. Experimental Investigation of Frequency Domain Channel Extrapolation in Massive MIMO Systems for Zero-Feedback FDD\n\nThomas Choi, François Rottenberg, Jorge Gómez-Ponce, Akshay Ramesh, Peng Luo, Charlie Jianzhong Zhang, Andreas F. Molisch。IEEE Transactions on Wireless Communications 20, 710–725，2021 年。所读版本 2020-09-29。跨频外推中的相位与波束效率\n\n复频响误差有多大程度会转化成波束损失？Choi 等从训练频带的实测阵列频响用 SAGE 拟合多径，比较向量空间特征模型 VSS 与到达方向模型 DOA，再外推到目标频带。\n\n图 7b 的室外测试频点距训练带 105 MHz。VSS 取一条路径时，视距组的波束效率均高于 −1.5 dB。作者报告非视距组约六成高于 −3 dB。图 8 另评估单用户和多用户频谱效率。\n\n**适用条件** 这是频率外推。VSS 免去显式阵列流形标定，但单用户归一化波束增益对公共相位不敏感，无法据此推断相干解调质量。\n\n**迁移对照** 适合作为相位诊断基线。区别于单一 NMSE，固定复预测输出，并列报告原始误差、离线消除一个公共相位后的误差和波束效率。对齐所用真值只参与评分，禁止回送接收机。\n\n**发表核验** 正式发表。预印本 arXiv 2003.10991v2。DOI 10.1109/TWC.2020.3028161。[arXiv 版本记录](https://arxiv.org/abs/2003.10991)。[出版 DOI](https://doi.org/10.1109/TWC.2020.3028161) · [发表依据](https://www.comsoc.org/system/files/2021-01/Publications_Contents_Digest_2021_Jan.pdf#page=21)。[所读版本 PDF](https://arxiv.org/pdf/2003.10991v2)。\n\n**代码** 未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。[精确题名检索](https://github.com/search?q=%22Experimental+Investigation+of+Frequency+Domain+Channel+Extrapolation+in+Massive+MIMO+Systems+for+Zero-Feedback+FDD%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-29/#paper-bff6657dcf989677",
+      "paper_url": "/papers/items/bff6657dcf989677/",
+      "paper_report_url": "/papers/items/bff6657dcf989677/#paper-report",
+      "translations": [],
+      "links": [
+        "https://www.comsoc.org/system/files/2021-01/Publications_Contents_Digest_2021_Jan.pdf#page=21",
+        "https://arxiv.org/pdf/2003.10991v2",
+        "https://arxiv.org/abs/2003.10991",
+        "https://github.com/search?q=%22Experimental+Investigation+of+Frequency+Domain+Channel+Extrapolation+in+Massive+MIMO+Systems+for+Zero-Feedback+FDD%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1109/TWC.2020.3028161"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2003.10991v2"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/bff6657dcf989677/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "ef04db309bfb6dc7",
+      "date": "2026-12-29",
+      "title": "Achievable Rates and Training Overheads for a Measured LOS Massive MIMO Channel",
+      "sheet": "每日论文推荐",
+      "row": 934,
+      "fields": {
+        "日期": "2026-12-29",
+        "标题": "Achievable Rates and Training Overheads for a Measured LOS Massive MIMO Channel",
+        "内容": "Paul Harris, Wael Boukley Hasan, Liang Liu, Steffen Malkowsky, Mark Beach, Simon Armour, Fredrik Tufvesson, Ove Edfors。大阵列提高空间复用率后，多久要重估一次信道？Harris 等用 100 天线、8 终端的视距外场测量，从不同阵列子集的旧信道构造上行检测器，计算随后信道上的可达和速率。 图 4 的 4×25 阵列把重探间隔由 5 ms 拉长到 20 ms，迫零检测可达和速率损失约 25%。图 5 的类 LTE 算例则估算 90 m/s 时训练开销可低至约 2%。",
+        "契合方向": "阵列规模与信道更新周期",
+        "推荐理由": "可直接复现旧信道保持基线的计算逻辑。区别于只看预测误差，把保持法、线性预测和学习预测送入同一迫零接收机，用相同 5–20 ms 时距、归一化和用户集合报告速率及扣除训练开销后的吞吐。",
+        "顶刊顶会/机构依据": "IEEE Wireless Communications Letters 7, 594–597，2018 年。所读版本 2018-02-22。正式发表。预印本 arXiv 1711.03477v2。DOI 10.1109/LWC.2018.2799863。发表依据 https://research-information.bris.ac.uk/en/publications/achievable-rates-and-training-overheads-for-a-measured-los-massiv/",
+        "发表年份": "2018",
+        "论文下载链接": "https://arxiv.org/pdf/1711.03477v2",
+        "检索来源": "https://arxiv.org/abs/1711.03477",
+        "筛选备注": "实测车速上限为 29 km/h，高速开销来自相干时间外推。这里复用旧检测矩阵，未训练未来信道预测器。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。https://github.com/search?q=%22Achievable+Rates+and+Training+Overheads+for+a+Measured+LOS+Massive+MIMO+Channel%22+in%3Areadme&type=repositories",
+        "反馈匹配": "阵列规模与信道更新周期",
+        "反馈权重说明": "可直接复现旧信道保持基线的计算逻辑。区别于只看预测误差，把保持法、线性预测和学习预测送入同一迫零接收机，用相同 5–20 ms 时距、归一化和用户集合报告速率及扣除训练开销后的吞吐。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1711.03477v2",
+        "检索来源": "https://arxiv.org/abs/1711.03477",
+        "代码/数据状态": "https://github.com/search?q=%22Achievable+Rates+and+Training+Overheads+for+a+Measured+LOS+Massive+MIMO+Channel%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-29/",
+      "report_section": "## 3. Achievable Rates and Training Overheads for a Measured LOS Massive MIMO Channel\n\nPaul Harris, Wael Boukley Hasan, Liang Liu, Steffen Malkowsky, Mark Beach, Simon Armour, Fredrik Tufvesson, Ove Edfors。IEEE Wireless Communications Letters 7, 594–597，2018 年。所读版本 2018-02-22。阵列规模与信道更新周期\n\n大阵列提高空间复用率后，多久要重估一次信道？Harris 等用 100 天线、8 终端的视距外场测量，从不同阵列子集的旧信道构造上行检测器，计算随后信道上的可达和速率。\n\n图 4 的 4×25 阵列把重探间隔由 5 ms 拉长到 20 ms，迫零检测可达和速率损失约 25%。图 5 的类 LTE 算例则估算 90 m/s 时训练开销可低至约 2%。\n\n**适用条件** 实测车速上限为 29 km/h，高速开销来自相干时间外推。这里复用旧检测矩阵，未训练未来信道预测器。\n\n**迁移对照** 可直接复现旧信道保持基线的计算逻辑。区别于只看预测误差，把保持法、线性预测和学习预测送入同一迫零接收机，用相同 5–20 ms 时距、归一化和用户集合报告速率及扣除训练开销后的吞吐。\n\n**发表核验** 正式发表。预印本 arXiv 1711.03477v2。DOI 10.1109/LWC.2018.2799863。[arXiv 版本记录](https://arxiv.org/abs/1711.03477)。[出版 DOI](https://doi.org/10.1109/LWC.2018.2799863) · [发表依据](https://research-information.bris.ac.uk/en/publications/achievable-rates-and-training-overheads-for-a-measured-los-massiv/)。[所读版本 PDF](https://arxiv.org/pdf/1711.03477v2)。\n\n**代码** 未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。[精确题名检索](https://github.com/search?q=%22Achievable+Rates+and+Training+Overheads+for+a+Measured+LOS+Massive+MIMO+Channel%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-29/#paper-ef04db309bfb6dc7",
+      "paper_url": "/papers/items/ef04db309bfb6dc7/",
+      "paper_report_url": "/papers/items/ef04db309bfb6dc7/#paper-report",
+      "translations": [],
+      "links": [
+        "https://research-information.bris.ac.uk/en/publications/achievable-rates-and-training-overheads-for-a-measured-los-massiv/",
+        "https://arxiv.org/pdf/1711.03477v2",
+        "https://arxiv.org/abs/1711.03477",
+        "https://github.com/search?q=%22Achievable+Rates+and+Training+Overheads+for+a+Measured+LOS+Massive+MIMO+Channel%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1109/LWC.2018.2799863"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1711.03477v2"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/ef04db309bfb6dc7/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "9856e4b6eceeb092",
+      "date": "2026-12-29",
+      "title": "The Benefit of Decoder-Provided Pilots in Highly Dynamic Channels",
+      "sheet": "每日论文推荐",
+      "row": 933,
+      "fields": {
+        "日期": "2026-12-29",
+        "标题": "The Benefit of Decoder-Provided Pilots in Highly Dynamic Channels",
+        "内容": "Duschia Bodet, Muriel Médard, Muralidhar Rangaswamy, Ken Duffy。什么时候可以把已收数据当作新导频？Bodet 等将已译码码字重构成发送符号，用对应接收信号更新后续码字的信道估计。比较专用训练、解调硬判、校验通过后更新和按译码可靠度筛选等非迭代方案。 图 8 在 BPSK OFDM、eBCH[128,113]、去相关间隔 10 个 OFDM 符号下，可靠度筛选减轻低信噪比误差传播。图 9 的跨时间编码单抽头例中，Eb/N₀ 低于 6 dB 时，译码反馈的误码率反而高于只用专用训练的方案。",
+        "契合方向": "译码反馈的收益与错误传播",
+        "推荐理由": "可改造为闭环基线。区别于使用未来训练符号的平滑器，逐块记录译码完成时刻，只允许已完成的反馈参与推断。固定专用导频、码率和截止时刻，分别报告无反馈、硬反馈和可靠度筛选的误码率、净吞吐及连续误块长度。",
+        "顶刊顶会/机构依据": "arXiv，2026 年。所读版本 2026-05-01。在投。预印本 arXiv 2605.00761v1。作者在版本页明确说明已提交 IEEE，未核实后续录用。以预印本记录为据。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2605.00761v1",
+        "检索来源": "https://arxiv.org/abs/2605.00761",
+        "筛选备注": "两个图的编码维度和信道不同。6 dB 只描述图 9 的特定工况。码字接收和解码结束后才有反馈，不能把它当作此前已知的导频。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。https://github.com/search?q=%22The+Benefit+of+Decoder-Provided+Pilots+in+Highly+Dynamic+Channels%22+in%3Areadme&type=repositories",
+        "反馈匹配": "译码反馈的收益与错误传播",
+        "反馈权重说明": "可改造为闭环基线。区别于使用未来训练符号的平滑器，逐块记录译码完成时刻，只允许已完成的反馈参与推断。固定专用导频、码率和截止时刻，分别报告无反馈、硬反馈和可靠度筛选的误码率、净吞吐及连续误块长度。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2605.00761v1",
+        "检索来源": "https://arxiv.org/abs/2605.00761",
+        "代码/数据状态": "https://github.com/search?q=%22The+Benefit+of+Decoder-Provided+Pilots+in+Highly+Dynamic+Channels%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-29/",
+      "report_section": "## 2. The Benefit of Decoder-Provided Pilots in Highly Dynamic Channels\n\nDuschia Bodet, Muriel Médard, Muralidhar Rangaswamy, Ken Duffy。arXiv，2026 年。所读版本 2026-05-01。译码反馈的收益与错误传播\n\n什么时候可以把已收数据当作新导频？Bodet 等将已译码码字重构成发送符号，用对应接收信号更新后续码字的信道估计。比较专用训练、解调硬判、校验通过后更新和按译码可靠度筛选等非迭代方案。\n\n图 8 在 BPSK OFDM、eBCH[128,113]、去相关间隔 10 个 OFDM 符号下，可靠度筛选减轻低信噪比误差传播。图 9 的跨时间编码单抽头例中，Eb/N₀ 低于 6 dB 时，译码反馈的误码率反而高于只用专用训练的方案。\n\n**适用条件** 两个图的编码维度和信道不同。6 dB 只描述图 9 的特定工况。码字接收和解码结束后才有反馈，不能把它当作此前已知的导频。\n\n**迁移对照** 可改造为闭环基线。区别于使用未来训练符号的平滑器，逐块记录译码完成时刻，只允许已完成的反馈参与推断。固定专用导频、码率和截止时刻，分别报告无反馈、硬反馈和可靠度筛选的误码率、净吞吐及连续误块长度。\n\n**发表核验** 在投。预印本 arXiv 2605.00761v1。作者在版本页明确说明已提交 IEEE，未核实后续录用。[arXiv 版本记录](https://arxiv.org/abs/2605.00761)。[所读版本 PDF](https://arxiv.org/pdf/2605.00761v1)。\n\n**代码** 未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。[精确题名检索](https://github.com/search?q=%22The+Benefit+of+Decoder-Provided+Pilots+in+Highly+Dynamic+Channels%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-29/#paper-9856e4b6eceeb092",
+      "paper_url": "/papers/items/9856e4b6eceeb092/",
+      "paper_report_url": "/papers/items/9856e4b6eceeb092/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2605.00761v1",
+        "https://arxiv.org/abs/2605.00761",
+        "https://github.com/search?q=%22The+Benefit+of+Decoder-Provided+Pilots+in+Highly+Dynamic+Channels%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2605.00761v1"
+      ],
+      "hosted_pdfs": [],
+      "status": "在投",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/9856e4b6eceeb092/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "9fe5af6bd326e45e",
+      "date": "2026-12-29",
+      "title": "Deep Learning Based Joint Space-Time-Frequency Domain Channel Prediction for Cell-Free Massive MIMO Systems",
+      "sheet": "每日论文推荐",
+      "row": 932,
+      "fields": {
+        "日期": "2026-12-29",
+        "标题": "Deep Learning Based Joint Space-Time-Frequency Domain Channel Prediction for Cell-Free Massive MIMO Systems",
+        "内容": "Yongning Qi, Tao Zhou, Zuowei Xiang, Liu Liu, Bo Ai。多个接入点的历史信道能否帮助预测下一段频响？Qi 等把复信道分成实部和虚部，用频域卷积、接入点图卷积和 Transformer 编码器并行输出未来多个时刻的信道。京津高铁实测从 LTE 小区参考信号提取频响，再用时延窗分离接入点。 第 11–12 页将 9,252 个时刻分成 7,401 个训练样本和 1,851 个测试样本，每个时刻含 18 个频点、2 个接入点。实测历史窗取 5，图 17 的 1–5 步预测相对 Transformer 约改善 1 dB，文中另述约 2 dB 的平均差距不能套给实测。",
+        "契合方向": "高铁实测复信道的多步预测",
+        "推荐理由": "需改造为含噪历史导频基线。比起只改变导频间隔，先固定提取器与参考相位，仅把接入点图换成单位阵。相关图只用训练路线估计，按末导频至目标的真实时间分桶，配对比较复数 NMSE 和误块率。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Wireless Communications 25, 19050–19065，2026 年。所读版本 2025-10-23。正式发表。预印本 arXiv 2510.20146v1。发表信息据作者主页，方法与数值据预印本。DOI 10.1109/TWC.2026.3704733。发表依据 https://faculty.bjtu.edu.cn/9006/",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2510.20146v1",
+        "检索来源": "https://arxiv.org/abs/2510.20146",
+        "筛选备注": "输入是处理后的信道序列。图 17 未给出从最后一枚原始导频起算的毫秒时距，也不足以确认跨接入点相位校准和新路线泛化。第 11、12 页的站间距分别写成 1.2 和 1.3 km。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。https://github.com/search?q=%22Deep+Learning+Based+Joint+Space-Time-Frequency+Domain+Channel+Prediction+for+Cell-Free+Massive+MIMO+Systems%22+in%3Areadme&type=repositories",
+        "反馈匹配": "高铁实测复信道的多步预测",
+        "反馈权重说明": "需改造为含噪历史导频基线。比起只改变导频间隔，先固定提取器与参考相位，仅把接入点图换成单位阵。相关图只用训练路线估计，按末导频至目标的真实时间分桶，配对比较复数 NMSE 和误块率。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2510.20146v1",
+        "检索来源": "https://arxiv.org/abs/2510.20146",
+        "代码/数据状态": "https://github.com/search?q=%22Deep+Learning+Based+Joint+Space-Time-Frequency+Domain+Channel+Prediction+for+Cell-Free+Massive+MIMO+Systems%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-29/",
+      "report_section": "## 1. Deep Learning Based Joint Space-Time-Frequency Domain Channel Prediction for Cell-Free Massive MIMO Systems\n\nYongning Qi, Tao Zhou, Zuowei Xiang, Liu Liu, Bo Ai。IEEE Transactions on Wireless Communications 25, 19050–19065，2026 年。所读版本 2025-10-23。高铁实测复信道的多步预测\n\n多个接入点的历史信道能否帮助预测下一段频响？Qi 等把复信道分成实部和虚部，用频域卷积、接入点图卷积和 Transformer 编码器并行输出未来多个时刻的信道。京津高铁实测从 LTE 小区参考信号提取频响，再用时延窗分离接入点。\n\n第 11–12 页将 9,252 个时刻分成 7,401 个训练样本和 1,851 个测试样本，每个时刻含 18 个频点、2 个接入点。实测历史窗取 5，图 17 的 1–5 步预测相对 Transformer 约改善 1 dB，文中另述约 2 dB 的平均差距不能套给实测。\n\n**适用条件** 输入是处理后的信道序列。图 17 未给出从最后一枚原始导频起算的毫秒时距，也不足以确认跨接入点相位校准和新路线泛化。第 11、12 页的站间距分别写成 1.2 和 1.3 km。\n\n**迁移对照** 需改造为含噪历史导频基线。比起只改变导频间隔，先固定提取器与参考相位，仅把接入点图换成单位阵。相关图只用训练路线估计，按末导频至目标的真实时间分桶，配对比较复数 NMSE 和误块率。\n\n**发表核验** 正式发表。预印本 arXiv 2510.20146v1。发表信息据作者主页，方法与数值据预印本。DOI 10.1109/TWC.2026.3704733。[arXiv 版本记录](https://arxiv.org/abs/2510.20146)。[出版 DOI](https://doi.org/10.1109/TWC.2026.3704733) · [发表依据](https://faculty.bjtu.edu.cn/9006/)。[所读版本 PDF](https://arxiv.org/pdf/2510.20146v1)。\n\n**代码** 未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。[精确题名检索](https://github.com/search?q=%22Deep+Learning+Based+Joint+Space-Time-Frequency+Domain+Channel+Prediction+for+Cell-Free+Massive+MIMO+Systems%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-29/#paper-9fe5af6bd326e45e",
+      "paper_url": "/papers/items/9fe5af6bd326e45e/",
+      "paper_report_url": "/papers/items/9fe5af6bd326e45e/#paper-report",
+      "translations": [],
+      "links": [
+        "https://faculty.bjtu.edu.cn/9006/",
+        "https://arxiv.org/pdf/2510.20146v1",
+        "https://arxiv.org/abs/2510.20146",
+        "https://github.com/search?q=%22Deep+Learning+Based+Joint+Space-Time-Frequency+Domain+Channel+Prediction+for+Cell-Free+Massive+MIMO+Systems%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1109/TWC.2026.3704733"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2510.20146v1"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "running",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/9fe5af6bd326e45e/#paper-translation",
+      "full_translation_label": "全文翻译（进行中）"
+    },
     {
       "id": "d719cd337e2ff53e",
       "date": "2026-12-28",
@@ -61962,6 +62500,17 @@
   ],
   "reports": [
     {
+      "date": "2026-12-29",
+      "url": "/papers/reports/2026-12-29/",
+      "source_file": "2026-12-29_每日前沿论文推荐.md",
+      "slug": "2026-12-29",
+      "covered_dates": [
+        "2026-12-29"
+      ],
+      "title": "2026 年 12 月 29 日每日前沿论文推荐",
+      "download": "/assets/papers/reports/2026-12-29.md"
+    },
+    {
       "date": "2026-12-28",
       "url": "/papers/reports/2026-12-28/",
       "source_file": "2026-12-28_每日前沿论文推荐.md",
@@ -75761,9 +76310,9 @@
   "pdf_mode": "links_only",
   "workbook_table": {
     "url": "/papers/table/",
-    "source_sha256": "af94827af72eb9fa05a655ffb32e74c1fee1ec156d30cc9aa9449c57e6721672",
+    "source_sha256": "07a6cc3ed2a766129052da38ec1277be504aa43f66e2ba0e81b917e726bc1b49",
     "sheet": "每日论文推荐",
-    "row_count": 930,
+    "row_count": 940,
     "headers": [
       "日期",
       "标题",
