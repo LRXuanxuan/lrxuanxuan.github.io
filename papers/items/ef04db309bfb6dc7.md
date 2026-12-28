@@ -9,7 +9,7 @@ toc: true
 {% raw %}
 [← 返回论文库](/papers/?paper=ef04db309bfb6dc7)
 
-[本篇日报说明](/papers/items/ef04db309bfb6dc7/#paper-report) · [全文翻译（待补齐）](/papers/items/ef04db309bfb6dc7/#paper-translation)
+[本篇日报说明](/papers/items/ef04db309bfb6dc7/#paper-report) · [阅读全文翻译](/papers/translations/2026-12-29-7545f0adeb2157d00f932065/)
 
 **推荐日期：** 2026-12-29 · **发表状态：** 正式发表
 

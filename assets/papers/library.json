@@ -200,7 +200,13 @@
       "report_entry_url": "/papers/reports/2026-12-29/#paper-0e09b798c3e1066d",
       "paper_url": "/papers/items/0e09b798c3e1066d/",
       "paper_report_url": "/papers/items/0e09b798c3e1066d/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-29-7a1c697c26c98a1a96f10a3b/#paper-0e09b798c3e1066d",
+          "scope": "全文中文译文",
+          "title": "Estimation for the Linear Model with Uncertain Covariance Matrices"
+        }
+      ],
       "links": [
         "https://d3c-group.github.io/publications/",
         "https://arxiv.org/pdf/1401.7195v1",
@@ -215,10 +221,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/0e09b798c3e1066d/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-29-7a1c697c26c98a1a96f10a3b/#paper-0e09b798c3e1066d",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "318b4cd4b490bd84",
@@ -255,7 +261,13 @@
       "report_entry_url": "/papers/reports/2026-12-29/#paper-318b4cd4b490bd84",
       "paper_url": "/papers/items/318b4cd4b490bd84/",
       "paper_report_url": "/papers/items/318b4cd4b490bd84/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-29-35447f4f094a96ab00001e0d/#paper-318b4cd4b490bd84",
+          "scope": "全文中文译文",
+          "title": "Covariance Estimation under Missing Observations and $L_4-L_2$ Moment Equivalence"
+        }
+      ],
       "links": [
         "https://projecteuclid.org/journals/electronic-journal-of-statistics/volume-18/issue-1/Covariance-estimation-under-missing-observations-and-L4L2-moment-equivalence/10.1214/24-EJS2264.pdf#page=1",
         "https://arxiv.org/pdf/2305.12981v2",
@@ -269,10 +281,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/318b4cd4b490bd84/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-29-35447f4f094a96ab00001e0d/#paper-318b4cd4b490bd84",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "1f4138438cdc503e",
@@ -309,7 +321,13 @@
       "report_entry_url": "/papers/reports/2026-12-29/#paper-1f4138438cdc503e",
       "paper_url": "/papers/items/1f4138438cdc503e/",
       "paper_report_url": "/papers/items/1f4138438cdc503e/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-29-2bab5b8f029576b210a4911a/#paper-1f4138438cdc503e",
+          "scope": "全文中文译文",
+          "title": "Sensitivity Analysis for Inference with Partially Identifiable Covariance Matrices"
+        }
+      ],
       "links": [
         "https://cris.technion.ac.il/en/publications/sensitivity-analysis-for-inference-with-partially-identifiable-co-2/",
         "https://arxiv.org/pdf/1308.2329v1",
@@ -323,10 +341,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/1f4138438cdc503e/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-29-2bab5b8f029576b210a4911a/#paper-1f4138438cdc503e",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "9b7f525de039d057",
@@ -363,7 +381,13 @@
       "report_entry_url": "/papers/reports/2026-12-29/#paper-9b7f525de039d057",
       "paper_url": "/papers/items/9b7f525de039d057/",
       "paper_report_url": "/papers/items/9b7f525de039d057/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-29-ba0d54538d4b07077e58d337/#paper-9b7f525de039d057",
+          "scope": "全文中文译文",
+          "title": "Covariance Matrix Estimation with Non Uniform and Data Dependent Missing Observations"
+        }
+      ],
       "links": [
         "https://epavez.github.io/publications/",
         "https://arxiv.org/pdf/1910.00667v3",
@@ -377,10 +401,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/9b7f525de039d057/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-29-ba0d54538d4b07077e58d337/#paper-9b7f525de039d057",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "9793485afc3c0d9a",
@@ -417,7 +441,13 @@
       "report_entry_url": "/papers/reports/2026-12-29/#paper-9793485afc3c0d9a",
       "paper_url": "/papers/items/9793485afc3c0d9a/",
       "paper_report_url": "/papers/items/9793485afc3c0d9a/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-29-3757ee0fff0957d454eff7fd/#paper-9793485afc3c0d9a",
+          "scope": "全文中文译文",
+          "title": "Foundation Model-Based Channel Charting with Affine Alignment for Wireless Localization"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/ws-16-3rd-ieee-globecom-workshop-positioning-and-sensing-over-wireless-networks-0#:~:text=Foundation%20Model-Based%20Channel%20Charting%20with%20Affine%20Alignment%20for%20Wireless%20Localization",
         "https://globecom2026.ieee-globecom.org/events/ws-16-3rd-ieee-globecom-workshop-positioning-and-sensing-over-wireless-networks-0",
@@ -429,10 +459,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/9793485afc3c0d9a/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-29-3757ee0fff0957d454eff7fd/#paper-9793485afc3c0d9a",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "b12ddc948b57f100",
@@ -469,7 +499,13 @@
       "report_entry_url": "/papers/reports/2026-12-29/#paper-b12ddc948b57f100",
       "paper_url": "/papers/items/b12ddc948b57f100/",
       "paper_report_url": "/papers/items/b12ddc948b57f100/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-29-0b3ac75f698c0c8904c87ed1/#paper-b12ddc948b57f100",
+          "scope": "全文中文译文",
+          "title": "Deep Learning-Based Channel Extrapolation for Dual-Band Massive MIMO Systems"
+        }
+      ],
       "links": [
         "https://research.tudelft.nl/en/publications/deep-learning-based-channel-extrapolation-for-dual-band-massive-m/",
         "https://arxiv.org/pdf/2601.06858v2",
@@ -483,10 +519,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/b12ddc948b57f100/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-29-0b3ac75f698c0c8904c87ed1/#paper-b12ddc948b57f100",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "bff6657dcf989677",
@@ -523,7 +559,13 @@
       "report_entry_url": "/papers/reports/2026-12-29/#paper-bff6657dcf989677",
       "paper_url": "/papers/items/bff6657dcf989677/",
       "paper_report_url": "/papers/items/bff6657dcf989677/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-29-af1b680b0347aaab3aca286f/#paper-bff6657dcf989677",
+          "scope": "全文中文译文",
+          "title": "Experimental Investigation of Frequency Domain Channel Extrapolation in Massive MIMO Systems for Zero-Feedback FDD"
+        }
+      ],
       "links": [
         "https://www.comsoc.org/system/files/2021-01/Publications_Contents_Digest_2021_Jan.pdf#page=21",
         "https://arxiv.org/pdf/2003.10991v2",
@@ -537,10 +579,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/bff6657dcf989677/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-29-af1b680b0347aaab3aca286f/#paper-bff6657dcf989677",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "ef04db309bfb6dc7",
@@ -577,7 +619,13 @@
       "report_entry_url": "/papers/reports/2026-12-29/#paper-ef04db309bfb6dc7",
       "paper_url": "/papers/items/ef04db309bfb6dc7/",
       "paper_report_url": "/papers/items/ef04db309bfb6dc7/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-29-7545f0adeb2157d00f932065/#paper-ef04db309bfb6dc7",
+          "scope": "全文中文译文",
+          "title": "Achievable Rates and Training Overheads for a Measured LOS Massive MIMO Channel"
+        }
+      ],
       "links": [
         "https://research-information.bris.ac.uk/en/publications/achievable-rates-and-training-overheads-for-a-measured-los-massiv/",
         "https://arxiv.org/pdf/1711.03477v2",
@@ -591,10 +639,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/ef04db309bfb6dc7/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-29-7545f0adeb2157d00f932065/#paper-ef04db309bfb6dc7",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "9856e4b6eceeb092",
@@ -631,7 +679,13 @@
       "report_entry_url": "/papers/reports/2026-12-29/#paper-9856e4b6eceeb092",
       "paper_url": "/papers/items/9856e4b6eceeb092/",
       "paper_report_url": "/papers/items/9856e4b6eceeb092/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-29-0fe1dad5bb3d3b595c7fbe32/#paper-9856e4b6eceeb092",
+          "scope": "全文中文译文",
+          "title": "The Benefit of Decoder-Provided Pilots in Highly Dynamic Channels"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2605.00761v1",
         "https://arxiv.org/abs/2605.00761",
@@ -643,10 +697,10 @@
       ],
       "hosted_pdfs": [],
       "status": "在投",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/9856e4b6eceeb092/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-29-0fe1dad5bb3d3b595c7fbe32/#paper-9856e4b6eceeb092",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "9fe5af6bd326e45e",
@@ -683,7 +737,13 @@
       "report_entry_url": "/papers/reports/2026-12-29/#paper-9fe5af6bd326e45e",
       "paper_url": "/papers/items/9fe5af6bd326e45e/",
       "paper_report_url": "/papers/items/9fe5af6bd326e45e/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-29-a0ddacc5052bbdd0bb47c105/#paper-9fe5af6bd326e45e",
+          "scope": "全文中文译文",
+          "title": "Deep Learning Based Joint Space-Time-Frequency Domain Channel Prediction for Cell-Free Massive MIMO Systems"
+        }
+      ],
       "links": [
         "https://faculty.bjtu.edu.cn/9006/",
         "https://arxiv.org/pdf/2510.20146v1",
@@ -697,10 +757,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "running",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/9fe5af6bd326e45e/#paper-translation",
-      "full_translation_label": "全文翻译（进行中）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-29-a0ddacc5052bbdd0bb47c105/#paper-9fe5af6bd326e45e",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "d719cd337e2ff53e",
@@ -63725,6 +63785,116 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-29",
+      "url": "/papers/translations/2026-12-29-ba0d54538d4b07077e58d337/",
+      "slug": "2026-12-29-ba0d54538d4b07077e58d337",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Covariance Matrix Estimation with Non Uniform and Data Dependent Missing Observations",
+      "paper_id": "arxiv-1910.00667",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-29-ba0d54538d4b07077e58d337.md"
+    },
+    {
+      "date": "2026-12-29",
+      "url": "/papers/translations/2026-12-29-af1b680b0347aaab3aca286f/",
+      "slug": "2026-12-29-af1b680b0347aaab3aca286f",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Experimental Investigation of Frequency Domain Channel Extrapolation in Massive MIMO Systems for Zero-Feedback FDD",
+      "paper_id": "arxiv-2003.10991",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-29-af1b680b0347aaab3aca286f.md"
+    },
+    {
+      "date": "2026-12-29",
+      "url": "/papers/translations/2026-12-29-a0ddacc5052bbdd0bb47c105/",
+      "slug": "2026-12-29-a0ddacc5052bbdd0bb47c105",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Deep Learning Based Joint Space-Time-Frequency Domain Channel Prediction for Cell-Free Massive MIMO Systems",
+      "paper_id": "arxiv-2510.20146",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-29-a0ddacc5052bbdd0bb47c105.md"
+    },
+    {
+      "date": "2026-12-29",
+      "url": "/papers/translations/2026-12-29-7a1c697c26c98a1a96f10a3b/",
+      "slug": "2026-12-29-7a1c697c26c98a1a96f10a3b",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Estimation for the Linear Model with Uncertain Covariance Matrices",
+      "paper_id": "arxiv-1401.7195",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-29-7a1c697c26c98a1a96f10a3b.md"
+    },
+    {
+      "date": "2026-12-29",
+      "url": "/papers/translations/2026-12-29-7545f0adeb2157d00f932065/",
+      "slug": "2026-12-29-7545f0adeb2157d00f932065",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Achievable Rates and Training Overheads for a Measured LOS Massive MIMO Channel",
+      "paper_id": "arxiv-1711.03477",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-29-7545f0adeb2157d00f932065.md"
+    },
+    {
+      "date": "2026-12-29",
+      "url": "/papers/translations/2026-12-29-3757ee0fff0957d454eff7fd/",
+      "slug": "2026-12-29-3757ee0fff0957d454eff7fd",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Foundation Model-Based Channel Charting with Affine Alignment for Wireless Localization",
+      "paper_id": "gc26-2026009120",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-29-3757ee0fff0957d454eff7fd.md"
+    },
+    {
+      "date": "2026-12-29",
+      "url": "/papers/translations/2026-12-29-35447f4f094a96ab00001e0d/",
+      "slug": "2026-12-29-35447f4f094a96ab00001e0d",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Covariance Estimation under Missing Observations and $L_4-L_2$ Moment Equivalence",
+      "paper_id": "arxiv-2305.12981",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-29-35447f4f094a96ab00001e0d.md"
+    },
+    {
+      "date": "2026-12-29",
+      "url": "/papers/translations/2026-12-29-2bab5b8f029576b210a4911a/",
+      "slug": "2026-12-29-2bab5b8f029576b210a4911a",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Sensitivity Analysis for Inference with Partially Identifiable Covariance Matrices",
+      "paper_id": "arxiv-1308.2329",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-29-2bab5b8f029576b210a4911a.md"
+    },
+    {
+      "date": "2026-12-29",
+      "url": "/papers/translations/2026-12-29-0fe1dad5bb3d3b595c7fbe32/",
+      "slug": "2026-12-29-0fe1dad5bb3d3b595c7fbe32",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "The Benefit of Decoder-Provided Pilots in Highly Dynamic Channels",
+      "paper_id": "arxiv-2605.00761",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-29-0fe1dad5bb3d3b595c7fbe32.md"
+    },
+    {
+      "date": "2026-12-29",
+      "url": "/papers/translations/2026-12-29-0b3ac75f698c0c8904c87ed1/",
+      "slug": "2026-12-29-0b3ac75f698c0c8904c87ed1",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Deep Learning-Based Channel Extrapolation for Dual-Band Massive MIMO Systems",
+      "paper_id": "arxiv-2601.06858",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-29-0b3ac75f698c0c8904c87ed1.md"
+    },
     {
       "date": "2026-12-28",
       "url": "/papers/translations/2026-12-28-f2c26ff6d0e7625df7775829/",
