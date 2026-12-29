@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "每日论文推荐.xlsx",
-  "source_sha256": "07a6cc3ed2a766129052da38ec1277be504aa43f66e2ba0e81b917e726bc1b49",
+  "source_sha256": "63e29aa228bb1044bbe570b435ccda4b1216b9d8a4687df3ce24375682e5e722",
   "translation_progress": {
     "target": 315,
     "completed": 281,
@@ -23,7 +23,7 @@
   "sheets": [
     {
       "name": "每日论文推荐",
-      "count": 940,
+      "count": 950,
       "headers": [
         "日期",
         "标题",
@@ -45,8 +45,9 @@
       ]
     }
   ],
-  "total": 1116,
+  "total": 1126,
   "dates": [
+    "2026-12-30",
     "2026-12-29",
     "2026-12-28",
     "2026-12-27",
@@ -163,8 +164,542 @@
     "2026-07-12",
     "2026-07-11"
   ],
-  "latest_date": "2026-12-29",
+  "latest_date": "2026-12-30",
   "papers": [
+    {
+      "id": "4244d9bd5b8729c4",
+      "date": "2026-12-30",
+      "title": "Multi-weight Nuclear Norm Minimization for Low-rank Matrix Recovery in Presence of Subspace Prior Information",
+      "sheet": "每日论文推荐",
+      "row": 951,
+      "fields": {
+        "日期": "2026-12-30",
+        "标题": "Multi-weight Nuclear Norm Minimization for Low-rank Matrix Recovery in Presence of Subspace Prior Information",
+        "内容": "Hamideh Sadat Fazael Ardakani, Sajad Daei, Farzan Haddadi。旧信道的各个方向可信度相同吗？作者由前一相干块的奇异向量提供行列子空间，以方向主角度设置不同权重，在当前下行导频观测约束下最小化加权核范数，恢复当前多用户信道矩阵。 表 II 的 64 天线、20 用户、63 次训练设置下，第 2 时隙的归一化恢复误差分别为非均匀权重 0.0334、均匀权重 0.0665、普通核范数 0.1810。首时隙三者相同。",
+        "契合方向": "历史子空间与非均匀加权恢复",
+        "推荐理由": "可改作同帧恢复基线。仅从历史或建图集估计方向稳定性，固定秩、邻域、导频、噪声与总权重，比较统一和分方向收缩。分开报告已测与未测方向误差，判断应整体回退还是只降低部分方向的权重。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Signal Processing 70, 3000–3010，2022 年。所读版本 2022-04-26。正式发表。预印本 arXiv 2005.10878v2。DOI 10.1109/TSP.2022.3169896。发表依据 https://arxiv.org/abs/2005.10878",
+        "发表年份": "2022",
+        "论文下载链接": "https://arxiv.org/pdf/2005.10878v2",
+        "检索来源": "https://arxiv.org/abs/2005.10878",
+        "筛选备注": "表中是 NRE，不能当作 NMSE 或 dB。正文第 5 页给出上一块路径数 10，表 II 标注 R′=12，复现前需核对两者定义。当前真值的主角度也不能用作在线输入。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。https://github.com/search?q=%22Multi-weight+Nuclear+Norm+Minimization+for+Low-rank+Matrix+Recovery+in+Presence+of+Subspace+Prior+Information%22+in%3Areadme&type=repositories",
+        "反馈匹配": "历史子空间与非均匀加权恢复",
+        "反馈权重说明": "可改作同帧恢复基线。仅从历史或建图集估计方向稳定性，固定秩、邻域、导频、噪声与总权重，比较统一和分方向收缩。分开报告已测与未测方向误差，判断应整体回退还是只降低部分方向的权重。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2005.10878v2",
+        "检索来源": "https://arxiv.org/abs/2005.10878",
+        "代码/数据状态": "https://github.com/search?q=%22Multi-weight+Nuclear+Norm+Minimization+for+Low-rank+Matrix+Recovery+in+Presence+of+Subspace+Prior+Information%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-30/",
+      "report_section": "## 10. Multi-weight Nuclear Norm Minimization for Low-rank Matrix Recovery in Presence of Subspace Prior Information\n\nHamideh Sadat Fazael Ardakani, Sajad Daei, Farzan Haddadi。IEEE Transactions on Signal Processing 70, 3000–3010，2022 年。所读版本 2022-04-26。历史子空间与非均匀加权恢复\n\n旧信道的各个方向可信度相同吗？作者由前一相干块的奇异向量提供行列子空间，以方向主角度设置不同权重，在当前下行导频观测约束下最小化加权核范数，恢复当前多用户信道矩阵。\n\n表 II 的 64 天线、20 用户、63 次训练设置下，第 2 时隙的归一化恢复误差分别为非均匀权重 0.0334、均匀权重 0.0665、普通核范数 0.1810。首时隙三者相同。\n\n**适用条件** 表中是 NRE，不能当作 NMSE 或 dB。正文第 5 页给出上一块路径数 10，表 II 标注 R′=12，复现前需核对两者定义。当前真值的主角度也不能用作在线输入。\n\n**迁移对照** 可改作同帧恢复基线。仅从历史或建图集估计方向稳定性，固定秩、邻域、导频、噪声与总权重，比较统一和分方向收缩。分开报告已测与未测方向误差，判断应整体回退还是只降低部分方向的权重。\n\n**发表核验** 正式发表。预印本 arXiv 2005.10878v2。DOI 10.1109/TSP.2022.3169896。[arXiv 版本记录](https://arxiv.org/abs/2005.10878)。[出版 DOI](https://doi.org/10.1109/TSP.2022.3169896) · [发表依据](https://arxiv.org/abs/2005.10878)。[所读版本 PDF](https://arxiv.org/pdf/2005.10878v2)。\n\n**代码** 未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。[精确题名检索](https://github.com/search?q=%22Multi-weight+Nuclear+Norm+Minimization+for+Low-rank+Matrix+Recovery+in+Presence+of+Subspace+Prior+Information%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-30/#paper-4244d9bd5b8729c4",
+      "paper_url": "/papers/items/4244d9bd5b8729c4/",
+      "paper_report_url": "/papers/items/4244d9bd5b8729c4/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/abs/2005.10878",
+        "https://arxiv.org/pdf/2005.10878v2",
+        "https://github.com/search?q=%22Multi-weight+Nuclear+Norm+Minimization+for+Low-rank+Matrix+Recovery+in+Presence+of+Subspace+Prior+Information%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1109/TSP.2022.3169896"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2005.10878v2"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/4244d9bd5b8729c4/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "47b6187013388cf6",
+      "date": "2026-12-30",
+      "title": "Gaussian Process Prediction under Gaussian Input Error: A First-Order Criterion for Local Improvement",
+      "sheet": "每日论文推荐",
+      "row": 950,
+      "fields": {
+        "日期": "2026-12-30",
+        "标题": "Gaussian Process Prediction under Gaussian Input Error: A First-Order Criterion for Local Improvement",
+        "内容": "Rezoanoor Rahman, Fariha Taskin。训练位置略有随机扰动，最优线性预测误差一定上升吗？作者固定名义设计点、目标和核参数，在独立高斯输入误差下，对 KALE 风险关于误差方差求右导数，同时计入样本间及样本到目标的协方差变化。 定理 1 给出一阶项 −Λ。Λ 为正时，足够小的输入误差方差会降低风险，为负时则升高。第 11 页说明局部改善不能一直外推到大方差。",
+        "契合方向": "小幅建图偏位的局部效应",
+        "推荐理由": "适合做反例检查。将真实采样点扰动与事后把已有标签错配到别处区分开。冻结核与名义邻域，比较解析斜率和小扰动配对差值，检验何时可以沿用旧图。",
+        "顶刊顶会/机构依据": "arXiv，2026 年。所读版本 2026-11-28。预印本/状态未确认。预印本 arXiv 2611.38973v1。以预印本记录为据。",
+        "发表年份": "2026",
+        "论文下载链接": "https://arxiv.org/pdf/2611.38973v1",
+        "检索来源": "https://arxiv.org/abs/2611.38973",
+        "筛选备注": "平滑、平稳、各向同性等条件适用于该一阶判据。Λ 为零时一阶项不能判定。训练点的真实采样位置发生变化，且预测器知道误差模型。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。https://github.com/search?q=%22Gaussian+Process+Prediction+under+Gaussian+Input+Error%3A+A+First-Order+Criterion+for+Local+Improvement%22+in%3Areadme&type=repositories",
+        "反馈匹配": "小幅建图偏位的局部效应",
+        "反馈权重说明": "适合做反例检查。将真实采样点扰动与事后把已有标签错配到别处区分开。冻结核与名义邻域，比较解析斜率和小扰动配对差值，检验何时可以沿用旧图。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2611.38973v1",
+        "检索来源": "https://arxiv.org/abs/2611.38973",
+        "代码/数据状态": "https://github.com/search?q=%22Gaussian+Process+Prediction+under+Gaussian+Input+Error%3A+A+First-Order+Criterion+for+Local+Improvement%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-30/",
+      "report_section": "## 9. Gaussian Process Prediction under Gaussian Input Error: A First-Order Criterion for Local Improvement\n\nRezoanoor Rahman, Fariha Taskin。arXiv，2026 年。所读版本 2026-11-28。小幅建图偏位的局部效应\n\n训练位置略有随机扰动，最优线性预测误差一定上升吗？作者固定名义设计点、目标和核参数，在独立高斯输入误差下，对 KALE 风险关于误差方差求右导数，同时计入样本间及样本到目标的协方差变化。\n\n定理 1 给出一阶项 −Λ。Λ 为正时，足够小的输入误差方差会降低风险，为负时则升高。第 11 页说明局部改善不能一直外推到大方差。\n\n**适用条件** 平滑、平稳、各向同性等条件适用于该一阶判据。Λ 为零时一阶项不能判定。训练点的真实采样位置发生变化，且预测器知道误差模型。\n\n**迁移对照** 适合做反例检查。将真实采样点扰动与事后把已有标签错配到别处区分开。冻结核与名义邻域，比较解析斜率和小扰动配对差值，检验何时可以沿用旧图。\n\n**发表核验** 预印本/状态未确认。预印本 arXiv 2611.38973v1。[arXiv 版本记录](https://arxiv.org/abs/2611.38973)。[所读版本 PDF](https://arxiv.org/pdf/2611.38973v1)。\n\n**代码** 未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。[精确题名检索](https://github.com/search?q=%22Gaussian+Process+Prediction+under+Gaussian+Input+Error%3A+A+First-Order+Criterion+for+Local+Improvement%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-30/#paper-47b6187013388cf6",
+      "paper_url": "/papers/items/47b6187013388cf6/",
+      "paper_report_url": "/papers/items/47b6187013388cf6/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/2611.38973v1",
+        "https://arxiv.org/abs/2611.38973",
+        "https://github.com/search?q=%22Gaussian+Process+Prediction+under+Gaussian+Input+Error%3A+A+First-Order+Criterion+for+Local+Improvement%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2611.38973v1"
+      ],
+      "hosted_pdfs": [],
+      "status": "预印本/状态未确认",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/47b6187013388cf6/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "e5620e7dc064cf34",
+      "date": "2026-12-30",
+      "title": "Gaussian Processes with Input Location Error and Applications to the Composite Parts Assembly Process",
+      "sheet": "每日论文推荐",
+      "row": 949,
+      "fields": {
+        "日期": "2026-12-30",
+        "标题": "Gaussian Processes with Input Location Error and Applications to the Composite Parts Assembly Process",
+        "内容": "Wenjia Wang, Xiaowei Yue, Benjamin Haaland, C. F. Jeff Wu。地图无限加密后，目标点仍有位置误差会怎样？作者对同一批含输入误差的观测，分别构造预测固定位置潜在场值的 KALE 和预测独立受扰目标场值的 KALEN，两者的交叉协方差不同。 式 (9) 与定理 2.1 给出 KALEN 的极限均方预测误差。填充距离趋零时，误差趋于场方差乘以原相关函数和位置平均相关函数在零点处的差，通常为正。",
+        "契合方向": "目标偏位与地图加密的误差下限",
+        "推荐理由": "优先作理论参照。在同帧导频回放中固定建图样本及目标 CSI，只让接收机看到带误差的查询坐标，按地图密度画出未测方向误差。需另证查询误差模型和论文的前向扰动等价。",
+        "顶刊顶会/机构依据": "SIAM/ASA Journal on Uncertainty Quantification 10, 619–650，2022 年。所读版本 2021-03-01。正式发表。预印本 arXiv 2002.01526v2。DOI 10.1137/20M1312447。发表依据 https://epubs.siam.org/doi/10.1137/20M1312447",
+        "发表年份": "2022",
+        "论文下载链接": "https://arxiv.org/pdf/2002.01526v2",
+        "检索来源": "https://arxiv.org/abs/2002.01526",
+        "筛选备注": "结论依赖平稳相关模型、输入扰动分布和采样设计条件。固定目标的 KALE 另有上界，不能直接套用同一极限。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。https://github.com/search?q=%22Gaussian+Processes+with+Input+Location+Error+and+Applications+to+the+Composite+Parts+Assembly+Process%22+in%3Areadme&type=repositories",
+        "反馈匹配": "目标偏位与地图加密的误差下限",
+        "反馈权重说明": "优先作理论参照。在同帧导频回放中固定建图样本及目标 CSI，只让接收机看到带误差的查询坐标，按地图密度画出未测方向误差。需另证查询误差模型和论文的前向扰动等价。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2002.01526v2",
+        "检索来源": "https://arxiv.org/abs/2002.01526",
+        "代码/数据状态": "https://github.com/search?q=%22Gaussian+Processes+with+Input+Location+Error+and+Applications+to+the+Composite+Parts+Assembly+Process%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-30/",
+      "report_section": "## 8. Gaussian Processes with Input Location Error and Applications to the Composite Parts Assembly Process\n\nWenjia Wang, Xiaowei Yue, Benjamin Haaland, C. F. Jeff Wu。SIAM/ASA Journal on Uncertainty Quantification 10, 619–650，2022 年。所读版本 2021-03-01。目标偏位与地图加密的误差下限\n\n地图无限加密后，目标点仍有位置误差会怎样？作者对同一批含输入误差的观测，分别构造预测固定位置潜在场值的 KALE 和预测独立受扰目标场值的 KALEN，两者的交叉协方差不同。\n\n式 (9) 与定理 2.1 给出 KALEN 的极限均方预测误差。填充距离趋零时，误差趋于场方差乘以原相关函数和位置平均相关函数在零点处的差，通常为正。\n\n**适用条件** 结论依赖平稳相关模型、输入扰动分布和采样设计条件。固定目标的 KALE 另有上界，不能直接套用同一极限。\n\n**迁移对照** 优先作理论参照。在同帧导频回放中固定建图样本及目标 CSI，只让接收机看到带误差的查询坐标，按地图密度画出未测方向误差。需另证查询误差模型和论文的前向扰动等价。\n\n**发表核验** 正式发表。预印本 arXiv 2002.01526v2。DOI 10.1137/20M1312447。[arXiv 版本记录](https://arxiv.org/abs/2002.01526)。[出版 DOI](https://doi.org/10.1137/20M1312447) · [发表依据](https://epubs.siam.org/doi/10.1137/20M1312447)。[所读版本 PDF](https://arxiv.org/pdf/2002.01526v2)。\n\n**代码** 未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。[精确题名检索](https://github.com/search?q=%22Gaussian+Processes+with+Input+Location+Error+and+Applications+to+the+Composite+Parts+Assembly+Process%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-30/#paper-e5620e7dc064cf34",
+      "paper_url": "/papers/items/e5620e7dc064cf34/",
+      "paper_report_url": "/papers/items/e5620e7dc064cf34/#paper-report",
+      "translations": [],
+      "links": [
+        "https://epubs.siam.org/doi/10.1137/20M1312447",
+        "https://arxiv.org/pdf/2002.01526v2",
+        "https://arxiv.org/abs/2002.01526",
+        "https://github.com/search?q=%22Gaussian+Processes+with+Input+Location+Error+and+Applications+to+the+Composite+Parts+Assembly+Process%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1137/20M1312447"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2002.01526v2"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/e5620e7dc064cf34/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "ffbe022dbec55672",
+      "date": "2026-12-30",
+      "title": "Gaussian Process Regression with Location Errors",
+      "sheet": "每日论文推荐",
+      "row": 948,
+      "fields": {
+        "日期": "2026-12-30",
+        "标题": "Gaussian Process Regression with Location Errors",
+        "内容": "Daniel Cervone, Natesh S. Pillai。忽略位置误差会让预测区间过窄到什么程度？作者比较忽略误差的 KILE、按位置误差重算二阶矩的 KALE 和对潜在位置积分的混合蒙特卡洛方法，由坐标受扰的空间观测推断固定目标点的场值。 图 8 的已知参数实验中，当位置误差方差为 1、β 为 0.1、微尺度方差为 0.0001 时，KILE 的名义 95% 区间覆盖率低至 4%。",
+        "契合方向": "位置误差与区间覆盖率",
+        "推荐理由": "可作统计校准基线。对未测波束的实部和虚部分别核对边际覆盖率及区间宽度，并按场地与偏位量分组。避免把区间整体放宽解释成地图均值改善。",
+        "顶刊顶会/机构依据": "arXiv，2015 年。所读版本 2015-06-27。预印本/状态未确认。预印本 arXiv 1506.08256v1。以预印本记录为据。",
+        "发表年份": "2015",
+        "论文下载链接": "https://arxiv.org/pdf/1506.08256v1",
+        "检索来源": "https://arxiv.org/abs/1506.08256",
+        "筛选备注": "这是特定标量场仿真。一旦需估计核参数，区间还受参数不确定性影响。采样法可能出现多峰和混合困难。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。https://github.com/search?q=%22Gaussian+Process+Regression+with+Location+Errors%22+in%3Areadme&type=repositories",
+        "反馈匹配": "位置误差与区间覆盖率",
+        "反馈权重说明": "可作统计校准基线。对未测波束的实部和虚部分别核对边际覆盖率及区间宽度，并按场地与偏位量分组。避免把区间整体放宽解释成地图均值改善。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1506.08256v1",
+        "检索来源": "https://arxiv.org/abs/1506.08256",
+        "代码/数据状态": "https://github.com/search?q=%22Gaussian+Process+Regression+with+Location+Errors%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-30/",
+      "report_section": "## 7. Gaussian Process Regression with Location Errors\n\nDaniel Cervone, Natesh S. Pillai。arXiv，2015 年。所读版本 2015-06-27。位置误差与区间覆盖率\n\n忽略位置误差会让预测区间过窄到什么程度？作者比较忽略误差的 KILE、按位置误差重算二阶矩的 KALE 和对潜在位置积分的混合蒙特卡洛方法，由坐标受扰的空间观测推断固定目标点的场值。\n\n图 8 的已知参数实验中，当位置误差方差为 1、β 为 0.1、微尺度方差为 0.0001 时，KILE 的名义 95% 区间覆盖率低至 4%。\n\n**适用条件** 这是特定标量场仿真。一旦需估计核参数，区间还受参数不确定性影响。采样法可能出现多峰和混合困难。\n\n**迁移对照** 可作统计校准基线。对未测波束的实部和虚部分别核对边际覆盖率及区间宽度，并按场地与偏位量分组。避免把区间整体放宽解释成地图均值改善。\n\n**发表核验** 预印本/状态未确认。预印本 arXiv 1506.08256v1。[arXiv 版本记录](https://arxiv.org/abs/1506.08256)。[所读版本 PDF](https://arxiv.org/pdf/1506.08256v1)。\n\n**代码** 未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。[精确题名检索](https://github.com/search?q=%22Gaussian+Process+Regression+with+Location+Errors%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-30/#paper-ffbe022dbec55672",
+      "paper_url": "/papers/items/ffbe022dbec55672/",
+      "paper_report_url": "/papers/items/ffbe022dbec55672/#paper-report",
+      "translations": [],
+      "links": [
+        "https://arxiv.org/pdf/1506.08256v1",
+        "https://arxiv.org/abs/1506.08256",
+        "https://github.com/search?q=%22Gaussian+Process+Regression+with+Location+Errors%22+in%3Areadme&type=repositories"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1506.08256v1"
+      ],
+      "hosted_pdfs": [],
+      "status": "预印本/状态未确认",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/ffbe022dbec55672/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "1bbd11793617c823",
+      "date": "2026-12-30",
+      "title": "Mitigating the Impact of Location Uncertainty on Radio Map-Based Predictive Rate Selection via Noisy-Input Gaussian Process",
+      "sheet": "每日论文推荐",
+      "row": 947,
+      "fields": {
+        "日期": "2026-12-30",
+        "标题": "Mitigating the Impact of Location Uncertainty on Radio Map-Based Predictive Rate Selection via Noisy-Input Gaussian Process",
+        "内容": "Koya Sato。采样位置有误时，无线电地图需要留多大速率裕量？Sato 用带噪输入高斯过程（NIGP）把建图坐标的不确定性通过泰勒展开传到接收功率分布，再按中断概率选速。 图 3 中，目标中断率为 0.001、位置噪声标准差为 20 m 时，普通 GP 需给预测标准差增加约 0.44 dB，二阶 NIGP 约需 0.16 dB。图 4 中各自调好裕量后，两者接收速率分布接近。",
+        "契合方向": "建图坐标误差与速率选择",
+        "推荐理由": "需要改造。先在独立验证轨迹上固定裕量，再将建图偏位与查询偏位分组测试。按相同中断目标比较有效吞吐量，检查收益来自更准的均值还是更可信的区间。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM Workshops, 1017–1022，2025 年。所读版本 2025-09-18。正式发表。预印本 arXiv 2509.14710v1。DOI 10.1109/GCWkshps68340.2025.11590869。发表依据 https://www.ksatolab.aix.uec.ac.jp/publications",
+        "发表年份": "2025",
+        "论文下载链接": "https://arxiv.org/pdf/2509.14710v1",
+        "检索来源": "https://arxiv.org/abs/2509.14710",
+        "筛选备注": "脚注 1 明确测试位置无误差，相关距离等先验参数可用。裕量由仿真曲线确定。预测对象为功率及可用速率，不含复相位。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。作者组公开了通用克里金和 GP 制图示例。未核实本文二阶 NIGP 与选速实验实现。编号命中的鸟击风险项目与本文无关。https://github.com/search?q=%22Mitigating+the+Impact+of+Location+Uncertainty+on+Radio+Map-Based+Predictive+Rate+Selection+via+Noisy-Input+Gaussian+Process%22+in%3Areadme&type=repositories",
+        "反馈匹配": "建图坐标误差与速率选择",
+        "反馈权重说明": "需要改造。先在独立验证轨迹上固定裕量，再将建图偏位与查询偏位分组测试。按相同中断目标比较有效吞吐量，检查收益来自更准的均值还是更可信的区间。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/2509.14710v1",
+        "检索来源": "https://arxiv.org/abs/2509.14710",
+        "代码/数据状态": "https://github.com/search?q=%22Mitigating+the+Impact+of+Location+Uncertainty+on+Radio+Map-Based+Predictive+Rate+Selection+via+Noisy-Input+Gaussian+Process%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-30/",
+      "report_section": "## 6. Mitigating the Impact of Location Uncertainty on Radio Map-Based Predictive Rate Selection via Noisy-Input Gaussian Process\n\nKoya Sato。IEEE GLOBECOM Workshops, 1017–1022，2025 年。所读版本 2025-09-18。建图坐标误差与速率选择\n\n采样位置有误时，无线电地图需要留多大速率裕量？Sato 用带噪输入高斯过程（NIGP）把建图坐标的不确定性通过泰勒展开传到接收功率分布，再按中断概率选速。\n\n图 3 中，目标中断率为 0.001、位置噪声标准差为 20 m 时，普通 GP 需给预测标准差增加约 0.44 dB，二阶 NIGP 约需 0.16 dB。图 4 中各自调好裕量后，两者接收速率分布接近。\n\n**适用条件** 脚注 1 明确测试位置无误差，相关距离等先验参数可用。裕量由仿真曲线确定。预测对象为功率及可用速率，不含复相位。\n\n**迁移对照** 需要改造。先在独立验证轨迹上固定裕量，再将建图偏位与查询偏位分组测试。按相同中断目标比较有效吞吐量，检查收益来自更准的均值还是更可信的区间。\n\n**发表核验** 正式发表。预印本 arXiv 2509.14710v1。DOI 10.1109/GCWkshps68340.2025.11590869。[arXiv 版本记录](https://arxiv.org/abs/2509.14710)。[出版 DOI](https://doi.org/10.1109/GCWkshps68340.2025.11590869) · [发表依据](https://www.ksatolab.aix.uec.ac.jp/publications)。[所读版本 PDF](https://arxiv.org/pdf/2509.14710v1)。\n\n**代码** 未发现公开代码。作者组公开了通用克里金和 GP 制图示例。未核实本文二阶 NIGP 与选速实验实现。编号命中的鸟击风险项目与本文无关。[精确题名检索](https://github.com/search?q=%22Mitigating+the+Impact+of+Location+Uncertainty+on+Radio+Map-Based+Predictive+Rate+Selection+via+Noisy-Input+Gaussian+Process%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-30/#paper-1bbd11793617c823",
+      "paper_url": "/papers/items/1bbd11793617c823/",
+      "paper_report_url": "/papers/items/1bbd11793617c823/#paper-report",
+      "translations": [],
+      "links": [
+        "https://www.ksatolab.aix.uec.ac.jp/publications",
+        "https://arxiv.org/pdf/2509.14710v1",
+        "https://arxiv.org/abs/2509.14710",
+        "https://github.com/search?q=%22Mitigating+the+Impact+of+Location+Uncertainty+on+Radio+Map-Based+Predictive+Rate+Selection+via+Noisy-Input+Gaussian+Process%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1109/GCWkshps68340.2025.11590869"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/2509.14710v1"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/1bbd11793617c823/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "f6f1f914b505a9fa",
+      "date": "2026-12-30",
+      "title": "Delay and Doppler Shift Estimation in Frequency-Hopping Assisted LoRa Systems under Diffuse Multipath",
+      "sheet": "每日论文推荐",
+      "row": 946,
+      "fields": {
+        "日期": "2026-12-30",
+        "标题": "Delay and Doppler Shift Estimation in Frequency-Hopping Assisted LoRa Systems under Diffuse Multipath",
+        "内容": "Liheng Zhou, Zijun Gong, Ying Cui。增大信噪比能否消除运动参数误差？作者把跳频 LoRa 的弥散多径建模为有色高斯干扰，由多跳接收信号估计时延和多普勒，推导克拉美罗下界并用 MUSIC 初始化与分块坐标下降求解最大似然问题。 图 3 中，高信噪比时两项估计都出现误差平台。跳数从 5 增至 10、20 时平台下降，跳频同时扩展了时频观测范围。",
+        "契合方向": "弥散多径下的多普勒估计",
+        "推荐理由": "作为物理模型诊断。用相同的历史导频和时间跨度拟合白噪声与有色残差模型，将估计的频移从最后导频外推固定时长，比较频移偏差、相位误差和 NMSE。",
+        "顶刊顶会/机构依据": "IEEE GLOBECOM 2026 主会 IoTSN-2，2026 年。场次日期 2026-12-08。已接受待刊。会议论文集 2026006799.pdf。议程确认录用，尚未核实 Xplore 出版。作者也已列入论文集目录，出版检索状态待确认。会议议程见检索来源。",
+        "发表年份": "2026",
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/iotsn-2-mobility-localization-and-context-adaptive-iot#:~:text=Delay%20and%20Doppler%20Shift%20Estimation%20in%20Frequency-Hopping%20Assisted%20LoRa%20Systems%20under%20Diffuse%20Multipath\n主办方议程。原文见会议论文集 2026006799.pdf。",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/iotsn-2-mobility-localization-and-context-adaptive-iot",
+        "筛选备注": "已知弥散分量统计量。增加跳数也改变观测资源，原文输出为路径参数，未给出未来复信道的误码收益。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。核对原文、来源页和 GitHub 精确题名，未找到对应的作者实现。https://github.com/search?q=%22Delay+and+Doppler+Shift+Estimation+in+Frequency-Hopping+Assisted+LoRa+Systems+under+Diffuse+Multipath%22+in%3Areadme&type=repositories",
+        "反馈匹配": "弥散多径下的多普勒估计",
+        "反馈权重说明": "作为物理模型诊断。用相同的历史导频和时间跨度拟合白噪声与有色残差模型，将估计的频移从最后导频外推固定时长，比较频移偏差、相位误差和 NMSE。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://globecom2026.ieee-globecom.org/events/iotsn-2-mobility-localization-and-context-adaptive-iot#:~:text=Delay%20and%20Doppler%20Shift%20Estimation%20in%20Frequency-Hopping%20Assisted%20LoRa%20Systems%20under%20Diffuse%20Multipath",
+        "检索来源": "https://globecom2026.ieee-globecom.org/events/iotsn-2-mobility-localization-and-context-adaptive-iot",
+        "代码/数据状态": "https://github.com/search?q=%22Delay+and+Doppler+Shift+Estimation+in+Frequency-Hopping+Assisted+LoRa+Systems+under+Diffuse+Multipath%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-30/",
+      "report_section": "## 5. Delay and Doppler Shift Estimation in Frequency-Hopping Assisted LoRa Systems under Diffuse Multipath\n\nLiheng Zhou, Zijun Gong, Ying Cui。IEEE GLOBECOM 2026 主会 IoTSN-2，2026 年。场次日期 2026-12-08。弥散多径下的多普勒估计\n\n增大信噪比能否消除运动参数误差？作者把跳频 LoRa 的弥散多径建模为有色高斯干扰，由多跳接收信号估计时延和多普勒，推导克拉美罗下界并用 MUSIC 初始化与分块坐标下降求解最大似然问题。\n\n图 3 中，高信噪比时两项估计都出现误差平台。跳数从 5 增至 10、20 时平台下降，跳频同时扩展了时频观测范围。\n\n**适用条件** 已知弥散分量统计量。增加跳数也改变观测资源，原文输出为路径参数，未给出未来复信道的误码收益。\n\n**迁移对照** 作为物理模型诊断。用相同的历史导频和时间跨度拟合白噪声与有色残差模型，将估计的频移从最后导频外推固定时长，比较频移偏差、相位误差和 NMSE。\n\n**发表核验** 已接受待刊。会议论文集 2026006799.pdf。议程确认录用，尚未核实 Xplore 出版。作者也已列入论文集目录，出版检索状态待确认。[会议议程](https://globecom2026.ieee-globecom.org/events/iotsn-2-mobility-localization-and-context-adaptive-iot#:~:text=Delay%20and%20Doppler%20Shift%20Estimation%20in%20Frequency-Hopping%20Assisted%20LoRa%20Systems%20under%20Diffuse%20Multipath)。[作者论文目录](https://personal.hkust-gz.edu.cn/yingcui/publicans.html)。\n\n**代码** 未发现公开代码。核对原文、来源页和 GitHub 精确题名，未找到对应的作者实现。[精确题名检索](https://github.com/search?q=%22Delay+and+Doppler+Shift+Estimation+in+Frequency-Hopping+Assisted+LoRa+Systems+under+Diffuse+Multipath%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-30/#paper-f6f1f914b505a9fa",
+      "paper_url": "/papers/items/f6f1f914b505a9fa/",
+      "paper_report_url": "/papers/items/f6f1f914b505a9fa/#paper-report",
+      "translations": [],
+      "links": [
+        "https://globecom2026.ieee-globecom.org/events/iotsn-2-mobility-localization-and-context-adaptive-iot#:~:text=Delay%20and%20Doppler%20Shift%20Estimation%20in%20Frequency-Hopping%20Assisted%20LoRa%20Systems%20under%20Diffuse%20Multipath",
+        "https://globecom2026.ieee-globecom.org/events/iotsn-2-mobility-localization-and-context-adaptive-iot",
+        "https://github.com/search?q=%22Delay+and+Doppler+Shift+Estimation+in+Frequency-Hopping+Assisted+LoRa+Systems+under+Diffuse+Multipath%22+in%3Areadme&type=repositories",
+        "https://personal.hkust-gz.edu.cn/yingcui/publicans.html"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://globecom2026.ieee-globecom.org/events/iotsn-2-mobility-localization-and-context-adaptive-iot#:~:text=Delay%20and%20Doppler%20Shift%20Estimation%20in%20Frequency-Hopping%20Assisted%20LoRa%20Systems%20under%20Diffuse%20Multipath"
+      ],
+      "hosted_pdfs": [],
+      "status": "已接受待刊",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/f6f1f914b505a9fa/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "88b1a45463a966b1",
+      "date": "2026-12-30",
+      "title": "Constrained Phase Noise Estimation in OFDM Using Scattered Pilots Without Decision Feedback",
+      "sheet": "每日论文推荐",
+      "row": 945,
+      "fields": {
+        "日期": "2026-12-30",
+        "标题": "Constrained Phase Noise Estimation in OFDM Using Scattered Pilots Without Decision Feedback",
+        "内容": "Pramod Mathecken, Taneli Riihonen, Stefan Werner, Risto Wichman。仅校正公共相位为何仍会出现大误差？作者先估信道，再用 OFDM 符号内的散布导频估计降维相位噪声频谱，对解施加来自时域单位模的约束，并给出对偶求解及低复杂度近似。 图 3、5–6 展示了高信噪比下误差分布尾部与编码 BER 的变化。30 dB 时变换基的选择影响尾部，10 dB 时若干方法更接近。",
+        "契合方向": "符号内相位噪声与误码尾部",
+        "推荐理由": "适合作接收端诊断。固定信道估计、散布导频与译码器，比较公共相位校正和频谱校正，记录高分位误差及编码 BER。未来无导频时只能单列为辅助接收方案。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Signal Processing 65(9), 2348–2362，2017 年。所读版本 2016-06-02。正式发表。预印本 arXiv 1606.00682v1。DOI 10.1109/TSP.2017.2655481。发表依据 https://research.aalto.fi/en/publications/constrained-phase-noise-estimation-in-ofdm-using-scattered-pilots/",
+        "发表年份": "2017",
+        "论文下载链接": "https://arxiv.org/pdf/1606.00682v1",
+        "检索来源": "https://arxiv.org/abs/1606.00682",
+        "筛选备注": "算法需要已有信道估计和当前符号导频，无判决反馈。符号内校正利用的信息晚于纯历史预测的截止时刻。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。https://github.com/search?q=%22Constrained+Phase+Noise+Estimation+in+OFDM+Using+Scattered+Pilots+Without+Decision+Feedback%22+in%3Areadme&type=repositories",
+        "反馈匹配": "符号内相位噪声与误码尾部",
+        "反馈权重说明": "适合作接收端诊断。固定信道估计、散布导频与译码器，比较公共相位校正和频谱校正，记录高分位误差及编码 BER。未来无导频时只能单列为辅助接收方案。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1606.00682v1",
+        "检索来源": "https://arxiv.org/abs/1606.00682",
+        "代码/数据状态": "https://github.com/search?q=%22Constrained+Phase+Noise+Estimation+in+OFDM+Using+Scattered+Pilots+Without+Decision+Feedback%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-30/",
+      "report_section": "## 4. Constrained Phase Noise Estimation in OFDM Using Scattered Pilots Without Decision Feedback\n\nPramod Mathecken, Taneli Riihonen, Stefan Werner, Risto Wichman。IEEE Transactions on Signal Processing 65(9), 2348–2362，2017 年。所读版本 2016-06-02。符号内相位噪声与误码尾部\n\n仅校正公共相位为何仍会出现大误差？作者先估信道，再用 OFDM 符号内的散布导频估计降维相位噪声频谱，对解施加来自时域单位模的约束，并给出对偶求解及低复杂度近似。\n\n图 3、5–6 展示了高信噪比下误差分布尾部与编码 BER 的变化。30 dB 时变换基的选择影响尾部，10 dB 时若干方法更接近。\n\n**适用条件** 算法需要已有信道估计和当前符号导频，无判决反馈。符号内校正利用的信息晚于纯历史预测的截止时刻。\n\n**迁移对照** 适合作接收端诊断。固定信道估计、散布导频与译码器，比较公共相位校正和频谱校正，记录高分位误差及编码 BER。未来无导频时只能单列为辅助接收方案。\n\n**发表核验** 正式发表。预印本 arXiv 1606.00682v1。DOI 10.1109/TSP.2017.2655481。[arXiv 版本记录](https://arxiv.org/abs/1606.00682)。[出版 DOI](https://doi.org/10.1109/TSP.2017.2655481) · [发表依据](https://research.aalto.fi/en/publications/constrained-phase-noise-estimation-in-ofdm-using-scattered-pilots/)。[所读版本 PDF](https://arxiv.org/pdf/1606.00682v1)。\n\n**代码** 未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。[精确题名检索](https://github.com/search?q=%22Constrained+Phase+Noise+Estimation+in+OFDM+Using+Scattered+Pilots+Without+Decision+Feedback%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-30/#paper-88b1a45463a966b1",
+      "paper_url": "/papers/items/88b1a45463a966b1/",
+      "paper_report_url": "/papers/items/88b1a45463a966b1/#paper-report",
+      "translations": [],
+      "links": [
+        "https://research.aalto.fi/en/publications/constrained-phase-noise-estimation-in-ofdm-using-scattered-pilots/",
+        "https://arxiv.org/pdf/1606.00682v1",
+        "https://arxiv.org/abs/1606.00682",
+        "https://github.com/search?q=%22Constrained+Phase+Noise+Estimation+in+OFDM+Using+Scattered+Pilots+Without+Decision+Feedback%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1109/TSP.2017.2655481"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1606.00682v1"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/88b1a45463a966b1/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "f93ea0c2ede85d6a",
+      "date": "2026-12-30",
+      "title": "Sequential Channel Estimation in the Presence of Random Phase Noise in NB-IoT Systems",
+      "sheet": "每日论文推荐",
+      "row": 944,
+      "fields": {
+        "日期": "2026-12-30",
+        "标题": "Sequential Channel Estimation in the Presence of Random Phase Noise in NB-IoT Systems",
+        "内容": "Fredrik Rusek, Sha Hu。慢移动下，多次参考符号能否直接相干叠加？作者从窄带物联网重复块的参考符号顺序更新信道估计，利用跨副本相关估计相对相位，并在 MMSE 更新中计入相位不确定性。 图 2 的加性白高斯噪声实验中，信噪比为 −4 dB 时，计入式 (16) 中修正项后比传统顺序估计约好 1 dB。图 3 在 ETU 3 Hz 下约 10 至 20 次重复后趋于稳定。",
+        "契合方向": "跨重复块的相位参考",
+        "推荐理由": "可改作预测前端。保持历史长度和预测器不变，以最后导频为参考，仅切换跨块相位修正。冻结未来目标的相位坐标，禁止用目标做后验旋转，再看逐时距 NMSE 和 BER。",
+        "顶刊顶会/机构依据": "IEEE PIMRC 2017, 1–5，2018 年。所读版本 2017-09-29。正式发表。预印本 arXiv 1706.04350v3。会议于 2017 年举行，隆德大学记录的出版日为 2018-02-14。DOI 10.1109/PIMRC.2017.8292588。发表依据 https://portal.research.lu.se/en/publications/sequential-channel-estimation-in-the-presence-of-random-phase-noi/",
+        "发表年份": "2018",
+        "论文下载链接": "https://arxiv.org/pdf/1706.04350v3",
+        "检索来源": "https://arxiv.org/abs/1706.04350",
+        "筛选备注": "比较的是已接收副本的估计误差。信道在重复期间需足够稳定，图 4 还显示初始化相关矩阵会影响结果。仅用参考信号。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。https://github.com/search?q=%22Sequential+Channel+Estimation+in+the+Presence+of+Random+Phase+Noise+in+NB-IoT+Systems%22+in%3Areadme&type=repositories",
+        "反馈匹配": "跨重复块的相位参考",
+        "反馈权重说明": "可改作预测前端。保持历史长度和预测器不变，以最后导频为参考，仅切换跨块相位修正。冻结未来目标的相位坐标，禁止用目标做后验旋转，再看逐时距 NMSE 和 BER。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/1706.04350v3",
+        "检索来源": "https://arxiv.org/abs/1706.04350",
+        "代码/数据状态": "https://github.com/search?q=%22Sequential+Channel+Estimation+in+the+Presence+of+Random+Phase+Noise+in+NB-IoT+Systems%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-30/",
+      "report_section": "## 3. Sequential Channel Estimation in the Presence of Random Phase Noise in NB-IoT Systems\n\nFredrik Rusek, Sha Hu。IEEE PIMRC 2017, 1–5，2018 年。所读版本 2017-09-29。跨重复块的相位参考\n\n慢移动下，多次参考符号能否直接相干叠加？作者从窄带物联网重复块的参考符号顺序更新信道估计，利用跨副本相关估计相对相位，并在 MMSE 更新中计入相位不确定性。\n\n图 2 的加性白高斯噪声实验中，信噪比为 −4 dB 时，计入式 (16) 中修正项后比传统顺序估计约好 1 dB。图 3 在 ETU 3 Hz 下约 10 至 20 次重复后趋于稳定。\n\n**适用条件** 比较的是已接收副本的估计误差。信道在重复期间需足够稳定，图 4 还显示初始化相关矩阵会影响结果。仅用参考信号。\n\n**迁移对照** 可改作预测前端。保持历史长度和预测器不变，以最后导频为参考，仅切换跨块相位修正。冻结未来目标的相位坐标，禁止用目标做后验旋转，再看逐时距 NMSE 和 BER。\n\n**发表核验** 正式发表。预印本 arXiv 1706.04350v3。会议于 2017 年举行，隆德大学记录的出版日为 2018-02-14。DOI 10.1109/PIMRC.2017.8292588。[arXiv 版本记录](https://arxiv.org/abs/1706.04350)。[出版 DOI](https://doi.org/10.1109/PIMRC.2017.8292588) · [发表依据](https://portal.research.lu.se/en/publications/sequential-channel-estimation-in-the-presence-of-random-phase-noi/)。[所读版本 PDF](https://arxiv.org/pdf/1706.04350v3)。\n\n**代码** 未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。[精确题名检索](https://github.com/search?q=%22Sequential+Channel+Estimation+in+the+Presence+of+Random+Phase+Noise+in+NB-IoT+Systems%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-30/#paper-f93ea0c2ede85d6a",
+      "paper_url": "/papers/items/f93ea0c2ede85d6a/",
+      "paper_report_url": "/papers/items/f93ea0c2ede85d6a/#paper-report",
+      "translations": [],
+      "links": [
+        "https://portal.research.lu.se/en/publications/sequential-channel-estimation-in-the-presence-of-random-phase-noi/",
+        "https://arxiv.org/pdf/1706.04350v3",
+        "https://arxiv.org/abs/1706.04350",
+        "https://github.com/search?q=%22Sequential+Channel+Estimation+in+the+Presence+of+Random+Phase+Noise+in+NB-IoT+Systems%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1109/PIMRC.2017.8292588"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/1706.04350v3"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "pending",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/f93ea0c2ede85d6a/#paper-translation",
+      "full_translation_label": "全文翻译（待补齐）"
+    },
+    {
+      "id": "aa3bf609db062450",
+      "date": "2026-12-30",
+      "title": "Multiuser MIMO Achievable Rates with Downlink Training and Channel State Feedback",
+      "sheet": "每日论文推荐",
+      "row": 943,
+      "fields": {
+        "日期": "2026-12-30",
+        "标题": "Multiuser MIMO Achievable Rates with Downlink Training and Channel State Feedback",
+        "内容": "Giuseppe Caire, Nihar Jindal, Mari Kobayashi, Niranjay Ravindran。一步相关系数相同，预测带来的多用户速率也相同吗？式 (58) 用截至 t−d 帧的含噪公共训练构造对 t 帧复信道的 MMSE 预测，再把预测值反馈给基站用于迫零波束成形。 图 8–9 对比匹配一步相关的 Jakes 和高斯马尔可夫模型。反馈延迟一帧时，后者即使把历史训练噪声压低也有创新误差。式 (68) 对归一化带宽 F 的多普勒过程给出 M(1−2F) 的可达复用增益。",
+        "契合方向": "反馈时延与下行速率",
+        "推荐理由": "作为理论参照，固定最后导频、历史长度、相位基准及测试帧，匹配一阶相关后仅换时间谱。按同一个 d 联报复信道 NMSE 和迫零和速率，检验短窗能否利用高阶相关。",
+        "顶刊顶会/机构依据": "IEEE Transactions on Information Theory 56(6), 2845–2866，2010 年。所读版本 2009-05-08。正式发表。预印本 arXiv 0711.2642v2。DOI 10.1109/TIT.2010.2046225。发表依据 https://www.mit.edu/~medard/itcomsoc/MultiuserMIMOnew.pdf#page=1",
+        "发表年份": "2010",
+        "论文下载链接": "https://arxiv.org/pdf/0711.2642v2",
+        "检索来源": "https://arxiv.org/abs/0711.2642",
+        "筛选备注": "时延分析简化为理想反馈及理想专用训练，公共训练仍带噪。假设有无限历史，0<F<1/2。反馈对象为 CSI 预测值，无已判决数据回灌。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。https://github.com/search?q=%22Multiuser+MIMO+Achievable+Rates+with+Downlink+Training+and+Channel+State+Feedback%22+in%3Areadme&type=repositories",
+        "反馈匹配": "反馈时延与下行速率",
+        "反馈权重说明": "作为理论参照，固定最后导频、历史长度、相位基准及测试帧，匹配一阶相关后仅换时间谱。按同一个 d 联报复信道 NMSE 和迫零和速率，检验短窗能否利用高阶相关。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/0711.2642v2",
+        "检索来源": "https://arxiv.org/abs/0711.2642",
+        "代码/数据状态": "https://github.com/search?q=%22Multiuser+MIMO+Achievable+Rates+with+Downlink+Training+and+Channel+State+Feedback%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-30/",
+      "report_section": "## 2. Multiuser MIMO Achievable Rates with Downlink Training and Channel State Feedback\n\nGiuseppe Caire, Nihar Jindal, Mari Kobayashi, Niranjay Ravindran。IEEE Transactions on Information Theory 56(6), 2845–2866，2010 年。所读版本 2009-05-08。反馈时延与下行速率\n\n一步相关系数相同，预测带来的多用户速率也相同吗？式 (58) 用截至 t−d 帧的含噪公共训练构造对 t 帧复信道的 MMSE 预测，再把预测值反馈给基站用于迫零波束成形。\n\n图 8–9 对比匹配一步相关的 Jakes 和高斯马尔可夫模型。反馈延迟一帧时，后者即使把历史训练噪声压低也有创新误差。式 (68) 对归一化带宽 F 的多普勒过程给出 M(1−2F) 的可达复用增益。\n\n**适用条件** 时延分析简化为理想反馈及理想专用训练，公共训练仍带噪。假设有无限历史，0<F<1/2。反馈对象为 CSI 预测值，无已判决数据回灌。\n\n**迁移对照** 作为理论参照，固定最后导频、历史长度、相位基准及测试帧，匹配一阶相关后仅换时间谱。按同一个 d 联报复信道 NMSE 和迫零和速率，检验短窗能否利用高阶相关。\n\n**发表核验** 正式发表。预印本 arXiv 0711.2642v2。DOI 10.1109/TIT.2010.2046225。[arXiv 版本记录](https://arxiv.org/abs/0711.2642)。[出版 DOI](https://doi.org/10.1109/TIT.2010.2046225) · [发表依据](https://www.mit.edu/~medard/itcomsoc/MultiuserMIMOnew.pdf#page=1)。[所读版本 PDF](https://arxiv.org/pdf/0711.2642v2)。\n\n**代码** 未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。[精确题名检索](https://github.com/search?q=%22Multiuser+MIMO+Achievable+Rates+with+Downlink+Training+and+Channel+State+Feedback%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-30/#paper-aa3bf609db062450",
+      "paper_url": "/papers/items/aa3bf609db062450/",
+      "paper_report_url": "/papers/items/aa3bf609db062450/#paper-report",
+      "translations": [],
+      "links": [
+        "https://www.mit.edu/~medard/itcomsoc/MultiuserMIMOnew.pdf#page=1",
+        "https://arxiv.org/pdf/0711.2642v2",
+        "https://arxiv.org/abs/0711.2642",
+        "https://github.com/search?q=%22Multiuser+MIMO+Achievable+Rates+with+Downlink+Training+and+Channel+State+Feedback%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1109/TIT.2010.2046225"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/0711.2642v2"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "running",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/aa3bf609db062450/#paper-translation",
+      "full_translation_label": "全文翻译（进行中）"
+    },
+    {
+      "id": "e46681b9ea1a72e4",
+      "date": "2026-12-30",
+      "title": "Pilot-Symbol-Assisted Communications with Noncausal and Causal Wiener Filters",
+      "sheet": "每日论文推荐",
+      "row": 942,
+      "fields": {
+        "日期": "2026-12-30",
+        "标题": "Pilot-Symbol-Assisted Communications with Noncausal and Causal Wiener Filters",
+        "内容": "Sami Akin, Mustafa Cenk Gursoy。最后一枚导频之后，哪些数据符号还能可靠解调？作者每隔 M 个符号发送一次导频，由多普勒功率谱计算复平坦衰落的维纳估计误差。因果支路只用截至 lM 的导频预测 lM+m，时距为 m 个符号。非因果支路还可用后续导频。 图 5 及正文给出慢衰落例子。相关系数为 0.99、信噪比为 10 dB 时，因果与非因果支路的最优周期分别为 19 和 16。最优速率接近，导频布局却不同。",
+        "契合方向": "含噪导频预测与双侧插值",
+        "推荐理由": "适合作因果基线。先固定周期、每符号能量、导频噪声与相位参考，逐个 m 比较保持末值和单侧维纳预测的 NMSE 与速率。另列双侧插值，避免把读取未来导频的收益归给预测器。",
+        "顶刊顶会/机构依据": "IEEE SPAWC, 291–295，2008 年。所读版本 2008-12-08。正式发表。预印本 arXiv 0812.1558v1。DOI 10.1109/SPAWC.2008.4641616。发表依据 https://ecs.syr.edu/faculty/gursoy/publications_gursoy.html",
+        "发表年份": "2008",
+        "论文下载链接": "https://arxiv.org/pdf/0812.1558v1",
+        "检索来源": "https://arxiv.org/abs/0812.1558",
+        "筛选备注": "因果数值例忽略了频谱混叠。图 2 的较快衰落分析针对非因果滤波。模型没有单独的振荡器漂移或判决数据反馈。",
+        "是否略读": "☐",
+        "是否精读": "☐",
+        "备注": "",
+        "代码链接": "",
+        "代码/数据状态": "未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。https://github.com/search?q=%22Pilot-Symbol-Assisted+Communications+with+Noncausal+and+Causal+Wiener+Filters%22+in%3Areadme&type=repositories",
+        "反馈匹配": "含噪导频预测与双侧插值",
+        "反馈权重说明": "适合作因果基线。先固定周期、每符号能量、导频噪声与相位参考，逐个 m 比较保持末值和单侧维纳预测的 NMSE 与速率。另列双侧插值，避免把读取未来导频的收益归给预测器。"
+      },
+      "hyperlinks": {
+        "论文下载链接": "https://arxiv.org/pdf/0812.1558v1",
+        "检索来源": "https://arxiv.org/abs/0812.1558",
+        "代码/数据状态": "https://github.com/search?q=%22Pilot-Symbol-Assisted+Communications+with+Noncausal+and+Causal+Wiener+Filters%22+in%3Areadme&type=repositories"
+      },
+      "report_url": "/papers/reports/2026-12-30/",
+      "report_section": "## 1. Pilot-Symbol-Assisted Communications with Noncausal and Causal Wiener Filters\n\nSami Akin, Mustafa Cenk Gursoy。IEEE SPAWC, 291–295，2008 年。所读版本 2008-12-08。含噪导频预测与双侧插值\n\n最后一枚导频之后，哪些数据符号还能可靠解调？作者每隔 M 个符号发送一次导频，由多普勒功率谱计算复平坦衰落的维纳估计误差。因果支路只用截至 lM 的导频预测 lM+m，时距为 m 个符号。非因果支路还可用后续导频。\n\n图 5 及正文给出慢衰落例子。相关系数为 0.99、信噪比为 10 dB 时，因果与非因果支路的最优周期分别为 19 和 16。最优速率接近，导频布局却不同。\n\n**适用条件** 因果数值例忽略了频谱混叠。图 2 的较快衰落分析针对非因果滤波。模型没有单独的振荡器漂移或判决数据反馈。\n\n**迁移对照** 适合作因果基线。先固定周期、每符号能量、导频噪声与相位参考，逐个 m 比较保持末值和单侧维纳预测的 NMSE 与速率。另列双侧插值，避免把读取未来导频的收益归给预测器。\n\n**发表核验** 正式发表。预印本 arXiv 0812.1558v1。DOI 10.1109/SPAWC.2008.4641616。[arXiv 版本记录](https://arxiv.org/abs/0812.1558)。[出版 DOI](https://doi.org/10.1109/SPAWC.2008.4641616) · [发表依据](https://ecs.syr.edu/faculty/gursoy/publications_gursoy.html)。[所读版本 PDF](https://arxiv.org/pdf/0812.1558v1)。\n\n**代码** 未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。[精确题名检索](https://github.com/search?q=%22Pilot-Symbol-Assisted+Communications+with+Noncausal+and+Causal+Wiener+Filters%22+in%3Areadme&type=repositories)。",
+      "report_entry_url": "/papers/reports/2026-12-30/#paper-e46681b9ea1a72e4",
+      "paper_url": "/papers/items/e46681b9ea1a72e4/",
+      "paper_report_url": "/papers/items/e46681b9ea1a72e4/#paper-report",
+      "translations": [],
+      "links": [
+        "https://ecs.syr.edu/faculty/gursoy/publications_gursoy.html",
+        "https://arxiv.org/pdf/0812.1558v1",
+        "https://arxiv.org/abs/0812.1558",
+        "https://github.com/search?q=%22Pilot-Symbol-Assisted+Communications+with+Noncausal+and+Causal+Wiener+Filters%22+in%3Areadme&type=repositories",
+        "https://doi.org/10.1109/SPAWC.2008.4641616"
+      ],
+      "github": [],
+      "pdf_sources": [
+        "https://arxiv.org/pdf/0812.1558v1"
+      ],
+      "hosted_pdfs": [],
+      "status": "正式发表",
+      "translation_status": "complete",
+      "full_translation_public": false,
+      "full_translation_url": "/papers/items/e46681b9ea1a72e4/#paper-translation",
+      "full_translation_label": "全文翻译（仅本地）"
+    },
     {
       "id": "0e09b798c3e1066d",
       "date": "2026-12-29",
@@ -62560,6 +63095,17 @@
   ],
   "reports": [
     {
+      "date": "2026-12-30",
+      "url": "/papers/reports/2026-12-30/",
+      "source_file": "2026-12-30_每日前沿论文推荐.md",
+      "slug": "2026-12-30",
+      "covered_dates": [
+        "2026-12-30"
+      ],
+      "title": "2026 年 12 月 30 日每日前沿论文推荐",
+      "download": "/assets/papers/reports/2026-12-30.md"
+    },
+    {
       "date": "2026-12-29",
       "url": "/papers/reports/2026-12-29/",
       "source_file": "2026-12-29_每日前沿论文推荐.md",
@@ -76480,9 +77026,9 @@
   "pdf_mode": "links_only",
   "workbook_table": {
     "url": "/papers/table/",
-    "source_sha256": "07a6cc3ed2a766129052da38ec1277be504aa43f66e2ba0e81b917e726bc1b49",
+    "source_sha256": "63e29aa228bb1044bbe570b435ccda4b1216b9d8a4687df3ce24375682e5e722",
     "sheet": "每日论文推荐",
-    "row_count": 940,
+    "row_count": 950,
     "headers": [
       "日期",
       "标题",
