@@ -201,7 +201,13 @@
       "report_entry_url": "/papers/reports/2026-12-30/#paper-4244d9bd5b8729c4",
       "paper_url": "/papers/items/4244d9bd5b8729c4/",
       "paper_report_url": "/papers/items/4244d9bd5b8729c4/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-30-52d2102873b22db245aa8342/#paper-4244d9bd5b8729c4",
+          "scope": "全文中文译文",
+          "title": "Multi-weight Nuclear Norm Minimization for Low-rank Matrix Recovery in Presence of Subspace Prior Information"
+        }
+      ],
       "links": [
         "https://arxiv.org/abs/2005.10878",
         "https://arxiv.org/pdf/2005.10878v2",
@@ -214,10 +220,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/4244d9bd5b8729c4/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-30-52d2102873b22db245aa8342/#paper-4244d9bd5b8729c4",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "47b6187013388cf6",
@@ -254,7 +260,13 @@
       "report_entry_url": "/papers/reports/2026-12-30/#paper-47b6187013388cf6",
       "paper_url": "/papers/items/47b6187013388cf6/",
       "paper_report_url": "/papers/items/47b6187013388cf6/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-30-11a3a14e8d0c57aad1f2f82e/#paper-47b6187013388cf6",
+          "scope": "全文中文译文",
+          "title": "Gaussian Process Prediction under Gaussian Input Error: A First-Order Criterion for Local Improvement"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2611.38973v1",
         "https://arxiv.org/abs/2611.38973",
@@ -266,10 +278,10 @@
       ],
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/47b6187013388cf6/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-30-11a3a14e8d0c57aad1f2f82e/#paper-47b6187013388cf6",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "e5620e7dc064cf34",
@@ -306,7 +318,13 @@
       "report_entry_url": "/papers/reports/2026-12-30/#paper-e5620e7dc064cf34",
       "paper_url": "/papers/items/e5620e7dc064cf34/",
       "paper_report_url": "/papers/items/e5620e7dc064cf34/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-30-2765e0e20b98ae4ae229b8a2/#paper-e5620e7dc064cf34",
+          "scope": "全文中文译文",
+          "title": "Gaussian Processes with Input Location Error and Applications to the Composite Parts Assembly Process"
+        }
+      ],
       "links": [
         "https://epubs.siam.org/doi/10.1137/20M1312447",
         "https://arxiv.org/pdf/2002.01526v2",
@@ -320,10 +338,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/e5620e7dc064cf34/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-30-2765e0e20b98ae4ae229b8a2/#paper-e5620e7dc064cf34",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "ffbe022dbec55672",
@@ -360,7 +378,13 @@
       "report_entry_url": "/papers/reports/2026-12-30/#paper-ffbe022dbec55672",
       "paper_url": "/papers/items/ffbe022dbec55672/",
       "paper_report_url": "/papers/items/ffbe022dbec55672/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-30-8f8d6e6480308dc68084ea59/#paper-ffbe022dbec55672",
+          "scope": "全文中文译文",
+          "title": "Gaussian Process Regression with Location Errors"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/1506.08256v1",
         "https://arxiv.org/abs/1506.08256",
@@ -372,10 +396,10 @@
       ],
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/ffbe022dbec55672/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-30-8f8d6e6480308dc68084ea59/#paper-ffbe022dbec55672",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "1bbd11793617c823",
@@ -412,7 +436,13 @@
       "report_entry_url": "/papers/reports/2026-12-30/#paper-1bbd11793617c823",
       "paper_url": "/papers/items/1bbd11793617c823/",
       "paper_report_url": "/papers/items/1bbd11793617c823/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-30-4c5299e36bc8189af73f3962/#paper-1bbd11793617c823",
+          "scope": "全文中文译文",
+          "title": "Mitigating the Impact of Location Uncertainty on Radio Map-Based Predictive Rate Selection via Noisy-Input Gaussian Process"
+        }
+      ],
       "links": [
         "https://www.ksatolab.aix.uec.ac.jp/publications",
         "https://arxiv.org/pdf/2509.14710v1",
@@ -426,10 +456,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/1bbd11793617c823/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-30-4c5299e36bc8189af73f3962/#paper-1bbd11793617c823",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "f6f1f914b505a9fa",
@@ -466,7 +496,13 @@
       "report_entry_url": "/papers/reports/2026-12-30/#paper-f6f1f914b505a9fa",
       "paper_url": "/papers/items/f6f1f914b505a9fa/",
       "paper_report_url": "/papers/items/f6f1f914b505a9fa/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-30-28bfd7cfcb462b6d4d7fcbf4/#paper-f6f1f914b505a9fa",
+          "scope": "全文中文译文",
+          "title": "Delay and Doppler Shift Estimation in Frequency-Hopping Assisted LoRa Systems under Diffuse Multipath"
+        }
+      ],
       "links": [
         "https://globecom2026.ieee-globecom.org/events/iotsn-2-mobility-localization-and-context-adaptive-iot#:~:text=Delay%20and%20Doppler%20Shift%20Estimation%20in%20Frequency-Hopping%20Assisted%20LoRa%20Systems%20under%20Diffuse%20Multipath",
         "https://globecom2026.ieee-globecom.org/events/iotsn-2-mobility-localization-and-context-adaptive-iot",
@@ -479,10 +515,10 @@
       ],
       "hosted_pdfs": [],
       "status": "已接受待刊",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/f6f1f914b505a9fa/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-30-28bfd7cfcb462b6d4d7fcbf4/#paper-f6f1f914b505a9fa",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "88b1a45463a966b1",
@@ -519,7 +555,13 @@
       "report_entry_url": "/papers/reports/2026-12-30/#paper-88b1a45463a966b1",
       "paper_url": "/papers/items/88b1a45463a966b1/",
       "paper_report_url": "/papers/items/88b1a45463a966b1/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-30-6936272f7cd635d398b238fa/#paper-88b1a45463a966b1",
+          "scope": "全文中文译文",
+          "title": "Constrained Phase Noise Estimation in OFDM Using Scattered Pilots Without Decision Feedback"
+        }
+      ],
       "links": [
         "https://research.aalto.fi/en/publications/constrained-phase-noise-estimation-in-ofdm-using-scattered-pilots/",
         "https://arxiv.org/pdf/1606.00682v1",
@@ -533,10 +575,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/88b1a45463a966b1/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-30-6936272f7cd635d398b238fa/#paper-88b1a45463a966b1",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "f93ea0c2ede85d6a",
@@ -573,7 +615,13 @@
       "report_entry_url": "/papers/reports/2026-12-30/#paper-f93ea0c2ede85d6a",
       "paper_url": "/papers/items/f93ea0c2ede85d6a/",
       "paper_report_url": "/papers/items/f93ea0c2ede85d6a/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-30-0fcbec0334ae2a75d3f140d4/#paper-f93ea0c2ede85d6a",
+          "scope": "全文中文译文",
+          "title": "Sequential Channel Estimation in the Presence of Random Phase Noise in NB-IoT Systems"
+        }
+      ],
       "links": [
         "https://portal.research.lu.se/en/publications/sequential-channel-estimation-in-the-presence-of-random-phase-noi/",
         "https://arxiv.org/pdf/1706.04350v3",
@@ -587,10 +635,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/f93ea0c2ede85d6a/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-30-0fcbec0334ae2a75d3f140d4/#paper-f93ea0c2ede85d6a",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "aa3bf609db062450",
@@ -627,7 +675,13 @@
       "report_entry_url": "/papers/reports/2026-12-30/#paper-aa3bf609db062450",
       "paper_url": "/papers/items/aa3bf609db062450/",
       "paper_report_url": "/papers/items/aa3bf609db062450/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-30-9af13ecba11a8eaee9c1f01c/#paper-aa3bf609db062450",
+          "scope": "全文中文译文",
+          "title": "Multiuser MIMO Achievable Rates with Downlink Training and Channel State Feedback"
+        }
+      ],
       "links": [
         "https://www.mit.edu/~medard/itcomsoc/MultiuserMIMOnew.pdf#page=1",
         "https://arxiv.org/pdf/0711.2642v2",
@@ -641,10 +695,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "running",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/aa3bf609db062450/#paper-translation",
-      "full_translation_label": "全文翻译（进行中）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-30-9af13ecba11a8eaee9c1f01c/#paper-aa3bf609db062450",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "e46681b9ea1a72e4",
@@ -681,7 +735,13 @@
       "report_entry_url": "/papers/reports/2026-12-30/#paper-e46681b9ea1a72e4",
       "paper_url": "/papers/items/e46681b9ea1a72e4/",
       "paper_report_url": "/papers/items/e46681b9ea1a72e4/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-30-dbbc36e836ee46caec7a90e6/#paper-e46681b9ea1a72e4",
+          "scope": "全文中文译文",
+          "title": "Pilot-Symbol-Assisted Communications with Noncausal and Causal Wiener Filters"
+        }
+      ],
       "links": [
         "https://ecs.syr.edu/faculty/gursoy/publications_gursoy.html",
         "https://arxiv.org/pdf/0812.1558v1",
@@ -696,9 +756,9 @@
       "hosted_pdfs": [],
       "status": "正式发表",
       "translation_status": "complete",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/e46681b9ea1a72e4/#paper-translation",
-      "full_translation_label": "全文翻译（仅本地）"
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-30-dbbc36e836ee46caec7a90e6/#paper-e46681b9ea1a72e4",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "0e09b798c3e1066d",
@@ -64331,6 +64391,116 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-30",
+      "url": "/papers/translations/2026-12-30-dbbc36e836ee46caec7a90e6/",
+      "slug": "2026-12-30-dbbc36e836ee46caec7a90e6",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Pilot-Symbol-Assisted Communications with Noncausal and Causal Wiener Filters",
+      "paper_id": "arxiv-0812.1558",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-30-dbbc36e836ee46caec7a90e6.md"
+    },
+    {
+      "date": "2026-12-30",
+      "url": "/papers/translations/2026-12-30-9af13ecba11a8eaee9c1f01c/",
+      "slug": "2026-12-30-9af13ecba11a8eaee9c1f01c",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Multiuser MIMO Achievable Rates with Downlink Training and Channel State Feedback",
+      "paper_id": "arxiv-0711.2642",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-30-9af13ecba11a8eaee9c1f01c.md"
+    },
+    {
+      "date": "2026-12-30",
+      "url": "/papers/translations/2026-12-30-8f8d6e6480308dc68084ea59/",
+      "slug": "2026-12-30-8f8d6e6480308dc68084ea59",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Gaussian Process Regression with Location Errors",
+      "paper_id": "arxiv-1506.08256",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-30-8f8d6e6480308dc68084ea59.md"
+    },
+    {
+      "date": "2026-12-30",
+      "url": "/papers/translations/2026-12-30-6936272f7cd635d398b238fa/",
+      "slug": "2026-12-30-6936272f7cd635d398b238fa",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Constrained Phase Noise Estimation in OFDM Using Scattered Pilots Without Decision Feedback",
+      "paper_id": "arxiv-1606.00682",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-30-6936272f7cd635d398b238fa.md"
+    },
+    {
+      "date": "2026-12-30",
+      "url": "/papers/translations/2026-12-30-52d2102873b22db245aa8342/",
+      "slug": "2026-12-30-52d2102873b22db245aa8342",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Multi-weight Nuclear Norm Minimization for Low-rank Matrix Recovery in Presence of Subspace Prior Information",
+      "paper_id": "arxiv-2005.10878",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-30-52d2102873b22db245aa8342.md"
+    },
+    {
+      "date": "2026-12-30",
+      "url": "/papers/translations/2026-12-30-4c5299e36bc8189af73f3962/",
+      "slug": "2026-12-30-4c5299e36bc8189af73f3962",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Mitigating the Impact of Location Uncertainty on Radio Map-Based Predictive Rate Selection via Noisy-Input Gaussian Process",
+      "paper_id": "arxiv-2509.14710",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-30-4c5299e36bc8189af73f3962.md"
+    },
+    {
+      "date": "2026-12-30",
+      "url": "/papers/translations/2026-12-30-28bfd7cfcb462b6d4d7fcbf4/",
+      "slug": "2026-12-30-28bfd7cfcb462b6d4d7fcbf4",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Delay and Doppler Shift Estimation in Frequency-Hopping Assisted LoRa Systems under Diffuse Multipath",
+      "paper_id": "gc26-2026006799",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-30-28bfd7cfcb462b6d4d7fcbf4.md"
+    },
+    {
+      "date": "2026-12-30",
+      "url": "/papers/translations/2026-12-30-2765e0e20b98ae4ae229b8a2/",
+      "slug": "2026-12-30-2765e0e20b98ae4ae229b8a2",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Gaussian Processes with Input Location Error and Applications to the Composite Parts Assembly Process",
+      "paper_id": "arxiv-2002.01526",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-30-2765e0e20b98ae4ae229b8a2.md"
+    },
+    {
+      "date": "2026-12-30",
+      "url": "/papers/translations/2026-12-30-11a3a14e8d0c57aad1f2f82e/",
+      "slug": "2026-12-30-11a3a14e8d0c57aad1f2f82e",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Gaussian Process Prediction under Gaussian Input Error: A First-Order Criterion for Local Improvement",
+      "paper_id": "arxiv-2611.38973",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-30-11a3a14e8d0c57aad1f2f82e.md"
+    },
+    {
+      "date": "2026-12-30",
+      "url": "/papers/translations/2026-12-30-0fcbec0334ae2a75d3f140d4/",
+      "slug": "2026-12-30-0fcbec0334ae2a75d3f140d4",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Sequential Channel Estimation in the Presence of Random Phase Noise in NB-IoT Systems",
+      "paper_id": "arxiv-1706.04350",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-30-0fcbec0334ae2a75d3f140d4.md"
+    },
     {
       "date": "2026-12-29",
       "url": "/papers/translations/2026-12-29-ba0d54538d4b07077e58d337/",
