@@ -202,7 +202,13 @@
       "report_entry_url": "/papers/reports/2026-12-31/#paper-691c16c5acb6a5b5",
       "paper_url": "/papers/items/691c16c5acb6a5b5/",
       "paper_report_url": "/papers/items/691c16c5acb6a5b5/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-31-0016d8953fcbd3ecd410a803/#paper-691c16c5acb6a5b5",
+          "scope": "全文中文译文",
+          "title": "Impact of Joint Reciprocity Calibration Errors on Backscatter Communication in Distributed MIMO"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2612.26267v1",
         "https://arxiv.org/abs/2612.26267",
@@ -214,10 +220,10 @@
       ],
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/691c16c5acb6a5b5/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-31-0016d8953fcbd3ecd410a803/#paper-691c16c5acb6a5b5",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "3d276c355ea6a5f6",
@@ -254,7 +260,13 @@
       "report_entry_url": "/papers/reports/2026-12-31/#paper-3d276c355ea6a5f6",
       "paper_url": "/papers/items/3d276c355ea6a5f6/",
       "paper_report_url": "/papers/items/3d276c355ea6a5f6/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-31-49e017931cee1ef739f1349b/#paper-3d276c355ea6a5f6",
+          "scope": "全文中文译文",
+          "title": "Repeater-Aided Over-the-Air Phase Synchronization in Distributed MIMO"
+        }
+      ],
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/11757172",
         "https://arxiv.org/pdf/2603.19903v1",
@@ -268,10 +280,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/3d276c355ea6a5f6/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-31-49e017931cee1ef739f1349b/#paper-3d276c355ea6a5f6",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "ede6ea7c7c9340df",
@@ -308,7 +320,13 @@
       "report_entry_url": "/papers/reports/2026-12-31/#paper-ede6ea7c7c9340df",
       "paper_url": "/papers/items/ede6ea7c7c9340df/",
       "paper_report_url": "/papers/items/ede6ea7c7c9340df/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-31-63e57ecbb1f8f1adad7a3094/#paper-ede6ea7c7c9340df",
+          "scope": "全文中文译文",
+          "title": "BeamSync: Over-The-Air Synchronization for Distributed Massive MIMO Systems"
+        }
+      ],
       "links": [
         "https://staff.gitlab-pages.liu.se/publications/erila39/",
         "https://arxiv.org/pdf/2311.11070v1",
@@ -322,10 +340,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/ede6ea7c7c9340df/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-31-63e57ecbb1f8f1adad7a3094/#paper-ede6ea7c7c9340df",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "a6fb4ae2ce501bc3",
@@ -362,7 +380,13 @@
       "report_entry_url": "/papers/reports/2026-12-31/#paper-a6fb4ae2ce501bc3",
       "paper_url": "/papers/items/a6fb4ae2ce501bc3/",
       "paper_report_url": "/papers/items/a6fb4ae2ce501bc3/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-31-06496cde20d456e902368471/#paper-a6fb4ae2ce501bc3",
+          "scope": "全文中文译文",
+          "title": "Massive Synchrony in Distributed Antenna Systems"
+        }
+      ],
       "links": [
         "https://staff.gitlab-pages.liu.se/publications/erila39/",
         "https://arxiv.org/pdf/2401.11730v1",
@@ -376,10 +400,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/a6fb4ae2ce501bc3/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-31-06496cde20d456e902368471/#paper-a6fb4ae2ce501bc3",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "ab65d86a8eb61451",
@@ -417,7 +441,13 @@
       "report_entry_url": "/papers/reports/2026-12-31/#paper-ab65d86a8eb61451",
       "paper_url": "/papers/items/ab65d86a8eb61451/",
       "paper_report_url": "/papers/items/ab65d86a8eb61451/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-31-42278998ca8c2b2f717a8a9b/#paper-ab65d86a8eb61451",
+          "scope": "全文中文译文",
+          "title": "Uplink Performance of Cell-Free Massive MIMO Over Spatially Correlated Rician Fading Channels"
+        }
+      ],
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/9276421",
         "https://arxiv.org/pdf/2110.05796v1",
@@ -434,10 +464,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/ab65d86a8eb61451/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-31-42278998ca8c2b2f717a8a9b/#paper-ab65d86a8eb61451",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "61220782c257e2b1",
@@ -474,7 +504,13 @@
       "report_entry_url": "/papers/reports/2026-12-31/#paper-61220782c257e2b1",
       "paper_url": "/papers/items/61220782c257e2b1/",
       "paper_report_url": "/papers/items/61220782c257e2b1/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-31-b400ee4efb1d17310113e6e9/#paper-61220782c257e2b1",
+          "scope": "全文中文译文",
+          "title": "Performance Analysis of Cell-Free Massive MIMO under Imperfect LoS Phase Tracking"
+        }
+      ],
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/11587643",
         "https://arxiv.org/pdf/2601.11179v2",
@@ -488,10 +524,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/61220782c257e2b1/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-31-b400ee4efb1d17310113e6e9/#paper-61220782c257e2b1",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "5179331c57fd2b57",
@@ -528,7 +564,13 @@
       "report_entry_url": "/papers/reports/2026-12-31/#paper-5179331c57fd2b57",
       "paper_url": "/papers/items/5179331c57fd2b57/",
       "paper_report_url": "/papers/items/5179331c57fd2b57/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-31-00e3206bc50c9219407488f4/#paper-5179331c57fd2b57",
+          "scope": "全文中文译文",
+          "title": "ML Detection in Phase Noise Impaired SIMO Channels with Uplink Training"
+        }
+      ],
       "links": [
         "https://staff.gitlab-pages.liu.se/publications/erila39/",
         "https://arxiv.org/pdf/1505.06553v2",
@@ -542,10 +584,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/5179331c57fd2b57/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-31-00e3206bc50c9219407488f4/#paper-5179331c57fd2b57",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "faacf1e161f1fef3",
@@ -582,7 +624,13 @@
       "report_entry_url": "/papers/reports/2026-12-31/#paper-faacf1e161f1fef3",
       "paper_url": "/papers/items/faacf1e161f1fef3/",
       "paper_report_url": "/papers/items/faacf1e161f1fef3/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-31-165793f1679febe476b203ea/#paper-faacf1e161f1fef3",
+          "scope": "全文中文译文",
+          "title": "Uplink Performance of Time-Reversal MRC in Massive MIMO Systems Subject to Phase Noise"
+        }
+      ],
       "links": [
         "https://staff.gitlab-pages.liu.se/publications/erila39/",
         "https://arxiv.org/pdf/1306.4495v2",
@@ -596,10 +644,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/faacf1e161f1fef3/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-31-165793f1679febe476b203ea/#paper-faacf1e161f1fef3",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "2b05b27a355f18c5",
@@ -636,7 +684,13 @@
       "report_entry_url": "/papers/reports/2026-12-31/#paper-2b05b27a355f18c5",
       "paper_url": "/papers/items/2b05b27a355f18c5/",
       "paper_report_url": "/papers/items/2b05b27a355f18c5/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-31-55ba2031e51cc0895dcad979/#paper-2b05b27a355f18c5",
+          "scope": "全文中文译文",
+          "title": "Impact of Channel Aging on Zero-Forcing Precoding in Cell-Free Massive MIMO Systems"
+        }
+      ],
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/9471851",
         "https://arxiv.org/pdf/2107.01404v1",
@@ -650,10 +704,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/2b05b27a355f18c5/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-31-55ba2031e51cc0895dcad979/#paper-2b05b27a355f18c5",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "375a1de9b4a709a8",
@@ -690,7 +744,13 @@
       "report_entry_url": "/papers/reports/2026-12-31/#paper-375a1de9b4a709a8",
       "paper_url": "/papers/items/375a1de9b4a709a8/",
       "paper_report_url": "/papers/items/375a1de9b4a709a8/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2026-12-31-daf9d1ccbd50f74e5618b411/#paper-375a1de9b4a709a8",
+          "scope": "全文中文译文",
+          "title": "Information aging in massive MIMO systems affected by phase noise"
+        }
+      ],
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/9560263",
         "https://arxiv.org/pdf/2606.16466v1",
@@ -705,9 +765,9 @@
       "hosted_pdfs": [],
       "status": "正式发表",
       "translation_status": "complete",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/375a1de9b4a709a8/#paper-translation",
-      "full_translation_label": "全文翻译（仅本地）"
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2026-12-31-daf9d1ccbd50f74e5618b411/#paper-375a1de9b4a709a8",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "4244d9bd5b8729c4",
@@ -64945,6 +65005,116 @@
     }
   ],
   "translations": [
+    {
+      "date": "2026-12-31",
+      "url": "/papers/translations/2026-12-31-daf9d1ccbd50f74e5618b411/",
+      "slug": "2026-12-31-daf9d1ccbd50f74e5618b411",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Information aging in massive MIMO systems affected by phase noise",
+      "paper_id": "arxiv-2606.16466",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-31-daf9d1ccbd50f74e5618b411.md"
+    },
+    {
+      "date": "2026-12-31",
+      "url": "/papers/translations/2026-12-31-b400ee4efb1d17310113e6e9/",
+      "slug": "2026-12-31-b400ee4efb1d17310113e6e9",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Performance Analysis of Cell-Free Massive MIMO under Imperfect LoS Phase Tracking",
+      "paper_id": "arxiv-2601.11179",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-31-b400ee4efb1d17310113e6e9.md"
+    },
+    {
+      "date": "2026-12-31",
+      "url": "/papers/translations/2026-12-31-63e57ecbb1f8f1adad7a3094/",
+      "slug": "2026-12-31-63e57ecbb1f8f1adad7a3094",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "BeamSync: Over-The-Air Synchronization for Distributed Massive MIMO Systems",
+      "paper_id": "arxiv-2311.11070",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-31-63e57ecbb1f8f1adad7a3094.md"
+    },
+    {
+      "date": "2026-12-31",
+      "url": "/papers/translations/2026-12-31-55ba2031e51cc0895dcad979/",
+      "slug": "2026-12-31-55ba2031e51cc0895dcad979",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Impact of Channel Aging on Zero-Forcing Precoding in Cell-Free Massive MIMO Systems",
+      "paper_id": "arxiv-2107.01404",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-31-55ba2031e51cc0895dcad979.md"
+    },
+    {
+      "date": "2026-12-31",
+      "url": "/papers/translations/2026-12-31-49e017931cee1ef739f1349b/",
+      "slug": "2026-12-31-49e017931cee1ef739f1349b",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Repeater-Aided Over-the-Air Phase Synchronization in Distributed MIMO",
+      "paper_id": "arxiv-2603.19903",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-31-49e017931cee1ef739f1349b.md"
+    },
+    {
+      "date": "2026-12-31",
+      "url": "/papers/translations/2026-12-31-42278998ca8c2b2f717a8a9b/",
+      "slug": "2026-12-31-42278998ca8c2b2f717a8a9b",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Uplink Performance of Cell-Free Massive MIMO Over Spatially Correlated Rician Fading Channels",
+      "paper_id": "arxiv-2110.05796",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-31-42278998ca8c2b2f717a8a9b.md"
+    },
+    {
+      "date": "2026-12-31",
+      "url": "/papers/translations/2026-12-31-165793f1679febe476b203ea/",
+      "slug": "2026-12-31-165793f1679febe476b203ea",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Uplink Performance of Time-Reversal MRC in Massive MIMO Systems Subject to Phase Noise",
+      "paper_id": "arxiv-1306.4495",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-31-165793f1679febe476b203ea.md"
+    },
+    {
+      "date": "2026-12-31",
+      "url": "/papers/translations/2026-12-31-06496cde20d456e902368471/",
+      "slug": "2026-12-31-06496cde20d456e902368471",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Massive Synchrony in Distributed Antenna Systems",
+      "paper_id": "arxiv-2401.11730",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-31-06496cde20d456e902368471.md"
+    },
+    {
+      "date": "2026-12-31",
+      "url": "/papers/translations/2026-12-31-00e3206bc50c9219407488f4/",
+      "slug": "2026-12-31-00e3206bc50c9219407488f4",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "ML Detection in Phase Noise Impaired SIMO Channels with Uplink Training",
+      "paper_id": "arxiv-1505.06553",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-31-00e3206bc50c9219407488f4.md"
+    },
+    {
+      "date": "2026-12-31",
+      "url": "/papers/translations/2026-12-31-0016d8953fcbd3ecd410a803/",
+      "slug": "2026-12-31-0016d8953fcbd3ecd410a803",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Impact of Joint Reciprocity Calibration Errors on Backscatter Communication in Distributed MIMO",
+      "paper_id": "arxiv-2612.26267",
+      "license_url": "",
+      "download": "/assets/papers/translations/2026-12-31-0016d8953fcbd3ecd410a803.md"
+    },
     {
       "date": "2026-12-30",
       "url": "/papers/translations/2026-12-30-dbbc36e836ee46caec7a90e6/",

@@ -9,7 +9,7 @@ toc: true
 {% raw %}
 [← 返回论文库](/papers/?paper=faacf1e161f1fef3)
 
-[本篇日报说明](/papers/items/faacf1e161f1fef3/#paper-report) · [全文翻译（待补齐）](/papers/items/faacf1e161f1fef3/#paper-translation)
+[本篇日报说明](/papers/items/faacf1e161f1fef3/#paper-report) · [阅读全文翻译](/papers/translations/2026-12-31-165793f1679febe476b203ea/)
 
 **推荐日期：** 2026-12-31 · **发表状态：** 正式发表
 

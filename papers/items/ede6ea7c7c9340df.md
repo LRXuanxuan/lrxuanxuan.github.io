@@ -9,7 +9,7 @@ toc: true
 {% raw %}
 [← 返回论文库](/papers/?paper=ede6ea7c7c9340df)
 
-[本篇日报说明](/papers/items/ede6ea7c7c9340df/#paper-report) · [全文翻译（待补齐）](/papers/items/ede6ea7c7c9340df/#paper-translation)
+[本篇日报说明](/papers/items/ede6ea7c7c9340df/#paper-report) · [阅读全文翻译](/papers/translations/2026-12-31-63e57ecbb1f8f1adad7a3094/)
 
 **推荐日期：** 2026-12-31 · **发表状态：** 正式发表
 
