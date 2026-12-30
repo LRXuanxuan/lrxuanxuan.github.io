@@ -7382,5 +7382,85 @@
   "full": true,
   "public": true,
   "label": "阅读全文翻译"
+ },
+ "375a1de9b4a709a8": {
+  "url": "/papers/translations/2026-12-31-daf9d1ccbd50f74e5618b411/",
+  "title": "受相位噪声影响的大规模多输入多输出（Multiple-Input Multiple-Output，MIMO）系统中的信息老化｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 4 页全节；编号公式 11 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "2b05b27a355f18c5": {
+  "url": "/papers/translations/2026-12-31-55ba2031e51cc0895dcad979/",
+  "title": "信道老化对无小区大规模多输入多输出（Multiple-Input Multiple-Output，MIMO）系统中迫零预编码的影响｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 5 页全节；编号公式 21 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "faacf1e161f1fef3": {
+  "url": "/papers/translations/2026-12-31-165793f1679febe476b203ea/",
+  "title": "受相位噪声影响的大规模多输入多输出（Multiple-Input Multiple-Output，MIMO）系统中时间反转最大比合并（Maximum-Ratio Combining，MRC）的上行性能｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 13 页全节；编号公式 35 式；表格 8 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "5179331c57fd2b57": {
+  "url": "/papers/translations/2026-12-31-00e3206bc50c9219407488f4/",
+  "title": "受相位噪声影响的单输入多输出（Single-Input Multiple-Output，SIMO）信道中基于上行训练的最大似然（Maximum Likelihood，ML）检测｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 40 页全节；编号公式 77 式；表格 6 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "61220782c257e2b1": {
+  "url": "/papers/translations/2026-12-31-b400ee4efb1d17310113e6e9/",
+  "title": "不完美视距（Line-of-Sight，LoS）相位跟踪下无小区大规模多输入多输出（Multiple-Input Multiple-Output，MIMO）系统的性能分析｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 7 页全节；编号公式 27 式；表格 12 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "ab65d86a8eb61451": {
+  "url": "/papers/translations/2026-12-31-42278998ca8c2b2f717a8a9b/",
+  "title": "空间相关莱斯衰落信道下无小区大规模多输入多输出（Multiple-Input Multiple-Output，MIMO）系统的上行性能｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 5 页全节；编号公式 27 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "a6fb4ae2ce501bc3": {
+  "url": "/papers/translations/2026-12-31-06496cde20d456e902368471/",
+  "title": "分布式天线系统中的大规模同步｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 12 页全节；编号公式 86 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "ede6ea7c7c9340df": {
+  "url": "/papers/translations/2026-12-31-63e57ecbb1f8f1adad7a3094/",
+  "title": "BeamSync：分布式大规模多输入多输出（Multiple-Input Multiple-Output，MIMO）系统的空口同步｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 15 页全节；编号公式 55 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "3d276c355ea6a5f6": {
+  "url": "/papers/translations/2026-12-31-49e017931cee1ef739f1349b/",
+  "title": "分布式多输入多输出（Multiple-Input Multiple-Output，MIMO）系统中的中继辅助空口相位同步｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 5 页全节；编号公式 24 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "691c16c5acb6a5b5": {
+  "url": "/papers/translations/2026-12-31-0016d8953fcbd3ecd410a803/",
+  "title": "联合互易性校准误差对分布式多输入多输出（Multiple-Input Multiple-Output，MIMO）系统中反向散射通信的影响｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 25 式；表格 10 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
  }
 }
