@@ -7462,5 +7462,85 @@
   "full": true,
   "public": true,
   "label": "阅读全文翻译"
+ },
+ "8367571f08a5270a": {
+  "url": "/papers/translations/2027-01-01-9573f493b34c2c93abb492da/",
+  "title": "JEPA-kMMVAE（Joint-Embedding Predictive Architecture–k-Memory Markov Variational Autoencoder）：时变无线信道的信道状态信息（Channel State Information，CSI）预测｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 5 页全节；编号公式 11 式；表格 8 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "06f65b7450e2ac39": {
+  "url": "/papers/translations/2027-01-01-37ae0a177283367237e16954/",
+  "title": "只发一次的正交频分复用（Orthogonal Frequency Division Multiplexing，OFDM）导频：面向第五代移动通信（Fifth Generation，5G）新空口（New Radio，NR）的基于 Transformer 的动态无线信道跟踪｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 16 页全节；编号公式 9 式；表格 56 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "303866c2dbf13e47": {
+  "url": "/papers/translations/2027-01-01-b9375a9bbd93cb6de38115e8/",
+  "title": "面向第五代移动通信（Fifth Generation，5G）多输入多输出（Multiple-Input Multiple-Output，MIMO）系统的基于深度神经网络（Deep Neural Network，DNN）$k$ 步预测器的判决导向信道估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 12 页全节；编号公式 64 式；表格 17 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "3dff6f875b0b2e41": {
+  "url": "/papers/translations/2027-01-01-0a98870743ff08819b6e39e7/",
+  "title": "用于实时信道预测的轻量化门控循环单元（Gated Recurrent Unit，GRU）变体｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 16 页全节；编号公式 56 式；表格 47 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "83c9fc164bf63526": {
+  "url": "/papers/translations/2027-01-01-73e11bd04f69a33fa0bd4351/",
+  "title": "结合压缩的对比预测编码，用于增强无线网络中的信道状态反馈｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 9 页全节；编号公式 5 式；表格 74 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "f1a541e9796f348a": {
+  "url": "/papers/translations/2027-01-01-37c65ad7559c870c21e5ffa4/",
+  "title": "面向环境感知多输入多输出（Multiple-Input Multiple-Output，MIMO）信道估计的匹配滤波表示｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 6 页全节；编号公式 10 式；表格 20 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "92bfbc8a686ef990": {
+  "url": "/papers/translations/2027-01-01-4326c8fb7b166d6145d1dc90/",
+  "title": "非线性稀疏贝叶斯学习方法及其在含硬件损伤的大规模多输入多输出（Multiple-Input Multiple-Output，MIMO）信道估计中的应用｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 16 页全节；编号公式 73 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "364a8ed09dacb558": {
+  "url": "/papers/translations/2027-01-01-5e6db053aca92e03b35fc0d1/",
+  "title": "基于空间与时间相关性的超分辨率稀疏多输入多输出（Multiple Input Multiple Output，MIMO）正交频分复用（Orthogonal Frequency Division Multiplexing，OFDM）信道估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 4 页全节；编号公式 10 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "5a8de8968972aa89": {
+  "url": "/papers/translations/2027-01-01-b60cfc028aa71f55b31a21f3/",
+  "title": "椭圆分布随机抽样下的最优收缩协方差矩阵估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 13 页全节；编号公式 31 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "1cf18e54e8d650e5": {
+  "url": "/papers/translations/2027-01-01-7b60c576021254097a4101f5/",
+  "title": "鲁棒非线性收缩（Robust Nonlinear Shrinkage，R-NL）：基于非线性收缩的椭圆分布协方差矩阵估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 33 页全节；编号公式 27 式；表格 55 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
  }
 }

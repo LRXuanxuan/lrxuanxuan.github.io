@@ -204,7 +204,13 @@
       "report_entry_url": "/papers/reports/2027-01-01/#paper-1cf18e54e8d650e5",
       "paper_url": "/papers/items/1cf18e54e8d650e5/",
       "paper_report_url": "/papers/items/1cf18e54e8d650e5/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-01-7b60c576021254097a4101f5/#paper-1cf18e54e8d650e5",
+          "scope": "全文中文译文",
+          "title": "R-NL: Covariance Matrix Estimation for Elliptical Distributions based on Nonlinear Shrinkage"
+        }
+      ],
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/10109124",
         "https://arxiv.org/pdf/2210.14854v4",
@@ -221,10 +227,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/1cf18e54e8d650e5/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-01-7b60c576021254097a4101f5/#paper-1cf18e54e8d650e5",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "5a8de8968972aa89",
@@ -262,7 +268,13 @@
       "report_entry_url": "/papers/reports/2027-01-01/#paper-5a8de8968972aa89",
       "paper_url": "/papers/items/5a8de8968972aa89/",
       "paper_report_url": "/papers/items/5a8de8968972aa89/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-01-b60cfc028aa71f55b31a21f3/#paper-5a8de8968972aa89",
+          "scope": "全文中文译文",
+          "title": "Optimal shrinkage covariance matrix estimation under random sampling from elliptical distributions"
+        }
+      ],
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/8676095",
         "https://arxiv.org/pdf/1808.10188v1",
@@ -277,10 +289,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/5a8de8968972aa89/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-01-b60cfc028aa71f55b31a21f3/#paper-5a8de8968972aa89",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "364a8ed09dacb558",
@@ -317,7 +329,13 @@
       "report_entry_url": "/papers/reports/2027-01-01/#paper-364a8ed09dacb558",
       "paper_url": "/papers/items/364a8ed09dacb558/",
       "paper_report_url": "/papers/items/364a8ed09dacb558/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-01-5e6db053aca92e03b35fc0d1/#paper-364a8ed09dacb558",
+          "scope": "全文中文译文",
+          "title": "Super-Resolution Sparse MIMO-OFDM Channel Estimation Based on Spatial and Temporal Correlations"
+        }
+      ],
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/6817517",
         "https://arxiv.org/pdf/1507.05441v1",
@@ -331,10 +349,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/364a8ed09dacb558/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-01-5e6db053aca92e03b35fc0d1/#paper-364a8ed09dacb558",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "92bfbc8a686ef990",
@@ -371,7 +389,13 @@
       "report_entry_url": "/papers/reports/2027-01-01/#paper-92bfbc8a686ef990",
       "paper_url": "/papers/items/92bfbc8a686ef990/",
       "paper_report_url": "/papers/items/92bfbc8a686ef990/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-01-4326c8fb7b166d6145d1dc90/#paper-92bfbc8a686ef990",
+          "scope": "全文中文译文",
+          "title": "Nonlinear Sparse Bayesian Learning Methods with Application to Massive MIMO Channel Estimation with Hardware Impairments"
+        }
+      ],
       "links": [
         "https://oulurepo.oulu.fi/handle/10024/61025",
         "https://arxiv.org/pdf/2506.03775v2",
@@ -385,10 +409,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/92bfbc8a686ef990/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-01-4326c8fb7b166d6145d1dc90/#paper-92bfbc8a686ef990",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "f1a541e9796f348a",
@@ -425,7 +449,13 @@
       "report_entry_url": "/papers/reports/2027-01-01/#paper-f1a541e9796f348a",
       "paper_url": "/papers/items/f1a541e9796f348a/",
       "paper_report_url": "/papers/items/f1a541e9796f348a/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-01-37c65ad7559c870c21e5ffa4/#paper-f1a541e9796f348a",
+          "scope": "全文中文译文",
+          "title": "A Matched Filter Representation for Environment-Aware MIMO Channel Estimation"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2612.03108v1",
         "https://arxiv.org/abs/2612.03108",
@@ -437,10 +467,10 @@
       ],
       "hosted_pdfs": [],
       "status": "在投",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/f1a541e9796f348a/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-01-37c65ad7559c870c21e5ffa4/#paper-f1a541e9796f348a",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "83c9fc164bf63526",
@@ -478,7 +508,13 @@
       "report_entry_url": "/papers/reports/2027-01-01/#paper-83c9fc164bf63526",
       "paper_url": "/papers/items/83c9fc164bf63526/",
       "paper_report_url": "/papers/items/83c9fc164bf63526/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-01-73e11bd04f69a33fa0bd4351/#paper-83c9fc164bf63526",
+          "scope": "全文中文译文",
+          "title": "Contrastive Predictive Coding with Compression for Enhanced Channel State Feedback in Wireless Networks"
+        }
+      ],
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/11599644",
         "https://arxiv.org/pdf/2607.05419v2",
@@ -495,10 +531,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/83c9fc164bf63526/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-01-73e11bd04f69a33fa0bd4351/#paper-83c9fc164bf63526",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "3dff6f875b0b2e41",
@@ -536,7 +572,13 @@
       "report_entry_url": "/papers/reports/2027-01-01/#paper-3dff6f875b0b2e41",
       "paper_url": "/papers/items/3dff6f875b0b2e41/",
       "paper_report_url": "/papers/items/3dff6f875b0b2e41/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-01-0a98870743ff08819b6e39e7/#paper-3dff6f875b0b2e41",
+          "scope": "全文中文译文",
+          "title": "Lightweight Gated Recurrent Unit Variants for Real-Time Channel Prediction"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2607.20697v1",
         "https://arxiv.org/abs/2607.20697",
@@ -551,10 +593,10 @@
       ],
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/3dff6f875b0b2e41/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-01-0a98870743ff08819b6e39e7/#paper-3dff6f875b0b2e41",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "303866c2dbf13e47",
@@ -591,7 +633,13 @@
       "report_entry_url": "/papers/reports/2027-01-01/#paper-303866c2dbf13e47",
       "paper_url": "/papers/items/303866c2dbf13e47/",
       "paper_report_url": "/papers/items/303866c2dbf13e47/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-01-b9375a9bbd93cb6de38115e8/#paper-303866c2dbf13e47",
+          "scope": "全文中文译文",
+          "title": "Decision Directed Channel Estimation Based on Deep Neural Network k-step Predictor for MIMO Communications in 5G"
+        }
+      ],
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/8798971",
         "https://arxiv.org/pdf/1901.03435v1",
@@ -605,10 +653,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/303866c2dbf13e47/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-01-b9375a9bbd93cb6de38115e8/#paper-303866c2dbf13e47",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "06f65b7450e2ac39",
@@ -645,7 +693,13 @@
       "report_entry_url": "/papers/reports/2027-01-01/#paper-06f65b7450e2ac39",
       "paper_url": "/papers/items/06f65b7450e2ac39/",
       "paper_report_url": "/papers/items/06f65b7450e2ac39/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-01-37ae0a177283367237e16954/#paper-06f65b7450e2ac39",
+          "scope": "全文中文译文",
+          "title": "Fire and Forget OFDM Pilots: Transformer-Based Dynamic Wireless Channel Tracking for 5G NR"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2611.36959v1",
         "https://arxiv.org/abs/2611.36959",
@@ -657,10 +711,10 @@
       ],
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
-      "translation_status": "running",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/06f65b7450e2ac39/#paper-translation",
-      "full_translation_label": "全文翻译（进行中）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-01-37ae0a177283367237e16954/#paper-06f65b7450e2ac39",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "8367571f08a5270a",
@@ -697,7 +751,13 @@
       "report_entry_url": "/papers/reports/2027-01-01/#paper-8367571f08a5270a",
       "paper_url": "/papers/items/8367571f08a5270a/",
       "paper_report_url": "/papers/items/8367571f08a5270a/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-01-9573f493b34c2c93abb492da/#paper-8367571f08a5270a",
+          "scope": "全文中文译文",
+          "title": "JEPA-kMMVAE: CSI Prediction for Time-Varying Wireless Channels"
+        }
+      ],
       "links": [
         "https://arxiv.org/pdf/2610.13315v1",
         "https://arxiv.org/abs/2610.13315",
@@ -710,9 +770,9 @@
       "hosted_pdfs": [],
       "status": "预印本/状态未确认",
       "translation_status": "complete",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/8367571f08a5270a/#paper-translation",
-      "full_translation_label": "全文翻译（仅本地）"
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-01-9573f493b34c2c93abb492da/#paper-8367571f08a5270a",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "691c16c5acb6a5b5",
@@ -65563,6 +65623,116 @@
     }
   ],
   "translations": [
+    {
+      "date": "2027-01-01",
+      "url": "/papers/translations/2027-01-01-b9375a9bbd93cb6de38115e8/",
+      "slug": "2027-01-01-b9375a9bbd93cb6de38115e8",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Decision Directed Channel Estimation Based on Deep Neural Network k-step Predictor for MIMO Communications in 5G",
+      "paper_id": "arxiv-1901.03435",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-01-b9375a9bbd93cb6de38115e8.md"
+    },
+    {
+      "date": "2027-01-01",
+      "url": "/papers/translations/2027-01-01-b60cfc028aa71f55b31a21f3/",
+      "slug": "2027-01-01-b60cfc028aa71f55b31a21f3",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Optimal shrinkage covariance matrix estimation under random sampling from elliptical distributions",
+      "paper_id": "arxiv-1808.10188",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-01-b60cfc028aa71f55b31a21f3.md"
+    },
+    {
+      "date": "2027-01-01",
+      "url": "/papers/translations/2027-01-01-9573f493b34c2c93abb492da/",
+      "slug": "2027-01-01-9573f493b34c2c93abb492da",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "JEPA-kMMVAE: CSI Prediction for Time-Varying Wireless Channels",
+      "paper_id": "arxiv-2610.13315",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-01-9573f493b34c2c93abb492da.md"
+    },
+    {
+      "date": "2027-01-01",
+      "url": "/papers/translations/2027-01-01-7b60c576021254097a4101f5/",
+      "slug": "2027-01-01-7b60c576021254097a4101f5",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "R-NL: Covariance Matrix Estimation for Elliptical Distributions based on Nonlinear Shrinkage",
+      "paper_id": "arxiv-2210.14854",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-01-7b60c576021254097a4101f5.md"
+    },
+    {
+      "date": "2027-01-01",
+      "url": "/papers/translations/2027-01-01-73e11bd04f69a33fa0bd4351/",
+      "slug": "2027-01-01-73e11bd04f69a33fa0bd4351",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Contrastive Predictive Coding with Compression for Enhanced Channel State Feedback in Wireless Networks",
+      "paper_id": "arxiv-2607.05419",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-01-73e11bd04f69a33fa0bd4351.md"
+    },
+    {
+      "date": "2027-01-01",
+      "url": "/papers/translations/2027-01-01-5e6db053aca92e03b35fc0d1/",
+      "slug": "2027-01-01-5e6db053aca92e03b35fc0d1",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Super-Resolution Sparse MIMO-OFDM Channel Estimation Based on Spatial and Temporal Correlations",
+      "paper_id": "arxiv-1507.05441",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-01-5e6db053aca92e03b35fc0d1.md"
+    },
+    {
+      "date": "2027-01-01",
+      "url": "/papers/translations/2027-01-01-4326c8fb7b166d6145d1dc90/",
+      "slug": "2027-01-01-4326c8fb7b166d6145d1dc90",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Nonlinear Sparse Bayesian Learning Methods with Application to Massive MIMO Channel Estimation with Hardware Impairments",
+      "paper_id": "arxiv-2506.03775",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-01-4326c8fb7b166d6145d1dc90.md"
+    },
+    {
+      "date": "2027-01-01",
+      "url": "/papers/translations/2027-01-01-37c65ad7559c870c21e5ffa4/",
+      "slug": "2027-01-01-37c65ad7559c870c21e5ffa4",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "A Matched Filter Representation for Environment-Aware MIMO Channel Estimation",
+      "paper_id": "arxiv-2612.03108",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-01-37c65ad7559c870c21e5ffa4.md"
+    },
+    {
+      "date": "2027-01-01",
+      "url": "/papers/translations/2027-01-01-37ae0a177283367237e16954/",
+      "slug": "2027-01-01-37ae0a177283367237e16954",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Fire and Forget OFDM Pilots: Transformer-Based Dynamic Wireless Channel Tracking for 5G NR",
+      "paper_id": "arxiv-2611.36959",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-01-37ae0a177283367237e16954.md"
+    },
+    {
+      "date": "2027-01-01",
+      "url": "/papers/translations/2027-01-01-0a98870743ff08819b6e39e7/",
+      "slug": "2027-01-01-0a98870743ff08819b6e39e7",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Lightweight Gated Recurrent Unit Variants for Real-Time Channel Prediction",
+      "paper_id": "arxiv-2607.20697",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-01-0a98870743ff08819b6e39e7.md"
+    },
     {
       "date": "2026-12-31",
       "url": "/papers/translations/2026-12-31-daf9d1ccbd50f74e5618b411/",
