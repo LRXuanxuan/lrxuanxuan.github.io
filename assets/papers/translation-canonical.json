@@ -7542,5 +7542,85 @@
   "full": true,
   "public": true,
   "label": "阅读全文翻译"
+ },
+ "d387e3ad8c3d2d5b": {
+  "url": "/papers/translations/2027-01-02-a647d97ff3cf8db1d89476e1/",
+  "title": "面向干扰对齐的时变信道预测与反馈框架｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 13 页全节；编号公式 82 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "ad60c0dcbca94216": {
+  "url": "/papers/translations/2027-01-02-7a146e1c46e314efed7ff7e0/",
+  "title": "弥合模态差距：通过语义对齐的大语言模型（Large Language Models，LLMs）与知识蒸馏增强信道预测｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 15 页全节；编号公式 32 式；表格 14 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "0d449369916ad1ef": {
+  "url": "/papers/translations/2027-01-02-521d64088df4b6329a290449/",
+  "title": "面向开放无线接入网（Open Radio Access Network，O-RAN）支持的第五代移动通信（Fifth Generation，5G）毫米波（Millimeter Wave，mmWave）车联网的自主信道状态信息（Channel State Information，CSI）预测框架｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 13 页全节；编号公式 4 式；表格 28 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "27f287d84e84ad95": {
+  "url": "/papers/translations/2027-01-02-1c2b2ee20a49efc732264167/",
+  "title": "判决导向（Decision Directed，DD）最大似然（Maximum Likelihood，ML）多输入多输出（Multiple-Input Multiple-Output，MIMO）信道跟踪算法的性能分析｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 29 页全节；编号公式 73 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "94bc0ea2a003a4a3": {
+  "url": "/papers/translations/2027-01-02-fdc73cdcad744aeb95e5bedd/",
+  "title": "相位误差与信道老化下有源同时透射与反射（Simultaneously Transmitting and Reflecting，STAR）可重构智能表面（Reconfigurable Intelligent Surface，RIS）辅助无小区大规模多输入多输出（Multiple-Input Multiple-Output，MIMO）系统的性能｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 5 页全节；编号公式 18 式；表格 1 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "13d5c7e68c344697": {
+  "url": "/papers/translations/2027-01-02-e165af4ed43df31618a5645a/",
+  "title": "双极化频分双工（Frequency Division Duplexing，FDD）大规模多输入多输出（Multiple-Input Multiple-Output，MIMO）系统的综合框架｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 29 页全节；编号公式 44 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "3fd5a08839dbf751": {
+  "url": "/papers/translations/2027-01-02-a6f5ac6033a406dca13821cb/",
+  "title": "基于无限维 Hilbert 空间的多用户大规模多输入多输出（Multiple-Input Multiple-Output，MIMO）系统信道协方差估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 5 页全节；编号公式 15 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "38a9d28cd2dbf6dd": {
+  "url": "/papers/translations/2027-01-02-17f25d6372d37b9c59bc1b7f/",
+  "title": "具有结构化收缩目标的高维协方差矩阵投影推断｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 27 页全节；编号公式 10 式；表格 33 行；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "fb68987c83b0f0f3": {
+  "url": "/papers/translations/2027-01-02-92fa4565bb831df7c66c162c/",
+  "title": "从压缩测量估计样本协方差矩阵｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 13 页全节；编号公式 18 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
+ },
+ "8b889da87aba8f9d": {
+  "url": "/papers/translations/2027-01-02-4d60674710fa7b1fd0765a8c/",
+  "title": "观测缺失时的高维协方差矩阵估计｜中文全文译文",
+  "scope": "全文中文译文：标题、摘要、正文 23 页全节；编号公式 37 式；无表格；参考文献英文原条目；原文许可为 arXiv 非独占分发许可（未授予公开译稿依据）；译稿按用户 2026-11-15 常设授权发布，仅供个人学习，权利人可要求移除。",
+  "full": true,
+  "public": true,
+  "label": "阅读全文翻译"
  }
 }
