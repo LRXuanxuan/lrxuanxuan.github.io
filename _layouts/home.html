@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v=20261202-masthead">
+<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v=20270101-bookmark">
 <link rel="stylesheet" href="{{ '/assets/css/sign-aspects.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/sign-votes.css' | relative_url }}">
 
@@ -14,7 +14,11 @@ layout: default
     </header>
     {% assign sign = site.data.daily_sign %}
     <section class="rc-daily-sign" data-date="{{ sign.date | escape }}" data-sign-id="{{ sign.id | escape }}" data-book="{{ sign.book | escape }}" data-author="{{ sign.author | escape }}" data-chapter="{{ sign.chapter | escape }}" data-reader-link="{{ sign.readerLink | escape }}" data-pool="{{ '/assets/data/quote-pool.json' | relative_url }}" data-aspect="{{ sign.aspect | default: 'lantern' | escape }}" data-source-type="{{ sign.sourceType | escape }}" data-release-date="{{ sign.releaseDate | escape }}" aria-labelledby="rc-sign-title">
-      <div class="rc-sign-heading"><span id="rc-sign-title">日签</span> <time datetime="{{ sign.date }}">{{ sign.date | date: '%Y.%m.%d' }}</time></div>
+      <div class="rc-sign-heading"><span id="rc-sign-title">日签</span> <time datetime="{{ sign.date }}">{{ sign.date | date: '%Y.%m.%d' }}</time>
+        <button type="button" data-sign-bookmark aria-haspopup="dialog" hidden>
+          <svg viewBox="0 0 16 18" width="13" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 2h10v14l-5-3.5L3 16z"/></svg>做书签
+        </button>
+      </div>
       <div class="rc-sign-quote-line">
         <blockquote>{{ sign.text | escape }}</blockquote>
         <span data-sign-aspect class="rc-sign-aspect" aria-label="日签准则"></span>
@@ -143,6 +147,6 @@ layout: default
 <script src="{{ '/assets/js/sign-aspects.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/sign-votes.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/sign-calendar.js' | relative_url }}?v=20261018-corrected" defer></script>
-<script src="{{ '/assets/js/daily-sign.js' | relative_url }}?v=20261110-verse-br" defer></script>
+<script src="{{ '/assets/js/daily-sign.js' | relative_url }}?v=20270101-bookmark" defer></script>
 
 <script src="{{ '/assets/js/random-walk.js' | relative_url }}" defer></script>

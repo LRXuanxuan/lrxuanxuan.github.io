@@ -83,6 +83,19 @@
   // Mix mode uniformly samples remaining quotes: category frequency follows pool share.
   let initialQuote = {id:root.dataset.signId||'',text:initialText,book:root.dataset.book||'',author:root.dataset.author||'',chapter:root.dataset.chapter||'',readerLink:root.dataset.readerLink||'',aspect:root.dataset.aspect||'',sourceType:root.dataset.sourceType||'',releaseDate:root.dataset.releaseDate||''};
   let currentQuote=initialQuote;
+  const bookmark = root.querySelector('[data-sign-bookmark]');
+  if (bookmark && typeof HTMLDialogElement !== 'undefined') {
+    bookmark.hidden = false;
+    bookmark.addEventListener('click', async () => {
+      const snapshot = {...currentQuote, date:root.dataset.date, text:formatBilingualText(currentQuote.text)};
+      try {
+        const {openBookmark} = await import('./sign-bookmark.js?v=20270101');
+        await openBookmark(snapshot);
+      } catch (_) {
+        status.textContent = '书签暂时打不开，请刷新后重试。';
+      }
+    });
+  }
   function showVotes(quote) {
     const active=votes?.get(quote);
     for(const [kind,button] of Object.entries(voteButtons)) {

@@ -51,7 +51,8 @@
   function voteControls(quote) {
     const group=document.createElement('div');
     group.className='rc-sign-votes';group.setAttribute('role','group');
-    group.setAttribute('aria-label','这条签文的私人评价');
+    group.setAttribute('aria-label','签文操作');
+    if (!votes) return group;
     const buttons={};
     const refresh=()=>{
       const picked=votes.get(quote);
@@ -146,7 +147,24 @@
           kind.append(tag);
         }
         article.append(kind,text,source);
-        if(votes) article.append(voteControls(quote));
+        const actions = voteControls(quote);
+        if (typeof HTMLDialogElement !== 'undefined') {
+          const bookmark = document.createElement('button');
+          bookmark.type = 'button';
+          bookmark.dataset.signBookmark = '';
+          bookmark.textContent = '做书签';
+          bookmark.setAttribute('aria-haspopup', 'dialog');
+          bookmark.addEventListener('click', async () => {
+            try {
+              const {openBookmark} = await import('./sign-bookmark.js?v=20270101');
+              await openBookmark({...quote, text:formatBilingualText(quote.text)});
+            } catch (_) {
+              status.textContent = '书签暂时打不开，请刷新后重试。';
+            }
+          });
+          actions.append(bookmark);
+        }
+        article.append(actions);
         section.append(article);
       }
       list.append(section);
