@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "每日论文推荐.xlsx",
-  "source_sha256": "5acbaecc0c500f25c84ab5ef97ba045ce175d4d3b088f675fc88ed02f12d8550",
+  "source_sha256": "f92cd1967e64d8a3d2469dfc5ae64f86e36fb3a6a367aa87858b492e9e0b3a31",
   "translation_progress": {
     "target": 315,
     "completed": 281,
@@ -189,18 +189,19 @@
         "是否略读": "☐",
         "是否精读": "☐",
         "备注": "",
-        "代码链接": "",
-        "代码/数据状态": "未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。检索命中的图过程仓库将本文列作参考文献。https://github.com/search?q=%22High-dimensional+covariance+matrix+estimation+with+missing+observations%22+in%3Areadme&type=repositories",
+        "代码链接": "https://rdrr.io/cran/FastImputation/src/R/CovarianceWithMissing.R",
+        "代码/数据状态": "作者预告/部分代码。第三方 R 包 FastImputation 的 CovarianceWithMissing 实现式 (1.4) 的缺测校正，未含式 (1.5) 的核范数优化。静态核验，未运行。https://rdrr.io/cran/FastImputation/src/R/CovarianceWithMissing.R",
         "反馈匹配": "随机缺测下的共同观测次数",
         "反馈权重说明": "作为覆盖诊断的理论参考。固定每个方向的边际采样次数，只改变配对共现次数。在训练与测试隔离下，按共现次数比较交叉块偏差和未测误差，零共现单独评估回退。"
       },
       "hyperlinks": {
         "论文下载链接": "https://arxiv.org/pdf/1201.2577v5",
         "检索来源": "https://arxiv.org/abs/1201.2577",
-        "代码/数据状态": "https://github.com/search?q=%22High-dimensional+covariance+matrix+estimation+with+missing+observations%22+in%3Areadme&type=repositories"
+        "代码链接": "https://rdrr.io/cran/FastImputation/src/R/CovarianceWithMissing.R",
+        "代码/数据状态": "https://rdrr.io/cran/FastImputation/src/R/CovarianceWithMissing.R"
       },
       "report_url": "/papers/reports/2027-01-02/",
-      "report_section": "## 10. High-dimensional covariance matrix estimation with missing observations\n\nKarim Lounici。Bernoulli 20(3), 1029–1058，2014 年。所读版本 2012-05-11。随机缺测下的共同观测次数\n\n两个方向各自被观测很多次，能否保证其相关性估得准？Lounici 假设各样本各坐标独立地以概率 δ 保留，利用对角与非对角项的不同可见概率校正样本协方差，随后在半正定约束下加入核范数惩罚。\n\n式 (1.3)–(1.5) 对角按 1/δ 校正，非对角按 1/δ² 校正。定理 1–2 及相关推论在相应尾部和有效秩条件下给出误差界与极小极大下界，速率相差对数因子。\n\n**适用条件** 同帧固定数量的正交导频不满足独立伯努利掩码。若某对方向从不同时出现，无法直接套用该公式识别交叉项。\n\n**迁移对照** 作为覆盖诊断的理论参考。固定每个方向的边际采样次数，只改变配对共现次数。在训练与测试隔离下，按共现次数比较交叉块偏差和未测误差，零共现单独评估回退。\n\n**发表核验** 正式发表。所读作者稿 arXiv 1201.2577v5。DOI 10.3150/12-bej487。[arXiv 版本记录](https://arxiv.org/abs/1201.2577)。[出版 DOI](https://doi.org/10.3150/12-bej487)、[发表依据](https://researchportal.ip-paris.fr/en/publications/high-dimensional-covariance-matrix-estimation-with-missing-observ/)。[所读版本 PDF](https://arxiv.org/pdf/1201.2577v5)。\n\n**代码** 未发现公开代码。核对原文、来源页和 GitHub 精确题名及编号，未找到对应的作者实现。检索命中的图过程仓库将本文列作参考文献。[精确题名检索](https://github.com/search?q=%22High-dimensional+covariance+matrix+estimation+with+missing+observations%22+in%3Areadme&type=repositories)。",
+      "report_section": "## 10. High-dimensional covariance matrix estimation with missing observations\n\nKarim Lounici。Bernoulli 20(3), 1029–1058，2014 年。所读版本 2012-05-11。随机缺测下的共同观测次数\n\n两个方向各自被观测很多次，能否保证其相关性估得准？Lounici 假设各样本各坐标独立地以概率 δ 保留，利用对角与非对角项的不同可见概率校正样本协方差，随后在半正定约束下加入核范数惩罚。\n\n式 (1.3)–(1.5) 对角按 1/δ 校正，非对角按 1/δ² 校正。定理 1–2 及相关推论在相应尾部和有效秩条件下给出误差界与极小极大下界，速率相差对数因子。\n\n**适用条件** 同帧固定数量的正交导频不满足独立伯努利掩码。若某对方向从不同时出现，无法直接套用该公式识别交叉项。\n\n**迁移对照** 作为覆盖诊断的理论参考。固定每个方向的边际采样次数，只改变配对共现次数。在训练与测试隔离下，按共现次数比较交叉块偏差和未测误差，零共现单独评估回退。\n\n**发表核验** 正式发表。所读作者稿 arXiv 1201.2577v5。DOI 10.3150/12-bej487。[arXiv 版本记录](https://arxiv.org/abs/1201.2577)。[出版 DOI](https://doi.org/10.3150/12-bej487)、[发表依据](https://researchportal.ip-paris.fr/en/publications/high-dimensional-covariance-matrix-estimation-with-missing-observ/)。[所读版本 PDF](https://arxiv.org/pdf/1201.2577v5)。\n\n**代码** 作者预告/部分代码。第三方 R 包 FastImputation 的 CovarianceWithMissing 实现式 (1.4) 的缺测校正，未含式 (1.5) 的核范数优化。静态核验，未运行。[R 源码](https://rdrr.io/cran/FastImputation/src/R/CovarianceWithMissing.R)。[精确题名检索](https://github.com/search?q=%22High-dimensional+covariance+matrix+estimation+with+missing+observations%22+in%3Areadme&type=repositories)。",
       "report_entry_url": "/papers/reports/2027-01-02/#paper-8b889da87aba8f9d",
       "paper_url": "/papers/items/8b889da87aba8f9d/",
       "paper_report_url": "/papers/items/8b889da87aba8f9d/#paper-report",
@@ -209,8 +210,9 @@
         "https://researchportal.ip-paris.fr/en/publications/high-dimensional-covariance-matrix-estimation-with-missing-observ/",
         "https://arxiv.org/pdf/1201.2577v5",
         "https://arxiv.org/abs/1201.2577",
-        "https://github.com/search?q=%22High-dimensional+covariance+matrix+estimation+with+missing+observations%22+in%3Areadme&type=repositories",
-        "https://doi.org/10.3150/12-bej487)、"
+        "https://rdrr.io/cran/FastImputation/src/R/CovarianceWithMissing.R",
+        "https://doi.org/10.3150/12-bej487)、",
+        "https://github.com/search?q=%22High-dimensional+covariance+matrix+estimation+with+missing+observations%22+in%3Areadme&type=repositories"
       ],
       "github": [],
       "pdf_sources": [
@@ -654,10 +656,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
+      "translation_status": "running",
       "full_translation_public": false,
       "full_translation_url": "/papers/items/ad60c0dcbca94216/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "full_translation_label": "全文翻译（进行中）"
     },
     {
       "id": "d387e3ad8c3d2d5b",
@@ -708,10 +710,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "running",
+      "translation_status": "complete",
       "full_translation_public": false,
       "full_translation_url": "/papers/items/d387e3ad8c3d2d5b/#paper-translation",
-      "full_translation_label": "全文翻译（进行中）"
+      "full_translation_label": "全文翻译（仅本地）"
     },
     {
       "id": "1cf18e54e8d650e5",
@@ -79204,7 +79206,7 @@
   "pdf_mode": "links_only",
   "workbook_table": {
     "url": "/papers/table/",
-    "source_sha256": "5acbaecc0c500f25c84ab5ef97ba045ce175d4d3b088f675fc88ed02f12d8550",
+    "source_sha256": "f92cd1967e64d8a3d2469dfc5ae64f86e36fb3a6a367aa87858b492e9e0b3a31",
     "sheet": "每日论文推荐",
     "row_count": 980,
     "headers": [
