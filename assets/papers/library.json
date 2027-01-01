@@ -205,7 +205,13 @@
       "report_entry_url": "/papers/reports/2027-01-02/#paper-8b889da87aba8f9d",
       "paper_url": "/papers/items/8b889da87aba8f9d/",
       "paper_report_url": "/papers/items/8b889da87aba8f9d/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-02-4d60674710fa7b1fd0765a8c/#paper-8b889da87aba8f9d",
+          "scope": "全文中文译文",
+          "title": "High-dimensional covariance matrix estimation with missing observations"
+        }
+      ],
       "links": [
         "https://researchportal.ip-paris.fr/en/publications/high-dimensional-covariance-matrix-estimation-with-missing-observ/",
         "https://arxiv.org/pdf/1201.2577v5",
@@ -220,10 +226,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/8b889da87aba8f9d/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-02-4d60674710fa7b1fd0765a8c/#paper-8b889da87aba8f9d",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "fb68987c83b0f0f3",
@@ -261,7 +267,13 @@
       "report_entry_url": "/papers/reports/2027-01-02/#paper-fb68987c83b0f0f3",
       "paper_url": "/papers/items/fb68987c83b0f0f3/",
       "paper_report_url": "/papers/items/fb68987c83b0f0f3/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-02-92fa4565bb831df7c66c162c/#paper-fb68987c83b0f0f3",
+          "scope": "全文中文译文",
+          "title": "Estimation of the sample covariance matrix from compressive measurements"
+        }
+      ],
       "links": [
         "https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/iet-spr.2016.0169",
         "https://arxiv.org/pdf/1512.08887v3",
@@ -278,10 +290,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/fb68987c83b0f0f3/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-02-92fa4565bb831df7c66c162c/#paper-fb68987c83b0f0f3",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "38a9d28cd2dbf6dd",
@@ -318,7 +330,13 @@
       "report_entry_url": "/papers/reports/2027-01-02/#paper-38a9d28cd2dbf6dd",
       "paper_url": "/papers/items/38a9d28cd2dbf6dd/",
       "paper_report_url": "/papers/items/38a9d28cd2dbf6dd/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-02-17f25d6372d37b9c59bc1b7f/#paper-38a9d28cd2dbf6dd",
+          "scope": "全文中文译文",
+          "title": "Projection inference for high-dimensional covariance matrices with structured shrinkage targets"
+        }
+      ],
       "links": [
         "https://publications.rwth-aachen.de/record/999917",
         "https://arxiv.org/pdf/2211.02368v1",
@@ -332,10 +350,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/38a9d28cd2dbf6dd/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-02-17f25d6372d37b9c59bc1b7f/#paper-38a9d28cd2dbf6dd",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "3fd5a08839dbf751",
@@ -372,7 +390,13 @@
       "report_entry_url": "/papers/reports/2027-01-02/#paper-3fd5a08839dbf751",
       "paper_url": "/papers/items/3fd5a08839dbf751/",
       "paper_report_url": "/papers/items/3fd5a08839dbf751/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-02-a6f5ac6033a406dca13821cb/#paper-3fd5a08839dbf751",
+          "scope": "全文中文译文",
+          "title": "Channel covariance estimation in multiuser massive MIMO systems with an approach based on infinite dimensional Hilbert spaces"
+        }
+      ],
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/9053203",
         "https://arxiv.org/pdf/2006.07007v1",
@@ -386,10 +410,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/3fd5a08839dbf751/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-02-a6f5ac6033a406dca13821cb/#paper-3fd5a08839dbf751",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "13d5c7e68c344697",
@@ -426,7 +450,13 @@
       "report_entry_url": "/papers/reports/2027-01-02/#paper-13d5c7e68c344697",
       "paper_url": "/papers/items/13d5c7e68c344697/",
       "paper_report_url": "/papers/items/13d5c7e68c344697/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-02-e165af4ed43df31618a5645a/#paper-13d5c7e68c344697",
+          "scope": "全文中文译文",
+          "title": "Dual-Polarized FDD Massive MIMO: A Comprehensive Framework"
+        }
+      ],
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/9502566",
         "https://arxiv.org/pdf/2008.11182v1",
@@ -440,10 +470,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/13d5c7e68c344697/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-02-e165af4ed43df31618a5645a/#paper-13d5c7e68c344697",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "94bc0ea2a003a4a3",
@@ -480,7 +510,13 @@
       "report_entry_url": "/papers/reports/2027-01-02/#paper-94bc0ea2a003a4a3",
       "paper_url": "/papers/items/94bc0ea2a003a4a3/",
       "paper_report_url": "/papers/items/94bc0ea2a003a4a3/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-02-fdc73cdcad744aeb95e5bedd/#paper-94bc0ea2a003a4a3",
+          "scope": "全文中文译文",
+          "title": "On the performance of Active STAR-RIS-Assisted Cell-Free Massive MIMO Systems with Phase Errors and Channel Aging"
+        }
+      ],
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/11206383",
         "https://arxiv.org/pdf/2510.13171v1",
@@ -494,10 +530,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/94bc0ea2a003a4a3/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-02-fdc73cdcad744aeb95e5bedd/#paper-94bc0ea2a003a4a3",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "27f287d84e84ad95",
@@ -534,7 +570,13 @@
       "report_entry_url": "/papers/reports/2027-01-02/#paper-27f287d84e84ad95",
       "paper_url": "/papers/items/27f287d84e84ad95/",
       "paper_report_url": "/papers/items/27f287d84e84ad95/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-02-1c2b2ee20a49efc732264167/#paper-27f287d84e84ad95",
+          "scope": "全文中文译文",
+          "title": "Performance Analysis of Decision Directed Maximum Likelihood MIMO Channel Tracking Algorithm"
+        }
+      ],
       "links": [
         "https://onlinelibrary.wiley.com/doi/10.1002/dac.2329",
         "https://arxiv.org/pdf/1803.04068v1",
@@ -548,10 +590,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/27f287d84e84ad95/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-02-1c2b2ee20a49efc732264167/#paper-27f287d84e84ad95",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "0d449369916ad1ef",
@@ -588,7 +630,13 @@
       "report_entry_url": "/papers/reports/2027-01-02/#paper-0d449369916ad1ef",
       "paper_url": "/papers/items/0d449369916ad1ef/",
       "paper_report_url": "/papers/items/0d449369916ad1ef/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-02-521d64088df4b6329a290449/#paper-0d449369916ad1ef",
+          "scope": "全文中文译文",
+          "title": "Autonomous CSI Prediction Framework for O-RAN-Enabled 5G mmWave Vehicular Networks"
+        }
+      ],
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/11627673",
         "https://arxiv.org/pdf/2607.21963v1",
@@ -602,10 +650,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "pending",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/0d449369916ad1ef/#paper-translation",
-      "full_translation_label": "全文翻译（待补齐）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-02-521d64088df4b6329a290449/#paper-0d449369916ad1ef",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "ad60c0dcbca94216",
@@ -642,7 +690,13 @@
       "report_entry_url": "/papers/reports/2027-01-02/#paper-ad60c0dcbca94216",
       "paper_url": "/papers/items/ad60c0dcbca94216/",
       "paper_report_url": "/papers/items/ad60c0dcbca94216/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-02-7a146e1c46e314efed7ff7e0/#paper-ad60c0dcbca94216",
+          "scope": "全文中文译文",
+          "title": "Bridging the Modality Gap: Enhancing Channel Prediction with Semantically Aligned LLMs and Knowledge Distillation"
+        }
+      ],
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/11313508",
         "https://arxiv.org/pdf/2505.12729v2",
@@ -656,10 +710,10 @@
       ],
       "hosted_pdfs": [],
       "status": "正式发表",
-      "translation_status": "running",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/ad60c0dcbca94216/#paper-translation",
-      "full_translation_label": "全文翻译（进行中）"
+      "translation_status": "complete",
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-02-7a146e1c46e314efed7ff7e0/#paper-ad60c0dcbca94216",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "d387e3ad8c3d2d5b",
@@ -696,7 +750,13 @@
       "report_entry_url": "/papers/reports/2027-01-02/#paper-d387e3ad8c3d2d5b",
       "paper_url": "/papers/items/d387e3ad8c3d2d5b/",
       "paper_report_url": "/papers/items/d387e3ad8c3d2d5b/#paper-report",
-      "translations": [],
+      "translations": [
+        {
+          "url": "/papers/translations/2027-01-02-a647d97ff3cf8db1d89476e1/#paper-d387e3ad8c3d2d5b",
+          "scope": "全文中文译文",
+          "title": "A time-variant channel prediction and feedback framework for interference alignment"
+        }
+      ],
       "links": [
         "https://ieeexplore.ieee.org/abstract/document/7805333",
         "https://arxiv.org/pdf/1701.00376v1",
@@ -711,9 +771,9 @@
       "hosted_pdfs": [],
       "status": "正式发表",
       "translation_status": "complete",
-      "full_translation_public": false,
-      "full_translation_url": "/papers/items/d387e3ad8c3d2d5b/#paper-translation",
-      "full_translation_label": "全文翻译（仅本地）"
+      "full_translation_public": true,
+      "full_translation_url": "/papers/translations/2027-01-02-a647d97ff3cf8db1d89476e1/#paper-d387e3ad8c3d2d5b",
+      "full_translation_label": "阅读全文翻译"
     },
     {
       "id": "1cf18e54e8d650e5",
@@ -66181,6 +66241,116 @@
     }
   ],
   "translations": [
+    {
+      "date": "2027-01-02",
+      "url": "/papers/translations/2027-01-02-fdc73cdcad744aeb95e5bedd/",
+      "slug": "2027-01-02-fdc73cdcad744aeb95e5bedd",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "On the performance of Active STAR-RIS-Assisted Cell-Free Massive MIMO Systems with Phase Errors and Channel Aging",
+      "paper_id": "arxiv-2510.13171",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-02-fdc73cdcad744aeb95e5bedd.md"
+    },
+    {
+      "date": "2027-01-02",
+      "url": "/papers/translations/2027-01-02-e165af4ed43df31618a5645a/",
+      "slug": "2027-01-02-e165af4ed43df31618a5645a",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Dual-Polarized FDD Massive MIMO: A Comprehensive Framework",
+      "paper_id": "arxiv-2008.11182",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-02-e165af4ed43df31618a5645a.md"
+    },
+    {
+      "date": "2027-01-02",
+      "url": "/papers/translations/2027-01-02-a6f5ac6033a406dca13821cb/",
+      "slug": "2027-01-02-a6f5ac6033a406dca13821cb",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Channel covariance estimation in multiuser massive MIMO systems with an approach based on infinite dimensional Hilbert spaces",
+      "paper_id": "arxiv-2006.07007",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-02-a6f5ac6033a406dca13821cb.md"
+    },
+    {
+      "date": "2027-01-02",
+      "url": "/papers/translations/2027-01-02-a647d97ff3cf8db1d89476e1/",
+      "slug": "2027-01-02-a647d97ff3cf8db1d89476e1",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "A time-variant channel prediction and feedback framework for interference alignment",
+      "paper_id": "arxiv-1701.00376",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-02-a647d97ff3cf8db1d89476e1.md"
+    },
+    {
+      "date": "2027-01-02",
+      "url": "/papers/translations/2027-01-02-92fa4565bb831df7c66c162c/",
+      "slug": "2027-01-02-92fa4565bb831df7c66c162c",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Estimation of the sample covariance matrix from compressive measurements",
+      "paper_id": "arxiv-1512.08887",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-02-92fa4565bb831df7c66c162c.md"
+    },
+    {
+      "date": "2027-01-02",
+      "url": "/papers/translations/2027-01-02-7a146e1c46e314efed7ff7e0/",
+      "slug": "2027-01-02-7a146e1c46e314efed7ff7e0",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Bridging the Modality Gap: Enhancing Channel Prediction with Semantically Aligned LLMs and Knowledge Distillation",
+      "paper_id": "arxiv-2505.12729",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-02-7a146e1c46e314efed7ff7e0.md"
+    },
+    {
+      "date": "2027-01-02",
+      "url": "/papers/translations/2027-01-02-521d64088df4b6329a290449/",
+      "slug": "2027-01-02-521d64088df4b6329a290449",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Autonomous CSI Prediction Framework for O-RAN-Enabled 5G mmWave Vehicular Networks",
+      "paper_id": "arxiv-2607.21963",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-02-521d64088df4b6329a290449.md"
+    },
+    {
+      "date": "2027-01-02",
+      "url": "/papers/translations/2027-01-02-4d60674710fa7b1fd0765a8c/",
+      "slug": "2027-01-02-4d60674710fa7b1fd0765a8c",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "High-dimensional covariance matrix estimation with missing observations",
+      "paper_id": "arxiv-1201.2577",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-02-4d60674710fa7b1fd0765a8c.md"
+    },
+    {
+      "date": "2027-01-02",
+      "url": "/papers/translations/2027-01-02-1c2b2ee20a49efc732264167/",
+      "slug": "2027-01-02-1c2b2ee20a49efc732264167",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Performance Analysis of Decision Directed Maximum Likelihood MIMO Channel Tracking Algorithm",
+      "paper_id": "arxiv-1803.04068",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-02-1c2b2ee20a49efc732264167.md"
+    },
+    {
+      "date": "2027-01-02",
+      "url": "/papers/translations/2027-01-02-17f25d6372d37b9c59bc1b7f/",
+      "slug": "2027-01-02-17f25d6372d37b9c59bc1b7f",
+      "source_file": "paper.md",
+      "scope": "全文中文译文",
+      "title": "Projection inference for high-dimensional covariance matrices with structured shrinkage targets",
+      "paper_id": "arxiv-2211.02368",
+      "license_url": "",
+      "download": "/assets/papers/translations/2027-01-02-17f25d6372d37b9c59bc1b7f.md"
+    },
     {
       "date": "2027-01-01",
       "url": "/papers/translations/2027-01-01-b9375a9bbd93cb6de38115e8/",
