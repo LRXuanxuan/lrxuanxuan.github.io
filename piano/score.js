@@ -1,16 +1,16 @@
-import { Piano,scoreClock,beatTicks } from './audio.js?v=7';
-import { createLyrics } from './lyrics.js?v=13';
-import { createPedals } from './pedal.js?v=4';
+import { Piano,scoreClock,beatTicks } from './audio.js?v=8';
+import { createLyrics } from './lyrics.js?v=14';
+import { createPedals } from './pedal.js?v=5';
 
 const $ = id => document.getElementById(id);
 const stage = $('stage'), paper = $('paper');
 const labels = {plus:'第一辑 · 提升版', main:'第二辑', third:'第三辑', fourth:'第四辑', fifth:'第五辑', byrds:'第五辑 · The Byrds 附册',
   sixth:'第六辑',seventh:'第七辑'};
 const buttons = {plus:'提升',main:'原版',fifth:'挑战'};
-const collections = {plus:'1',main:'2',third:'3',fourth:'4',fifth:'5',byrds:'5',love:'5',sixth:'6',seventh:'7'};
+const collections = {plus:'1',main:'2',third:'3',fourth:'4',fifth:'5',byrds:'5',love:'5',sixth:'6',seventh:'7',baroque:'8'};
 const headings = {'1':'第一辑  /  提升版','2':'第二辑  /  进阶','3':'第三辑  /  乔尼与滚石',
   '4':'第四辑  /  旋律与和声','5':'第五辑  /  独奏挑战',
-  '6':'第六辑  /  双人和声与西蒙独唱','7':'第七辑  /  披头士'};
+  '6':'第六辑  /  双人和声与西蒙独唱','7':'第七辑  /  披头士','8':'古典曲集  /  巴洛克'};
 const release = key => 'https://github.com/LRXuanxuan/lrxuanxuan.github.io/releases/download/' +
   (+collections[key] >= 3 ? 'piano-volume-' + collections[key] + '/' : 'piano-volumes-1-2/');
 const editionName = v => v.label || labels[v.key];
@@ -55,7 +55,7 @@ function node(tag, text, cls) {
   return el;
 }
 async function read(key,revision) {
-  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=14' : revision ? '?v=13' : ''));
+  const res = await fetch('./data/' + key + '.json' + (key === 'catalog' ? '?v=15' : revision ? '?v=13' : ''));
   if (!res.ok) throw Error('Cannot load ' + key);
   return res.json();
 }
@@ -70,7 +70,7 @@ const audioAvailable = !!(window.AudioContext || window.webkitAudioContext);
 if (!audioAvailable) {
   $('hand').value = '3';
   $('hand').disabled = true;
-  $('hand').title = '浏览器不支持琴声，已启用静音跟谱。可从下载菜单获取 MP3。';
+  $('hand').title = '浏览器不支持琴声，已启用静音跟谱。可从下载菜单获取 MIDI。';
   $('help').prepend(node('p',$('hand').title));
 }
 const player = new Piano((t,started=false) => {
@@ -152,7 +152,7 @@ function list() {
       const artist = v.artist || item.artist;
       return normalize([artist,artistAliases[artist]].join(' ')).includes(q);
     });
-    if (!artistMatch && !normalize([item.id,item.title,aliases[+item.id-1]].join(' ')).includes(q)) continue;
+    if (!artistMatch && !normalize([item.id,item.title,item.aliases,aliases[+item.id-1]].join(' ')).includes(q)) continue;
     songs++;
     scores += versions.length;
     if (set !== volume) {
@@ -182,7 +182,7 @@ function list() {
     result.append(button);
   }
   $('totals').textContent = songs+' 首曲子　·　'+scores+' 个版本';
-  if (!songs) result.append(node('p',keyFilter==='all' ? '没有找到，试试歌手名或编号。' : '没有符合条件的谱子，试试「不限键数」。'));
+  if (!songs) result.append(node('p',keyFilter==='all' ? '没有找到，试试作者名或编号。' : '没有符合条件的谱子，试试「不限键数」。'));
   $('tracks').replaceChildren(result);
   $('tracks').scrollTop = 0;
 }
@@ -296,6 +296,10 @@ async function openScore(item, version) {
   paint(tick,true);
   // Different recordings can have different verses, cue times and saved offsets.
   const lyricTrack = version.lyricId ? {...item, id:version.lyricId, title:song.title, artist:song.artist} : item;
+  const instrumental = !!song.instrumental;
+  document.querySelector('.sing-along').hidden = instrumental;
+  $('singGuide').hidden = $('vocalNote').hidden = instrumental;
+  label($('save'), song.files ? '下载五线谱和双手 MIDI' : '下载乐谱和音频');
   lyrics.connect(lyricTrack,score,lines);
   if (same && wasPlaying) start(false);
 }
@@ -368,15 +372,17 @@ function buildLines() {
     el.setAttribute('class','line');
     // The local score exporter allow-lists the SVG elements and attributes.
     el.innerHTML = svg;
-    const columns = rhythmColumns(el);
+    // Newly engraved instrumentals carry beat boundaries, including sustained inner voices.
+    const explicit = score.instrumental && loc.every(r => Array.isArray(r[3]));
+    const columns = explicit ? null : rhythmColumns(el);
     const line = {el, first:loc[0][0], end:loc[loc.length-1][0]+1, index:lines.length};
     lines.push(line);
-    for (const [index,x,w] of loc) {
+    for (const [index,x,w,edges] of loc) {
       const hit = document.createElementNS(svgNS,'rect');
       for (const [attr,value] of Object.entries({x,y:0,width:w,height:173,class:'target',
         'data-bar':index,role:'button','aria-label':'第 '+(index+1)+' 小节'})) hit.setAttribute(attr,value);
       el.append(hit);
-      boxes[index] = {line,hit,edges:beatEdges(index,x,w,columns)};
+      boxes[index] = {line,hit,edges:explicit ? edges : beatEdges(index,x,w,columns)};
     }
     group.append(el);
   }
@@ -423,7 +429,7 @@ function metadata() {
   const meter = score.sigs[bar];
   const step = beatTicks(meter);
   const speed = Math.round(score.bpm / scoreClock(score).factor(score.starts[bar]) * 4 / step * +$('speed').value);
-  $('meta').textContent = '1=C　' + meter + '　' + (step===6 ? '♩. ' : step===2 ? '♪ ' : '♩ ') + speed;
+  $('meta').textContent = '1=C　' + meter + '　' + (step===8 ? '𝅗𝅥 ' : step===6 ? '♩. ' : step===2 ? '♪ ' : '♩ ') + speed;
 }
 function paint(pos, force=false) {
   tick = pos;
@@ -636,7 +642,16 @@ function modal(downloads) {
   $('downloads').hidden = !downloads;
   $('help').hidden = downloads;
   showRange();
-  if (downloads) {
+  $('volumes').hidden = !!score.files;
+  $('editionNote').hidden = !score.files;
+  if (downloads && score.files) {
+    $('single').replaceChildren(...score.files.map(([url,title])=>{
+      const a = link(url,title);
+      if (url.startsWith('./')) a.download = url.split('/').pop();
+      return a;
+    }));
+    $('editionNote').textContent = score.fileNote;
+  } else if (downloads) {
     const base = release(edition.key)+track.id+'-'+(edition.download || edition.asset || edition.key);
     $('single').replaceChildren(link(base+'-a4.pdf','A4 竖版 PDF'),link(base+'-y700.pdf','Y700 横版 PDF'),
       link(base+'.mp3','钢琴 MP3'),link(base+'.mid','双手 MIDI'));

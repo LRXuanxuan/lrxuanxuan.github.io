@@ -168,7 +168,7 @@ export function createLyrics({layout,jump,current}) {
     clearRows();
     layout();
     syncUI();
-    if (!enabled) return;
+    if (!enabled || score.instrumental) return;
     toggle.setAttribute('aria-busy','true');
     try {
       schedule ??= await request('./data/timing.json?v=13');

@@ -9,7 +9,7 @@ function svg(tag, attrs, text) {
   return el;
 }
 function beatText(sig, start, stop, length) {
-  const beat = sig==='6/8' ? 6 : sig.endsWith('/8') ? 2 : 4;
+  const beat = sig==='3/2' ? 8 : sig==='6/8' ? 6 : sig.endsWith('/8') ? 2 : 4;
   const release = stop===length ? '小节末松' : '第 '+(stop/beat+1)+' 拍前松';
   return '第 '+(start/beat+1)+' 拍落键后踩，'+release;
 }
@@ -54,13 +54,12 @@ export function createPedals({layout,jump,position}) {
     const {key,score,boxes}=current;
     toggle.setAttribute('aria-busy','true');
     try {
-      source ??= fetch('./pedals.json?v=4').then(r=>{
+      if (!score.pedals) source ??= fetch('./pedals.json?v=4').then(r=>{
         if (!r.ok) throw Error('Pedal cues unavailable');
         return r.json();
       }).catch(e=>{source=null;throw e;});
-      const data=await source;
+      const spans=score.pedals ?? (await source)[key];
       if (token!==serial) return;
-      const spans=data[key];
       if (!spans?.length) throw Error('No cues for this edition');
       for (const [i,a,b,x,y] of spans) {
         const {line:{el},hit}=boxes[i];

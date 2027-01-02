@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#faf8f2">
   <title>日签里的钢琴曲 · Ruixuan's Corner</title>
-  <meta name="description" content="日签里听过的歌，编成无踏板也能弹的双手简谱。选一首，放慢速度，跟着小节练习。">
-  <link rel="stylesheet" href="./score.css?v=13">
-  <script type="module" src="./score.js?v=16"></script>
+  <meta name="description" content="日签里听过的歌和巴洛克键盘曲，编成无踏板也能弹的双手简谱。选一首，放慢速度，跟着小节练习。">
+  <link rel="stylesheet" href="./score.css?v=14">
+  <script type="module" src="./score.js?v=17"></script>
 </head>
 <body>
   <aside id="shelf" aria-label="曲库">
@@ -19,7 +19,7 @@
         </div>
         <h1>日签里的钢琴曲</h1>
         <div class="count"><span id="totals"></span><span class="pianokeys" aria-hidden="true"></span></div>
-        <label class="search"><i data-icon="search"></i><input type="search" id="search" placeholder="曲名、歌手或编号" aria-label="搜索曲目"></label>
+        <label class="search"><i data-icon="search"></i><input type="search" id="search" placeholder="曲名、作者或编号" aria-label="搜索曲名、歌手、作曲家或编号"></label>
         <div id="keyFilter" role="group" aria-label="按 61 键默认音域 C2 至 C7 筛选版本">
           <button data-fit="all" aria-pressed="true">不限键数</button>
           <button data-fit="fits" aria-pressed="false">61 键可弹</button>
@@ -34,6 +34,7 @@
           <button data-set="5" aria-pressed="false">第五辑</button>
           <button data-set="6" aria-pressed="false">第六辑</button>
           <button data-set="7" aria-pressed="false">第七辑</button>
+          <button data-set="8" aria-pressed="false">古典曲集</button>
         </nav>
       </div>
       <div id="tracks"></div>
@@ -140,9 +141,12 @@
     <section id="downloads">
       <h3>当前版本</h3>
       <div id="single" class="files"></div>
-      <h3>合订本 · PDF</h3>
-      <div id="books"></div>
-      <p class="note">文件托管在 GitHub，点选后才会下载。MP3 为钢琴示范，MIDI 保留左右手声部。</p>
+      <p class="note" id="editionNote" hidden></p>
+      <div id="volumes">
+        <h3>合订本 · PDF</h3>
+        <div id="books"></div>
+        <p class="note">文件托管在 GitHub，点选后才会下载。MP3 为钢琴示范，MIDI 保留左右手声部。</p>
+      </div>
     </section>
     <section id="help">
       <label class="bar-shading"><input id="barShading" type="checkbox">显示当前小节的淡黄色背景</label>
@@ -150,20 +154,22 @@
       <h3>延音踏板 · 可选</h3>
       <p>点「踏板」看左手下方的紫色标记，点旁边的箭头跳到下一处。<b class="pedKey">踩 ── 松</b> 表示先弹响「踩」上方的音，随即踩下右踏板。沿线保持，播放时线条会变为棕色。到「松」处放开，别把旧音带到下一组。没画线的地方让脚休息。</p>
       <p>先从一小段试起，声音发浑就早松一点。提示按这版谱的低音、和声和停顿选取，快歌可能只标收尾。开关只影响谱面，网页示范和下载音频仍按原谱播放。</p>
-      <h3>跟着哼唱</h3>
-      <p>点「歌词」从 LRCLIB 加载原唱歌词。点唱句回到对应小节，点歌词旁的调节图标可以微调位置。纯器乐部分不占歌词空间。</p>
-      <button id="helpLyrics">调整位置或导入本地 LRC</button>
+      <div id="singGuide">
+        <h3>跟着哼唱</h3>
+        <p>点「歌词」从 LRCLIB 加载原唱歌词。点唱句回到对应小节，点歌词旁的调节图标可以微调位置。纯器乐部分不占歌词空间。</p>
+        <button id="helpLyrics">调整位置或导入本地 LRC</button>
+      </div>
       <h3>怎样跟谱</h3>
       <p>每行从左到右读。并排显示时先左后右，再转到下一排。轻点小节定位，拖动进度条或选择段落跳转。播放前倒数一小节，续播时直接接上。</p>
-      <p>金色高亮跟着每一拍走，上下对齐双手。暂停时高亮停在当前拍。6/8 每小节走两大拍，3/8 和 5/8 按八分音符数拍。</p>
+      <p>金色高亮跟着每一拍走，上下对齐双手。暂停时高亮停在当前拍。3/2 每小节走三拍，每拍一个二分音符。6/8 每小节走两大拍，3/8 和 5/8 按八分音符数拍。</p>
       <p>方向键换行，空格播放或暂停。循环按钮反复播放当前一行。练左手可以选「右手」合奏，选「静音」只看逐拍高亮。「专注读谱」可收起曲库和标题。</p>
       <h3>双手简谱</h3>
       <p><b>1 = C</b>，无点的 1 是中央 C。深色为右手，<strong>绿色为左手</strong>，上下对齐一起按。上下圆点表示高低八度。棕色小字是指法，1 为拇指，5 为小指。</p>
-      <p>0 表示休止，下划一线、两线分别表示八分、十六分音符。右侧圆点延长一半，横线延一拍，连线下的同音只弹一次。升降号仅作用于紧随的音。6/8 按两组各三个八分音符数拍。</p>
+      <p>0 表示休止，下划一线、两线、三线分别表示八分、十六分、三十二分音符。右侧圆点延长一半，每条横线延长一个四分音符，连线下的同音只弹一次。升降号仅作用于紧随的音。6/8 按两组各三个八分音符数拍。</p>
       <p>p 轻，mp 略轻，mf 略强，f 强。星级表示各版本的相对难度。标出的级数是按单排键电子琴演奏技巧估算的练习参考。网页按谱面事件演奏，不支持采样时使用合成音。</p>
       <h3>编配与参考</h3>
       <p id="faith" hidden></p>
-      <p>个人双手练习编配，部分旋律、段落和调性有所调整，未逐音核对原唱。原曲归各自权利人所有。</p>
+      <p id="vocalNote">个人双手练习编配，部分旋律、段落和调性有所调整，未逐音核对原唱。原曲归各自权利人所有。</p>
       <ul id="refs"></ul>
       <p class="note">钢琴采样来自 Alexander Holm 的 <a href="https://archive.org/details/SalamanderGrandPianoV3" target="_blank" rel="noopener">Salamander Grand Piano V3</a>（<a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>）。采样经 @audio-samples 分发，播放时调整了音高、时长和音量。</p>
     </section>

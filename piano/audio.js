@@ -16,7 +16,7 @@ export function scoreClock(song) {
   };
 }
 // Positions are sixteenths. In 6/8 we count two dotted quarters, as on the score.
-export const beatTicks = meter => meter === '6/8' ? 6 : meter.endsWith('/8') ? 2 : 4;
+export const beatTicks = meter => meter === '3/2' ? 8 : meter === '6/8' ? 6 : meter.endsWith('/8') ? 2 : 4;
 const dynamics = { p: 0.114, mp: 0.136, mf: 0.153, f: 0.169 };
 const sampleKey = pitch => Math.max(39, Math.min(84, 3 * Math.round(pitch / 3)));
 const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
